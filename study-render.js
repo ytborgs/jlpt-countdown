@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=48';
-import { topicCatalogProgress } from './study-storage.js?v=48';
-import { hasAnswer } from './study-session.js?v=48';
+import { createGrammarCard, createRubyText } from './grammar.js?v=49';
+import { topicCatalogProgress } from './study-storage.js?v=49';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=49';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -16,7 +16,7 @@ const normalize = value => String(value).normalize('NFKC').toLowerCase().normali
 const searchable = value => Array.isArray(value)
   ? value.map(searchable).join(' ')
   : value && typeof value === 'object'
-    ? Object.entries(value).filter(([key]) => !/^(source|content_source|verify_reason|id|knowledge_id|ai_extra|ruby_source|group|gradable|path|correct_order|correct_answer|completed_jp|completed_vi|grammar_points|explanation|star_contract|producer|verify_reason)$/.test(key)).map(([, v]) => searchable(v)).join(' ')
+    ? Object.entries(value).filter(([key]) => !/^(source|content_source|verify_reason|id|knowledge_id|ai_extra|ruby_source|group|gradable|path|correct_order|correct_answer|correct_answers|completed_jp|completed_vi|grammar_points|explanation|star_contract|producer|verify_reason)$/.test(key)).map(([, v]) => searchable(v)).join(' ')
     : typeof value === 'string' ? value : '';
 
 export const filterStudy = (items, query) =>
@@ -405,12 +405,13 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
           if (!restoring) onSelect(item, String(choice.key));
           return;
         }
-        const answer = item.choices.find(option => String(option.key) === String(item.correct_answer));
-        const correct = String(choice.key) === String(item.correct_answer);
+        const answers = item.choices.filter(option => isCorrectAnswer(item, option.key));
+        const correct = isCorrectAnswer(item, choice.key);
         button.dataset.result = correct ? 'correct' : 'incorrect';
         if (!correct) {
-          const answerButton = [...options.children].find(other => other.dataset.key === String(item.correct_answer));
-          if (answerButton) answerButton.dataset.result = 'correct';
+          for (const other of options.children) {
+            if (answerKeys(item).includes(other.dataset.key)) other.dataset.result = 'correct';
+          }
         }
         feedback.dataset.state = correct ? 'ok' : 'wrong';
         resultBadge.className = 'study-result ' + (correct ? 'study-result-ok' : 'study-result-bad');
@@ -419,7 +420,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
         const answerLead = isStar
           ? (correct ? 'Chính xác. Phương án tại ★: ' : 'Chưa đúng. Phương án tại ★: ')
           : (correct ? 'Chính xác. ' : 'Chưa đúng. Đáp án: ');
-        feedback.textContent = answerLead + answer.key + '. ' + answer.text_jp + '. ' + (item.meaning_vi || '');
+        feedback.textContent = answerLead + answers.map(option => option.key + '. ' + option.text_jp).join(' / ') + '. ' + (item.meaning_vi || '');
         showExplanation(String(choice.key));
         if (!restoring) onSelect(item, String(choice.key));
       });

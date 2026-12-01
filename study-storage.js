@@ -1,5 +1,7 @@
 /** Local study progress / known / catalog UI state. No DOM. */
 
+import { hasAnswer, isCorrectAnswer } from './study-session.js?v=49';
+
 export const STORAGE_KEY = 'jlpt-study-progress-v1';
 export const KNOWN_KEY = 'jlpt-study-known-v1';
 export const CATALOG_STATE_KEY = 'jlpt-study-catalog-v1';
@@ -107,8 +109,8 @@ export function hydrateStudyProgress(items, saved) {
     if (!item.choices.some(choice => String(choice.key) === key)) continue;
     selections.set(item.id, key);
     // Recompute from current answers instead of trusting stale stored grades.
-    if (item.correct_answer != null && item.choices.some(choice => String(choice.key) === String(item.correct_answer))) {
-      results.set(item.id, key === String(item.correct_answer) ? 'ok' : 'wrong');
+    if (hasAnswer(item)) {
+      results.set(item.id, isCorrectAnswer(item, key) ? 'ok' : 'wrong');
     }
   }
   return { selections, results };

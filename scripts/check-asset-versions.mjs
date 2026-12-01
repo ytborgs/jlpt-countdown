@@ -16,7 +16,7 @@ const errors = [];
 
 const read = rel => fs.readFileSync(path.join(ROOT, rel), 'utf8');
 
-const studyFiles = ['study.js', 'study-render.js', 'study-flash.js'];
+const studyFiles = ['study.js', 'study-render.js', 'study-flash.js', 'study-storage.js'];
 for (const file of studyFiles) {
   const text = read(file);
   const imports = [...text.matchAll(/from\s+'(\.\/[^']+)'/g)].map(match => match[1]);
@@ -41,7 +41,7 @@ if (!html.includes(`study.css?v=${RELEASE}`)) errors.push(`study.html missing st
 if (!html.includes(`release: '${RELEASE}'`)) errors.push('study.html boot release mismatch');
 
 const sw = read('sw.js');
-for (const file of ['index.html', 'settings.html', 'profile.html', 'grammar.html', 'study.html']) {
+for (const file of ['index.html', 'settings.html', 'profile.html', 'grammar.html', 'study.html', 'exam-kanji-day-1.html']) {
   const page = read(file);
   for (const asset of ['theme.js', 'theme.css']) {
     if (!page.includes(`${asset}?v=${RELEASE}`)) errors.push(`${file}: theme release mismatch for ${asset}`);

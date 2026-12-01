@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=48';
+} from './study-storage.js?v=49';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=48';
+} from './study-render.js?v=49';
 import {
-  hasAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
+  hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=48';
+} from './study-session.js?v=49';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=48';
+} from './study-flash.js?v=49';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -434,7 +434,7 @@ async function startStudy() {
     updateSessionNav();
   };
   const onSelect = (item, key) => {
-    if (hasAnswer(item)) results.set(item.id, key === String(item.correct_answer) ? 'ok' : 'wrong');
+    if (hasAnswer(item)) results.set(item.id, isCorrectAnswer(item, key) ? 'ok' : 'wrong');
     persist(); updateProgress();
     if (viewMode === 'session') {
       updateSessionNav();
@@ -992,8 +992,9 @@ async function startStudy() {
       search.placeholder = topic ? 'Tìm tiếng Nhật hoặc nghĩa tiếng Việt…' : 'Tìm tài liệu hoặc nhóm…';
       if (topic) {
         const packBack = resolvePackReturn(topic.id, collections);
-        back.href = packBack || '#';
-        back.setAttribute('aria-label', packBack ? 'Về thư mục tổng hợp' : 'Về danh mục tài liệu');
+        const reviewBack = topic.id === 'kanji-day-1-quiz' ? './exam-kanji-day-1.html' : '';
+        back.href = packBack || reviewBack || '#';
+        back.setAttribute('aria-label', packBack ? 'Về thư mục tổng hợp' : reviewBack ? 'Về Kanji ngày 1' : 'Về danh mục tài liệu');
         const crumbs = [{ label: 'Tài liệu ôn tập', href: '#' }];
         if (packBack) {
           const parsed = parseStudyHash(packBack);

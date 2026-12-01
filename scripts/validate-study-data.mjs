@@ -73,6 +73,14 @@ for (const topic of topics) {
 
     if (item.type === 'practice' && Array.isArray(item.choices)) {
       const keys = item.choices.map(c => String(c.key));
+      const accepted = Array.isArray(item.correct_answers) ? item.correct_answers.map(String)
+        : item.correct_answer != null ? [String(item.correct_answer)] : [];
+      if (item.correct_answers !== undefined && (!Array.isArray(item.correct_answers) ||
+          !accepted.length || new Set(accepted).size !== accepted.length ||
+          accepted.some(key => !keys.includes(key)) ||
+          (item.correct_answer != null && !accepted.includes(String(item.correct_answer))))) {
+        errors.push(`${topic.id}/${item.id}: invalid correct_answers`);
+      }
       if (item.correct_answer != null) {
         if (!keys.includes(String(item.correct_answer))) {
           errors.push(`${topic.id}/${item.id}: correct_answer not in choices`);
@@ -81,7 +89,7 @@ for (const topic of topics) {
       if (Array.isArray(item.choice_analyses)) {
         for (const row of item.choice_analyses) {
           if (row?.status === 'correct' && item.correct_answer != null &&
-              String(row.key) !== String(item.correct_answer)) {
+              !accepted.includes(String(row.key))) {
             errors.push(`${topic.id}/${item.id}: choice_analyses correct key mismatch`);
           }
         }
