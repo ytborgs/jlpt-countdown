@@ -1,0 +1,15 @@
+# Hướng dẫn bảo trì repository
+
+## Cập nhật README cùng tính năng
+
+- Khi thêm tính năng, đổi luồng sử dụng hoặc thêm/bớt bộ tài liệu, cập nhật mục tương ứng trong `README.md` trong cùng commit/PR.
+- Ghi rõ chức năng, cách dùng, đường dẫn và giới hạn đã có trong source; không mô tả kế hoạch như tính năng đã triển khai.
+- Count và danh mục phải đối chiếu `study-data/topics.json`; trang ôn tủ độc lập ghi ở mục riêng. Sửa thông tin cũ mâu thuẫn thay vì chỉ nối ghi chú cuối file.
+- Khi đổi lưu trữ, giao diện, offline hoặc cách chạy/kiểm thử, cập nhật hướng dẫn liên quan.
+- Sửa lỗi chỉ cần cập nhật README khi cách dùng hoặc giới hạn được mô tả thay đổi. Thay đổi thuần tài liệu không cần bump cache/release.
+
+## Giữ hành vi khi cập nhật dữ liệu
+
+- Giữ ID/key lưu tiến độ và thông tin nguồn đáp án; không tự bổ sung đáp án chưa có căn cứ.
+- Với trang được sinh từ script, sửa generator và giữ các liên kết CSS/JS để không mất layout hoặc ghi nhớ khi tái tạo.
+- Chạy kiểm tra phù hợp với thay đổi; xem `.github/workflows/pages.yml` để biết các bước CI hiện tại. Không commit `_work` hoặc runtime cục bộ.
