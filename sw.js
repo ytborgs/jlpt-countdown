@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v48-exam-prep';
-const RELEASE = '48';
+const CACHE = 'jlpt-n3-v49-kanji-day-1-quiz';
+const RELEASE = '49';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',
@@ -14,7 +14,7 @@ const ASSETS = [
   `./study-data/collections.json?v=${RELEASE}`, `./study-data/grammar.json?v=${RELEASE}`, `./study-data/kanji.json?v=${RELEASE}`,
   `./study-data/verbs.json?v=${RELEASE}`, `./study-data/kanji-quiz.json?v=${RELEASE}`, `./study-data/synonyms.json?v=${RELEASE}`,
   `./study-data/usage-quiz.json?v=${RELEASE}`, `./study-data/hard-quiz.json?v=${RELEASE}`, `./study-data/near-synonyms.json?v=${RELEASE}`,
-  `./study-data/star-rearrange.json?v=${RELEASE}`,
+  `./study-data/star-rearrange.json?v=${RELEASE}`, `./study-data/kanji-day-1-quiz.json?v=${RELEASE}`,
   `./study-data/adverbs.json?v=${RELEASE}`, `./study-data/adverb-patterns.json?v=${RELEASE}`, `./study-data/bi-kip-answers.json?v=${RELEASE}`,
   `./study-data/bi-kip.json?v=${RELEASE}`, `./study-data/connectors.json?v=${RELEASE}`, `./study-data/exam-tips.json?v=${RELEASE}`,
   `./study-data/grammar-set.json?v=${RELEASE}`, `./study-data/jido-tado.json?v=${RELEASE}`, `./study-data/ebook-grammar.json?v=${RELEASE}`,

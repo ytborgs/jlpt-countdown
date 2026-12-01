@@ -1,7 +1,15 @@
 /** Practice session queue logic. No DOM / no localStorage. */
 
-export const hasAnswer = item =>
-  item.correct_answer != null && item.choices.some(choice => String(choice.key) === String(item.correct_answer));
+/** Some supplied sheets print equivalent choices twice and mark both as correct. */
+export const answerKeys = item => {
+  const keys = Array.isArray(item.correct_answers)
+    ? item.correct_answers.map(String)
+    : item.correct_answer != null ? [String(item.correct_answer)] : [];
+  return keys.length && keys.every(key => item.choices?.some(choice => String(choice.key) === key))
+    ? [...new Set(keys)] : [];
+};
+export const hasAnswer = item => answerKeys(item).length > 0;
+export const isCorrectAnswer = (item, key) => answerKeys(item).includes(String(key));
 
 export const isPracticeAnswered = (item, selections, results) => {
   if (item.type !== 'practice') return false;

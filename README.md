@@ -170,3 +170,5 @@ Trong Cài đặt, chọn **Theo hệ thống**, **Sáng** hoặc **Tối**. L�
 ### Ôn tủ trước thi
 
 Trong danh mục Tài liệu ôn tập, section **Ôn tủ trước thi** có **Kanji ngày 1**: 215 câu từ tài liệu HTML được cung cấp, giữ furigana, âm Hán–Việt, nghĩa Việt, đáp án và ghi chú. Đây là tài liệu đọc ôn với đáp án hiển thị sẵn, hỗ trợ Sáng/Tối và truy cập ngoại tuyến sau khi cache hoàn tất.
+
+Nút **Ôn nhanh** trên Kanji ngày 1 mở bộ trắc nghiệm 215 câu, dùng chung chấm điểm, lọc câu sai, giải thích và lưu tiến độ trên thiết bị. Câu đọc Kanji ẩn furigana ở từ hỏi và chỉ hiện lựa chọn kana; câu viết giữ lựa chọn Kanji. Đáp án/chú giải lấy từ HTML được cung cấp, không gán official. 5 câu in trùng lựa chọn chấp nhận cả hai key được đánh dấu đúng. Tái tạo dữ liệu: `python3 scripts/build-kanji-day-1.py`.
