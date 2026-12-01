@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=56';
+} from './study-storage.js?v=57';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=56';
+} from './study-render.js?v=57';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=56';
+} from './study-session.js?v=57';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=56';
+} from './study-flash.js?v=57';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -123,16 +123,28 @@ export const EXAM_PREP_MATERIALS = [{
   id: 'kanji-day-1',
   title: 'Ngày 1 - Kanji',
   count: 215,
+  unit: 'câu',
+  badge: 'Tài liệu ôn nhanh',
   description: '215 câu Kanji N3 · Furigana, âm Hán–Việt, nghĩa và đáp án để ôn nhanh.',
   section: 'Ôn tủ trước thi',
   href: './exam-kanji-day-1.html',
 }, {
   id: 'vocab-day-2',
-  title: 'Ngày 2 - Từ vựng',
+  title: 'Ngày 2 - Danh sách từ vựng',
   count: 540,
-  description: '540 từ vựng N3 trúng tủ · Cách đọc, nghĩa Việt và cột XH. Kanji ngày 2 sẽ bổ sung sau.',
+  unit: 'từ',
+  badge: 'Danh sách',
+  description: '540 từ vựng N3 trúng tủ · Cách đọc, nghĩa Việt và cột XH.',
   section: 'Ôn tủ trước thi',
   href: './exam-vocab-day-2.html',
+}, {
+  id: 'vocab-day-2-quiz',
+  title: 'Ngày 2 - Trắc nghiệm từ vựng',
+  unit: 'câu',
+  badge: 'Sắp có',
+  description: 'Bộ câu hỏi trắc nghiệm từ vựng ngày 2 · sẽ bổ sung khi có file đề.',
+  section: 'Ôn tủ trước thi',
+  comingSoon: true,
 }];
 
 export const STUDY_GROUPS = [
@@ -647,11 +659,29 @@ async function startStudy() {
       heading.id = 'study-exam-prep-title';
       const grid = el('div', '', 'study-group-list grammar-list');
       for (const material of materials) {
+        const unit = material.unit || 'câu';
+        const badge = material.badge || 'Tài liệu ôn nhanh';
+        const countLabel = material.count != null ? `${material.count} ${unit} · ${badge}` : badge;
+        if (material.comingSoon) {
+          const card = el('div', '', 'grammar-card study-topic study-topic-soon');
+          card.setAttribute('aria-disabled', 'true');
+          card.append(
+            el('span', countLabel, 'grammar-number'),
+            el('h2', material.title),
+            el('p', material.description),
+            el('span', 'Chờ file đề →', 'study-open'),
+          );
+          grid.append(card);
+          continue;
+        }
         const link = el('a', '', 'grammar-card study-topic');
         link.href = material.href;
-        link.append(el('span', material.count + ' câu · Tài liệu ôn nhanh', 'grammar-number'),
-          el('h2', material.title), el('p', material.description),
-          el('span', 'Mở tài liệu →', 'study-open'));
+        link.append(
+          el('span', countLabel, 'grammar-number'),
+          el('h2', material.title),
+          el('p', material.description),
+          el('span', 'Mở tài liệu →', 'study-open'),
+        );
         grid.append(link);
       }
       section.append(heading, grid);
