@@ -31,3 +31,14 @@ assert.match(study, /comingSoon: true/);
 assert.match(study, /exam-vocab-day-2\.html/);
 assert.match(study, /Hán Việt, nghĩa Việt/);
 console.log(`test-vocab-day-2 PASS: 540 entries, ${withHv} with HV, day-2 list/quiz wiring`);
+
+// Data regeneration must retain the page-specific layout and memory controls.
+assert.match(html, /<link rel="stylesheet" href="[.]\/exam-vocab-day-2[.]css">/);
+assert.match(html, /<script type="module" src="[.]\/exam-vocab-day-2[.]js"><\/script>/);
+const css = fs.readFileSync(path.join(ROOT, 'exam-vocab-day-2.css'), 'utf8');
+assert.match(css, /repeat\(3, minmax\(0, 1fr\)\)/);
+assert.match(css, /font-size: 26px/);
+const pageScript = fs.readFileSync(path.join(ROOT, 'exam-vocab-day-2.js'), 'utf8');
+assert.match(pageScript, /const topicId = 'exam-vocab-day-2'/);
+assert.match(pageScript, /patchStudyKnown\(topicId, entry.id, input.checked\)/);
+console.log('Day 2 review layout / known controls regression checks PASS');
