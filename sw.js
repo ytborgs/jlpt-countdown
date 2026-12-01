@@ -1,10 +1,10 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v47-theme';
-const RELEASE = '47';
+const CACHE = 'jlpt-n3-v48-exam-prep';
+const RELEASE = '48';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',
-  './settings.html', './profile.html', `./settings.css?v=${RELEASE}`, './settings.js',
+  './settings.html', './profile.html', './exam-kanji-day-1.html', `./settings.css?v=${RELEASE}`, './settings.js',
   './study.html', `./study.css?v=${RELEASE}`, `./study.js?v=${RELEASE}`,
   `./study-storage.js?v=${RELEASE}`, `./study-session.js?v=${RELEASE}`,
   `./study-render.js?v=${RELEASE}`, `./study-flash.js?v=${RELEASE}`,
@@ -35,6 +35,7 @@ const htmlFallback = url => {
   if (path.endsWith('/settings.html')) return './settings.html';
   if (path.endsWith('/grammar.html')) return './grammar.html';
   if (path.endsWith('/profile.html')) return './profile.html';
+  if (path.endsWith('/exam-kanji-day-1.html')) return './exam-kanji-day-1.html';
   return './index.html';
 };
 
