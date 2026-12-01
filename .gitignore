@@ -5,3 +5,5 @@ node_modules/
 
 # Local OCR / extract scratch (do not ship)
 _work/
+
+.cache/
