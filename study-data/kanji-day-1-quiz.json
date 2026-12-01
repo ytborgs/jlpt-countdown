@@ -97,6 +97,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 嚏 · Đế · hắt hơi, thường viết kana"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "涙",
+          "reading": "なみだ",
+          "han_viet": "Lệ",
+          "meaning_vi": "nước mắt"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c1"
     },
@@ -178,6 +187,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. けんたん · đọc sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "完全",
+          "reading": "かんぜん",
+          "han_viet": "Hoàn toàn",
+          "meaning_vi": "hoàn toàn"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c2"
     },
@@ -256,6 +274,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 紙面 · Chỉ diện · mặt giấy"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "地面",
+          "reading": "じめん",
+          "han_viet": "Địa diện",
+          "meaning_vi": "mặt đất"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c3"
     },
@@ -332,6 +359,15 @@
           "meaning_vi": "nhầm ふく thành れい",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. れいしゅう · nhầm ふく thành れい"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "復習",
+          "reading": "ふくしゅう",
+          "han_viet": "Phục tập",
+          "meaning_vi": "ôn bài"
         }
       ],
       "source_notes": [],
@@ -425,6 +461,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 細く · Tế · hẹp, nhỏ bề ngang"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "細く",
+          "reading": "ほそく",
+          "han_viet": "Tế",
+          "meaning_vi": "hẹp, nhỏ bề ngang"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c5"
     },
@@ -506,6 +551,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ふふ · thiếu う ở âm đầu"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "夫婦",
+          "reading": "ふうふ",
+          "han_viet": "Phu phụ",
+          "meaning_vi": "vợ chồng"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c6"
     },
@@ -581,6 +635,15 @@
           "meaning_vi": "Đoạn khí · sai chữ · nhầm chữ 断",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 断気 · Đoạn khí · sai chữ · nhầm chữ 断"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "短気",
+          "reading": "たんき",
+          "han_viet": "Đoản khí",
+          "meaning_vi": "nóng tính"
         }
       ],
       "source_notes": [],
@@ -667,6 +730,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 信酔 · Tín túy · sai chữ · tin + say"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "心配",
+          "reading": "しんぱい",
+          "han_viet": "Tâm phối",
+          "meaning_vi": "lo lắng"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c8"
     },
@@ -742,6 +814,15 @@
           "meaning_vi": "Xuy · nấu cơm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 炊いて · Xuy · nấu cơm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "焼いて",
+          "reading": "やいて",
+          "han_viet": "Thiêu",
+          "meaning_vi": "nướng"
         }
       ],
       "source_notes": [],
@@ -828,6 +909,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 直ず · Trực · sai dạng · → 直ぐ: ngay"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "必ず",
+          "reading": "かならず",
+          "han_viet": "Tất",
+          "meaning_vi": "nhất định"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c10"
     },
@@ -909,6 +999,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 全長 · Toàn trường · tổng chiều dài"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "身長",
+          "reading": "しんちょう",
+          "han_viet": "Thân trường",
+          "meaning_vi": "chiều cao"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c11"
     },
@@ -988,6 +1087,15 @@
           "meaning_vi": "Mặc · im lặng",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 黙って · Mặc · im lặng"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "困って",
+          "reading": "こまって",
+          "han_viet": "Khốn",
+          "meaning_vi": "gặp khó khăn"
         }
       ],
       "source_notes": [],
@@ -1081,6 +1189,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 爆 · Bộc · nổ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "煙",
+          "reading": "けむり",
+          "han_viet": "Yên",
+          "meaning_vi": "khói"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c13"
     },
@@ -1158,6 +1275,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 浴びました · Dục · đã tắm, dội nước lên người"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "浴びました",
+          "reading": "あびました",
+          "han_viet": "Dục",
+          "meaning_vi": "đã tắm, dội nước lên người"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c14"
     },
@@ -1230,6 +1356,15 @@
           "meaning_vi": "sai cả hai âm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. けんざん · sai cả hai âm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "計算",
+          "reading": "けいさん",
+          "han_viet": "Kế toán",
+          "meaning_vi": "tính toán"
         }
       ],
       "source_notes": [],
@@ -1331,6 +1466,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ごうごく · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "広告",
+          "reading": "こうこく",
+          "han_viet": "Quảng cáo",
+          "meaning_vi": "quảng cáo"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c16"
     },
@@ -1417,6 +1561,15 @@
           "meaning_vi": "Phối · đã phân phát",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 配った · Phối · đã phân phát"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "勝った",
+          "reading": "かった",
+          "han_viet": "Thắng",
+          "meaning_vi": "đã thắng"
         }
       ],
       "source_notes": [],
@@ -1514,6 +1667,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 寂しい · Tịch · cô đơn"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "悲しい",
+          "reading": "かなしい",
+          "han_viet": "Bi",
+          "meaning_vi": "buồn"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c18"
     },
@@ -1609,6 +1771,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. へやく · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "平均",
+          "reading": "へいきん",
+          "han_viet": "Bình quân",
+          "meaning_vi": "trung bình"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c19"
     },
@@ -1684,6 +1855,15 @@
           "meaning_vi": "Tuyển · chọn, lựa",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 選んで · Tuyển · chọn, lựa"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "包んで",
+          "reading": "つつんで",
+          "han_viet": "Bao",
+          "meaning_vi": "gói, bọc"
         }
       ],
       "source_notes": [],
@@ -1766,6 +1946,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 命令 · Mệnh lệnh · mệnh lệnh"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "命令",
+          "reading": "めいれい",
+          "han_viet": "Mệnh lệnh",
+          "meaning_vi": "mệnh lệnh"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c21"
     },
@@ -1842,6 +2031,15 @@
           "meaning_vi": "Đắc ý · giỏi, sở trường",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 得意 · Đắc ý · giỏi, sở trường"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "得意",
+          "reading": "とくい",
+          "han_viet": "Đắc ý",
+          "meaning_vi": "giỏi, sở trường"
         }
       ],
       "source_notes": [],
@@ -1927,6 +2125,15 @@
           "meaning_vi": "発 bắt đầu bằng は",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ばっけん · 発 bắt đầu bằng は"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "発見",
+          "reading": "はっけん",
+          "han_viet": "Phát kiến",
+          "meaning_vi": "phát hiện"
         }
       ],
       "source_notes": [],
@@ -2028,6 +2235,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 用 · Dụng · việc cần làm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "件",
+          "reading": "けん",
+          "han_viet": "Kiện",
+          "meaning_vi": "việc, vấn đề"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c24"
     },
@@ -2116,6 +2332,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 波 · Ba · sóng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "岩",
+          "reading": "いわ",
+          "han_viet": "Nham",
+          "meaning_vi": "tảng đá"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c25"
     },
@@ -2199,6 +2424,15 @@
           "meaning_vi": "đổi ど thành と",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. とりょく · đổi ど thành と"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "努力",
+          "reading": "どりょく",
+          "han_viet": "Nỗ lực",
+          "meaning_vi": "cố gắng"
         }
       ],
       "source_notes": [],
@@ -2299,6 +2533,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 折って · Chiết · gập, bẻ, đồng âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "追って",
+          "reading": "おって",
+          "han_viet": "Truy",
+          "meaning_vi": "đuổi theo"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c27"
     },
@@ -2383,6 +2626,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 降る · Giáng · mưa hoặc tuyết rơi"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "降りる",
+          "reading": "おりる",
+          "han_viet": "Giáng",
+          "meaning_vi": "xuống tàu"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c28"
     },
@@ -2459,6 +2711,15 @@
           "meaning_vi": "dư う ở cả hai âm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. しゅうとう · dư う ở cả hai âm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "首都",
+          "reading": "しゅと",
+          "han_viet": "Thủ đô",
+          "meaning_vi": "thủ đô"
         }
       ],
       "source_notes": [],
@@ -2546,6 +2807,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ちきゅ · thiếu う"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "地球",
+          "reading": "ちきゅう",
+          "han_viet": "Địa cầu",
+          "meaning_vi": "Trái Đất"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c30"
     },
@@ -2628,6 +2898,15 @@
           "meaning_vi": "Ô · bị bẩn",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 汚れて · Ô · bị bẩn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "遅れて",
+          "reading": "おくれて",
+          "han_viet": "Trì",
+          "meaning_vi": "chậm, trễ"
         }
       ],
       "source_notes": [],
@@ -2724,6 +3003,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 解結 · Giải kết · sai chữ · 結 là kết, buộc"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "解決",
+          "reading": "かいけつ",
+          "han_viet": "Giải quyết",
+          "meaning_vi": "giải quyết"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c32"
     },
@@ -2806,6 +3094,15 @@
           "meaning_vi": "Án nội · dẫn đi, hướng dẫn",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 案内 · Án nội · dẫn đi, hướng dẫn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "案内",
+          "reading": "あんない",
+          "han_viet": "Án nội",
+          "meaning_vi": "dẫn đi, hướng dẫn"
         }
       ],
       "source_notes": [],
@@ -2899,6 +3196,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 痒い · Dương · ngứa"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "痛い",
+          "reading": "いたい",
+          "han_viet": "Thống",
+          "meaning_vi": "đau"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c34"
     },
@@ -2978,6 +3284,15 @@
           "meaning_vi": "âm đầu sai và thiếu う cuối",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. じゅうほ · âm đầu sai và thiếu う cuối"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "情報",
+          "reading": "じょうほう",
+          "han_viet": "Tình báo",
+          "meaning_vi": "thông tin"
         }
       ],
       "source_notes": [],
@@ -3070,6 +3385,15 @@
           "meaning_vi": "Trị đoạn · giá cả",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 値段 · Trị đoạn · giá cả"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "値段",
+          "reading": "ねだん",
+          "han_viet": "Trị đoạn",
+          "meaning_vi": "giá cả"
         }
       ],
       "source_notes": [],
@@ -3181,6 +3505,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 重い · Trọng · nặng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "深い",
+          "reading": "ふかい",
+          "han_viet": "Thâm",
+          "meaning_vi": "sâu sắc"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c37"
     },
@@ -3276,6 +3609,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 渡しました · Độ · đã trao"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "返しました",
+          "reading": "かえしました",
+          "han_viet": "Phản",
+          "meaning_vi": "đã trả lại"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c38"
     },
@@ -3352,6 +3694,22 @@
           "meaning_vi": "Biểu diện · bề mặt",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 表面 · Biểu diện · bề mặt"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "表面",
+          "reading": "ひょうめん",
+          "han_viet": "Biểu diện",
+          "meaning_vi": "bề mặt"
+        },
+        {
+          "key": "4",
+          "kanji_jp": "表面",
+          "reading": "ひょうめん",
+          "han_viet": "Biểu diện",
+          "meaning_vi": "bề mặt"
         }
       ],
       "source_notes": [
@@ -3451,6 +3809,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 視存 · Thị tồn · sai chữ · nhìn + tồn tại"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "現在",
+          "reading": "げんざい",
+          "han_viet": "Hiện tại",
+          "meaning_vi": "hiện tại"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c40"
     },
@@ -3529,6 +3896,15 @@
           "meaning_vi": "Tự do · tùy ý, tự nhiên",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. ご自由 · Tự do · tùy ý, tự nhiên"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "ご自由",
+          "reading": "ごじゆう",
+          "han_viet": "Tự do",
+          "meaning_vi": "tùy ý, tự nhiên"
         }
       ],
       "source_notes": [],
@@ -3615,6 +3991,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 法律 · Pháp luật · luật pháp"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "法律",
+          "reading": "ほうりつ",
+          "han_viet": "Pháp luật",
+          "meaning_vi": "luật pháp"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c42"
     },
@@ -3693,6 +4078,15 @@
           "meaning_vi": "Hoan sát · sai chữ · vui mừng + quan sát",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 歓察 · Hoan sát · sai chữ · vui mừng + quan sát"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "観光",
+          "reading": "かんこう",
+          "han_viet": "Quan quang",
+          "meaning_vi": "tham quan"
         }
       ],
       "source_notes": [],
@@ -3777,6 +4171,15 @@
           "meaning_vi": "Cảng · bến cảng",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 港 · Cảng · bến cảng"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "券",
+          "reading": "けん",
+          "han_viet": "Khoán",
+          "meaning_vi": "vé, phiếu"
         }
       ],
       "source_notes": [],
@@ -3866,6 +4269,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 泣 · Khấp · khóc"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "涙",
+          "reading": "なみだ",
+          "han_viet": "Lệ",
+          "meaning_vi": "nước mắt"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c45"
     },
@@ -3948,6 +4360,15 @@
           "meaning_vi": "Ngạnh · quá cứng",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 硬すぎて · Ngạnh · quá cứng"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "短すぎて",
+          "reading": "みじかすぎて",
+          "han_viet": "Đoản",
+          "meaning_vi": "quá ngắn"
         }
       ],
       "source_notes": [],
@@ -4052,6 +4473,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ちじん · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "他人",
+          "reading": "たにん",
+          "han_viet": "Tha nhân",
+          "meaning_vi": "người khác"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c47"
     },
@@ -4140,6 +4570,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 示した · Thị · đã thể hiện, chỉ ra"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "示した",
+          "reading": "しめした",
+          "han_viet": "Thị",
+          "meaning_vi": "đã thể hiện, chỉ ra"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c48"
     },
@@ -4216,6 +4655,22 @@
           "meaning_vi": "わか không phải âm của 笑",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. わかがお · わか không phải âm của 笑"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "笑顔",
+          "reading": "えがお",
+          "han_viet": "Tiếu nhan",
+          "meaning_vi": "nụ cười"
+        },
+        {
+          "key": "2",
+          "kanji_jp": "笑顔",
+          "reading": "えがお",
+          "han_viet": "Tiếu nhan",
+          "meaning_vi": "nụ cười"
         }
       ],
       "source_notes": [
@@ -4303,6 +4758,15 @@
           "meaning_vi": "Hợp đồ · hiệu lệnh, tín hiệu",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 合図 · Hợp đồ · hiệu lệnh, tín hiệu"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "合図",
+          "reading": "あいず",
+          "han_viet": "Hợp đồ",
+          "meaning_vi": "hiệu lệnh, tín hiệu"
         }
       ],
       "source_notes": [],
@@ -4399,6 +4863,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 助てる · Trợ · sai dạng · → 助ける: giúp"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "育てる",
+          "reading": "そだてる",
+          "han_viet": "Dục",
+          "meaning_vi": "nuôi dạy"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c51"
     },
@@ -4481,6 +4954,15 @@
           "meaning_vi": "Kỷ lộc · sai chữ · kỷ cương + bổng lộc",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 紀禄 · Kỷ lộc · sai chữ · kỷ cương + bổng lộc"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "記録",
+          "reading": "きろく",
+          "han_viet": "Ký lục",
+          "meaning_vi": "ghi chép, ghi lại"
         }
       ],
       "source_notes": [],
@@ -4569,6 +5051,15 @@
           "meaning_vi": "Tịch · cô đơn",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 寂しい · Tịch · cô đơn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "苦しい",
+          "reading": "くるしい",
+          "han_viet": "Khổ",
+          "meaning_vi": "khổ sở, khó chịu"
         }
       ],
       "source_notes": [
@@ -4665,6 +5156,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 出張 · Xuất trương · đi công tác"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "出張",
+          "reading": "しゅっちょう",
+          "han_viet": "Xuất trương",
+          "meaning_vi": "đi công tác"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c54"
     },
@@ -4741,6 +5241,15 @@
           "meaning_vi": "Cái · nắp",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 蓋 · Cái · nắp"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "席",
+          "reading": "せき",
+          "han_viet": "Tịch",
+          "meaning_vi": "chỗ ngồi"
         }
       ],
       "source_notes": [],
@@ -4821,6 +5330,15 @@
           "meaning_vi": "Thân · sai dạng · 親: cha mẹ",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 親じて · Thân · sai dạng · 親: cha mẹ"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "信じて",
+          "reading": "しんじて",
+          "han_viet": "Tín",
+          "meaning_vi": "tin tưởng"
         }
       ],
       "source_notes": [],
@@ -4924,6 +5442,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 復く · Phục · sai dạng · → 復する: trở lại"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "遅く",
+          "reading": "おそく",
+          "han_viet": "Trì",
+          "meaning_vi": "muộn, khuya"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c57"
     },
@@ -4993,6 +5520,15 @@
           "meaning_vi": "Thuế kim · tiền thuế",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 税金 · Thuế kim · tiền thuế"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "貯金",
+          "reading": "ちょきん",
+          "han_viet": "Trữ kim",
+          "meaning_vi": "tiền tiết kiệm"
         }
       ],
       "source_notes": [],
@@ -5086,6 +5622,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 薄い · Bạc · mỏng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "浅い",
+          "reading": "あさい",
+          "han_viet": "Thiển",
+          "meaning_vi": "nông"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c59"
     },
@@ -5165,6 +5710,15 @@
           "meaning_vi": "Văn chương · bài, đoạn văn",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 文章 · Văn chương · bài, đoạn văn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "文章",
+          "reading": "ぶんしょう",
+          "han_viet": "Văn chương",
+          "meaning_vi": "bài, đoạn văn"
         }
       ],
       "source_notes": [],
@@ -5258,6 +5812,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 疑って · Nghi · nghi ngờ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "笑って",
+          "reading": "わらって",
+          "han_viet": "Tiếu",
+          "meaning_vi": "cười"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c61"
     },
@@ -5338,6 +5901,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 貸して · Thải · cho mượn"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "貸して",
+          "reading": "かして",
+          "han_viet": "Thải",
+          "meaning_vi": "cho mượn"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c62"
     },
@@ -5413,6 +5985,15 @@
           "meaning_vi": "Khảo · suy nghĩ",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 考えて · Khảo · suy nghĩ"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "覚えて",
+          "reading": "おぼえて",
+          "han_viet": "Giác",
+          "meaning_vi": "nhớ"
         }
       ],
       "source_notes": [],
@@ -5507,6 +6088,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. そうしゅ · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "相手",
+          "reading": "あいて",
+          "han_viet": "Tương thủ",
+          "meaning_vi": "đối thủ, đối phương"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c64"
     },
@@ -5583,6 +6173,15 @@
           "meaning_vi": "Đề ngoại · ngoài đề",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 題外 · Đề ngoại · ngoài đề"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "大会",
+          "reading": "たいかい",
+          "han_viet": "Đại hội",
+          "meaning_vi": "giải đấu, đại hội"
         }
       ],
       "source_notes": [],
@@ -5664,6 +6263,15 @@
           "meaning_vi": "Nhu · bị ướt",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 濡れて · Nhu · bị ướt"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "割れて",
+          "reading": "われて",
+          "han_viet": "Cát",
+          "meaning_vi": "vỡ"
         }
       ],
       "source_notes": [],
@@ -5748,6 +6356,15 @@
           "meaning_vi": "Giác · sai dạng · 角: góc",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 角かく · Giác · sai dạng · 角: góc"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "細かく",
+          "reading": "こまかく",
+          "han_viet": "Tế",
+          "meaning_vi": "nhỏ, vụn"
         }
       ],
       "source_notes": [],
@@ -5837,6 +6454,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 若い · Nhược · trẻ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "若い",
+          "reading": "わかい",
+          "han_viet": "Nhược",
+          "meaning_vi": "trẻ"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c68"
     },
@@ -5920,6 +6546,15 @@
           "meaning_vi": "Áo · phía trong",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 奥 · Áo · phía trong"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "横",
+          "reading": "よこ",
+          "han_viet": "Hoành",
+          "meaning_vi": "bên cạnh"
         }
       ],
       "source_notes": [
@@ -6012,6 +6647,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. しぜい · 然 đọc ぜん"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "自然",
+          "reading": "しぜん",
+          "han_viet": "Tự nhiên",
+          "meaning_vi": "thiên nhiên"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c70"
     },
@@ -6087,6 +6731,15 @@
           "meaning_vi": "Bộ · bắt giữ",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 捕まえて · Bộ · bắt giữ"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "替えて",
+          "reading": "かえて",
+          "han_viet": "Thế",
+          "meaning_vi": "thay, đổi"
         }
       ],
       "source_notes": [],
@@ -6171,6 +6824,15 @@
           "meaning_vi": "Tân · cay",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 辛い · Tân · cay"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "厚い",
+          "reading": "あつい",
+          "han_viet": "Hậu",
+          "meaning_vi": "dày"
         }
       ],
       "source_notes": [],
@@ -6275,6 +6937,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 寂しい · Tịch · cô đơn"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "美しい",
+          "reading": "うつくしい",
+          "han_viet": "Mỹ",
+          "meaning_vi": "đẹp"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c73"
     },
@@ -6368,6 +7039,15 @@
           "meaning_vi": "Tổng xưng · tên gọi chung",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 総称 · Tổng xưng · tên gọi chung"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "想像",
+          "reading": "そうぞう",
+          "han_viet": "Tưởng tượng",
+          "meaning_vi": "tưởng tượng"
         }
       ],
       "source_notes": [],
@@ -6465,6 +7145,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 汚れた · Ô · bị bẩn"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "汚れた",
+          "reading": "よごれた",
+          "han_viet": "Ô",
+          "meaning_vi": "bị bẩn"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c75"
     },
@@ -6548,6 +7237,15 @@
           "meaning_vi": "Tựu chức · kiếm được việc",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 就職 · Tựu chức · kiếm được việc"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "朝食",
+          "reading": "ちょうしょく",
+          "han_viet": "Triêu thực",
+          "meaning_vi": "bữa sáng"
         }
       ],
       "source_notes": [],
@@ -6635,6 +7333,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 喉 · Hầu · họng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "首",
+          "reading": "くび",
+          "han_viet": "Thủ",
+          "meaning_vi": "cổ"
+        }
+      ],
       "source_notes": [
         "Đề thiếu gạch chân. Các phương án cho thấy chữ cần đọc là 首."
       ],
@@ -6720,6 +7427,15 @@
           "meaning_vi": "Kinh doanh học · ngành quản trị kinh doanh",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 経営学 · Kinh doanh học · ngành quản trị kinh doanh"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "経営学",
+          "reading": "けいえいがく",
+          "han_viet": "Kinh doanh học",
+          "meaning_vi": "ngành quản trị kinh doanh"
         }
       ],
       "source_notes": [],
@@ -6817,6 +7533,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 干す · Can · phơi"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "干す",
+          "reading": "ほす",
+          "han_viet": "Can",
+          "meaning_vi": "phơi"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c79"
     },
@@ -6894,6 +7619,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 原因 · Nguyên nhân · nguyên nhân"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "原因",
+          "reading": "げんいん",
+          "han_viet": "Nguyên nhân",
+          "meaning_vi": "nguyên nhân"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c80"
     },
@@ -6969,6 +7703,15 @@
           "meaning_vi": "Lệ · có thể nỗ lực",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 励めて · Lệ · có thể nỗ lực"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "勤めて",
+          "reading": "つとめて",
+          "han_viet": "Cần",
+          "meaning_vi": "làm việc tại"
         }
       ],
       "source_notes": [],
@@ -7060,6 +7803,15 @@
           "meaning_vi": "Quy trắc · sai chữ · 側 là phía/bên",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 規側 · Quy trắc · sai chữ · 側 là phía/bên"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "規則",
+          "reading": "きそく",
+          "han_viet": "Quy tắc",
+          "meaning_vi": "nội quy"
         }
       ],
       "source_notes": [
@@ -7163,6 +7915,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 波 · Ba · sóng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "湖",
+          "reading": "みずうみ",
+          "han_viet": "Hồ",
+          "meaning_vi": "hồ"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c83"
     },
@@ -7256,6 +8017,15 @@
           "meaning_vi": "変 đọc へん",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. べんか · 変 đọc へん"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "変化",
+          "reading": "へんか",
+          "han_viet": "Biến hóa",
+          "meaning_vi": "thay đổi"
         }
       ],
       "source_notes": [],
@@ -7353,6 +8123,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 伝えました · Truyền · đã báo lại"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "伝えました",
+          "reading": "つたえました",
+          "han_viet": "Truyền",
+          "meaning_vi": "đã báo lại"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c85"
     },
@@ -7434,6 +8213,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 煮物 · Chử vật · món ninh"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "荷物",
+          "reading": "にもつ",
+          "han_viet": "Hà vật",
+          "meaning_vi": "hành lý, đồ đạc"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c86"
     },
@@ -7509,6 +8297,15 @@
           "meaning_vi": "Tá · đã mượn",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 借りました · Tá · đã mượn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "借りました",
+          "reading": "かりました",
+          "han_viet": "Tá",
+          "meaning_vi": "đã mượn"
         }
       ],
       "source_notes": [],
@@ -7598,6 +8395,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 重ねて · Trọng · xếp chồng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "重ねて",
+          "reading": "かさねて",
+          "han_viet": "Trọng",
+          "meaning_vi": "xếp chồng"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c88"
     },
@@ -7682,6 +8488,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 赤 · Xích · đỏ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "緑",
+          "reading": "みどり",
+          "han_viet": "Lục",
+          "meaning_vi": "màu xanh lá"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c89"
     },
@@ -7761,6 +8576,15 @@
           "meaning_vi": "Đê · thấp",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 低い · Đê · thấp"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "丸い",
+          "reading": "まるい",
+          "han_viet": "Hoàn",
+          "meaning_vi": "tròn"
         }
       ],
       "source_notes": [],
@@ -7851,6 +8675,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 公認 · Công nhận · được chính thức công nhận"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "個人",
+          "reading": "こじん",
+          "han_viet": "Cá nhân",
+          "meaning_vi": "cá nhân"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c91"
     },
@@ -7930,6 +8763,15 @@
           "meaning_vi": "Phương hướng · hướng",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 方向 · Phương hướng · hướng"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "方向",
+          "reading": "ほうこう",
+          "han_viet": "Phương hướng",
+          "meaning_vi": "hướng"
         }
       ],
       "source_notes": [],
@@ -8013,6 +8855,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 申し込み · Thân (申) · 込 là quốc tự · đăng ký"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "申し込み",
+          "reading": "もうしこみ",
+          "han_viet": "Thân (申)",
+          "meaning_vi": "込 là quốc tự · đăng ký"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c93"
     },
@@ -8091,6 +8942,15 @@
           "meaning_vi": "Dẫn · sai dạng · → 引いて: kéo",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 引して · Dẫn · sai dạng · → 引いて: kéo"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "回して",
+          "reading": "まわして",
+          "han_viet": "Hồi",
+          "meaning_vi": "xoay"
         }
       ],
       "source_notes": [],
@@ -8174,6 +9034,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 拾って · Thập · nhặt lên"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "払って",
+          "reading": "はらって",
+          "han_viet": "Phất",
+          "meaning_vi": "trả tiền"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c95"
     },
@@ -8255,6 +9124,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 豆 · Đậu · đậu, hạt đậu"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "豆",
+          "reading": "まめ",
+          "han_viet": "Đậu",
+          "meaning_vi": "đậu, hạt đậu"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c96"
     },
@@ -8331,6 +9209,15 @@
           "meaning_vi": "sai âm đầu và thiếu う cuối",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. こうつ · sai âm đầu và thiếu う cuối"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "共通",
+          "reading": "きょうつう",
+          "han_viet": "Cộng thông",
+          "meaning_vi": "chung"
         }
       ],
       "source_notes": [],
@@ -8418,6 +9305,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 接近 · Tiếp cận · đến gần"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "税金",
+          "reading": "ぜいきん",
+          "han_viet": "Thuế kim",
+          "meaning_vi": "tiền thuế"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c98"
     },
@@ -8496,6 +9392,15 @@
           "meaning_vi": "Ba · sóng",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 波 · Ba · sóng"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "波",
+          "reading": "なみ",
+          "han_viet": "Ba",
+          "meaning_vi": "sóng"
         }
       ],
       "source_notes": [],
@@ -8585,6 +9490,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 進く · Tiến · sai dạng · → 進む: tiến"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "速く",
+          "reading": "はやく",
+          "han_viet": "Tốc",
+          "meaning_vi": "nhanh"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c100"
     },
@@ -8670,6 +9584,15 @@
           "meaning_vi": "Vạn túc · sai chữ · 万 là vạn",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 万足 · Vạn túc · sai chữ · 万 là vạn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "満足",
+          "reading": "まんぞく",
+          "han_viet": "Mãn túc",
+          "meaning_vi": "hài lòng"
         }
       ],
       "source_notes": [],
@@ -8763,6 +9686,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 眠って · Miên · đang ngủ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "眠って",
+          "reading": "ねむって",
+          "han_viet": "Miên",
+          "meaning_vi": "đang ngủ"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c102"
     },
@@ -8854,6 +9786,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 煩い · Phiền · ồn, phiền"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "汚い",
+          "reading": "きたない",
+          "han_viet": "Ô",
+          "meaning_vi": "bẩn"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c103"
     },
@@ -8937,6 +9878,15 @@
           "meaning_vi": "âm đầu phải là しょう",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. せひん · âm đầu phải là しょう"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "商品",
+          "reading": "しょうひん",
+          "han_viet": "Thương phẩm",
+          "meaning_vi": "hàng hóa"
         }
       ],
       "source_notes": [],
@@ -9030,6 +9980,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 植えて · Thực · trồng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "冷えて",
+          "reading": "ひえて",
+          "han_viet": "Lãnh",
+          "meaning_vi": "nguội, lạnh đi"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c105"
     },
@@ -9115,6 +10074,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ぞうてい · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "早退",
+          "reading": "そうたい",
+          "han_viet": "Tảo thoái",
+          "meaning_vi": "về sớm"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c106"
     },
@@ -9193,6 +10161,15 @@
           "meaning_vi": "Tù · sai dạng · → 囚われる: bị giam",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 囚りました · Tù · sai dạng · → 囚われる: bị giam"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "困りました",
+          "reading": "こまりました",
+          "han_viet": "Khốn",
+          "meaning_vi": "đã gặp rắc rối"
         }
       ],
       "source_notes": [],
@@ -9277,6 +10254,15 @@
           "meaning_vi": "Quy nguyện · sai chữ · quy tắc + nguyện vọng",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 規願 · Quy nguyện · sai chữ · quy tắc + nguyện vọng"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "期待",
+          "reading": "きたい",
+          "han_viet": "Kỳ đãi",
+          "meaning_vi": "kỳ vọng"
         }
       ],
       "source_notes": [],
@@ -9364,6 +10350,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ちょうぜつ · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "直接",
+          "reading": "ちょくせつ",
+          "han_viet": "Trực tiếp",
+          "meaning_vi": "trực tiếp"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c109"
     },
@@ -9439,6 +10434,15 @@
           "meaning_vi": "Nhiên · không cháy",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 燃えません · Nhiên · không cháy"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "燃えません",
+          "reading": "もえません",
+          "han_viet": "Nhiên",
+          "meaning_vi": "không cháy"
         }
       ],
       "source_notes": [],
@@ -9529,6 +10533,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 位置 · Vị trí · vị trí"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "位置",
+          "reading": "いち",
+          "han_viet": "Vị trí",
+          "meaning_vi": "vị trí"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c111"
     },
@@ -9611,6 +10624,15 @@
           "meaning_vi": "Bí · bí mật",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 秘 · Bí · bí mật"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "秒",
+          "reading": "びょう",
+          "han_viet": "Miểu",
+          "meaning_vi": "giây"
         }
       ],
       "source_notes": [],
@@ -9700,6 +10722,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 遣います · Khiển · sai dạng · → 遣う: sử dụng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "違います",
+          "reading": "ちがいます",
+          "han_viet": "Vi",
+          "meaning_vi": "khác"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c113"
     },
@@ -9780,6 +10811,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 間系 · Gian hệ · sai chữ · khoảng giữa + hệ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "関係",
+          "reading": "かんけい",
+          "han_viet": "Quan hệ",
+          "meaning_vi": "mối quan hệ"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c114"
     },
@@ -9855,6 +10895,22 @@
           "meaning_vi": "Giáo nhậm · sai chữ · 任 là đảm nhận",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 教任 · Giáo nhậm · sai chữ · 任 là đảm nhận"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "教師",
+          "reading": "きょうし",
+          "han_viet": "Giáo sư",
+          "meaning_vi": "giáo viên"
+        },
+        {
+          "key": "3",
+          "kanji_jp": "教師",
+          "reading": "きょうし",
+          "han_viet": "Giáo sư",
+          "meaning_vi": "giáo viên"
         }
       ],
       "source_notes": [
@@ -9941,6 +10997,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 米 · Mễ · gạo"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "塩",
+          "reading": "しお",
+          "han_viet": "Diêm",
+          "meaning_vi": "muối"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c116"
     },
@@ -10024,6 +11089,15 @@
           "meaning_vi": "Mệnh lệnh · ra lệnh",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 命令 · Mệnh lệnh · ra lệnh"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "命令",
+          "reading": "めいれい",
+          "han_viet": "Mệnh lệnh",
+          "meaning_vi": "ra lệnh"
         }
       ],
       "source_notes": [],
@@ -10135,6 +11209,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 優しい · Ưu · dịu dàng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "恋しい",
+          "reading": "こいしい",
+          "han_viet": "Luyến",
+          "meaning_vi": "nhớ nhung"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c118"
     },
@@ -10214,6 +11297,15 @@
           "meaning_vi": "部 đọc ぶ, âm ngắn",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ぶうぶん · 部 đọc ぶ, âm ngắn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "部分",
+          "reading": "ぶぶん",
+          "han_viet": "Bộ phân",
+          "meaning_vi": "phần, bộ phận"
         }
       ],
       "source_notes": [],
@@ -10314,6 +11406,22 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 痛れ · Thống · sai dạng · → 痛み: cơn đau"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "疲れ",
+          "reading": "つかれ",
+          "han_viet": "Bì",
+          "meaning_vi": "sự mệt mỏi"
+        },
+        {
+          "key": "3",
+          "kanji_jp": "疲れ",
+          "reading": "つかれ",
+          "han_viet": "Bì",
+          "meaning_vi": "sự mệt mỏi"
+        }
+      ],
       "source_notes": [
         "Đề in trùng phương án 1 và 3."
       ],
@@ -10391,6 +11499,15 @@
           "meaning_vi": "Khấp · đừng khóc",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 泣かないで · Khấp · đừng khóc"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "泣かないで",
+          "reading": "なかないで",
+          "han_viet": "Khấp",
+          "meaning_vi": "đừng khóc"
         }
       ],
       "source_notes": [],
@@ -10478,6 +11595,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. さつぎょう · 卒 đọc そつ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "卒業",
+          "reading": "そつぎょう",
+          "han_viet": "Tốt nghiệp",
+          "meaning_vi": "tốt nghiệp"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c122"
     },
@@ -10563,6 +11689,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 相談 · Tương đàm · trao đổi, hỏi ý kiến"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "相談",
+          "reading": "そうだん",
+          "han_viet": "Tương đàm",
+          "meaning_vi": "trao đổi, hỏi ý kiến"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c123"
     },
@@ -10635,6 +11770,15 @@
           "meaning_vi": "âm sai, gần với しずか",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. しすか · âm sai, gần với しずか"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "確か",
+          "reading": "たしか",
+          "han_viet": "Xác",
+          "meaning_vi": "chắc, chắc chắn"
         }
       ],
       "source_notes": [],
@@ -10732,6 +11876,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 叫ぶ · Khiếu · hét"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "遊ぶ",
+          "reading": "あそぶ",
+          "han_viet": "Du",
+          "meaning_vi": "chơi"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c125"
     },
@@ -10817,6 +11970,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 改札 · Cải trát · cổng soát vé"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "改札",
+          "reading": "かいさつ",
+          "han_viet": "Cải trát",
+          "meaning_vi": "cổng soát vé"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c126"
     },
@@ -10895,6 +12057,15 @@
           "meaning_vi": "Tích · sai dạng · → 成績: thành tích",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 績き · Tích · sai dạng · → 成績: thành tích"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "続き",
+          "reading": "つづき",
+          "han_viet": "Tục",
+          "meaning_vi": "phần tiếp theo"
         }
       ],
       "source_notes": [],
@@ -10981,6 +12152,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 燃身 · Nhiên thân · sai chữ · cháy + thân thể"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "熱心",
+          "reading": "ねっしん",
+          "han_viet": "Nhiệt tâm",
+          "meaning_vi": "nhiệt tình, chăm chỉ"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c128"
     },
@@ -11065,6 +12245,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 掃員 · Tảo viên · sai chữ · 掃 là quét, 員 là thành viên"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "退院",
+          "reading": "たいいん",
+          "han_viet": "Thoái viện",
+          "meaning_vi": "xuất viện"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c129"
     },
@@ -11145,6 +12334,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 浅い · Thiển · nông"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "厚い",
+          "reading": "あつい",
+          "han_viet": "Hậu",
+          "meaning_vi": "dày"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c130"
     },
@@ -11223,6 +12421,15 @@
           "meaning_vi": "Xuất cần · đi làm",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 出勤 · Xuất cần · đi làm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "出勤",
+          "reading": "しゅっきん",
+          "han_viet": "Xuất cần",
+          "meaning_vi": "đi làm"
         }
       ],
       "source_notes": [],
@@ -11313,6 +12520,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 要約 · Yếu ước · tóm tắt"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "予約",
+          "reading": "よやく",
+          "han_viet": "Dự ước",
+          "meaning_vi": "đặt trước"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c132"
     },
@@ -11397,6 +12613,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 若かった · Nhược · đã từng trẻ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "若かった",
+          "reading": "わかかった",
+          "han_viet": "Nhược",
+          "meaning_vi": "đã từng trẻ"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c133"
     },
@@ -11476,6 +12701,15 @@
           "meaning_vi": "Phiến phó · dọn dẹp",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 片付けて · Phiến phó · dọn dẹp"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "助けて",
+          "reading": "たすけて",
+          "han_viet": "Trợ",
+          "meaning_vi": "giúp đỡ"
         }
       ],
       "source_notes": [],
@@ -11563,6 +12797,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. みいらい · み không kéo dài"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "未来",
+          "reading": "みらい",
+          "han_viet": "Vị lai",
+          "meaning_vi": "tương lai"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c135"
     },
@@ -11631,6 +12874,15 @@
           "meaning_vi": "Lý do · lý do",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 理由 · Lý do · lý do"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "理由",
+          "reading": "りゆう",
+          "han_viet": "Lý do",
+          "meaning_vi": "lý do"
         }
       ],
       "source_notes": [],
@@ -11718,6 +12970,15 @@
           "meaning_vi": "Đình · sân, vườn",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 庭 · Đình · sân, vườn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "島",
+          "reading": "しま",
+          "han_viet": "Đảo",
+          "meaning_vi": "hòn đảo"
         }
       ],
       "source_notes": [],
@@ -11811,6 +13072,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 記念 · Ký niệm · kỷ niệm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "記念",
+          "reading": "きねん",
+          "han_viet": "Ký niệm",
+          "meaning_vi": "kỷ niệm"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c138"
     },
@@ -11895,6 +13165,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 残業 · Tàn nghiệp · làm thêm giờ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "残業",
+          "reading": "ざんぎょう",
+          "han_viet": "Tàn nghiệp",
+          "meaning_vi": "làm thêm giờ"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c139"
     },
@@ -11970,6 +13249,15 @@
           "meaning_vi": "Hiện · sai dạng · 俔 là chữ khác với 現",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 俔れた · Hiện · sai dạng · 俔 là chữ khác với 現"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "現れた",
+          "reading": "あらわれた",
+          "han_viet": "Hiện",
+          "meaning_vi": "đã xuất hiện"
         }
       ],
       "source_notes": [],
@@ -12053,6 +13341,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ちょさつ · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "調査",
+          "reading": "ちょうさ",
+          "han_viet": "Điều tra",
+          "meaning_vi": "điều tra"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c141"
     },
@@ -12125,6 +13422,15 @@
           "meaning_vi": "種 đọc しゅ",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. じゅるい · 種 đọc しゅ"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "種類",
+          "reading": "しゅるい",
+          "han_viet": "Chủng loại",
+          "meaning_vi": "chủng loại"
         }
       ],
       "source_notes": [],
@@ -12212,6 +13518,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 各地 · Các địa · nhiều nơi, các nơi"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "各地",
+          "reading": "かくち",
+          "han_viet": "Các địa",
+          "meaning_vi": "nhiều nơi, các nơi"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c143"
     },
@@ -12293,6 +13608,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 交流 · Giao lưu · giao lưu"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "交流",
+          "reading": "こうりゅう",
+          "han_viet": "Giao lưu",
+          "meaning_vi": "giao lưu"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c144"
     },
@@ -12372,6 +13696,15 @@
           "meaning_vi": "âm sai, gần với とどけて",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ととけて · âm sai, gần với とどけて"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "預けて",
+          "reading": "あずけて",
+          "han_viet": "Dự",
+          "meaning_vi": "gửi, gửi giữ"
         }
       ],
       "source_notes": [],
@@ -12462,6 +13795,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 普通 · Phổ thông · thường, thông thường"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "普通",
+          "reading": "ふつう",
+          "han_viet": "Phổ thông",
+          "meaning_vi": "thường, thông thường"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c146"
     },
@@ -12533,6 +13875,15 @@
           "meaning_vi": "Tạo · tạo ra, xây",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 造 · Tạo · tạo ra, xây"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "逆",
+          "reading": "ぎゃく",
+          "han_viet": "Nghịch",
+          "meaning_vi": "ngược"
         }
       ],
       "source_notes": [],
@@ -12620,6 +13971,15 @@
           "meaning_vi": "Lệnh · sai dạng · 令: lệnh",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 令く · Lệnh · sai dạng · 令: lệnh"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "低く",
+          "reading": "ひくく",
+          "han_viet": "Đê",
+          "meaning_vi": "thấp"
         }
       ],
       "source_notes": [],
@@ -12720,6 +14080,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 視祭 · Thị tế · sai chữ · nhìn + lễ hội"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "観察",
+          "reading": "かんさつ",
+          "han_viet": "Quan sát",
+          "meaning_vi": "quan sát"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c149"
     },
@@ -12809,6 +14178,15 @@
           "meaning_vi": "Bế điện · sai chữ · 閉 là đóng",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 閉電 · Bế điện · sai chữ · 閉 là đóng"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "停電",
+          "reading": "ていでん",
+          "han_viet": "Đình điện",
+          "meaning_vi": "mất điện"
         }
       ],
       "source_notes": [],
@@ -12906,6 +14284,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 移向 · Di hướng · sai chữ · di chuyển + hướng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "以降",
+          "reading": "いこう",
+          "han_viet": "Dĩ giáng",
+          "meaning_vi": "từ… trở đi"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c151"
     },
@@ -12987,6 +14374,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 裏 · Lý · phía sau, mặt sau"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "裏",
+          "reading": "うら",
+          "han_viet": "Lý",
+          "meaning_vi": "phía sau, mặt sau"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c152"
     },
@@ -13059,6 +14455,15 @@
           "meaning_vi": "sai cả hai âm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. よきゅう · sai cả hai âm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "呼吸",
+          "reading": "こきゅう",
+          "han_viet": "Hô hấp",
+          "meaning_vi": "hít thở"
         }
       ],
       "source_notes": [],
@@ -13152,6 +14557,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 僧 · Tăng · nhà sư"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "倍",
+          "reading": "ばい",
+          "han_viet": "Bội",
+          "meaning_vi": "gấp, lần"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c154"
     },
@@ -13224,6 +14638,15 @@
           "meaning_vi": "Trú xa · đỗ xe",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 駐車 · Trú xa · đỗ xe"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "駐車",
+          "reading": "ちゅうしゃ",
+          "han_viet": "Trú xa",
+          "meaning_vi": "đỗ xe"
         }
       ],
       "source_notes": [],
@@ -13301,6 +14724,15 @@
           "meaning_vi": "Thượng · nâng lên",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 上げて · Thượng · nâng lên"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "逃げて",
+          "reading": "にげて",
+          "han_viet": "Đào",
+          "meaning_vi": "chạy trốn"
         }
       ],
       "source_notes": [],
@@ -13395,6 +14827,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. どうさく · 作 đọc さ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "動作",
+          "reading": "どうさ",
+          "han_viet": "Động tác",
+          "meaning_vi": "động tác, cử động"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c157"
     },
@@ -13486,6 +14927,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 止まり · Chỉ · dừng chuyển động"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "泊まり",
+          "reading": "とまり",
+          "han_viet": "Bạc",
+          "meaning_vi": "ở lại qua đêm"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c158"
     },
@@ -13563,6 +15013,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 単者 · Đơn giả · sai chữ · đơn lẻ + người"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "独身",
+          "reading": "どくしん",
+          "han_viet": "Độc thân",
+          "meaning_vi": "độc thân"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c159"
     },
@@ -13634,6 +15093,15 @@
           "meaning_vi": "Nhiệt · nóng khi chạm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 熱い · Nhiệt · nóng khi chạm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "暖かい",
+          "reading": "あたたかい",
+          "han_viet": "Noãn",
+          "meaning_vi": "ấm áp"
         }
       ],
       "source_notes": [],
@@ -13711,6 +15179,15 @@
           "meaning_vi": "Dược khúc · sai chữ · 曲 là khúc nhạc",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 薬曲 · Dược khúc · sai chữ · 曲 là khúc nhạc"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "薬局",
+          "reading": "やっきょく",
+          "han_viet": "Dược cục",
+          "meaning_vi": "hiệu thuốc"
         }
       ],
       "source_notes": [],
@@ -13797,6 +15274,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 転勤 · Chuyển cần · chuyển công tác"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "伝言",
+          "reading": "でんごん",
+          "han_viet": "Truyền ngôn",
+          "meaning_vi": "lời nhắn"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c162"
     },
@@ -13876,6 +15362,15 @@
           "meaning_vi": "Tập trung · tập trung",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 集中 · Tập trung · tập trung"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "集中",
+          "reading": "しゅうちゅう",
+          "han_viet": "Tập trung",
+          "meaning_vi": "tập trung"
         }
       ],
       "source_notes": [],
@@ -13958,6 +15453,15 @@
           "meaning_vi": "sai âm 器",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. しょっぴん · sai âm 器"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "食器",
+          "reading": "しょっき",
+          "han_viet": "Thực khí",
+          "meaning_vi": "bát đĩa, dụng cụ ăn uống"
         }
       ],
       "source_notes": [],
@@ -14048,6 +15552,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 余り · Dư · phần dư"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "残り",
+          "reading": "のこり",
+          "han_viet": "Tàn",
+          "meaning_vi": "phần còn lại"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c165"
     },
@@ -14134,6 +15647,15 @@
           "meaning_vi": "増 đọc ぞう",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. じょうげん · 増 đọc ぞう"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "増減",
+          "reading": "ぞうげん",
+          "han_viet": "Tăng giảm",
+          "meaning_vi": "tăng giảm"
         }
       ],
       "source_notes": [],
@@ -14226,6 +15748,15 @@
           "meaning_vi": "Thông · liên tục, xuyên suốt",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 通し · Thông · liên tục, xuyên suốt"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "通知",
+          "reading": "つうち",
+          "han_viet": "Thông tri",
+          "meaning_vi": "thông báo"
         }
       ],
       "source_notes": [],
@@ -14330,6 +15861,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 植えた · Thực · đã trồng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "生えた",
+          "reading": "はえた",
+          "han_viet": "Sinh",
+          "meaning_vi": "đã mọc"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c168"
     },
@@ -14402,6 +15942,15 @@
           "meaning_vi": "Bưu tống · gửi qua bưu điện",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 郵送 · Bưu tống · gửi qua bưu điện"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "郵送",
+          "reading": "ゆうそう",
+          "han_viet": "Bưu tống",
+          "meaning_vi": "gửi qua bưu điện"
         }
       ],
       "source_notes": [],
@@ -14482,6 +16031,15 @@
           "meaning_vi": "Nương · con gái",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 娘 · Nương · con gái"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "娘",
+          "reading": "むすめ",
+          "han_viet": "Nương",
+          "meaning_vi": "con gái"
         }
       ],
       "source_notes": [],
@@ -14566,6 +16124,15 @@
           "meaning_vi": "Chính xác · chính xác, đồng âm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 正確 · Chính xác · chính xác, đồng âm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "性格",
+          "reading": "せいかく",
+          "han_viet": "Tính cách",
+          "meaning_vi": "tính nết"
         }
       ],
       "source_notes": [],
@@ -14659,6 +16226,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 湯池 · Thang trì · sai chữ · nước nóng + ao"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "温泉",
+          "reading": "おんせん",
+          "han_viet": "Ôn tuyền",
+          "meaning_vi": "suối nước nóng"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c172"
     },
@@ -14750,6 +16326,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 貯け · Trữ · sai dạng · → 貯める: tích lũy"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "預け",
+          "reading": "あずけ",
+          "han_viet": "Dự",
+          "meaning_vi": "gửi tiền"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c173"
     },
@@ -14834,6 +16419,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 予定 · Dự định · kế hoạch"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "予想",
+          "reading": "よそう",
+          "han_viet": "Dự tưởng",
+          "meaning_vi": "dự đoán, dự kiến"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c174"
     },
@@ -14905,6 +16499,15 @@
           "meaning_vi": "Cao giá · đắt tiền",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 高価 · Cao giá · đắt tiền"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "高価",
+          "reading": "こうか",
+          "han_viet": "Cao giá",
+          "meaning_vi": "đắt tiền"
         }
       ],
       "source_notes": [],
@@ -15005,6 +16608,22 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 図画 · Đồ họa · hình vẽ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "絵画",
+          "reading": "かいが",
+          "han_viet": "Hội họa",
+          "meaning_vi": "tranh vẽ"
+        },
+        {
+          "key": "3",
+          "kanji_jp": "絵画",
+          "reading": "かいが",
+          "han_viet": "Hội họa",
+          "meaning_vi": "tranh vẽ"
+        }
+      ],
       "source_notes": [
         "Đề in trùng 1 với 3 và 2 với 4."
       ],
@@ -15097,6 +16716,15 @@
           "meaning_vi": "sai cả hai âm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. どうく · sai cả hai âm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "容器",
+          "reading": "ようき",
+          "han_viet": "Dung khí",
+          "meaning_vi": "đồ chứa, vật đựng"
         }
       ],
       "source_notes": [],
@@ -15194,6 +16822,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 選べた · Tuyển · đã có thể chọn"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "比べた",
+          "reading": "くらべた",
+          "han_viet": "Tỉ",
+          "meaning_vi": "đã so sánh"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c178"
     },
@@ -15277,6 +16914,15 @@
           "meaning_vi": "sai âm đầu và thiếu う cuối",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ふうす · sai âm đầu và thiếu う cuối"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "複数",
+          "reading": "ふくすう",
+          "han_viet": "Phức số",
+          "meaning_vi": "nhiều, từ hai trở lên"
         }
       ],
       "source_notes": [],
@@ -15371,6 +17017,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ちやつ · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "血圧",
+          "reading": "けつあつ",
+          "han_viet": "Huyết áp",
+          "meaning_vi": "huyết áp"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c180"
     },
@@ -15450,6 +17105,15 @@
           "meaning_vi": "Tịch nhật · mặt trời chiều",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 夕日 · Tịch nhật · mặt trời chiều"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "夕日",
+          "reading": "ゆうひ",
+          "han_viet": "Tịch nhật",
+          "meaning_vi": "mặt trời chiều"
         }
       ],
       "source_notes": [],
@@ -15550,6 +17214,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 難しい · Nan · khó"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "難しい",
+          "reading": "むずかしい",
+          "han_viet": "Nan",
+          "meaning_vi": "khó"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c182"
     },
@@ -15629,6 +17302,15 @@
           "meaning_vi": "sai cả hai âm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. きざん · sai cả hai âm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "横断",
+          "reading": "おうだん",
+          "han_viet": "Hoành đoạn",
+          "meaning_vi": "băng qua"
         }
       ],
       "source_notes": [],
@@ -15729,6 +17411,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 叫った · Khiếu · sai dạng · → 叫んだ: đã hét"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "吸った",
+          "reading": "すった",
+          "han_viet": "Hấp",
+          "meaning_vi": "đã hít"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c184"
     },
@@ -15804,6 +17495,15 @@
           "meaning_vi": "Cáo phản · sai chữ · báo + dốc",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 告坂 · Cáo phản · sai chữ · báo + dốc"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "黒板",
+          "reading": "こくばん",
+          "han_viet": "Hắc bản",
+          "meaning_vi": "bảng đen"
         }
       ],
       "source_notes": [],
@@ -15884,6 +17584,15 @@
           "meaning_vi": "Nhất thiết đích · sai chữ · 設 là thiết lập",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 一設的 · Nhất thiết đích · sai chữ · 設 là thiết lập"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "一般的",
+          "reading": "いっぱんてき",
+          "han_viet": "Nhất ban đích",
+          "meaning_vi": "thông thường, phổ biến"
         }
       ],
       "source_notes": [],
@@ -15971,6 +17680,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 全集 · Toàn tập · tuyển tập đầy đủ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "選手",
+          "reading": "せんしゅ",
+          "han_viet": "Tuyển thủ",
+          "meaning_vi": "vận động viên"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c187"
     },
@@ -16054,6 +17772,15 @@
           "meaning_vi": "sai cả hai âm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. がつもつ · sai cả hai âm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "月末",
+          "reading": "げつまつ",
+          "han_viet": "Nguyệt mạt",
+          "meaning_vi": "cuối tháng"
         }
       ],
       "source_notes": [],
@@ -16151,6 +17878,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 産業 · Sản nghiệp · ngành công nghiệp, kinh tế"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "産業",
+          "reading": "さんぎょう",
+          "han_viet": "Sản nghiệp",
+          "meaning_vi": "ngành công nghiệp, kinh tế"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c189"
     },
@@ -16230,6 +17966,15 @@
           "meaning_vi": "sai cả hai âm",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ちゅうがん · sai cả hai âm"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "朝刊",
+          "reading": "ちょうかん",
+          "han_viet": "Triêu san",
+          "meaning_vi": "báo buổi sáng"
         }
       ],
       "source_notes": [],
@@ -16330,6 +18075,15 @@
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 断った · Đoạn · đã từ chối"
         }
       ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "断った",
+          "reading": "ことわった",
+          "han_viet": "Đoạn",
+          "meaning_vi": "đã từ chối"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c191"
     },
@@ -16418,6 +18172,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 工場 · Công trường · nhà máy"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "広場",
+          "reading": "ひろば",
+          "han_viet": "Quảng trường",
+          "meaning_vi": "quảng trường, nơi rộng"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c192"
     },
@@ -16502,6 +18265,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 雑志 · Tạp chí · sai chữ · 志 là chí hướng"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "雑誌",
+          "reading": "ざっし",
+          "han_viet": "Tạp chí",
+          "meaning_vi": "tạp chí"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c193"
     },
@@ -16580,6 +18352,15 @@
           "meaning_vi": "Trước thất · sai chữ · đến + phòng",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 着室 · Trước thất · sai chữ · đến + phòng"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "帰宅",
+          "reading": "きたく",
+          "han_viet": "Quy trạch",
+          "meaning_vi": "về nhà"
         }
       ],
       "source_notes": [],
@@ -16669,6 +18450,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 化定 · Hóa định · sai chữ · 化 là biến đổi"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "仮定",
+          "reading": "かてい",
+          "han_viet": "Giả định",
+          "meaning_vi": "giả sử"
+        }
+      ],
       "source_notes": [
         "Đề in lặp し. Đọc câu theo かていしてみましょう."
       ],
@@ -16755,6 +18545,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 穴 · Huyệt · lỗ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "空",
+          "reading": "から",
+          "han_viet": "Không",
+          "meaning_vi": "rỗng"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c196"
     },
@@ -16837,6 +18636,15 @@
           "meaning_vi": "Hồi nhẫm · sai chữ · lượt + tiền công",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 回賃 · Hồi nhẫm · sai chữ · lượt + tiền công"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "会費",
+          "reading": "かいひ",
+          "han_viet": "Hội phí",
+          "meaning_vi": "phí tham gia"
         }
       ],
       "source_notes": [],
@@ -16938,6 +18746,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. ふんれい · sai cả hai âm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "分類",
+          "reading": "ぶんるい",
+          "han_viet": "Phân loại",
+          "meaning_vi": "phân loại"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c198"
     },
@@ -17019,6 +18836,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. じほん · đổi き thành じ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "基本",
+          "reading": "きほん",
+          "han_viet": "Cơ bản",
+          "meaning_vi": "cơ bản, nền tảng"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c199"
     },
@@ -17097,6 +18923,15 @@
           "meaning_vi": "Thành đáp · sai chữ · 成 là thành, 答 là đáp",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 成答 · Thành đáp · sai chữ · 成 là thành, 答 là đáp"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "正解",
+          "reading": "せいかい",
+          "han_viet": "Chính giải",
+          "meaning_vi": "đáp án đúng"
         }
       ],
       "source_notes": [],
@@ -17187,6 +19022,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. さいしゅ · 初 đọc しょ"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "最初",
+          "reading": "さいしょ",
+          "han_viet": "Tối sơ",
+          "meaning_vi": "đầu tiên, lần đầu"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c201"
     },
@@ -17265,6 +19109,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 通信 · Thông tín · truyền tin"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "通勤",
+          "reading": "つうきん",
+          "han_viet": "Thông cần",
+          "meaning_vi": "đi làm, đi lại để đi làm"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c202"
     },
@@ -17340,6 +19193,15 @@
           "meaning_vi": "Chính thường · bình thường",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 正常 · Chính thường · bình thường"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "正常",
+          "reading": "せいじょう",
+          "han_viet": "Chính thường",
+          "meaning_vi": "bình thường"
         }
       ],
       "source_notes": [],
@@ -17430,6 +19292,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 血圧 · Huyết áp · huyết áp"
         }
       ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "血液",
+          "reading": "けつえき",
+          "han_viet": "Huyết dịch",
+          "meaning_vi": "máu"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c204"
     },
@@ -17512,6 +19383,15 @@
           "meaning_vi": "Vật nguyên · sai chữ · 源 là nguồn",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 物源 · Vật nguyên · sai chữ · 源 là nguồn"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "物語",
+          "reading": "ものがたり",
+          "han_viet": "Vật ngữ",
+          "meaning_vi": "câu chuyện"
         }
       ],
       "source_notes": [],
@@ -17599,6 +19479,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. おうもう · sai âm 募"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "応募",
+          "reading": "おうぼ",
+          "han_viet": "Ứng mộ",
+          "meaning_vi": "nộp đơn, ứng tuyển"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c206"
     },
@@ -17682,6 +19571,15 @@
           "meaning_vi": "Nghi vấn · thắc mắc",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 疑問 · Nghi vấn · thắc mắc"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "疑問",
+          "reading": "ぎもん",
+          "han_viet": "Nghi vấn",
+          "meaning_vi": "thắc mắc"
         }
       ],
       "source_notes": [],
@@ -17769,6 +19667,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. はつぴょ · thiếu う cuối"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "発表",
+          "reading": "はっぴょう",
+          "han_viet": "Phát biểu",
+          "meaning_vi": "công bố"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c208"
     },
@@ -17838,6 +19745,15 @@
           "meaning_vi": "Đơn ngữ · từ vựng, từ đơn lẻ",
           "status": "correct",
           "reason_vi": "Được đánh dấu ✓ trong tài liệu. 単語 · Đơn ngữ · từ vựng, từ đơn lẻ"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "4",
+          "kanji_jp": "単語",
+          "reading": "たんご",
+          "han_viet": "Đơn ngữ",
+          "meaning_vi": "từ vựng, từ đơn lẻ"
         }
       ],
       "source_notes": [],
@@ -17928,6 +19844,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 芽 · Nha · mầm"
         }
       ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "根",
+          "reading": "ね",
+          "han_viet": "Căn",
+          "meaning_vi": "rễ"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c210"
     },
@@ -18013,6 +19938,15 @@
           "meaning_vi": "Kiến kho · sai chữ · xây + kho",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 建庫 · Kiến kho · sai chữ · xây + kho"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "1",
+          "kanji_jp": "健康",
+          "reading": "けんこう",
+          "han_viet": "Kiện khang",
+          "meaning_vi": "sức khỏe"
         }
       ],
       "source_notes": [],
@@ -18106,6 +20040,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 気混 · Khí hỗn · sai chữ · 混 chỉ sự trộn"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "気温",
+          "reading": "きおん",
+          "han_viet": "Khí ôn",
+          "meaning_vi": "nhiệt độ không khí"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c212"
     },
@@ -18191,6 +20134,15 @@
           "meaning_vi": "Đại liệu · sai chữ · 料 khác chữ 量",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. 大料 · Đại liệu · sai chữ · 料 khác chữ 量"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "3",
+          "kanji_jp": "大量",
+          "reading": "たいりょう",
+          "han_viet": "Đại lượng",
+          "meaning_vi": "số lượng lớn, hàng loạt"
         }
       ],
       "source_notes": [],
@@ -18281,6 +20233,15 @@
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. どうちゃく · 到 đọc とう"
         }
       ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "到着",
+          "reading": "とうちゃく",
+          "han_viet": "Đáo trước",
+          "meaning_vi": "đến nơi"
+        }
+      ],
       "source_notes": [],
       "source_anchor": "./exam-kanji-day-1.html#c214"
     },
@@ -18364,6 +20325,15 @@
           "meaning_vi": "外 không đọc が ở đây",
           "status": "wrong",
           "reason_vi": "Không được đánh dấu là đáp án trong tài liệu. がか · 外 không đọc が ở đây"
+        }
+      ],
+      "answer_details": [
+        {
+          "key": "2",
+          "kanji_jp": "外科",
+          "reading": "げか",
+          "han_viet": "Ngoại khoa",
+          "meaning_vi": "khoa ngoại"
         }
       ],
       "source_notes": [],

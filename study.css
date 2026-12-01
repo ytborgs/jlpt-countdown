@@ -256,3 +256,11 @@ body.study-flash-active #study-flash-fab{display:none !important}
 .study-folder-empty-back:hover{text-decoration:underline}
 .study-pack-folder-hint{display:block;margin-top:4px;color:var(--muted)}
 .study-empty{margin:8px 0;color:var(--muted)}
+
+/* Answer facts are revealed only after a graded response. */
+.study-answer-summary{margin-top:12px;padding:12px 14px;border-left:3px solid var(--green);border-radius:0 10px 10px 0;background:var(--green-bg)}
+.study-card .study-answer-label{margin:0;font-size:12px;font-weight:750;color:var(--green)}
+.study-card .study-answer-word{margin:8px 0 10px;font-size:25px;line-height:2.1;color:var(--text);font-weight:700}
+.study-answer-word ruby{ruby-position:over;ruby-align:center}.study-answer-word rt{font-size:.55em;font-weight:400;color:var(--muted)}
+.study-card .study-answer-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 12px;margin:0;font-size:14px;line-height:1.7}
+.study-card .study-answer-facts dt,.study-card .study-answer-facts dd{margin:0;line-height:1.7}

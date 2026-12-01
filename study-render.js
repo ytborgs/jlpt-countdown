@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=49';
-import { topicCatalogProgress } from './study-storage.js?v=49';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=49';
+import { createGrammarCard, createRubyText } from './grammar.js?v=50';
+import { topicCatalogProgress } from './study-storage.js?v=50';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=50';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -24,6 +24,31 @@ export const filterStudy = (items, query) =>
 
 export const topicNotice = topic =>
   (topic.notice || '').replace(/(?:Cần )?UI type=reading(?: \(xem PROMPT\))?\.\s*/g, '');
+
+/** Source-backed answer facts, mounted only after a graded selection. */
+export function createAnswerSummary(item) {
+  if (!hasAnswer(item) || !Array.isArray(item.answer_details)) return null;
+  const rows = item.answer_details.filter(row => row && isCorrectAnswer(item, row.key) && row.kanji_jp);
+  if (!rows.length) return null;
+  const summary = el('div', '', 'study-answer-summary');
+  summary.append(el('p', 'Đáp án đúng', 'study-answer-label'));
+  const seen = new Set();
+  for (const row of rows) {
+    const signature = JSON.stringify([row.kanji_jp, row.reading, row.han_viet, row.meaning_vi]);
+    if (seen.has(signature)) continue;
+    seen.add(signature);
+    summary.append(createRubyText('p', row.kanji_jp,
+      row.reading ? [{ text: row.kanji_jp, reading: row.reading }] : undefined, 'study-answer-word'));
+    const facts = el('dl', '', 'study-answer-facts');
+    for (const [label, value, lang] of [
+      ['Cách đọc', row.reading, 'ja'], ['Hán–Việt', row.han_viet], ['Nghĩa', row.meaning_vi],
+    ]) {
+      if (value) facts.append(el('dt', label), el('dd', value, '', lang));
+    }
+    summary.append(facts);
+  }
+  return summary;
+}
 
 export function createTopicCard(topic, opts = {}) {
   const link = el('a', '', 'grammar-card study-topic');
@@ -348,6 +373,8 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
     options.setAttribute('aria-label', 'Lựa chọn cho câu ' + (index + 1));
     const feedback = el('p', '', 'study-feedback');
     feedback.setAttribute('role', 'status');
+    const answerSummary = el('div');
+    answerSummary.hidden = true;
     const detail = el('section', '', 'study-explain');
     detail.setAttribute('aria-label', 'Chi tiết giải thích đáp án');
     detail.hidden = true;
@@ -421,6 +448,11 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
           ? (correct ? 'Chính xác. Phương án tại ★: ' : 'Chưa đúng. Phương án tại ★: ')
           : (correct ? 'Chính xác. ' : 'Chưa đúng. Đáp án: ');
         feedback.textContent = answerLead + answers.map(option => option.key + '. ' + option.text_jp).join(' / ') + '. ' + (item.meaning_vi || '');
+        const summary = createAnswerSummary(item);
+        if (summary) {
+          answerSummary.replaceChildren(summary);
+          answerSummary.hidden = false;
+        }
         showExplanation(String(choice.key));
         if (!restoring) onSelect(item, String(choice.key));
       });
@@ -429,7 +461,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
     // Restore only after all options exist so the answer can be highlighted too.
     const selectedButton = [...options.children].find(button => button.dataset.key === selections.get(item.id));
     if (selectedButton) { restoring = true; selectedButton.click(); restoring = false; }
-    card.append(options, feedback, detailToggle, detail);
+    card.append(options, feedback, answerSummary, detailToggle, detail);
     if (item.stem_gloss_vi) {
       const hint = el('details', '', 'grammar-details');
       hint.append(el('summary', 'Gợi ý nghĩa tiếng Việt'), el('p', item.stem_gloss_vi));

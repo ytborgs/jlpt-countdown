@@ -70,7 +70,7 @@ def build():
         assert target, f'Question {index}: missing target'
         target_text = text(target)
         reading_question = bool(re.search(r'[\u3400-\u9fff々]', target_text))
-        choices, analyses, answers = [], [], []
+        choices, analyses, answers, answer_details = [], [], [], []
         for key, choice in enumerate(q.all(lambda n: n.tag == 'li'), 1):
             key = str(key)
             content = choice.find(lambda n: n.has('choice-text'))
@@ -80,7 +80,15 @@ def build():
             option = text(content, reading=reading_question).split('·', 1)[0].strip()
             meaning = source_text.split('·', 1)[1].strip() if '·' in source_text else ''
             correct = choice.has('right')
-            if correct: answers.append(key)
+            if correct:
+                answers.append(key)
+                parts = [part.strip() for part in source_text.split('·')]
+                answer_details.append({
+                    'key': key, 'kanji_jp': parts[0],
+                    'reading': text(content, reading=True).split('·', 1)[0].strip(),
+                    'han_viet': parts[1] if len(parts) > 1 else None,
+                    'meaning_vi': ' · '.join(parts[2:]) if len(parts) > 2 else None,
+                })
             choices.append({'key': key, 'text_jp': option})
             analyses.append({'key': key, 'text_jp': option, 'meaning_vi': meaning,
                              'status': 'correct' if correct else 'wrong',
@@ -100,7 +108,7 @@ def build():
                 'target': target_text, 'choices': choices, 'correct_answer': answers[0],
                 'answer_source': 'provided_html_annotation',
                 'explanation': summary, 'explanation_source': 'provided_html',
-                'choice_analyses': analyses, 'source_notes': notes,
+                'choice_analyses': analyses, 'answer_details': answer_details, 'source_notes': notes,
                 'source_anchor': './exam-kanji-day-1.html#' + q.attrs['id']}
         if len(answers) > 1: item['correct_answers'] = answers
         assert ''.join(s['text'] for s in item['stem_ruby']) == stem_jp

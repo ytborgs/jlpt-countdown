@@ -12,6 +12,9 @@ assert.equal(new Set(data.items.map(item => item.id)).size, 215);
 assert.equal(data.items[0].choices[0].text_jp, 'なみだ');
 assert.equal(data.items[0].correct_answer, '1');
 assert.equal(data.items[0].subtype, 'kanji_reading_mcq');
+assert.deepEqual(data.items[0].answer_details[0], {
+  key: '1', kanji_jp: '涙', reading: 'なみだ', han_viet: 'Lệ', meaning_vi: 'nước mắt',
+});
 assert.equal(data.items[12].target, 'けむり');
 assert.equal(data.items[12].choices[0].text_jp, '煙');
 assert.equal(data.items[12].subtype, 'kanji_writing_mcq');
@@ -26,6 +29,10 @@ for (const [index, item] of data.items.entries()) {
   assert(item.target && item.stem_jp.includes(item.target));
   assert.equal(item.answer_source, 'provided_html_annotation');
   assert.equal(item.choice_analyses.length, 4);
+  assert.deepEqual(item.answer_details.map(row => row.key), answerKeys(item));
+  for (const row of item.answer_details) {
+    assert(row.kanji_jp && row.reading && row.han_viet && row.meaning_vi, 'complete source answer facts');
+  }
   assert(item.explanation.includes('Dịch: '));
   assert(hasAnswer(item));
   if (duplicates.has(index + 1)) assert.deepEqual(item.correct_answers, duplicates.get(index + 1));
