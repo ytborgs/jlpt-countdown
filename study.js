@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=50';
+} from './study-storage.js?v=51';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=50';
+} from './study-render.js?v=51';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=50';
+} from './study-session.js?v=51';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=50';
+} from './study-flash.js?v=51';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -818,6 +818,7 @@ async function startStudy() {
       if (!item) { renderSessionDone(); return; }
       const card = createStudyCard(item, items.indexOf(item), selections, onSelect);
       card.classList.add('study-session-card');
+      if (topic?.id === 'kanji-day-1-quiz') card.classList.add('study-kanji-day-session');
       list.replaceChildren(card);
       updateSessionNav();
       status.textContent = `Đang làm phiên · ${session.getIndex() + 1} / ${session.getQueue().length}` + (topic ? ' ' + topic.unit : '');

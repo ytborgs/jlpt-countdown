@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=50';
-import { topicCatalogProgress } from './study-storage.js?v=50';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=50';
+import { createGrammarCard, createRubyText } from './grammar.js?v=51';
+import { topicCatalogProgress } from './study-storage.js?v=51';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=51';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -373,7 +373,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
     options.setAttribute('aria-label', 'Lựa chọn cho câu ' + (index + 1));
     const feedback = el('p', '', 'study-feedback');
     feedback.setAttribute('role', 'status');
-    const answerSummary = el('div');
+    const answerSummary = el('div', '', 'study-answer-reveal');
     answerSummary.hidden = true;
     const detail = el('section', '', 'study-explain');
     detail.setAttribute('aria-label', 'Chi tiết giải thích đáp án');

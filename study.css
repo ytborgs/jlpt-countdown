@@ -264,3 +264,27 @@ body.study-flash-active #study-flash-fab{display:none !important}
 .study-answer-word ruby{ruby-position:over;ruby-align:center}.study-answer-word rt{font-size:.55em;font-weight:400;color:var(--muted)}
 .study-card .study-answer-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 12px;margin:0;font-size:14px;line-height:1.7}
 .study-card .study-answer-facts dt,.study-card .study-answer-facts dd{margin:0;line-height:1.7}
+
+/* Kanji day 1 session: use desktop width without changing list or mobile flow. */
+@media screen and (min-width:900px){
+  body.study-session-active:has(.study-kanji-day-session) #study-list.grammar-list{grid-template-columns:minmax(0,1060px)}
+  body.study-session-active .study-session-card.study-kanji-day-session{
+    max-width:1060px;padding:24px 28px;display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    grid-template-areas:"number number" "stem options" "answer options" "explain feedback";
+    gap:16px 32px;align-items:start;font-size:20px;line-height:1.6;
+  }
+  .study-kanji-day-session>.grammar-number{grid-area:number;font-size:12px}
+  .study-kanji-day-session>.study-result{grid-area:number;justify-self:end;font-size:14px;margin:0}
+  body.study-session-active .study-kanji-day-session .study-stem{grid-area:stem;font-size:26px;line-height:2.1;margin:0;min-width:0}
+  body.study-session-active .study-kanji-day-session .study-options{grid-area:options;margin:0;gap:12px;min-width:0}
+  body.study-session-active .study-kanji-day-session .study-option{font-size:22px;line-height:1.6;padding:12px 16px;min-height:60px;overflow-wrap:anywhere}
+  .study-kanji-day-session>.study-feedback{grid-area:feedback;font-size:17px;line-height:1.6;margin:0;min-height:0}
+  .study-kanji-day-session>.study-feedback:empty{display:none}
+  .study-kanji-day-session>.study-answer-reveal{grid-area:answer;min-width:0}
+  .study-kanji-day-session .study-answer-summary{margin:0;padding:14px 16px}
+  .study-kanji-day-session .study-answer-label{font-size:13px}
+  .study-kanji-day-session .study-answer-word{font-size:34px;line-height:1.9;margin:6px 0 10px}
+  .study-kanji-day-session .study-answer-facts{font-size:18px;gap:6px 12px}
+  .study-kanji-day-session>.study-explain-toggle{grid-area:explain;justify-self:start;margin:0;font-size:16px;min-height:44px}
+}
