@@ -166,3 +166,7 @@ Sau khi trả lời câu hỏi có đáp án, nút “Xem giải thích” mở 
 ### Giao diện
 
 Trong Cài đặt, chọn **Theo hệ thống**, **Sáng** hoặc **Tối**. Lựa chọn áp dụng ngay trên mọi trang, được lưu trên thiết bị và đồng bộ giữa các tab; không ảnh hưởng tiến độ học.
+
+### Ôn tủ trước thi
+
+Trong danh mục Tài liệu ôn tập, section **Ôn tủ trước thi** có **Kanji ngày 1**: 215 câu từ tài liệu HTML được cung cấp, giữ furigana, âm Hán–Việt, nghĩa Việt, đáp án và ghi chú. Đây là tài liệu đọc ôn với đáp án hiển thị sẵn, hỗ trợ Sáng/Tối và truy cập ngoại tuyến sau khi cache hoàn tất.

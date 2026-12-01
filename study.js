@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=47';
+} from './study-storage.js?v=48';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=47';
+} from './study-render.js?v=48';
 import {
   hasAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=47';
+} from './study-session.js?v=48';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=47';
+} from './study-flash.js?v=48';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -117,6 +117,16 @@ export const resolvePackReturn = (topicId, collections) => {
 export function buildPracticeSessionQueue(items, selections, results, opts = {}) {
   return buildQueue(items, selections, results, filterStudy, opts);
 }
+
+/** Standalone review sheets keep the supplied answers and annotations intact. */
+export const EXAM_PREP_MATERIALS = [{
+  id: 'kanji-day-1',
+  title: 'Kanji ngày 1',
+  count: 215,
+  description: '215 câu Kanji N3 · Furigana, âm Hán–Việt, nghĩa và đáp án để ôn nhanh.',
+  section: 'Ôn tủ trước thi',
+  href: './exam-kanji-day-1.html',
+}];
 
 export const STUDY_GROUPS = [
   { id: 'grammar', label: 'Ngữ pháp' },
@@ -622,6 +632,24 @@ async function startStudy() {
   };
   const renderCatalog = matches => {
     const nodes = [];
+    const materials = groupFilter === 'all' ? filterStudy(EXAM_PREP_MATERIALS, search.value) : [];
+    if (materials.length) {
+      const section = el('section', '', 'study-group');
+      section.setAttribute('aria-labelledby', 'study-exam-prep-title');
+      const heading = el('h2', 'Ôn tủ trước thi', 'study-group-heading');
+      heading.id = 'study-exam-prep-title';
+      const grid = el('div', '', 'study-group-list grammar-list');
+      for (const material of materials) {
+        const link = el('a', '', 'grammar-card study-topic');
+        link.href = material.href;
+        link.append(el('span', material.count + ' câu · Tài liệu ôn nhanh', 'grammar-number'),
+          el('h2', material.title), el('p', material.description),
+          el('span', 'Mở tài liệu →', 'study-open'));
+        grid.append(link);
+      }
+      section.append(heading, grid);
+      nodes.push(section);
+    }
     if (groupFilter === 'all' && !search.value.trim()) {
       if (collectionsError) {
         const box = el('div', '', 'study-collection-error');
@@ -651,6 +679,7 @@ async function startStudy() {
       nodes.push(section);
     }
     list.replaceChildren(...nodes);
+    return materials.length;
   };
   const renderCollectionView = () => {
     hideStudyChrome();
@@ -812,7 +841,11 @@ async function startStudy() {
         list.replaceChildren(...cards);
       }
     } else {
-      renderCatalog(matches);
+      const materialCount = renderCatalog(matches);
+      if (materialCount) {
+        status.textContent = 'Hiển thị ' + matches.length + ' bộ tài liệu · ' + materialCount + ' tài liệu ôn tủ trước thi.';
+        return;
+      }
     }
     status.textContent = matches.length ? 'Hiển thị ' + matches.length + ' / ' + items.length + (topic ? ' ' + topic.unit : ' bộ tài liệu') + (search.value.trim() || (!topic && groupFilter !== 'all') ? ' phù hợp.' : '.') : filterMode === 'wrong' && !practiceItems.some(item => results.get(item.id) === 'wrong') ? 'Không còn câu sai.' : knownMode && !search.value.trim() && knownFilter === 'unknown' ? 'Bạn đã thuộc toàn bộ nội dung của bộ này.' : knownMode && !search.value.trim() && knownFilter === 'known' ? 'Chưa có mục nào được đánh dấu đã thuộc.' : !topic && groupFilter !== 'all' ? 'Không có bộ nào trong nhóm này.' : 'Không tìm thấy nội dung phù hợp. Hãy thử bộ lọc hoặc từ khóa khác.';
   };
