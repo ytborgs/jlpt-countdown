@@ -46,6 +46,26 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .choices{gap:7px;margin-top:12px}.choices li{padding:5px 8px;line-height:2.1}.note{line-height:1.7}
 @media(max-width:600px){body{padding-left:12px;padding-right:12px}.review-header h1{font-size:23px}.question{grid-template-columns:30px minmax(0,1fr);padding:14px 10px}.stem{gap:3px}.choices{padding-left:0}.choices li{width:100%;grid-template-columns:16px 20px minmax(0,1fr)}.choice-text{overflow-wrap:anywhere}}
 @media print{html,body{background:white;color:black}.review-header{position:static;border:0;padding:0}.review-back,.review-jumps,.review-quick{display:none}.question{background:white;border-color:#ccc;padding:8px;margin-bottom:10px}.choices .right{background:#eee;color:#15594d}.no,.stem>span:not([lang]){color:#333}}
+/* Desktop reading column: larger text at 100% zoom; mobile rules stay unchanged. */
+@media screen and (min-width:900px){
+  body{max-width:860px;padding-left:28px;padding-right:28px;font-size:20px;line-height:1.7}
+  .review-header{padding-top:16px;margin-bottom:24px}
+  .review-header h1{font-size:32px}
+  .review-header p{font-size:14px}
+  .review-back{font-size:15px}
+  .review-quick{font-size:16px;padding:11px 20px}
+  .review-jumps a{font-size:14px;min-height:40px}
+  .question{grid-template-columns:42px minmax(0,1fr);padding:24px 22px;margin-bottom:20px;border-radius:20px}
+  .stem{display:block}
+  .stem>span{display:block}
+  .stem>span[lang=ja]{font-size:24px;line-height:2.2}
+  .stem>span:not([lang]){font-size:18px;line-height:1.7;margin-top:8px}
+  rt{font-size:.65em}
+  .choices{font-size:20px;margin-top:18px;padding-left:0;gap:10px}
+  .choices li{grid-template-columns:22px 26px minmax(0,auto);padding:6px 10px;line-height:2}
+  .choice-text{overflow-wrap:anywhere}
+  .note{font-size:17px;margin-top:12px}
+}
 </style>
   <script src="./register-sw.js" defer></script>
 </head>
