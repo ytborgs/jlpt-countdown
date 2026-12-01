@@ -12,6 +12,9 @@
 .study-group-filters button[aria-pressed=true]{color:var(--bg);background:var(--accent);border-color:var(--accent);font-weight:700}
 .study-topic{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:var(--text);min-height:230px;transition:border-color .15s,transform .15s}
 .study-topic:hover{border-color:var(--accent);transform:translateY(-2px)}
+.study-topic-soon{opacity:.72;cursor:default}
+.study-topic-soon:hover{border-color:var(--line);transform:none}
+.study-topic-soon .study-open{color:var(--muted)}
 .study-topic-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
 .study-topic-progress{font-size:11px;line-height:1.4;font-weight:700;letter-spacing:.02em;padding:4px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--bg);max-width:100%;overflow-wrap:anywhere}
 .study-topic-progress-idle{opacity:.85}

@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=56';
-import { topicCatalogProgress } from './study-storage.js?v=56';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=56';
+import { createGrammarCard, createRubyText } from './grammar.js?v=57';
+import { topicCatalogProgress } from './study-storage.js?v=57';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=57';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);

@@ -157,8 +157,8 @@ def build_html(items: list[dict]) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b1729">
-  <script src="./theme.js?v=56"></script>
-  <link rel="stylesheet" href="./theme.css?v=56">
+  <script src="./theme.js?v=57"></script>
+  <link rel="stylesheet" href="./theme.css?v=57">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Ngày 2 - Từ vựng · Ôn tủ trước thi</title>
   <style>
@@ -206,11 +206,11 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 <body>
   <header class="review-header">
     <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
-    <h1>Ngày 2 - Từ vựng</h1>
-    <p>Ôn tủ trước thi · 540 từ vựng N3 trúng tủ<br>Từ · cách đọc · nghĩa tiếng Việt · cột XH theo tài liệu nguồn. Kanji ngày 2 sẽ bổ sung sau.</p>
+    <h1>Ngày 2 - Danh sách từ vựng</h1>
+    <p>Ôn tủ trước thi · 540 từ vựng N3 trúng tủ<br>Từ · cách đọc · nghĩa tiếng Việt · cột XH theo tài liệu nguồn. Trắc nghiệm ngày 2 sẽ bổ sung sau.</p>
     <nav class="review-jumps" aria-label="Tới nhóm từ">{jump_html}</nav>
   </header>
-  <main aria-label="540 từ Ngày 2 - Từ vựng">
+  <main aria-label="540 từ Ngày 2 - Danh sách từ vựng">
 {"".join(sections)}
   </main>
   <script>
@@ -237,7 +237,7 @@ def main() -> None:
         "level": "N3",
         "source_file": SOURCE_NAME,
         "source_path": "study-materials/" + SOURCE_NAME,
-        "title": "Ngày 2 - Từ vựng (540 từ trúng tủ)",
+        "title": "Ngày 2 - Danh sách từ vựng (540 từ trúng tủ)",
         "page_count": len(PdfReader(str(pdf)).pages),
         "item_count": len(items),
         "expected_item_count": 540,
@@ -250,7 +250,7 @@ def main() -> None:
             "Extract từ PDF đáp án 540 từ Vô Diện JP (LIVE 01.12.2026).",
             "Cột XH giữ nguyên theo nguồn.",
             "STT 370: reading trong PDF in trùng lemma 建てる → sửa thành たてる (needs_verify).",
-            "HTML review: exam-vocab-day-2.html. Kanji ngày 2 sẽ thêm sau.",
+            "HTML review: exam-vocab-day-2.html. Trắc nghiệm ngày 2 sẽ thêm sau khi có file đề.",
         ],
         "items": items,
     }
