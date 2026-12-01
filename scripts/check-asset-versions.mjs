@@ -41,7 +41,7 @@ if (!html.includes(`study.css?v=${RELEASE}`)) errors.push(`study.html missing st
 if (!html.includes(`release: '${RELEASE}'`)) errors.push('study.html boot release mismatch');
 
 const sw = read('sw.js');
-for (const file of ['index.html', 'settings.html', 'profile.html', 'grammar.html', 'study.html', 'exam-kanji-day-1.html', 'exam-vocab-day-2.html']) {
+for (const file of ['index.html', 'settings.html', 'profile.html', 'grammar.html', 'study.html', 'exam-kanji-day-1.html', 'exam-kanji-day-1-list.html', 'exam-vocab-day-2.html']) {
   const page = read(file);
   for (const asset of ['theme.js', 'theme.css']) {
     if (!page.includes(`${asset}?v=${RELEASE}`)) errors.push(`${file}: theme release mismatch for ${asset}`);

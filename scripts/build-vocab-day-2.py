@@ -255,8 +255,8 @@ def build_html(items: list[dict]) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b1729">
-  <script src="./theme.js?v=58"></script>
-  <link rel="stylesheet" href="./theme.css?v=58">
+  <script src="./theme.js?v=59"></script>
+  <link rel="stylesheet" href="./theme.css?v=59">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Ngày 2 - Danh sách từ vựng · Ôn tủ trước thi</title>
   <style>
