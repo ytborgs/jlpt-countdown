@@ -36,3 +36,29 @@
 @media screen and (max-width: 899px) {
   .lemma > .xh { margin-left: auto; flex-shrink: 0; }
 }
+
+/* Shared compact checkbox row, scoped to this review page. */
+.entry .body { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; align-items: center; }
+.entry .lemma { grid-column: 1 / -1; }
+.entry .meaning { grid-column: 1; }
+.review-known-toggle { grid-column: 2; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 13px; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.review-known-toggle input { width: 18px; height: 18px; margin: 0; accent-color: var(--green); cursor: pointer; }
+.review-known-toggle:has(input:checked) { color: var(--green); }
+.review-known-toggle input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.entry.is-known { border-color: var(--green); }
+.review-header .review-known-count { margin: 6px 0 0; font-size: 13px; line-height: 1.5; color: var(--green); }
+@media screen and (max-width: 899px) {
+  .entry { grid-template-columns: 25px minmax(0, 1fr); gap: 7px; padding: 10px 12px; border-radius: 12px; margin-bottom: 8px; }
+  .no { font-size: 14px; padding-top: 12px; }
+  .lemma { gap: 4px 8px; line-height: 1.75; }
+  .lemma [lang=ja], .lemma ruby { font-size: 26px; }
+  .lemma:has(ruby rt) > .reading { display: none; }
+  .reading { font-size: 15px; }
+  .meaning { font-size: 16px; line-height: 1.5; margin-top: 0; overflow-wrap: anywhere; }
+  .xh { min-height: 22px; font-size: 11px; padding: 1px 7px; }
+}
+@media print {
+  .review-known-toggle, .review-known-count { display: none; }
+  .entry .body { display: block; }
+  .entry.is-known { border-color: #ccc; }
+}
