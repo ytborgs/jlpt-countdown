@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=55';
+} from './study-storage.js?v=56';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=55';
+} from './study-render.js?v=56';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=55';
+} from './study-session.js?v=56';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=55';
+} from './study-flash.js?v=56';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -126,6 +126,13 @@ export const EXAM_PREP_MATERIALS = [{
   description: '215 câu Kanji N3 · Furigana, âm Hán–Việt, nghĩa và đáp án để ôn nhanh.',
   section: 'Ôn tủ trước thi',
   href: './exam-kanji-day-1.html',
+}, {
+  id: 'vocab-day-2',
+  title: 'Ngày 2 - Từ vựng',
+  count: 540,
+  description: '540 từ vựng N3 trúng tủ · Cách đọc, nghĩa Việt và cột XH. Kanji ngày 2 sẽ bổ sung sau.',
+  section: 'Ôn tủ trước thi',
+  href: './exam-vocab-day-2.html',
 }];
 
 export const STUDY_GROUPS = [
