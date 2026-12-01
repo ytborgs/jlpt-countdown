@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v55-day-1-title';
-const RELEASE = '54';
+const CACHE = 'jlpt-n3-v56-title-revalidation';
+const RELEASE = '55';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',
@@ -65,7 +65,8 @@ self.addEventListener('fetch', event => {
 
   event.respondWith((async () => {
     try {
-      const response = await fetch(event.request);
+      // Revalidate HTML so a normal reload cannot reuse an old HTTP-cached page.
+      const response = await fetch(event.request, isNavRequest(event.request) ? { cache: 'no-cache' } : undefined);
       // Never treat error/HTML error pages as successful module/data responses.
       if (response.ok) {
         const copy = response.clone();
