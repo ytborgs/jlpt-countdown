@@ -302,6 +302,8 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 }}
 @page{{size:A4;margin:8mm}}
   </style>
+  <link rel="stylesheet" href="./exam-vocab-day-2.css">
+  <script type="module" src="./exam-vocab-day-2.js"></script>
   <script src="./register-sw.js" defer></script>
 </head>
 <body>

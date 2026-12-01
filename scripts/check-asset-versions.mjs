@@ -16,7 +16,7 @@ const errors = [];
 
 const read = rel => fs.readFileSync(path.join(ROOT, rel), 'utf8');
 
-const studyFiles = ['study.js', 'study-render.js', 'study-flash.js', 'study-storage.js'];
+const studyFiles = ['exam-vocab-day-2.js', 'study.js', 'study-render.js', 'study-flash.js', 'study-storage.js'];
 for (const file of studyFiles) {
   const text = read(file);
   const imports = [...text.matchAll(/from\s+'(\.\/[^']+)'/g)].map(match => match[1]);
