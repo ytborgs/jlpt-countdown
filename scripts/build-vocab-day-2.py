@@ -1,0 +1,266 @@
+#!/usr/bin/env python3
+"""Extract 540 vocab from the Vô Diện PDF and build the Day 2 review HTML."""
+from __future__ import annotations
+
+import html
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+
+from pypdf import PdfReader
+
+ROOT = Path(__file__).resolve().parent.parent
+PDF_DIR = Path(
+    "/Users/tranvantien/Library/Mobile Documents/com~apple~CloudDocs/"
+    "TTVの日本語/日本語/Kosei/N3/04. Vô Diện JP/"
+    "2. TỪ VỰNG TRÚNG TỦ (LIVE 01.12.2026)"
+)
+SOURCE_NAME = "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf"
+# PDF prints the lemma again in the reading column for #370.
+READING_FIXES = {370: "たてる"}
+
+
+def find_pdf() -> Path:
+    hits = sorted(PDF_DIR.glob("*.pdf"))
+    if not hits:
+        raise SystemExit(f"No PDF in {PDF_DIR}")
+    return hits[0]
+
+
+def parse_items(pdf: Path) -> list[dict]:
+    reader = PdfReader(str(pdf))
+    lines: list[str] = []
+    for page in reader.pages:
+        text = page.extract_text() or ""
+        lines.extend(line.strip() for line in text.splitlines() if line.strip())
+
+    items: list[dict] = []
+    for line in lines:
+        m = re.match(r"^(\d+)\s+(.+)$", line)
+        if not m:
+            continue
+        stt = int(m.group(1))
+        if stt < 1 or stt > 540:
+            continue
+        rest = m.group(2).strip()
+        m2 = re.match(r"^(.+?)\s+(\d+)\s*$", rest)
+        if not m2:
+            continue
+        body, xh = m2.group(1).strip(), int(m2.group(2))
+        m3 = re.match(
+            r"^(\S+(?:\s*/\s*\S+)?)\s+([ぁ-んァ-ンー／/\s\S]+?)\s+(.+)$",
+            body,
+        )
+        if not m3:
+            # lemma duplicated as "reading" (kanji) — still keep meaning/xh
+            parts = body.rsplit(" ", 1)
+            if len(parts) != 2:
+                raise SystemExit(f"Cannot parse #{stt}: {body!r}")
+            lemma, meaning = parts[0], parts[1]
+            # try "lemma lemma meaning"
+            bits = body.split()
+            if len(bits) >= 3 and bits[0] == bits[1]:
+                lemma, reading, meaning = bits[0], bits[0], " ".join(bits[2:])
+            else:
+                raise SystemExit(f"Cannot parse #{stt}: {body!r}")
+        else:
+            lemma = m3.group(1).strip()
+            reading = re.sub(r"\s+", "", m3.group(2).strip())
+            meaning = m3.group(3).strip()
+
+        if stt in READING_FIXES:
+            reading = READING_FIXES[stt]
+
+        items.append(
+            {
+                "id": f"vocab-day-2-{stt:03d}",
+                "stt": stt,
+                "lemma_jp": lemma,
+                "reading": reading,
+                "meaning_vi": meaning,
+                "xh": xh,
+                "source_file": SOURCE_NAME,
+                "content_source": "pdf_text_extract",
+                "needs_verify": stt in READING_FIXES,
+            }
+        )
+
+    by_stt = {item["stt"]: item for item in items}
+    missing = [n for n in range(1, 541) if n not in by_stt]
+    if missing:
+        raise SystemExit(f"Missing STT: {missing}")
+    return [by_stt[n] for n in range(1, 541)]
+
+
+def has_kanji(text: str) -> bool:
+    return bool(re.search(r"[\u3400-\u9fff々]", text))
+
+
+def ruby_phrase(lemma: str, reading: str) -> str:
+    """Render lemma with ruby when readings align 1:1 across '/' pairs."""
+    lemma_parts = [p.strip() for p in re.split(r"\s*/\s*", lemma)]
+    reading_parts = [p.strip() for p in re.split(r"\s*/\s*", reading)]
+    if len(lemma_parts) == len(reading_parts) and len(lemma_parts) > 1:
+        return " / ".join(
+            ruby_word(w, r) for w, r in zip(lemma_parts, reading_parts)
+        )
+    return ruby_word(lemma, reading)
+
+
+def ruby_word(word: str, reading: str) -> str:
+    if not reading or reading == word or not has_kanji(word):
+        return f'<span lang="ja">{html.escape(word)}</span>'
+    return (
+        f'<ruby lang="ja">{html.escape(word)}'
+        f"<rt>{html.escape(reading)}</rt></ruby>"
+    )
+
+
+def chunk_jumps(total: int, size: int = 30) -> list[tuple[int, int]]:
+    jumps = []
+    start = 1
+    while start <= total:
+        end = min(start + size - 1, total)
+        jumps.append((start, end))
+        start = end + 1
+    return jumps
+
+
+def build_html(items: list[dict]) -> str:
+    jumps = chunk_jumps(len(items), 30)
+    jump_html = " ".join(
+        f'<a href="#c{a}">{a}–{b}</a>' for a, b in jumps
+    )
+    sections = []
+    for item in items:
+        stt = item["stt"]
+        lemma_html = ruby_phrase(item["lemma_jp"], item["reading"])
+        reading_plain = html.escape(item["reading"])
+        meaning = html.escape(item["meaning_vi"])
+        xh = item["xh"]
+        sections.append(
+            f'<section id="c{stt}" class="entry">'
+            f'<div class="no">{stt}.</div>'
+            f'<div class="body">'
+            f'<div class="lemma">{lemma_html}'
+            f'<span class="reading">{reading_plain}</span>'
+            f'<span class="xh" title="Độ xuất hiện / trọng số trong list">XH {xh}</span>'
+            f"</div>"
+            f'<div class="meaning">{meaning}</div>'
+            f"</div></section>"
+        )
+
+    return f"""<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1729">
+  <script src="./theme.js?v=56"></script>
+  <link rel="stylesheet" href="./theme.css?v=56">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <title>Ngày 2 - Từ vựng · Ôn tủ trước thi</title>
+  <style>
+* {{box-sizing:border-box}}
+html{{background:var(--bg)}}
+body{{font:15.5px/1.52 system-ui,sans-serif;color:var(--text);max-width:1120px;margin:0 auto;background:var(--bg);padding:0 20px calc(32px + env(safe-area-inset-bottom))}}
+[lang=ja]{{font-family:"Hiragino Sans","Yu Gothic",sans-serif}}
+rt{{font-size:.61em;font-weight:400}}
+.review-header{{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 0 12px;margin-bottom:20px}}
+.review-back{{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-decoration:none;font-size:14px}}
+.review-header h1{{font-size:26px;line-height:1.3;margin:2px 0 8px}}
+.review-header p{{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 12px}}
+.review-jumps{{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin:0}}
+.review-jumps a{{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;min-height:36px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--card);color:var(--text);text-decoration:none;font-size:13px}}
+a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
+.entry{{display:grid;grid-template-columns:42px minmax(0,1fr);gap:8px;padding:14px 14px;margin:0 0 10px;border:1px solid var(--line);border-radius:16px;background:var(--card);scroll-margin-top:calc(var(--review-header-height,220px) + 12px)}}
+.entry:target{{border-color:var(--accent)}}
+.no{{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}}
+.lemma{{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;line-height:2}}
+.lemma [lang=ja],.lemma ruby{{font-size:1.25em;font-weight:700}}
+.reading{{color:var(--muted);font-size:.95em}}
+.xh{{display:inline-flex;align-items:center;min-height:24px;padding:2px 8px;border-radius:999px;background:var(--green-bg);color:var(--green);font-size:12px;font-weight:700}}
+.meaning{{margin-top:4px;color:var(--text);font-size:.98em;line-height:1.55}}
+@media(max-width:600px){{body{{padding-left:12px;padding-right:12px}}.review-header h1{{font-size:23px}}.entry{{grid-template-columns:32px minmax(0,1fr);padding:12px 10px}}.lemma [lang=ja],.lemma ruby{{font-size:1.15em}}}}
+@media screen and (min-width:900px){{
+  body{{max-width:860px;padding-left:28px;padding-right:28px;font-size:19px;line-height:1.65}}
+  .review-header h1{{font-size:32px}}
+  .review-header p{{font-size:14px}}
+  .entry{{padding:18px 20px;margin-bottom:14px;border-radius:20px}}
+  .lemma [lang=ja],.lemma ruby{{font-size:1.35em}}
+  .meaning{{font-size:1.05em}}
+}}
+@media print{{
+  html,body{{background:white;color:black}}
+  .review-header{{position:static;border:0;padding:0}}
+  .review-back,.review-jumps{{display:none}}
+  .entry{{background:white;border-color:#ccc;padding:8px;margin-bottom:8px}}
+  .xh{{background:#eee;color:#15594d}}
+  .no,.reading{{color:#333}}
+}}
+@page{{size:A4;margin:8mm}}
+  </style>
+  <script src="./register-sw.js" defer></script>
+</head>
+<body>
+  <header class="review-header">
+    <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
+    <h1>Ngày 2 - Từ vựng</h1>
+    <p>Ôn tủ trước thi · 540 từ vựng N3 trúng tủ<br>Từ · cách đọc · nghĩa tiếng Việt · cột XH theo tài liệu nguồn. Kanji ngày 2 sẽ bổ sung sau.</p>
+    <nav class="review-jumps" aria-label="Tới nhóm từ">{jump_html}</nav>
+  </header>
+  <main aria-label="540 từ Ngày 2 - Từ vựng">
+{"".join(sections)}
+  </main>
+  <script>
+  (() => {{
+    const header = document.querySelector('.review-header');
+    if (!header) return;
+    const sync = () => document.documentElement.style.setProperty('--review-header-height', header.offsetHeight + 'px');
+    sync();
+    window.addEventListener('resize', sync);
+  }})();
+  </script>
+</body>
+</html>
+"""
+
+
+def main() -> None:
+    pdf = find_pdf()
+    items = parse_items(pdf)
+    doc = {
+        "schema_version": "1.0",
+        "document_id": "vocab-day-2",
+        "type": "vocab",
+        "level": "N3",
+        "source_file": SOURCE_NAME,
+        "source_path": "study-materials/" + SOURCE_NAME,
+        "title": "Ngày 2 - Từ vựng (540 từ trúng tủ)",
+        "page_count": len(PdfReader(str(pdf)).pages),
+        "item_count": len(items),
+        "expected_item_count": 540,
+        "content_source": "pdf_text_extract",
+        "produced_at": datetime.now(timezone.utc).isoformat(),
+        "producer": "scripts/build-vocab-day-2.py",
+        "status": "verified",
+        "needs_verify_count": sum(1 for i in items if i.get("needs_verify")),
+        "notes": [
+            "Extract từ PDF đáp án 540 từ Vô Diện JP (LIVE 01.12.2026).",
+            "Cột XH giữ nguyên theo nguồn.",
+            "STT 370: reading trong PDF in trùng lemma 建てる → sửa thành たてる (needs_verify).",
+            "HTML review: exam-vocab-day-2.html. Kanji ngày 2 sẽ thêm sau.",
+        ],
+        "items": items,
+    }
+    out_json = ROOT / "study-data" / "vocab-day-2.json"
+    out_json.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out_html = ROOT / "exam-vocab-day-2.html"
+    out_html.write_text(build_html(items), encoding="utf-8")
+    print(f"wrote {out_json} ({len(items)} items)")
+    print(f"wrote {out_html}")
+
+
+if __name__ == "__main__":
+    main()
