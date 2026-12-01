@@ -265,26 +265,39 @@ body.study-flash-active #study-flash-fab{display:none !important}
 .study-card .study-answer-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 12px;margin:0;font-size:14px;line-height:1.7}
 .study-card .study-answer-facts dt,.study-card .study-answer-facts dd{margin:0;line-height:1.7}
 
-/* Kanji day 1 session: use desktop width without changing list or mobile flow. */
+/* Preserve the existing flow outside desktop sessions. */
+.study-question-content{display:contents}
+
+/* Shared desktop session layout for every practice subtype. */
 @media screen and (min-width:900px){
-  body.study-session-active:has(.study-kanji-day-session) #study-list.grammar-list{grid-template-columns:minmax(0,1060px)}
-  body.study-session-active .study-session-card.study-kanji-day-session{
+  body.study-session-active #study-list.grammar-list:has(>.study-session-card){grid-template-columns:minmax(0,1060px)}
+  body.study-session-active .study-session-card{
     max-width:1060px;padding:24px 28px;display:grid;
     grid-template-columns:minmax(0,1fr) minmax(0,1fr);
     grid-template-areas:"number number" "stem options" "answer options" "explain feedback";
     gap:16px 32px;align-items:start;font-size:20px;line-height:1.6;
   }
-  .study-kanji-day-session>.grammar-number{grid-area:number;font-size:12px}
-  .study-kanji-day-session>.study-result{grid-area:number;justify-self:end;font-size:14px;margin:0}
-  body.study-session-active .study-kanji-day-session .study-stem{grid-area:stem;font-size:26px;line-height:2.1;margin:0;min-width:0}
-  body.study-session-active .study-kanji-day-session .study-options{grid-area:options;margin:0;gap:12px;min-width:0}
-  body.study-session-active .study-kanji-day-session .study-option{font-size:22px;line-height:1.6;padding:12px 16px;min-height:60px;overflow-wrap:anywhere}
-  .study-kanji-day-session>.study-feedback{grid-area:feedback;font-size:17px;line-height:1.6;margin:0;min-height:0}
-  .study-kanji-day-session>.study-feedback:empty{display:none}
-  .study-kanji-day-session>.study-answer-reveal{grid-area:answer;min-width:0}
-  .study-kanji-day-session .study-answer-summary{margin:0;padding:14px 16px}
-  .study-kanji-day-session .study-answer-label{font-size:13px}
-  .study-kanji-day-session .study-answer-word{font-size:34px;line-height:1.9;margin:6px 0 10px}
-  .study-kanji-day-session .study-answer-facts{font-size:18px;gap:6px 12px}
-  .study-kanji-day-session>.study-explain-toggle{grid-area:explain;justify-self:start;margin:0;font-size:16px;min-height:44px}
+  .study-session-card>.grammar-number{grid-area:number;font-size:12px}
+  .study-session-card>.study-result{grid-area:number;justify-self:end;font-size:14px;margin:0}
+  .study-session-card>.study-question-content{display:block;grid-area:stem;min-width:0}
+  body.study-session-active .study-session-card .study-stem{font-size:26px;line-height:2.1;margin:0;min-width:0}
+  body.study-session-active .study-session-card .study-options{grid-area:options;margin:0;gap:12px;min-width:0}
+  body.study-session-active .study-session-card .study-option{font-size:22px;line-height:1.6;padding:12px 16px;min-height:60px;overflow-wrap:anywhere}
+  .study-session-card>.study-feedback{grid-area:feedback;font-size:17px;line-height:1.6;margin:0;min-height:0}
+  .study-session-card>.study-feedback:empty{display:none}
+  .study-session-card>.study-answer-reveal{grid-area:answer;min-width:0}
+  .study-session-card .study-answer-summary{margin:0;padding:14px 16px}
+  .study-session-card .study-answer-label{font-size:13px}
+  .study-session-card .study-answer-word{font-size:34px;line-height:1.9;margin:6px 0 10px}
+  .study-session-card .study-answer-facts{font-size:18px;gap:6px 12px}
+  .study-session-card>.study-explain-toggle{grid-area:explain;justify-self:start;margin:0;font-size:16px;min-height:44px}
+  .study-session-card .study-star-hint{font-size:16px;line-height:1.7;margin:10px 0}
+  .study-session-card .study-section{font-size:14px;line-height:1.6}
+  .study-session-card .study-ungraded-notice{display:block;font-size:16px;line-height:1.7;margin-top:12px;color:var(--muted)}
+  .study-session-card .study-passage{max-height:min(44dvh,440px);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;margin:0 0 16px;padding:14px 16px}
+  .study-session-card .study-passage-body{font-size:21px;line-height:1.9}
+  .study-session-card .study-passage:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .study-session-card:has(>.study-meaning-hint){grid-template-areas:"number number" "stem options" "answer options" "explain feedback" "hint hint"}
+  .study-session-card>.study-meaning-hint{grid-area:hint;min-width:0;margin-top:0}
+
 }
