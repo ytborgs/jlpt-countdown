@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=57';
+} from './study-storage.js?v=58';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=57';
+} from './study-render.js?v=58';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=57';
+} from './study-session.js?v=58';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=57';
+} from './study-flash.js?v=58';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -134,7 +134,7 @@ export const EXAM_PREP_MATERIALS = [{
   count: 540,
   unit: 'từ',
   badge: 'Danh sách',
-  description: '540 từ vựng N3 trúng tủ · Cách đọc, nghĩa Việt và cột XH.',
+  description: '540 từ vựng N3 trúng tủ · Cách đọc, Hán Việt, nghĩa Việt và cột XH.',
   section: 'Ôn tủ trước thi',
   href: './exam-vocab-day-2.html',
 }, {
