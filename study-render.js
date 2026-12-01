@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=51';
-import { topicCatalogProgress } from './study-storage.js?v=51';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=51';
+import { createGrammarCard, createRubyText } from './grammar.js?v=52';
+import { topicCatalogProgress } from './study-storage.js?v=52';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=52';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -351,23 +351,28 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
     const resultBadge = el('span', '', 'study-result');
     resultBadge.hidden = true;
     card.append(resultBadge);
+    const questionContent = el('div', '', 'study-question-content');
     const stemText = item.stem_jp || item.lemma_jp || '';
     const stemRuby = item.stem_ruby || (!item.stem_jp ? item.lemma_ruby : undefined);
     if (item.subtype === 'reading_comprehension_mcq' && item.passage_jp) {
       const passage = el('div', '', 'study-passage');
+      passage.tabIndex = 0;
+      passage.setAttribute('role', 'region');
+      passage.setAttribute('aria-label', 'Bài đọc');
       passage.append(el('p', item.passage_jp, 'study-passage-body', 'ja'));
       if (item.passage_source) passage.append(el('small', item.passage_source, 'study-section'));
-      card.append(passage);
+      questionContent.append(passage);
     }
     if (isStar) {
-      card.append(createStarStem(stemText, item.star_position));
-      card.append(el('p', 'Chọn phương án nằm ở vị trí ★.', 'study-star-hint'));
+      questionContent.append(createStarStem(stemText, item.star_position));
+      questionContent.append(el('p', 'Chọn phương án nằm ở vị trí ★.', 'study-star-hint'));
       if (item.section && item.exam_q_no != null) {
-        card.append(el('small', `Phần ${item.section} · Câu nguồn ${item.exam_q_no}`, 'study-section'));
+        questionContent.append(el('small', `Phần ${item.section} · Câu nguồn ${item.exam_q_no}`, 'study-section'));
       }
     } else {
-      card.append(createPracticeStem(stemText, stemRuby, item.target, item.subtype === 'kanji_reading_mcq'));
+      questionContent.append(createPracticeStem(stemText, stemRuby, item.target, item.subtype === 'kanji_reading_mcq'));
     }
+    card.append(questionContent);
     const options = el('div', '', 'study-options');
     options.setAttribute('role', 'group');
     options.setAttribute('aria-label', 'Lựa chọn cho câu ' + (index + 1));
@@ -415,7 +420,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
       detailToggle.hidden = !item.explanation && !rows.length;
     };
     const keyed = hasAnswer(item);
-    if (!keyed) card.append(el('small', 'Chưa có đáp án · Chọn để tự ôn, không chấm điểm.'));
+    if (!keyed) questionContent.append(el('small', 'Chưa có đáp án · Chọn để tự ôn, không chấm điểm.', 'study-ungraded-notice'));
     let restoring = false;
     for (const choice of item.choices) {
       const button = el('button', choice.key + '. ' + choice.text_jp, 'study-option', 'ja');
@@ -463,7 +468,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
     if (selectedButton) { restoring = true; selectedButton.click(); restoring = false; }
     card.append(options, feedback, answerSummary, detailToggle, detail);
     if (item.stem_gloss_vi) {
-      const hint = el('details', '', 'grammar-details');
+      const hint = el('details', '', 'grammar-details study-meaning-hint');
       hint.append(el('summary', 'Gợi ý nghĩa tiếng Việt'), el('p', item.stem_gloss_vi));
       card.append(hint);
     }
