@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v60-vocab-day2-three-columns';
+const CACHE = 'jlpt-n3-v61-vocab-mobile-xh';
 const RELEASE = '57';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
