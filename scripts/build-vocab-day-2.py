@@ -19,6 +19,95 @@ PDF_DIR = Path(
 SOURCE_NAME = "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf"
 # PDF prints the lemma again in the reading column for #370.
 READING_FIXES = {370: "たてる"}
+KANJI_RE = re.compile(r"[\u3400-\u9fff々]")
+EXTRA_HV_PATH = ROOT / "scripts" / "data" / "hanviet-chars-extra.json"
+
+
+def title_hv(syllable: str) -> str:
+    s = syllable.strip()
+    if not s:
+        return ""
+    # Single-char dictionaries sometimes append gloss words ("NIỆM Ý").
+    s = s.split()[0]
+    return s[:1].upper() + s[1:].lower()
+
+
+# Overrides for known-bad / incomplete entries in study-data/kanji.json.
+HV_CORRECTIONS = {
+    "希": "Hy",
+    "坂": "Bản",
+}
+
+
+def load_char_hv() -> dict[str, str]:
+    """Char → Hán Việt (title case). kanji.json < extra map < corrections."""
+    out: dict[str, str] = {}
+    kanji_path = ROOT / "study-data" / "kanji.json"
+    if kanji_path.exists():
+        raw = json.loads(kanji_path.read_text(encoding="utf-8"))
+        rows = raw["items"] if isinstance(raw, dict) else raw
+        for row in rows:
+            ch = row.get("kanji_jp") or row.get("character") or row.get("kanji")
+            hv = row.get("han_viet")
+            if ch and len(ch) == 1 and hv:
+                out[ch] = title_hv(str(hv))
+    if EXTRA_HV_PATH.exists():
+        extra = json.loads(EXTRA_HV_PATH.read_text(encoding="utf-8"))
+        for ch, hv in extra.items():
+            if not hv:
+                continue
+            out[ch] = title_hv(str(hv))
+    for ch, hv in HV_CORRECTIONS.items():
+        out[ch] = title_hv(hv)
+    return out
+
+
+def lemma_han_viet(lemma: str, char_hv: dict[str, str]) -> tuple[str, bool]:
+    """Build word-level HV from kanji chars. Returns (hv, incomplete)."""
+    parts = [p.strip() for p in re.split(r"\s*/\s*", lemma) if p.strip()]
+    if len(parts) > 1:
+        pieces = []
+        incomplete = False
+        for part in parts:
+            hv, miss = lemma_han_viet(part, char_hv)
+            if hv:
+                pieces.append(hv)
+            incomplete = incomplete or miss or not hv
+        return " / ".join(pieces), incomplete
+
+    syllables: list[str] = []
+    incomplete = False
+    prev = ""
+    saw_kanji = False
+    for ch in lemma:
+        if ch == "々":
+            if prev:
+                syllables.append(prev)
+            else:
+                incomplete = True
+            continue
+        if not KANJI_RE.match(ch):
+            continue
+        saw_kanji = True
+        hv = char_hv.get(ch, "")
+        if not hv:
+            incomplete = True
+            continue
+        prev = hv
+        syllables.append(hv)
+    if not saw_kanji:
+        return "", False
+    return " ".join(syllables), incomplete or not syllables
+
+
+def enrich_han_viet(items: list[dict]) -> None:
+    char_hv = load_char_hv()
+    for item in items:
+        hv, incomplete = lemma_han_viet(item["lemma_jp"], char_hv)
+        item["han_viet"] = hv
+        if incomplete and KANJI_RE.search(item["lemma_jp"]):
+            item["han_viet_needs_verify"] = True
+            item["needs_verify"] = True
 
 
 def find_pdf() -> Path:
@@ -137,7 +226,16 @@ def build_html(items: list[dict]) -> str:
         stt = item["stt"]
         lemma_html = ruby_phrase(item["lemma_jp"], item["reading"])
         reading_plain = html.escape(item["reading"])
+        hv = (item.get("han_viet") or "").strip()
         meaning = html.escape(item["meaning_vi"])
+        if hv:
+            meaning_html = (
+                f'<span class="hv">{html.escape(hv)}</span>'
+                f'<span class="sep" aria-hidden="true"> · </span>'
+                f'<span class="vi">{meaning}</span>'
+            )
+        else:
+            meaning_html = f'<span class="vi">{meaning}</span>'
         xh = item["xh"]
         sections.append(
             f'<section id="c{stt}" class="entry">'
@@ -147,7 +245,7 @@ def build_html(items: list[dict]) -> str:
             f'<span class="reading">{reading_plain}</span>'
             f'<span class="xh" title="Độ xuất hiện / trọng số trong list">XH {xh}</span>'
             f"</div>"
-            f'<div class="meaning">{meaning}</div>'
+            f'<div class="meaning">{meaning_html}</div>'
             f"</div></section>"
         )
 
@@ -157,10 +255,10 @@ def build_html(items: list[dict]) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b1729">
-  <script src="./theme.js?v=57"></script>
-  <link rel="stylesheet" href="./theme.css?v=57">
+  <script src="./theme.js?v=58"></script>
+  <link rel="stylesheet" href="./theme.css?v=58">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
-  <title>Ngày 2 - Từ vựng · Ôn tủ trước thi</title>
+  <title>Ngày 2 - Danh sách từ vựng · Ôn tủ trước thi</title>
   <style>
 * {{box-sizing:border-box}}
 html{{background:var(--bg)}}
@@ -182,6 +280,9 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 .reading{{color:var(--muted);font-size:.95em}}
 .xh{{display:inline-flex;align-items:center;min-height:24px;padding:2px 8px;border-radius:999px;background:var(--green-bg);color:var(--green);font-size:12px;font-weight:700}}
 .meaning{{margin-top:4px;color:var(--text);font-size:.98em;line-height:1.55}}
+.meaning .hv{{font-weight:650;color:var(--accent)}}
+.meaning .sep{{color:var(--muted)}}
+.meaning .vi{{color:var(--text)}}
 @media(max-width:600px){{body{{padding-left:12px;padding-right:12px}}.review-header h1{{font-size:23px}}.entry{{grid-template-columns:32px minmax(0,1fr);padding:12px 10px}}.lemma [lang=ja],.lemma ruby{{font-size:1.15em}}}}
 @media screen and (min-width:900px){{
   body{{max-width:860px;padding-left:28px;padding-right:28px;font-size:19px;line-height:1.65}}
@@ -207,7 +308,7 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
   <header class="review-header">
     <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
     <h1>Ngày 2 - Danh sách từ vựng</h1>
-    <p>Ôn tủ trước thi · 540 từ vựng N3 trúng tủ<br>Từ · cách đọc · nghĩa tiếng Việt · cột XH theo tài liệu nguồn. Trắc nghiệm ngày 2 sẽ bổ sung sau.</p>
+    <p>Ôn tủ trước thi · 540 từ vựng N3 trúng tủ<br>Từ · cách đọc · Hán Việt · nghĩa tiếng Việt · cột XH theo tài liệu nguồn. Trắc nghiệm ngày 2 sẽ bổ sung sau.</p>
     <nav class="review-jumps" aria-label="Tới nhóm từ">{jump_html}</nav>
   </header>
   <main aria-label="540 từ Ngày 2 - Danh sách từ vựng">
@@ -230,6 +331,9 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 def main() -> None:
     pdf = find_pdf()
     items = parse_items(pdf)
+    enrich_han_viet(items)
+    hv_ok = sum(1 for i in items if i.get("han_viet"))
+    hv_miss = sum(1 for i in items if i.get("han_viet_needs_verify"))
     doc = {
         "schema_version": "1.0",
         "document_id": "vocab-day-2",
@@ -250,6 +354,9 @@ def main() -> None:
             "Extract từ PDF đáp án 540 từ Vô Diện JP (LIVE 01.12.2026).",
             "Cột XH giữ nguyên theo nguồn.",
             "STT 370: reading trong PDF in trùng lemma 建てる → sửa thành たてる (needs_verify).",
+            "Hán Việt ghép từ âm từng chữ (kanji.json + scripts/data/hanviet-chars-extra.json); "
+            "kokuji không có HV chuẩn bị bỏ qua trong chuỗi.",
+            f"HV có dữ liệu: {hv_ok}/540; HV incomplete/needs_verify: {hv_miss}.",
             "HTML review: exam-vocab-day-2.html. Trắc nghiệm ngày 2 sẽ thêm sau khi có file đề.",
         ],
         "items": items,

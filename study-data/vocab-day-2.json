@@ -10,14 +10,16 @@
   "item_count": 540,
   "expected_item_count": 540,
   "content_source": "pdf_text_extract",
-  "produced_at": "2026-12-01T12:48:46.434699+00:00",
+  "produced_at": "2026-12-01T13:41:39.187009+00:00",
   "producer": "scripts/build-vocab-day-2.py",
   "status": "verified",
-  "needs_verify_count": 1,
+  "needs_verify_count": 10,
   "notes": [
     "Extract từ PDF đáp án 540 từ Vô Diện JP (LIVE 01.12.2026).",
     "Cột XH giữ nguyên theo nguồn.",
     "STT 370: reading trong PDF in trùng lemma 建てる → sửa thành たてる (needs_verify).",
+    "Hán Việt ghép từ âm từng chữ (kanji.json + scripts/data/hanviet-chars-extra.json); kokuji không có HV chuẩn bị bỏ qua trong chuỗi.",
+    "HV có dữ liệu: 496/540; HV incomplete/needs_verify: 9.",
     "HTML review: exam-vocab-day-2.html. Trắc nghiệm ngày 2 sẽ thêm sau khi có file đề."
   ],
   "items": [
@@ -30,7 +32,8 @@
       "xh": 6,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hy Vọng"
     },
     {
       "id": "vocab-day-2-002",
@@ -41,7 +44,8 @@
       "xh": 6,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dẫn Thụ"
     },
     {
       "id": "vocab-day-2-003",
@@ -52,7 +56,8 @@
       "xh": 6,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Văn Cú"
     },
     {
       "id": "vocab-day-2-004",
@@ -63,7 +68,8 @@
       "xh": 6,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kì Đãi"
     },
     {
       "id": "vocab-day-2-005",
@@ -74,7 +80,8 @@
       "xh": 5,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hối"
     },
     {
       "id": "vocab-day-2-006",
@@ -85,7 +92,8 @@
       "xh": 5,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vi"
     },
     {
       "id": "vocab-day-2-007",
@@ -96,7 +104,8 @@
       "xh": 5,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Mãn Túc"
     },
     {
       "id": "vocab-day-2-008",
@@ -107,7 +116,8 @@
       "xh": 5,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phát Sinh"
     },
     {
       "id": "vocab-day-2-009",
@@ -118,7 +128,8 @@
       "xh": 5,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đăng Trường"
     },
     {
       "id": "vocab-day-2-010",
@@ -129,7 +140,8 @@
       "xh": 5,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thịnh"
     },
     {
       "id": "vocab-day-2-011",
@@ -140,7 +152,8 @@
       "xh": 5,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trọng"
     },
     {
       "id": "vocab-day-2-012",
@@ -151,7 +164,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giá Trị"
     },
     {
       "id": "vocab-day-2-013",
@@ -162,7 +176,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thương"
     },
     {
       "id": "vocab-day-2-014",
@@ -173,7 +188,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chế Hạn"
     },
     {
       "id": "vocab-day-2-015",
@@ -184,7 +200,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Gia"
     },
     {
       "id": "vocab-day-2-016",
@@ -195,7 +212,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nguyên Nhân"
     },
     {
       "id": "vocab-day-2-017",
@@ -206,7 +224,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thủ"
     },
     {
       "id": "vocab-day-2-018",
@@ -217,7 +236,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ứng Viện"
     },
     {
       "id": "vocab-day-2-019",
@@ -228,7 +248,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tưởng Tượng"
     },
     {
       "id": "vocab-day-2-020",
@@ -239,7 +260,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cảm Giác"
     },
     {
       "id": "vocab-day-2-021",
@@ -250,7 +272,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ngã Mạn"
     },
     {
       "id": "vocab-day-2-022",
@@ -261,7 +284,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cố Chướng"
     },
     {
       "id": "vocab-day-2-023",
@@ -272,7 +296,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khô"
     },
     {
       "id": "vocab-day-2-024",
@@ -283,7 +308,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hoan Nghênh"
     },
     {
       "id": "vocab-day-2-025",
@@ -294,7 +320,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chính Thường"
     },
     {
       "id": "vocab-day-2-026",
@@ -305,7 +332,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khí Phân"
     },
     {
       "id": "vocab-day-2-027",
@@ -316,7 +344,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chú Văn"
     },
     {
       "id": "vocab-day-2-028",
@@ -327,7 +356,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phái Thủ"
     },
     {
       "id": "vocab-day-2-029",
@@ -338,7 +368,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dung"
     },
     {
       "id": "vocab-day-2-030",
@@ -349,7 +380,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phá / Phá"
     },
     {
       "id": "vocab-day-2-031",
@@ -360,7 +392,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xác Nhận"
     },
     {
       "id": "vocab-day-2-032",
@@ -371,7 +404,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Quan Sát"
     },
     {
       "id": "vocab-day-2-033",
@@ -382,7 +416,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tư Nguyên"
     },
     {
       "id": "vocab-day-2-034",
@@ -393,7 +428,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Gian Cách"
     },
     {
       "id": "vocab-day-2-035",
@@ -404,7 +440,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Quan Tâm"
     },
     {
       "id": "vocab-day-2-036",
@@ -415,7 +452,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ly"
     },
     {
       "id": "vocab-day-2-037",
@@ -426,7 +464,8 @@
       "xh": 4,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dự"
     },
     {
       "id": "vocab-day-2-038",
@@ -437,7 +476,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-039",
@@ -448,7 +488,9 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-040",
@@ -459,7 +501,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-041",
@@ -470,7 +513,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-042",
@@ -481,7 +525,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kiệt / Kiền"
     },
     {
       "id": "vocab-day-2-043",
@@ -492,7 +537,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nghiêm"
     },
     {
       "id": "vocab-day-2-044",
@@ -503,7 +549,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giác / Lãnh"
     },
     {
       "id": "vocab-day-2-045",
@@ -514,7 +561,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Không"
     },
     {
       "id": "vocab-day-2-046",
@@ -525,7 +573,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-047",
@@ -536,7 +585,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-048",
@@ -547,7 +597,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tăng"
     },
     {
       "id": "vocab-day-2-049",
@@ -558,7 +609,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-050",
@@ -569,7 +621,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bần"
     },
     {
       "id": "vocab-day-2-051",
@@ -580,7 +633,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Huyễn"
     },
     {
       "id": "vocab-day-2-052",
@@ -591,7 +645,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trân"
     },
     {
       "id": "vocab-day-2-053",
@@ -602,7 +657,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hoãn"
     },
     {
       "id": "vocab-day-2-054",
@@ -613,7 +669,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trung Gian"
     },
     {
       "id": "vocab-day-2-055",
@@ -624,7 +681,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sự Tình"
     },
     {
       "id": "vocab-day-2-056",
@@ -635,7 +693,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nhân Công Đích"
     },
     {
       "id": "vocab-day-2-057",
@@ -646,7 +705,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sĩ Vũ"
     },
     {
       "id": "vocab-day-2-058",
@@ -657,7 +717,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hội Kế"
     },
     {
       "id": "vocab-day-2-059",
@@ -668,7 +729,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Truyền Ngôn"
     },
     {
       "id": "vocab-day-2-060",
@@ -679,7 +741,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cộng Thông"
     },
     {
       "id": "vocab-day-2-061",
@@ -690,7 +753,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cụ Thể Đích"
     },
     {
       "id": "vocab-day-2-062",
@@ -701,7 +765,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nhũng Đàm"
     },
     {
       "id": "vocab-day-2-063",
@@ -712,7 +777,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Liệt"
     },
     {
       "id": "vocab-day-2-064",
@@ -723,7 +789,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Biệt Biệt"
     },
     {
       "id": "vocab-day-2-065",
@@ -734,7 +801,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cát Hợp"
     },
     {
       "id": "vocab-day-2-066",
@@ -745,7 +813,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hiệu Quả"
     },
     {
       "id": "vocab-day-2-067",
@@ -756,7 +825,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hiệu Quả Đích"
     },
     {
       "id": "vocab-day-2-068",
@@ -767,7 +837,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bao"
     },
     {
       "id": "vocab-day-2-069",
@@ -778,7 +849,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khu Biệt"
     },
     {
       "id": "vocab-day-2-070",
@@ -789,7 +861,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bán Bán"
     },
     {
       "id": "vocab-day-2-071",
@@ -800,7 +873,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ấn Tượng"
     },
     {
       "id": "vocab-day-2-072",
@@ -811,7 +885,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phản Đối"
     },
     {
       "id": "vocab-day-2-073",
@@ -822,7 +897,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Báo Cáo"
     },
     {
       "id": "vocab-day-2-074",
@@ -833,7 +909,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bích"
     },
     {
       "id": "vocab-day-2-075",
@@ -844,7 +921,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tuyên Truyền"
     },
     {
       "id": "vocab-day-2-076",
@@ -855,7 +933,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Can"
     },
     {
       "id": "vocab-day-2-077",
@@ -866,7 +945,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bình Quân"
     },
     {
       "id": "vocab-day-2-078",
@@ -877,7 +957,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dẫn Xuất"
     },
     {
       "id": "vocab-day-2-079",
@@ -888,7 +969,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bố"
     },
     {
       "id": "vocab-day-2-080",
@@ -899,7 +981,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cảm Kích"
     },
     {
       "id": "vocab-day-2-081",
@@ -910,7 +993,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chấn"
     },
     {
       "id": "vocab-day-2-082",
@@ -921,7 +1005,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Liệu Kim"
     },
     {
       "id": "vocab-day-2-083",
@@ -932,7 +1017,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tài Liệu"
     },
     {
       "id": "vocab-day-2-084",
@@ -943,7 +1029,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vinh Dưỡng"
     },
     {
       "id": "vocab-day-2-085",
@@ -954,7 +1041,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tỉ Giác"
     },
     {
       "id": "vocab-day-2-086",
@@ -965,7 +1053,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khí"
     },
     {
       "id": "vocab-day-2-087",
@@ -976,7 +1065,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ô"
     },
     {
       "id": "vocab-day-2-088",
@@ -987,7 +1077,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hỗn / Giao"
     },
     {
       "id": "vocab-day-2-089",
@@ -998,7 +1089,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thanh Khiết"
     },
     {
       "id": "vocab-day-2-090",
@@ -1009,7 +1101,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trệ Tại"
     },
     {
       "id": "vocab-day-2-091",
@@ -1020,7 +1113,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trệ Tại"
     },
     {
       "id": "vocab-day-2-092",
@@ -1031,7 +1125,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thân Thỉnh"
     },
     {
       "id": "vocab-day-2-093",
@@ -1042,7 +1137,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nghi"
     },
     {
       "id": "vocab-day-2-094",
@@ -1053,7 +1149,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phát Triển"
     },
     {
       "id": "vocab-day-2-095",
@@ -1064,7 +1161,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Mục Tiêu"
     },
     {
       "id": "vocab-day-2-096",
@@ -1075,7 +1173,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tri Hợp"
     },
     {
       "id": "vocab-day-2-097",
@@ -1086,7 +1185,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cấm Chỉ"
     },
     {
       "id": "vocab-day-2-098",
@@ -1097,7 +1197,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tích Cực Đích"
     },
     {
       "id": "vocab-day-2-099",
@@ -1108,7 +1209,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Huyệt"
     },
     {
       "id": "vocab-day-2-100",
@@ -1119,7 +1221,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lập Phái"
     },
     {
       "id": "vocab-day-2-101",
@@ -1130,7 +1233,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cạnh Tranh"
     },
     {
       "id": "vocab-day-2-102",
@@ -1141,7 +1245,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Úc Tiểu"
     },
     {
       "id": "vocab-day-2-103",
@@ -1152,7 +1257,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tự Động Đích"
     },
     {
       "id": "vocab-day-2-104",
@@ -1163,7 +1269,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khổ"
     },
     {
       "id": "vocab-day-2-105",
@@ -1174,7 +1281,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xúc / Xúc"
     },
     {
       "id": "vocab-day-2-106",
@@ -1185,7 +1293,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trữ Kim"
     },
     {
       "id": "vocab-day-2-107",
@@ -1196,7 +1305,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Mậu Dịch"
     },
     {
       "id": "vocab-day-2-108",
@@ -1207,7 +1317,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Mê"
     },
     {
       "id": "vocab-day-2-109",
@@ -1218,7 +1329,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thông Tri"
     },
     {
       "id": "vocab-day-2-110",
@@ -1229,7 +1341,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bộ Phẩm"
     },
     {
       "id": "vocab-day-2-111",
@@ -1240,7 +1353,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bế"
     },
     {
       "id": "vocab-day-2-112",
@@ -1251,7 +1365,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Gian Hợp"
     },
     {
       "id": "vocab-day-2-113",
@@ -1262,7 +1377,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phòng"
     },
     {
       "id": "vocab-day-2-114",
@@ -1273,7 +1389,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thuận Phiên"
     },
     {
       "id": "vocab-day-2-115",
@@ -1284,7 +1401,8 @@
       "xh": 3,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kinh"
     },
     {
       "id": "vocab-day-2-116",
@@ -1295,7 +1413,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-117",
@@ -1306,7 +1425,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hư"
     },
     {
       "id": "vocab-day-2-118",
@@ -1317,7 +1437,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-119",
@@ -1328,7 +1449,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-120",
@@ -1339,7 +1461,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xú"
     },
     {
       "id": "vocab-day-2-121",
@@ -1350,7 +1473,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-122",
@@ -1361,7 +1485,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-123",
@@ -1372,7 +1497,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bố"
     },
     {
       "id": "vocab-day-2-124",
@@ -1383,7 +1509,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-125",
@@ -1394,7 +1521,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-126",
@@ -1405,7 +1533,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-127",
@@ -1416,7 +1545,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-128",
@@ -1427,7 +1557,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-129",
@@ -1438,7 +1569,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-130",
@@ -1449,7 +1581,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nộ Minh"
     },
     {
       "id": "vocab-day-2-131",
@@ -1460,7 +1593,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-132",
@@ -1471,7 +1605,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-133",
@@ -1482,7 +1617,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thức"
     },
     {
       "id": "vocab-day-2-134",
@@ -1493,7 +1629,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bác"
     },
     {
       "id": "vocab-day-2-135",
@@ -1504,7 +1641,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-136",
@@ -1515,7 +1653,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-137",
@@ -1526,7 +1665,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nhất Lưu"
     },
     {
       "id": "vocab-day-2-138",
@@ -1537,7 +1677,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dự Báo"
     },
     {
       "id": "vocab-day-2-139",
@@ -1548,7 +1689,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phó Hợp"
     },
     {
       "id": "vocab-day-2-140",
@@ -1559,7 +1701,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dư"
     },
     {
       "id": "vocab-day-2-141",
@@ -1570,7 +1713,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tín"
     },
     {
       "id": "vocab-day-2-142",
@@ -1581,7 +1725,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cụ Hợp"
     },
     {
       "id": "vocab-day-2-143",
@@ -1592,7 +1737,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nội Dung"
     },
     {
       "id": "vocab-day-2-144",
@@ -1603,7 +1749,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thập Phân"
     },
     {
       "id": "vocab-day-2-145",
@@ -1614,7 +1761,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nguyên Liệu"
     },
     {
       "id": "vocab-day-2-146",
@@ -1625,7 +1773,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thủ Phó"
     },
     {
       "id": "vocab-day-2-147",
@@ -1636,7 +1785,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thủ Thế"
     },
     {
       "id": "vocab-day-2-148",
@@ -1647,7 +1797,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thủ Tiêu"
     },
     {
       "id": "vocab-day-2-149",
@@ -1658,7 +1809,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thụ Thủ"
     },
     {
       "id": "vocab-day-2-150",
@@ -1669,7 +1821,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hợp Đồ"
     },
     {
       "id": "vocab-day-2-151",
@@ -1680,7 +1833,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hợp Kế"
     },
     {
       "id": "vocab-day-2-152",
@@ -1691,7 +1845,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đồng Tịch"
     },
     {
       "id": "vocab-day-2-153",
@@ -1702,7 +1857,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phủ Định"
     },
     {
       "id": "vocab-day-2-154",
@@ -1713,7 +1869,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Mệnh Lệnh"
     },
     {
       "id": "vocab-day-2-155",
@@ -1724,7 +1881,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hồi Thu"
     },
     {
       "id": "vocab-day-2-156",
@@ -1735,7 +1893,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Mai"
     },
     {
       "id": "vocab-day-2-157",
@@ -1746,7 +1905,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cơ Sở"
     },
     {
       "id": "vocab-day-2-158",
@@ -1757,7 +1917,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tư Thế"
     },
     {
       "id": "vocab-day-2-159",
@@ -1768,7 +1929,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hiềm"
     },
     {
       "id": "vocab-day-2-160",
@@ -1779,7 +1941,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hoàn Thành"
     },
     {
       "id": "vocab-day-2-161",
@@ -1790,7 +1953,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Công Phu"
     },
     {
       "id": "vocab-day-2-162",
@@ -1801,7 +1965,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đới"
     },
     {
       "id": "vocab-day-2-163",
@@ -1812,7 +1977,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Quảng Cáo"
     },
     {
       "id": "vocab-day-2-164",
@@ -1823,7 +1989,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Diên Kì"
     },
     {
       "id": "vocab-day-2-165",
@@ -1834,7 +2001,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dẫn Lạc"
     },
     {
       "id": "vocab-day-2-166",
@@ -1845,7 +2013,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đương"
     },
     {
       "id": "vocab-day-2-167",
@@ -1856,7 +2025,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đãi Hợp"
     },
     {
       "id": "vocab-day-2-168",
@@ -1867,7 +2037,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ứng Mộ"
     },
     {
       "id": "vocab-day-2-169",
@@ -1878,7 +2049,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ứng Đáp"
     },
     {
       "id": "vocab-day-2-170",
@@ -1889,7 +2061,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tư"
     },
     {
       "id": "vocab-day-2-171",
@@ -1900,7 +2073,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Luyến"
     },
     {
       "id": "vocab-day-2-172",
@@ -1911,7 +2085,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ý Thức"
     },
     {
       "id": "vocab-day-2-173",
@@ -1922,7 +2097,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cảm Động"
     },
     {
       "id": "vocab-day-2-174",
@@ -1933,7 +2109,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cảm Tình Đích"
     },
     {
       "id": "vocab-day-2-175",
@@ -1944,7 +2121,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thừa Tri"
     },
     {
       "id": "vocab-day-2-176",
@@ -1955,7 +2133,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chiết / Chiết"
     },
     {
       "id": "vocab-day-2-177",
@@ -1966,7 +2145,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chỉ Định"
     },
     {
       "id": "vocab-day-2-178",
@@ -1977,7 +2157,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chi Xuất"
     },
     {
       "id": "vocab-day-2-179",
@@ -1988,7 +2169,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tân Tiên"
     },
     {
       "id": "vocab-day-2-180",
@@ -1999,7 +2181,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phương Hướng"
     },
     {
       "id": "vocab-day-2-181",
@@ -2010,7 +2193,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thời Sai"
     },
     {
       "id": "vocab-day-2-182",
@@ -2021,7 +2205,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khúc"
     },
     {
       "id": "vocab-day-2-183",
@@ -2032,7 +2217,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kì Hạn"
     },
     {
       "id": "vocab-day-2-184",
@@ -2043,7 +2229,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Án Nội"
     },
     {
       "id": "vocab-day-2-185",
@@ -2054,7 +2241,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kiểm Tra"
     },
     {
       "id": "vocab-day-2-186",
@@ -2065,7 +2253,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dạng Tử"
     },
     {
       "id": "vocab-day-2-187",
@@ -2076,7 +2265,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trầm"
     },
     {
       "id": "vocab-day-2-188",
@@ -2087,7 +2277,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hoạt Động"
     },
     {
       "id": "vocab-day-2-189",
@@ -2098,7 +2289,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiêu Cực Đích"
     },
     {
       "id": "vocab-day-2-190",
@@ -2109,7 +2301,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sáp Trệ"
     },
     {
       "id": "vocab-day-2-191",
@@ -2120,7 +2313,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giảm Thiểu"
     },
     {
       "id": "vocab-day-2-192",
@@ -2131,7 +2325,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Độ"
     },
     {
       "id": "vocab-day-2-193",
@@ -2142,7 +2337,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chuẩn Bị"
     },
     {
       "id": "vocab-day-2-194",
@@ -2153,7 +2349,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lưu"
     },
     {
       "id": "vocab-day-2-195",
@@ -2164,7 +2361,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dật"
     },
     {
       "id": "vocab-day-2-196",
@@ -2175,7 +2373,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nịch"
     },
     {
       "id": "vocab-day-2-197",
@@ -2186,7 +2385,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vật Giá"
     },
     {
       "id": "vocab-day-2-198",
@@ -2197,7 +2397,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dụng Ý"
     },
     {
       "id": "vocab-day-2-199",
@@ -2208,7 +2409,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Điệp"
     },
     {
       "id": "vocab-day-2-200",
@@ -2219,7 +2421,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Mục Đích"
     },
     {
       "id": "vocab-day-2-201",
@@ -2230,7 +2433,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trực"
     },
     {
       "id": "vocab-day-2-202",
@@ -2241,7 +2445,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bí Mật"
     },
     {
       "id": "vocab-day-2-203",
@@ -2252,7 +2457,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Di"
     },
     {
       "id": "vocab-day-2-204",
@@ -2263,7 +2469,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Di Động"
     },
     {
       "id": "vocab-day-2-205",
@@ -2274,7 +2481,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nạp Đắc"
     },
     {
       "id": "vocab-day-2-206",
@@ -2285,7 +2493,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kinh Doanh"
     },
     {
       "id": "vocab-day-2-207",
@@ -2296,7 +2505,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kết"
     },
     {
       "id": "vocab-day-2-208",
@@ -2307,7 +2517,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giảo"
     },
     {
       "id": "vocab-day-2-209",
@@ -2318,7 +2529,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tuyến"
     },
     {
       "id": "vocab-day-2-210",
@@ -2329,7 +2541,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bế"
     },
     {
       "id": "vocab-day-2-211",
@@ -2340,7 +2553,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Biên"
     },
     {
       "id": "vocab-day-2-212",
@@ -2351,7 +2565,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phược"
     },
     {
       "id": "vocab-day-2-213",
@@ -2362,7 +2577,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tự Nhiên"
     },
     {
       "id": "vocab-day-2-214",
@@ -2373,7 +2589,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hành Động"
     },
     {
       "id": "vocab-day-2-215",
@@ -2384,7 +2601,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thân"
     },
     {
       "id": "vocab-day-2-216",
@@ -2395,7 +2613,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giải Quyết"
     },
     {
       "id": "vocab-day-2-217",
@@ -2406,7 +2625,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kế Họa"
     },
     {
       "id": "vocab-day-2-218",
@@ -2417,7 +2637,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thân Cận"
     },
     {
       "id": "vocab-day-2-219",
@@ -2428,7 +2649,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đào"
     },
     {
       "id": "vocab-day-2-220",
@@ -2439,7 +2661,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Liên Lạc"
     },
     {
       "id": "vocab-day-2-221",
@@ -2450,7 +2673,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiến Bộ"
     },
     {
       "id": "vocab-day-2-222",
@@ -2461,7 +2685,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiến Hành"
     },
     {
       "id": "vocab-day-2-223",
@@ -2472,7 +2697,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vận Hưu"
     },
     {
       "id": "vocab-day-2-224",
@@ -2483,7 +2709,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tuyển Trạch"
     },
     {
       "id": "vocab-day-2-225",
@@ -2494,7 +2721,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Gian Hợp"
     },
     {
       "id": "vocab-day-2-226",
@@ -2505,7 +2733,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Gian Tiếp Đích"
     },
     {
       "id": "vocab-day-2-227",
@@ -2516,7 +2745,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ẩn"
     },
     {
       "id": "vocab-day-2-228",
@@ -2527,7 +2757,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tập Trung"
     },
     {
       "id": "vocab-day-2-229",
@@ -2538,7 +2769,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bão"
     },
     {
       "id": "vocab-day-2-230",
@@ -2549,7 +2781,8 @@
       "xh": 2,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tao"
     },
     {
       "id": "vocab-day-2-231",
@@ -2560,7 +2793,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-232",
@@ -2571,7 +2805,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hãn"
     },
     {
       "id": "vocab-day-2-233",
@@ -2582,7 +2817,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiên"
     },
     {
       "id": "vocab-day-2-234",
@@ -2593,7 +2829,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-235",
@@ -2604,7 +2841,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-236",
@@ -2615,7 +2853,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đả"
     },
     {
       "id": "vocab-day-2-237",
@@ -2626,7 +2865,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đoạt"
     },
     {
       "id": "vocab-day-2-238",
@@ -2637,7 +2877,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-239",
@@ -2648,7 +2889,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiện"
     },
     {
       "id": "vocab-day-2-240",
@@ -2659,7 +2901,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-241",
@@ -2670,7 +2913,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-242",
@@ -2681,7 +2925,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-243",
@@ -2692,7 +2937,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-244",
@@ -2703,7 +2949,9 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-245",
@@ -2714,7 +2962,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-246",
@@ -2725,7 +2974,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phích"
     },
     {
       "id": "vocab-day-2-247",
@@ -2736,7 +2986,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tường"
     },
     {
       "id": "vocab-day-2-248",
@@ -2747,7 +2998,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Quái Ngã"
     },
     {
       "id": "vocab-day-2-249",
@@ -2758,7 +3010,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-250",
@@ -2769,7 +3022,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-251",
@@ -2780,7 +3034,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-252",
@@ -2791,7 +3046,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tế"
     },
     {
       "id": "vocab-day-2-253",
@@ -2802,7 +3058,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sĩ Phương"
     },
     {
       "id": "vocab-day-2-254",
@@ -2813,7 +3070,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-255",
@@ -2824,7 +3082,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-256",
@@ -2835,7 +3094,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khấu"
     },
     {
       "id": "vocab-day-2-257",
@@ -2846,7 +3106,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kinh"
     },
     {
       "id": "vocab-day-2-258",
@@ -2857,7 +3118,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-259",
@@ -2868,7 +3130,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bộ"
     },
     {
       "id": "vocab-day-2-260",
@@ -2879,7 +3142,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ẩu"
     },
     {
       "id": "vocab-day-2-261",
@@ -2890,7 +3154,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tình"
     },
     {
       "id": "vocab-day-2-262",
@@ -2901,7 +3166,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hoài"
     },
     {
       "id": "vocab-day-2-263",
@@ -2912,7 +3178,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-264",
@@ -2923,7 +3190,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khổ"
     },
     {
       "id": "vocab-day-2-265",
@@ -2934,7 +3202,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sỉ"
     },
     {
       "id": "vocab-day-2-266",
@@ -2945,7 +3214,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hưởng"
     },
     {
       "id": "vocab-day-2-267",
@@ -2956,7 +3226,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-268",
@@ -2967,7 +3238,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phệ"
     },
     {
       "id": "vocab-day-2-269",
@@ -2978,7 +3250,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sấu"
     },
     {
       "id": "vocab-day-2-270",
@@ -2989,7 +3262,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": ""
     },
     {
       "id": "vocab-day-2-271",
@@ -3000,7 +3274,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đinh Ninh"
     },
     {
       "id": "vocab-day-2-272",
@@ -3011,7 +3286,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thượng Hạ"
     },
     {
       "id": "vocab-day-2-273",
@@ -3022,7 +3298,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thượng Phẩm"
     },
     {
       "id": "vocab-day-2-274",
@@ -3033,7 +3310,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hạ Xa"
     },
     {
       "id": "vocab-day-2-275",
@@ -3044,7 +3322,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bất An"
     },
     {
       "id": "vocab-day-2-276",
@@ -3055,7 +3334,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bất Mãn"
     },
     {
       "id": "vocab-day-2-277",
@@ -3066,7 +3346,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bất Dụng"
     },
     {
       "id": "vocab-day-2-278",
@@ -3077,7 +3358,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thế Thoại"
     },
     {
       "id": "vocab-day-2-279",
@@ -3088,7 +3370,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lưỡng Thế"
     },
     {
       "id": "vocab-day-2-280",
@@ -3099,7 +3382,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trung Cổ"
     },
     {
       "id": "vocab-day-2-281",
@@ -3110,7 +3394,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trung Niên"
     },
     {
       "id": "vocab-day-2-282",
@@ -3121,7 +3406,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trung Chỉ"
     },
     {
       "id": "vocab-day-2-283",
@@ -3132,7 +3418,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trung Thân"
     },
     {
       "id": "vocab-day-2-284",
@@ -3143,7 +3430,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chủ Trương"
     },
     {
       "id": "vocab-day-2-285",
@@ -3154,7 +3442,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thừa"
     },
     {
       "id": "vocab-day-2-286",
@@ -3165,7 +3454,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kiền Táo"
     },
     {
       "id": "vocab-day-2-287",
@@ -3176,7 +3466,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dự Định"
     },
     {
       "id": "vocab-day-2-288",
@@ -3187,7 +3478,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dự Ước"
     },
     {
       "id": "vocab-day-2-289",
@@ -3198,7 +3490,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giao Hoán"
     },
     {
       "id": "vocab-day-2-290",
@@ -3209,7 +3502,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giao Lưu"
     },
     {
       "id": "vocab-day-2-291",
@@ -3220,7 +3514,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kim Hậu"
     },
     {
       "id": "vocab-day-2-292",
@@ -3231,7 +3526,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phó"
     },
     {
       "id": "vocab-day-2-293",
@@ -3242,7 +3538,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đại Biểu Đích"
     },
     {
       "id": "vocab-day-2-294",
@@ -3253,7 +3550,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đại Kim"
     },
     {
       "id": "vocab-day-2-295",
@@ -3264,7 +3562,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trọng"
     },
     {
       "id": "vocab-day-2-296",
@@ -3275,7 +3574,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hội Thoại"
     },
     {
       "id": "vocab-day-2-297",
@@ -3286,7 +3586,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hội Phí"
     },
     {
       "id": "vocab-day-2-298",
@@ -3297,7 +3598,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vị Trí"
     },
     {
       "id": "vocab-day-2-299",
@@ -3308,7 +3610,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trú Sở"
     },
     {
       "id": "vocab-day-2-300",
@@ -3319,7 +3622,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tác Vật"
     },
     {
       "id": "vocab-day-2-301",
@@ -3330,7 +3634,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giá Cách"
     },
     {
       "id": "vocab-day-2-302",
@@ -3341,7 +3646,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tu Lý"
     },
     {
       "id": "vocab-day-2-303",
@@ -3352,7 +3658,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đảo"
     },
     {
       "id": "vocab-day-2-304",
@@ -3363,7 +3670,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tá Kim"
     },
     {
       "id": "vocab-day-2-305",
@@ -3374,7 +3682,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trị Đoạn"
     },
     {
       "id": "vocab-day-2-306",
@@ -3385,7 +3694,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kiện Khang"
     },
     {
       "id": "vocab-day-2-307",
@@ -3396,7 +3706,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Huynh Đệ"
     },
     {
       "id": "vocab-day-2-308",
@@ -3407,7 +3718,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiên Nhật"
     },
     {
       "id": "vocab-day-2-309",
@@ -3418,7 +3730,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nhập Lực"
     },
     {
       "id": "vocab-day-2-310",
@@ -3429,7 +3742,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nhập Môn"
     },
     {
       "id": "vocab-day-2-311",
@@ -3440,7 +3754,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Toàn Thể"
     },
     {
       "id": "vocab-day-2-312",
@@ -3451,7 +3766,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nội Tự"
     },
     {
       "id": "vocab-day-2-313",
@@ -3462,7 +3778,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đống"
     },
     {
       "id": "vocab-day-2-314",
@@ -3473,7 +3790,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xuất Cần"
     },
     {
       "id": "vocab-day-2-315",
@@ -3484,7 +3802,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xuất Quốc"
     },
     {
       "id": "vocab-day-2-316",
@@ -3495,7 +3814,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xuất Tịch"
     },
     {
       "id": "vocab-day-2-317",
@@ -3506,7 +3826,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xuất Trương"
     },
     {
       "id": "vocab-day-2-318",
@@ -3517,7 +3838,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xuất Phát"
     },
     {
       "id": "vocab-day-2-319",
@@ -3528,7 +3850,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phân"
     },
     {
       "id": "vocab-day-2-320",
@@ -3539,7 +3862,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiền Hậu"
     },
     {
       "id": "vocab-day-2-321",
@@ -3550,7 +3874,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nỗ Lực"
     },
     {
       "id": "vocab-day-2-322",
@@ -3561,7 +3886,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Động Tác"
     },
     {
       "id": "vocab-day-2-323",
@@ -3572,7 +3898,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khu Thiết"
     },
     {
       "id": "vocab-day-2-324",
@@ -3583,7 +3910,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đơn Thuần"
     },
     {
       "id": "vocab-day-2-325",
@@ -3594,7 +3922,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tham Khảo Thư"
     },
     {
       "id": "vocab-day-2-326",
@@ -3605,7 +3934,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thủ"
     },
     {
       "id": "vocab-day-2-327",
@@ -3616,7 +3946,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thủ Xuất"
     },
     {
       "id": "vocab-day-2-328",
@@ -3627,7 +3958,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thủ Vi"
     },
     {
       "id": "vocab-day-2-329",
@@ -3638,7 +3970,9 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "Thủ",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-330",
@@ -3649,7 +3983,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khả Năng"
     },
     {
       "id": "vocab-day-2-331",
@@ -3660,7 +3995,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hợp"
     },
     {
       "id": "vocab-day-2-332",
@@ -3671,7 +4007,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hợp"
     },
     {
       "id": "vocab-day-2-333",
@@ -3682,7 +4019,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hướng"
     },
     {
       "id": "vocab-day-2-334",
@@ -3693,7 +4031,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chu"
     },
     {
       "id": "vocab-day-2-335",
@@ -3704,7 +4043,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hô"
     },
     {
       "id": "vocab-day-2-336",
@@ -3715,7 +4055,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thương Mại"
     },
     {
       "id": "vocab-day-2-337",
@@ -3726,7 +4067,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cố"
     },
     {
       "id": "vocab-day-2-338",
@@ -3737,7 +4079,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thổ Địa"
     },
     {
       "id": "vocab-day-2-339",
@@ -3748,7 +4091,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bản Đạo"
     },
     {
       "id": "vocab-day-2-340",
@@ -3759,7 +4103,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tăng"
     },
     {
       "id": "vocab-day-2-341",
@@ -3770,7 +4115,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tăng Gia"
     },
     {
       "id": "vocab-day-2-342",
@@ -3781,7 +4127,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Biến Hóa"
     },
     {
       "id": "vocab-day-2-343",
@@ -3792,7 +4139,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ngoại Xuất"
     },
     {
       "id": "vocab-day-2-344",
@@ -3803,7 +4151,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đa Thiểu"
     },
     {
       "id": "vocab-day-2-345",
@@ -3814,7 +4163,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đại Tiểu"
     },
     {
       "id": "vocab-day-2-346",
@@ -3825,7 +4175,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thiên Tỉnh"
     },
     {
       "id": "vocab-day-2-347",
@@ -3836,7 +4187,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phu Phụ"
     },
     {
       "id": "vocab-day-2-348",
@@ -3847,7 +4199,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thất Bại"
     },
     {
       "id": "vocab-day-2-349",
@@ -3858,7 +4211,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hảo Vật"
     },
     {
       "id": "vocab-day-2-350",
@@ -3869,7 +4223,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hiềm"
     },
     {
       "id": "vocab-day-2-351",
@@ -3880,7 +4235,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hoàn Toàn"
     },
     {
       "id": "vocab-day-2-352",
@@ -3891,7 +4247,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thực Lực"
     },
     {
       "id": "vocab-day-2-353",
@@ -3902,7 +4259,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thực Dụng Đích"
     },
     {
       "id": "vocab-day-2-354",
@@ -3913,7 +4271,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Gia Nội"
     },
     {
       "id": "vocab-day-2-355",
@@ -3924,7 +4283,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Gia Lẫm"
     },
     {
       "id": "vocab-day-2-356",
@@ -3935,7 +4295,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kí"
     },
     {
       "id": "vocab-day-2-357",
@@ -3946,7 +4307,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chuyên Môn"
     },
     {
       "id": "vocab-day-2-358",
@@ -3957,7 +4319,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tương Lai"
     },
     {
       "id": "vocab-day-2-359",
@@ -3968,7 +4331,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tầm"
     },
     {
       "id": "vocab-day-2-360",
@@ -3979,7 +4343,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tựu Chức"
     },
     {
       "id": "vocab-day-2-361",
@@ -3990,7 +4355,9 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-362",
@@ -4001,7 +4368,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ốc Căn"
     },
     {
       "id": "vocab-day-2-363",
@@ -4012,7 +4380,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Công Nghiệp"
     },
     {
       "id": "vocab-day-2-364",
@@ -4023,7 +4392,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sai"
     },
     {
       "id": "vocab-day-2-365",
@@ -4034,7 +4404,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bình Nhật"
     },
     {
       "id": "vocab-day-2-366",
@@ -4045,7 +4416,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bình Khí"
     },
     {
       "id": "vocab-day-2-367",
@@ -4056,7 +4428,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bình Đẳng"
     },
     {
       "id": "vocab-day-2-368",
@@ -4067,7 +4440,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sàng"
     },
     {
       "id": "vocab-day-2-369",
@@ -4078,7 +4452,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Để"
     },
     {
       "id": "vocab-day-2-370",
@@ -4089,7 +4464,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": true
+      "needs_verify": true,
+      "han_viet": "Kiến"
     },
     {
       "id": "vocab-day-2-371",
@@ -4100,7 +4476,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dẫn"
     },
     {
       "id": "vocab-day-2-372",
@@ -4111,7 +4488,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dẫn Trương"
     },
     {
       "id": "vocab-day-2-373",
@@ -4122,7 +4500,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trương"
     },
     {
       "id": "vocab-day-2-374",
@@ -4133,7 +4512,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đương Nhật"
     },
     {
       "id": "vocab-day-2-375",
@@ -4144,7 +4524,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đương Nhiên"
     },
     {
       "id": "vocab-day-2-376",
@@ -4155,7 +4536,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ảnh"
     },
     {
       "id": "vocab-day-2-377",
@@ -4166,7 +4548,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ảnh Hưởng"
     },
     {
       "id": "vocab-day-2-378",
@@ -4177,7 +4560,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hậu Bán"
     },
     {
       "id": "vocab-day-2-379",
@@ -4188,7 +4572,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hậu Phương"
     },
     {
       "id": "vocab-day-2-380",
@@ -4199,7 +4584,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hậu Kì"
     },
     {
       "id": "vocab-day-2-381",
@@ -4210,7 +4596,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đồ Bộ"
     },
     {
       "id": "vocab-day-2-382",
@@ -4221,7 +4608,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tòng"
     },
     {
       "id": "vocab-day-2-383",
@@ -4232,7 +4620,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ý Chí"
     },
     {
       "id": "vocab-day-2-384",
@@ -4243,7 +4632,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ý Kiến"
     },
     {
       "id": "vocab-day-2-385",
@@ -4254,7 +4644,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cảm Tâm"
     },
     {
       "id": "vocab-day-2-386",
@@ -4265,7 +4656,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cảm Tưởng"
     },
     {
       "id": "vocab-day-2-387",
@@ -4276,7 +4668,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thành Tích"
     },
     {
       "id": "vocab-day-2-388",
@@ -4287,7 +4680,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chiến"
     },
     {
       "id": "vocab-day-2-389",
@@ -4298,7 +4692,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thủ Truyền"
     },
     {
       "id": "vocab-day-2-390",
@@ -4309,7 +4704,9 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-391",
@@ -4320,7 +4717,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phê Phán"
     },
     {
       "id": "vocab-day-2-392",
@@ -4331,7 +4729,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ức"
     },
     {
       "id": "vocab-day-2-393",
@@ -4342,7 +4741,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đầu Xả"
     },
     {
       "id": "vocab-day-2-394",
@@ -4353,7 +4753,9 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "Áp",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-395",
@@ -4364,7 +4766,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bái Kiến"
     },
     {
       "id": "vocab-day-2-396",
@@ -4375,7 +4778,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chỉ"
     },
     {
       "id": "vocab-day-2-397",
@@ -4386,7 +4790,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xả"
     },
     {
       "id": "vocab-day-2-398",
@@ -4397,7 +4802,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tảo"
     },
     {
       "id": "vocab-day-2-399",
@@ -4408,7 +4814,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Yết Thị"
     },
     {
       "id": "vocab-day-2-400",
@@ -4419,7 +4826,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dương"
     },
     {
       "id": "vocab-day-2-401",
@@ -4430,7 +4838,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ác"
     },
     {
       "id": "vocab-day-2-402",
@@ -4441,7 +4850,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chi Phối"
     },
     {
       "id": "vocab-day-2-403",
@@ -4452,7 +4862,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Sổ Tự"
     },
     {
       "id": "vocab-day-2-404",
@@ -4463,7 +4874,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chỉnh Lý"
     },
     {
       "id": "vocab-day-2-405",
@@ -4474,7 +4886,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đoạn"
     },
     {
       "id": "vocab-day-2-406",
@@ -4485,7 +4898,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nhật Thường"
     },
     {
       "id": "vocab-day-2-407",
@@ -4496,7 +4910,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nhật Trình"
     },
     {
       "id": "vocab-day-2-408",
@@ -4507,7 +4922,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tảo Thoái"
     },
     {
       "id": "vocab-day-2-409",
@@ -4518,7 +4934,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thời Kì"
     },
     {
       "id": "vocab-day-2-410",
@@ -4529,7 +4946,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tối Thượng"
     },
     {
       "id": "vocab-day-2-411",
@@ -4540,7 +4958,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tối Trung"
     },
     {
       "id": "vocab-day-2-412",
@@ -4551,7 +4970,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tối Đa"
     },
     {
       "id": "vocab-day-2-413",
@@ -4562,7 +4982,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tối Đại"
     },
     {
       "id": "vocab-day-2-414",
@@ -4573,7 +4994,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tối Tân"
     },
     {
       "id": "vocab-day-2-415",
@@ -4584,7 +5006,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tối Chung"
     },
     {
       "id": "vocab-day-2-416",
@@ -4595,7 +5018,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hữu Liệu"
     },
     {
       "id": "vocab-day-2-417",
@@ -4606,7 +5030,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kì Gian"
     },
     {
       "id": "vocab-day-2-418",
@@ -4617,7 +5042,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bản Nhật"
     },
     {
       "id": "vocab-day-2-419",
@@ -4628,7 +5054,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dạng Dạng"
     },
     {
       "id": "vocab-day-2-420",
@@ -4639,7 +5066,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cơ Giới Đích"
     },
     {
       "id": "vocab-day-2-421",
@@ -4650,7 +5078,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khiếm Điểm"
     },
     {
       "id": "vocab-day-2-422",
@@ -4661,7 +5090,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lịch Sử"
     },
     {
       "id": "vocab-day-2-423",
@@ -4672,7 +5102,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tàn Niệm"
     },
     {
       "id": "vocab-day-2-424",
@@ -4683,7 +5114,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đoạn"
     },
     {
       "id": "vocab-day-2-425",
@@ -4694,7 +5126,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khí Nhập"
     },
     {
       "id": "vocab-day-2-426",
@@ -4705,7 +5138,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Quyết"
     },
     {
       "id": "vocab-day-2-427",
@@ -4716,7 +5150,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Quyết Tâm"
     },
     {
       "id": "vocab-day-2-428",
@@ -4727,7 +5162,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phí Đằng"
     },
     {
       "id": "vocab-day-2-429",
@@ -4738,7 +5174,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Duyên"
     },
     {
       "id": "vocab-day-2-430",
@@ -4749,7 +5186,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bào"
     },
     {
       "id": "vocab-day-2-431",
@@ -4760,7 +5198,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ba"
     },
     {
       "id": "vocab-day-2-432",
@@ -4771,7 +5210,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chú"
     },
     {
       "id": "vocab-day-2-433",
@@ -4782,7 +5222,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chú Ý"
     },
     {
       "id": "vocab-day-2-434",
@@ -4793,7 +5234,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lưu"
     },
     {
       "id": "vocab-day-2-435",
@@ -4804,7 +5246,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lưu Hành"
     },
     {
       "id": "vocab-day-2-436",
@@ -4815,7 +5258,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phù"
     },
     {
       "id": "vocab-day-2-437",
@@ -4826,7 +5270,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiêu Phí"
     },
     {
       "id": "vocab-day-2-438",
@@ -4837,7 +5282,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giảm"
     },
     {
       "id": "vocab-day-2-439",
@@ -4848,7 +5294,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Mãn Điểm"
     },
     {
       "id": "vocab-day-2-440",
@@ -4859,7 +5306,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hoạt"
     },
     {
       "id": "vocab-day-2-441",
@@ -4870,7 +5318,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Diễn Tấu"
     },
     {
       "id": "vocab-day-2-442",
@@ -4881,7 +5330,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vô Lý"
     },
     {
       "id": "vocab-day-2-443",
@@ -4892,7 +5342,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vô Đà"
     },
     {
       "id": "vocab-day-2-444",
@@ -4903,7 +5354,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tiêu"
     },
     {
       "id": "vocab-day-2-445",
@@ -4914,7 +5366,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nhiên"
     },
     {
       "id": "vocab-day-2-446",
@@ -4925,7 +5378,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phiến Phương"
     },
     {
       "id": "vocab-day-2-447",
@@ -4936,7 +5390,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phiến Đạo"
     },
     {
       "id": "vocab-day-2-448",
@@ -4947,7 +5402,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đặc Trường"
     },
     {
       "id": "vocab-day-2-449",
@@ -4958,7 +5414,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hiện Kim"
     },
     {
       "id": "vocab-day-2-450",
@@ -4969,7 +5426,9 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "Thân Thư",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-451",
@@ -4980,7 +5439,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phiên"
     },
     {
       "id": "vocab-day-2-452",
@@ -4991,7 +5451,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phiên Địa"
     },
     {
       "id": "vocab-day-2-453",
@@ -5002,7 +5463,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phát Biểu"
     },
     {
       "id": "vocab-day-2-454",
@@ -5013,7 +5475,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phát Ngôn"
     },
     {
       "id": "vocab-day-2-455",
@@ -5024,7 +5487,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nghiên Cứu"
     },
     {
       "id": "vocab-day-2-456",
@@ -5035,7 +5499,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xác"
     },
     {
       "id": "vocab-day-2-457",
@@ -5046,7 +5511,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Xác Thực"
     },
     {
       "id": "vocab-day-2-458",
@@ -5057,7 +5523,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khoa Học"
     },
     {
       "id": "vocab-day-2-459",
@@ -5068,7 +5535,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ước Thúc"
     },
     {
       "id": "vocab-day-2-460",
@@ -5079,7 +5547,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tổ Lập"
     },
     {
       "id": "vocab-day-2-461",
@@ -5090,7 +5559,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tổ"
     },
     {
       "id": "vocab-day-2-462",
@@ -5101,7 +5571,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kinh Tế"
     },
     {
       "id": "vocab-day-2-463",
@@ -5112,7 +5583,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kinh Do"
     },
     {
       "id": "vocab-day-2-464",
@@ -5123,7 +5595,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kinh Nghiệm"
     },
     {
       "id": "vocab-day-2-465",
@@ -5134,7 +5607,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kết Quả"
     },
     {
       "id": "vocab-day-2-466",
@@ -5145,7 +5619,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tục"
     },
     {
       "id": "vocab-day-2-467",
@@ -5156,7 +5631,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khẩn Trương"
     },
     {
       "id": "vocab-day-2-468",
@@ -5167,7 +5643,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đế Thiết"
     },
     {
       "id": "vocab-day-2-469",
@@ -5178,7 +5655,9 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "Phản",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-470",
@@ -5189,7 +5668,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Dực Nhật"
     },
     {
       "id": "vocab-day-2-471",
@@ -5200,7 +5680,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tự Tín"
     },
     {
       "id": "vocab-day-2-472",
@@ -5211,7 +5692,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tự Mạn"
     },
     {
       "id": "vocab-day-2-473",
@@ -5222,7 +5704,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hưng Vị"
     },
     {
       "id": "vocab-day-2-474",
@@ -5233,7 +5716,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nghệ Thuật"
     },
     {
       "id": "vocab-day-2-475",
@@ -5244,7 +5728,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khổ Lao"
     },
     {
       "id": "vocab-day-2-476",
@@ -5255,7 +5740,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khổ Thủ"
     },
     {
       "id": "vocab-day-2-477",
@@ -5266,7 +5752,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lạc Trứ"
     },
     {
       "id": "vocab-day-2-478",
@@ -5277,7 +5764,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lý"
     },
     {
       "id": "vocab-day-2-479",
@@ -5288,7 +5776,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lý Trắc"
     },
     {
       "id": "vocab-day-2-480",
@@ -5299,7 +5788,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phức Tạp"
     },
     {
       "id": "vocab-day-2-481",
@@ -5310,7 +5800,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bao"
     },
     {
       "id": "vocab-day-2-482",
@@ -5321,7 +5812,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kiến"
     },
     {
       "id": "vocab-day-2-483",
@@ -5332,7 +5824,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kiến Học"
     },
     {
       "id": "vocab-day-2-484",
@@ -5343,7 +5836,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kiến Vật"
     },
     {
       "id": "vocab-day-2-485",
@@ -5354,7 +5848,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thân Thích"
     },
     {
       "id": "vocab-day-2-486",
@@ -5365,7 +5860,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Quan Quang"
     },
     {
       "id": "vocab-day-2-487",
@@ -5376,7 +5872,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ngôn Trực"
     },
     {
       "id": "vocab-day-2-488",
@@ -5387,7 +5884,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Ngôn Phản"
     },
     {
       "id": "vocab-day-2-489",
@@ -5398,7 +5896,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kế Toán"
     },
     {
       "id": "vocab-day-2-490",
@@ -5409,7 +5908,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kí Niệm"
     },
     {
       "id": "vocab-day-2-491",
@@ -5420,7 +5920,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Kí Lục"
     },
     {
       "id": "vocab-day-2-492",
@@ -5431,7 +5932,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phỏng Vấn"
     },
     {
       "id": "vocab-day-2-493",
@@ -5442,7 +5944,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hứa"
     },
     {
       "id": "vocab-day-2-494",
@@ -5453,7 +5956,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chứng Minh"
     },
     {
       "id": "vocab-day-2-495",
@@ -5464,7 +5968,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chứng Minh Thư"
     },
     {
       "id": "vocab-day-2-496",
@@ -5475,7 +5980,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thoại Hợp"
     },
     {
       "id": "vocab-day-2-497",
@@ -5486,7 +5992,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Điều Tử"
     },
     {
       "id": "vocab-day-2-498",
@@ -5497,7 +6004,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Giảng Diễn"
     },
     {
       "id": "vocab-day-2-499",
@@ -5508,7 +6016,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bần Phạp"
     },
     {
       "id": "vocab-day-2-500",
@@ -5519,7 +6028,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tán Thành"
     },
     {
       "id": "vocab-day-2-501",
@@ -5530,7 +6040,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Việt"
     },
     {
       "id": "vocab-day-2-502",
@@ -5541,7 +6052,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thú Vị"
     },
     {
       "id": "vocab-day-2-503",
@@ -5552,7 +6064,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cự Ly"
     },
     {
       "id": "vocab-day-2-504",
@@ -5563,7 +6076,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đạp"
     },
     {
       "id": "vocab-day-2-505",
@@ -5574,7 +6088,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thân"
     },
     {
       "id": "vocab-day-2-506",
@@ -5585,7 +6100,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Chuyển"
     },
     {
       "id": "vocab-day-2-507",
@@ -5596,7 +6112,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nông Nghiệp"
     },
     {
       "id": "vocab-day-2-508",
@@ -5607,7 +6124,9 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": true,
+      "han_viet": "",
+      "han_viet_needs_verify": true
     },
     {
       "id": "vocab-day-2-509",
@@ -5618,7 +6137,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nghênh"
     },
     {
       "id": "vocab-day-2-510",
@@ -5629,7 +6149,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cận Sở"
     },
     {
       "id": "vocab-day-2-511",
@@ -5640,7 +6161,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Cận Đạo"
     },
     {
       "id": "vocab-day-2-512",
@@ -5651,7 +6173,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phản Tín"
     },
     {
       "id": "vocab-day-2-513",
@@ -5662,7 +6185,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Truy"
     },
     {
       "id": "vocab-day-2-514",
@@ -5673,7 +6197,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Truy Việt"
     },
     {
       "id": "vocab-day-2-515",
@@ -5684,7 +6209,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thoái Khuất"
     },
     {
       "id": "vocab-day-2-516",
@@ -5695,7 +6221,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tống Tín"
     },
     {
       "id": "vocab-day-2-517",
@@ -5706,7 +6233,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đào"
     },
     {
       "id": "vocab-day-2-518",
@@ -5717,7 +6245,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đồ Trung"
     },
     {
       "id": "vocab-day-2-519",
@@ -5728,7 +6257,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thông"
     },
     {
       "id": "vocab-day-2-520",
@@ -5739,7 +6269,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thông Đạo"
     },
     {
       "id": "vocab-day-2-521",
@@ -5750,7 +6281,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thông Dịch"
     },
     {
       "id": "vocab-day-2-522",
@@ -5761,7 +6293,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Liên Hưu"
     },
     {
       "id": "vocab-day-2-523",
@@ -5772,7 +6305,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trì Khắc"
     },
     {
       "id": "vocab-day-2-524",
@@ -5783,7 +6317,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vận"
     },
     {
       "id": "vocab-day-2-525",
@@ -5794,7 +6329,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Vận Động"
     },
     {
       "id": "vocab-day-2-526",
@@ -5805,7 +6341,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Viễn Lự"
     },
     {
       "id": "vocab-day-2-527",
@@ -5816,7 +6353,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Bộ Phân"
     },
     {
       "id": "vocab-day-2-528",
@@ -5827,7 +6365,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Đô Hợp"
     },
     {
       "id": "vocab-day-2-529",
@@ -5838,7 +6377,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phối Đạt"
     },
     {
       "id": "vocab-day-2-530",
@@ -5849,7 +6389,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Trọng Đại"
     },
     {
       "id": "vocab-day-2-531",
@@ -5860,7 +6401,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khai Trường"
     },
     {
       "id": "vocab-day-2-532",
@@ -5871,7 +6413,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Khai Thủy"
     },
     {
       "id": "vocab-day-2-533",
@@ -5882,7 +6425,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Tập Hợp"
     },
     {
       "id": "vocab-day-2-534",
@@ -5893,7 +6437,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Diện Tiếp"
     },
     {
       "id": "vocab-day-2-535",
@@ -5904,7 +6449,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lĩnh Thu Thư"
     },
     {
       "id": "vocab-day-2-536",
@@ -5915,7 +6461,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Lại"
     },
     {
       "id": "vocab-day-2-537",
@@ -5926,7 +6473,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Nguyện"
     },
     {
       "id": "vocab-day-2-538",
@@ -5937,7 +6485,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Phi Xuất"
     },
     {
       "id": "vocab-day-2-539",
@@ -5948,7 +6497,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Thực Dục"
     },
     {
       "id": "vocab-day-2-540",
@@ -5959,7 +6509,8 @@
       "xh": 1,
       "source_file": "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf",
       "content_source": "pdf_text_extract",
-      "needs_verify": false
+      "needs_verify": false,
+      "han_viet": "Hương"
     }
   ]
 }
