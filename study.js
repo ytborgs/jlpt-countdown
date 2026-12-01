@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=53';
+} from './study-storage.js?v=54';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=53';
+} from './study-render.js?v=54';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=53';
+} from './study-session.js?v=54';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=53';
+} from './study-flash.js?v=54';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -121,7 +121,7 @@ export function buildPracticeSessionQueue(items, selections, results, opts = {})
 /** Standalone review sheets keep the supplied answers and annotations intact. */
 export const EXAM_PREP_MATERIALS = [{
   id: 'kanji-day-1',
-  title: 'Kanji ngày 1',
+  title: 'Ngày 1 - Kanji',
   count: 215,
   description: '215 câu Kanji N3 · Furigana, âm Hán–Việt, nghĩa và đáp án để ôn nhanh.',
   section: 'Ôn tủ trước thi',
@@ -994,7 +994,7 @@ async function startStudy() {
         const packBack = resolvePackReturn(topic.id, collections);
         const reviewBack = topic.id === 'kanji-day-1-quiz' ? './exam-kanji-day-1.html' : '';
         back.href = packBack || reviewBack || '#';
-        back.setAttribute('aria-label', packBack ? 'Về thư mục tổng hợp' : reviewBack ? 'Về Kanji ngày 1' : 'Về danh mục tài liệu');
+        back.setAttribute('aria-label', packBack ? 'Về thư mục tổng hợp' : reviewBack ? 'Về Ngày 1 - Kanji' : 'Về danh mục tài liệu');
         const crumbs = [{ label: 'Tài liệu ôn tập', href: '#' }];
         if (packBack) {
           const parsed = parseStudyHash(packBack);

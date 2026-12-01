@@ -114,7 +114,7 @@ def build():
         assert ''.join(s['text'] for s in item['stem_ruby']) == stem_jp
         items.append(item)
     data = {'schema_version': '1.0', 'document_id': 'kanji-day-1-quiz',
-            'title': 'Kanji ngày 1 · Ôn nhanh', 'type': 'practice', 'level': 'N3',
+            'title': 'Ngày 1 - Kanji', 'type': 'practice', 'level': 'N3',
             'source_file': 'VODI_215_KANJI_N3.html', 'source_path': './exam-kanji-day-1.html',
             'source_content_sha256': hashlib.sha256(text(main).encode()).hexdigest(),
             'content_source': 'provided_html', 'item_count': len(items),
