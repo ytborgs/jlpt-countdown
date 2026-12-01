@@ -32,3 +32,7 @@
   .meaning { font-size: 16px; line-height: 1.5; margin-top: 2px; overflow-wrap: anywhere; }
   .entry:target { box-shadow: inset 0 0 0 1px var(--accent); }
 }
+
+@media screen and (max-width: 899px) {
+  .lemma > .xh { margin-left: auto; flex-shrink: 0; }
+}
