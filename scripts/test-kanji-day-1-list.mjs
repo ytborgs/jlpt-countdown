@@ -31,3 +31,6 @@ assert.match(study, /Ngày 1 - Trắc nghiệm kanji/);
 assert.equal(topics.find(item => item.id === 'kanji-day-1-quiz').title, 'Ngày 1 - Trắc nghiệm kanji');
 assert.equal(quiz.title, 'Ngày 1 - Trắc nghiệm kanji');
 console.log('test-kanji-day-1-list PASS: 282 entries + Day 1 list/quiz titles');
+
+assert.match(html, /class="review-quick" href="[.]\/exam-kanji-day-1[.]html">Trắc nghiệm →/);
+assert.match(html, /class="review-title-row"/);

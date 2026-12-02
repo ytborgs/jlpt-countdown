@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v68-quick-answer';
+const CACHE = 'jlpt-n3-v69-kanji-list-quiz-link';
 const RELEASE = '62';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',

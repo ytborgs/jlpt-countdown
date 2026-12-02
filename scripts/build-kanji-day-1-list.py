@@ -181,6 +181,7 @@ body{{font:15.5px/1.52 system-ui,sans-serif;color:var(--text);max-width:1120px;m
 [lang=ja]{{font-family:"Hiragino Sans","Yu Gothic",sans-serif}}
 rt{{font-size:.61em;font-weight:400}}
 .review-header{{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 0 12px;margin-bottom:20px}}
+.review-title-row{{display:flex;align-items:center;justify-content:space-between;gap:12px}}.review-quick{{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:999px;background:var(--accent);color:var(--bg);font-size:14px;font-weight:750;text-decoration:none;white-space:nowrap;flex-shrink:0}}
 .review-back{{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-decoration:none;font-size:14px}}
 .review-header h1{{font-size:26px;line-height:1.3;margin:2px 0 8px}}
 .review-header p{{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 12px}}
@@ -223,7 +224,7 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 <body>
   <header class="review-header">
     <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
-    <h1>Ngày 1 - Danh sách Kanji</h1>
+    <div class="review-title-row"><h1>Ngày 1 - Danh sách Kanji</h1><a class="review-quick" href="./exam-kanji-day-1.html">Trắc nghiệm →</a></div>
     <p>Ôn tủ trước thi · {len(items)} mục Kanji N3 trúng tủ<br>Từ · cách đọc · Hán Việt · nghĩa tiếng Việt · cột XH theo tài liệu nguồn.</p>
     <nav class="review-jumps" aria-label="Tới nhóm chữ">{jump_html}</nav>
   </header>

@@ -85,7 +85,7 @@ Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; k
 
 | Tài liệu | Nội dung | Cách học |
 | --- | --- | --- |
-| [Ngày 1 - Danh sách Kanji](https://ytborgs.github.io/jlpt-countdown/exam-kanji-day-1-list.html) | 282 mục: cách đọc, Hán–Việt, nghĩa Việt, XH. | Đã nhớ từng mục, bộ đếm và lưu trên thiết bị; desktop 3 cột, mobile một cột với Kanji lớn. |
+| [Ngày 1 - Danh sách Kanji](https://ytborgs.github.io/jlpt-countdown/exam-kanji-day-1-list.html) | 282 mục: cách đọc, Hán–Việt, nghĩa Việt, XH. | Đã nhớ từng mục, bộ đếm và lưu trên thiết bị; desktop 3 cột, mobile một cột với Kanji lớn. Nút **Trắc nghiệm →** mở tài liệu 215 câu ngày 1; tiếp tục bằng **Ôn nhanh** để làm bài. |
 | [Ngày 1 - Trắc nghiệm kanji: tài liệu đọc](https://ytborgs.github.io/jlpt-countdown/exam-kanji-day-1.html) | 215 câu với đáp án/chú giải hiển thị sẵn. | Đọc ôn, chuyển mốc câu và bấm Ôn nhanh để làm bài. |
 | [Ngày 1 - Trắc nghiệm kanji: làm bài](https://ytborgs.github.io/jlpt-countdown/study.html#kanji-day-1-quiz) | 215 câu, dùng hệ thống practice chung. | Lọc câu sai, Phiên, giải thích; sau chọn hiện Kanji, cách đọc, Hán–Việt và nghĩa của đáp án đúng. |
 | [Ngày 2 - Danh sách từ vựng](https://ytborgs.github.io/jlpt-countdown/exam-vocab-day-2.html) | 540 từ; 496 mục hiện có Hán–Việt; giữ cách đọc, nghĩa và XH theo dữ liệu. | Đã nhớ từng từ và bộ đếm; desktop 3 cột từ 900px, mobile một cột với Kanji 26px, XH sát phải. |
