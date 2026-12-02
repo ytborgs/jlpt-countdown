@@ -15,7 +15,7 @@
   "status": "verified",
   "needs_verify_count": 10,
   "notes": [
-    "Extract từ PDF đáp án 540 từ  (LIVE 01.12.2026).",
+    "Extract từ PDF đáp án 540 từ tài liệu ôn tủ ngày 2.",
     "Cột XH giữ nguyên theo nguồn.",
     "STT 370: reading trong PDF in trùng lemma 建てる → sửa thành たてる (needs_verify).",
     "Hán Việt ghép từ âm từng chữ (kanji.json + scripts/data/hanviet-chars-extra.json); kokuji không có HV chuẩn bị bỏ qua trong chuỗi.",

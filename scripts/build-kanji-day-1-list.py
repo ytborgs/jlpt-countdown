@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Extract Day 1 Kanji list from the  PDF and build the review HTML."""
+"""Extract Day 1 Kanji list from the answer PDF and build the review HTML."""
 from __future__ import annotations
 
 import html
 import json
+import os
 import re
 import unicodedata
 from datetime import datetime, timezone
@@ -12,12 +13,19 @@ from pathlib import Path
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent.parent
-PDF_DIR = Path(
-    "Library/Mobile Documents/"
-    "TTVの日本語/日本語/Kosei/N3/04. /"
-    "1. KANJI TRÚNG TỦ (LIVE 30.11.2026)"
-)
 SOURCE_NAME = "ĐÁP ÁN 300 KANJI N3 TRÚNG TỦ - CHỐNG LIỆT.pdf"
+
+
+def resolve_pdf_dir() -> Path:
+    env = os.environ.get("N3_KANJI_DAY1_PDF_DIR", "").strip()
+    candidates = []
+    if env:
+        candidates.append(Path(env).expanduser())
+    candidates.append(ROOT / "study-materials" / "kanji-day-1")
+    for path in candidates:
+        if path.is_dir() and list(path.glob("*300*KANJI*.pdf")):
+            return path
+    raise SystemExit("Missing kanji day-1 PDF dir. Set N3_KANJI_DAY1_PDF_DIR")
 EXPECTED_COUNT = 282
 ITEM_RE = re.compile(
     r"^(\d+)\.\s*(.+?)（(.+?)）\s*-\s*(.+?):\s*(.+?)\s*-\s*Xuất hiện:\s*(\d+)\s*$"
@@ -33,9 +41,10 @@ JP_AFTER_NFKC = {
 
 
 def find_pdf() -> Path:
-    hits = sorted(PDF_DIR.glob("*300*KANJI*.pdf"))
+    pdf_dir = resolve_pdf_dir()
+    hits = sorted(pdf_dir.glob("*300*KANJI*.pdf"))
     if not hits:
-        raise SystemExit(f"No 300-kanji PDF in {PDF_DIR}")
+        raise SystemExit(f"No 300-kanji PDF in {pdf_dir}")
     return hits[0]
 
 
@@ -255,7 +264,7 @@ def main() -> None:
         "status": "verified",
         "needs_verify_count": sum(1 for i in items if i.get("needs_verify")),
         "notes": [
-            "Extract từ PDF đáp án Kanji  (LIVE 30.11.2026).",
+            "Extract từ PDF đáp án Kanji ôn tủ ngày 1.",
             "File tên 300 nhưng nội dung PDF ghi 282 mục — giữ đúng 282.",
             "Hán Việt lấy từ cột HV trong PDF (title-case).",
             "Chuẩn hóa Kangxi radical → kanji Nhật (kèm 黑→黒).",

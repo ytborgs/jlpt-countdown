@@ -1,38 +1,38 @@
 #!/usr/bin/env python3
-"""Build Day 2 vocab MCQ review HTML + interactive quiz JSON from  data_vocab.json."""
+"""Build Day 2 vocab MCQ review HTML + interactive quiz JSON from local solver data."""
 from __future__ import annotations
 
 import html
 import json
+import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE_DIR = Path(
-    "Library/Mobile Documents/"
-    "TTVの日本語/日本語/Kosei/N3/04. /"
-    "2. TỪ VỰNG TRÚNG TỦ (LIVE 01.12.2026)"
-)
-DATA_PATH = SOURCE_DIR / "_work" / "data_vocab.json"
-SOURCE_HTML_NAME = "VODI_240_TU_VUNG_N3.html"
+SOURCE_HTML_NAME = "vocab-day-2-quiz-source.html"
 EXPECTED_COUNT = 240
+
+
+def resolve_data_path() -> Path:
+    """Prefer env path; never hardcode a personal machine path in the repo."""
+    env = os.environ.get("N3_VOCAB_DAY2_DATA", "").strip()
+    candidates = []
+    if env:
+        candidates.append(Path(env).expanduser())
+    candidates.append(ROOT / "study-materials" / "vocab-day-2" / "data_vocab.json")
+    for path in candidates:
+        if path.is_file():
+            return path
+    raise SystemExit(
+        "Missing vocab day-2 solver JSON. Set N3_VOCAB_DAY2_DATA to data_vocab.json"
+    )
 # Anki: only the kanji run immediately before [reading] gets ruby.
 ANKI_TOKEN = re.compile(
     r"([\u3400-\u9fff々〇〆ヶ]+)\[([^\]]+)\]|"
     r"([^\[\u3400-\u9fff々〇〆ヶ]+)|"
     r"([\u3400-\u9fff々〇〆ヶ]+)"
 )
-
-
-def title_hv(text: str | None) -> str | None:
-    if not text:
-        return None
-    return " ".join(
-        part[:1].upper() + part[1:].lower()
-        for part in str(text).split()
-        if part.strip()
-    )
 
 
 def strip_anki(text: str) -> str:
@@ -95,21 +95,23 @@ def read_release() -> str:
 
 
 def load_source() -> dict:
-    if not DATA_PATH.exists():
-        raise SystemExit(f"Missing source: {DATA_PATH}")
-    return json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    data_path = resolve_data_path()
+    return json.loads(data_path.read_text(encoding="utf-8"))
 
 
 def build_choice_html(detail: dict, provisional: bool) -> str:
     key = str(detail["no"])
     jp = furi_html(detail.get("jp_furi") or "")
-    hv = title_hv(detail.get("han_viet"))
+    hv = (detail.get("han_viet") or "").strip()  # keep source UPPERCASE
     meaning = (detail.get("meaning_vi") or "").strip()
+    meaning_en = (detail.get("meaning_en") or "").strip()
     chunks = [f'<span lang="ja">{jp}</span>']
     if hv:
         chunks.append(html.escape(hv))
     if meaning:
         chunks.append(html.escape(meaning))
+    if meaning_en:
+        chunks.append(f'<span lang="en">{html.escape(meaning_en)}</span>')
     label = " · ".join(chunks)
     if detail.get("is_correct") and provisional:
         cls = ' class="provisional"'
@@ -293,9 +295,10 @@ def build_quiz_item(q: dict) -> dict:
     for detail in q["option_details"]:
         key = str(detail["no"])
         face = option_face(detail.get("jp_furi") or "")
-        hv = title_hv(detail.get("han_viet"))
+        hv = (detail.get("han_viet") or "").strip()
         meaning = (detail.get("meaning_vi") or "").strip()
-        meaning_bits = [part for part in (hv, meaning) if part]
+        meaning_en = (detail.get("meaning_en") or "").strip()
+        meaning_bits = [part for part in (hv, meaning, meaning_en) if part]
         meaning_joined = " · ".join(meaning_bits)
         correct = bool(detail.get("is_correct"))
         if correct:
@@ -384,12 +387,12 @@ def build_quiz_json(doc: dict) -> dict:
         "level": "N3",
         "source_file": SOURCE_HTML_NAME,
         "source_path": "./exam-vocab-day-2-quiz.html",
-        "source_data": str(DATA_PATH.name),
+        "source_data": "data_vocab.json",
         "content_source": "provided_solver_json",
         "produced_at": datetime.now(timezone.utc).isoformat(),
         "item_count": len(items),
         "notes": [
-            "Đáp án lấy từ data_vocab.json / HTML giải ; không gán official JLPT.",
+            "Đáp án lấy từ solver JSON / HTML review đã cung cấp; không gán official JLPT.",
             "Tên PDF ghi 300 câu; số câu thực trong đề/solver là 240.",
             f"Câu đáp án dự kiến cần verify: {', '.join(map(str, provisional))}."
             if provisional

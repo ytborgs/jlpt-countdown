@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Extract 540 vocab from the  PDF and build the Day 2 review HTML."""
+"""Extract 540 vocab from the day-2 answer PDF and build the review HTML."""
 from __future__ import annotations
 
 import html
 import json
+import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -11,12 +12,19 @@ from pathlib import Path
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent.parent
-PDF_DIR = Path(
-    "Library/Mobile Documents/"
-    "TTVの日本語/日本語/Kosei/N3/04. /"
-    "2. TỪ VỰNG TRÚNG TỦ (LIVE 01.12.2026)"
-)
 SOURCE_NAME = "ĐÁP ÁN 540 TỪ VỰNG N3 TRÚNG TỦ - CHỐNG LIỆT.pdf"
+
+
+def resolve_pdf_dir() -> Path:
+    env = os.environ.get("N3_VOCAB_DAY2_PDF_DIR", "").strip()
+    candidates = []
+    if env:
+        candidates.append(Path(env).expanduser())
+    candidates.append(ROOT / "study-materials" / "vocab-day-2")
+    for path in candidates:
+        if path.is_dir() and any(path.glob("*.pdf")):
+            return path
+    raise SystemExit("Missing vocab day-2 PDF dir. Set N3_VOCAB_DAY2_PDF_DIR")
 # PDF prints the lemma again in the reading column for #370.
 READING_FIXES = {370: "たてる"}
 KANJI_RE = re.compile(r"[\u3400-\u9fff々]")
@@ -111,9 +119,10 @@ def enrich_han_viet(items: list[dict]) -> None:
 
 
 def find_pdf() -> Path:
-    hits = sorted(PDF_DIR.glob("*.pdf"))
+    pdf_dir = resolve_pdf_dir()
+    hits = sorted(pdf_dir.glob("*.pdf"))
     if not hits:
-        raise SystemExit(f"No PDF in {PDF_DIR}")
+        raise SystemExit(f"No PDF in {pdf_dir}")
     return hits[0]
 
 
@@ -353,7 +362,7 @@ def main() -> None:
         "status": "verified",
         "needs_verify_count": sum(1 for i in items if i.get("needs_verify")),
         "notes": [
-            "Extract từ PDF đáp án 540 từ  (LIVE 01.12.2026).",
+            "Extract từ PDF đáp án 540 từ tài liệu ôn tủ ngày 2.",
             "Cột XH giữ nguyên theo nguồn.",
             "STT 370: reading trong PDF in trùng lemma 建てる → sửa thành たてる (needs_verify).",
             "Hán Việt ghép từ âm từng chữ (kanji.json + scripts/data/hanviet-chars-extra.json); "

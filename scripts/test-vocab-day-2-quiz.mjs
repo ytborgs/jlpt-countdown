@@ -23,6 +23,8 @@ assert.doesNotMatch(study, /id: 'vocab-day-2-quiz'[\s\S]{0,220}comingSoon:\s*tru
 assert.equal(data.items[0].correct_answer, '3');
 assert.equal(data.items[0].choices[2].text_jp, 'うっかり');
 assert.equal(data.items[0].subtype, 'vocab_mcq');
+assert.match(html, /BIỆT BIỆT/);
+assert.match(html, /lang="en">catalogue<\/span>/);
 assert.ok(data.items[0].stem_jp.includes('（　）'));
 assert.equal(data.items[0].stem_ruby.map(s => s.text).join(''), data.items[0].stem_jp);
 

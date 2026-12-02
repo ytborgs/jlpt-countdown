@@ -15,7 +15,7 @@
   "status": "verified",
   "needs_verify_count": 0,
   "notes": [
-    "Extract từ PDF đáp án Kanji  (LIVE 30.11.2026).",
+    "Extract từ PDF đáp án Kanji ôn tủ ngày 1.",
     "File tên 300 nhưng nội dung PDF ghi 282 mục — giữ đúng 282.",
     "Hán Việt lấy từ cột HV trong PDF (title-case).",
     "Chuẩn hóa Kangxi radical → kanji Nhật (kèm 黑→黒).",
