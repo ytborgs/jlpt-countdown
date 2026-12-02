@@ -263,10 +263,15 @@ body.study-flash-active #study-flash-fab{display:none !important}
 /* Answer facts are revealed only after a graded response. */
 .study-answer-summary{margin-top:12px;padding:12px 14px;border-left:3px solid var(--green);border-radius:0 10px 10px 0;background:var(--green-bg)}
 .study-card .study-answer-label{margin:0;font-size:12px;font-weight:750;color:var(--green)}
-.study-card .study-answer-head{margin:8px 0 10px;font-size:25px;line-height:2.1;color:var(--text);font-weight:700;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 4px}
+.study-card .study-answer-head{margin:8px 0 10px;font-size:25px;line-height:2.1;color:var(--text);font-weight:700;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 4px;min-width:0;overflow-wrap:anywhere}
 .study-card .study-answer-key{flex:0 0 auto}
-.study-card .study-answer-word{margin:0;font-size:inherit;line-height:inherit;color:inherit;font-weight:inherit}
+.study-card .study-answer-word{margin:0;font-size:inherit;line-height:inherit;color:inherit;font-weight:inherit;min-width:0;overflow-wrap:anywhere}
 .study-answer-word ruby{ruby-position:over;ruby-align:center}.study-answer-word rt{font-size:.55em;font-weight:400;color:var(--muted)}
+/* Day 3 usage/synonym: long sentences — keep reveal readable on narrow widths. */
+.study-card[data-subtype=usage_mcq] .study-answer-head,
+.study-card[data-subtype=synonym_mcq] .study-answer-head{font-size:22px;line-height:1.7}
+.study-card[data-subtype=usage_mcq] .study-option,
+.study-card[data-subtype=synonym_mcq] .study-option{overflow-wrap:anywhere;white-space:normal;text-align:left}
 .study-card .study-answer-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 12px;margin:0;font-size:14px;line-height:1.7}
 .study-card .study-answer-extra{margin-top:12px;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--green) 28%,var(--line))}
 .study-card .study-answer-facts dt{color:var(--muted);font-size:12px;font-weight:650}
@@ -308,5 +313,24 @@ body.study-flash-active #study-flash-fab{display:none !important}
   .study-session-card .study-passage:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
   body.study-session-active .study-session-card:has(>.study-meaning-hint){grid-template-areas:"number number" "stem options" "answer options" "explain feedback" "hint hint"}
   .study-session-card>.study-meaning-hint{grid-area:hint;min-width:0;margin-top:0}
+  /* Day 3 MCQ: stack stem → options → answer (avoid narrow 2-col crush). */
+  body.study-session-active .study-session-card[data-subtype=usage_mcq],
+  body.study-session-active .study-session-card[data-subtype=synonym_mcq]{
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"number" "stem" "options" "answer" "feedback" "explain";
+    max-width:760px;
+  }
+  body.study-session-active .study-session-card[data-subtype=usage_mcq]:has(>.study-meaning-hint),
+  body.study-session-active .study-session-card[data-subtype=synonym_mcq]:has(>.study-meaning-hint){
+    grid-template-areas:"number" "stem" "options" "answer" "feedback" "explain" "hint";
+  }
+  body.study-session-active .study-session-card[data-subtype=usage_mcq] .study-option,
+  body.study-session-active .study-session-card[data-subtype=synonym_mcq] .study-option{
+    font-size:18px;line-height:1.55;min-height:0;
+  }
+  body.study-session-active .study-session-card[data-subtype=usage_mcq] .study-answer-head,
+  body.study-session-active .study-session-card[data-subtype=synonym_mcq] .study-answer-head{
+    font-size:26px;line-height:1.65;
+  }
 
 }

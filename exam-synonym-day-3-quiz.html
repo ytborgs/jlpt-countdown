@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b1729">
-  <script src="./theme.js?v=64"></script>
-  <link rel="stylesheet" href="./theme.css?v=64">
+  <script src="./theme.js?v=65"></script>
+  <link rel="stylesheet" href="./theme.css?v=65">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Ngày 3 - Trắc nghiệm đồng nghĩa · Ôn tủ trước thi</title>
   <style>
@@ -34,13 +34,20 @@ article:target{border-color:var(--accent)}
 .correct{background:var(--green-bg);border-radius:8px}
 .source-note{margin:8px 0 0;font-size:.92em;line-height:1.6;color:var(--accent)}
 
-.synonym-stem{display:grid;grid-template-columns:34px minmax(0,1fr);gap:6px;align-items:baseline;margin-bottom:8px}
-.stem-text{line-height:1.7}
+.synonym-stem{display:grid;grid-template-columns:34px minmax(0,1fr);gap:6px;align-items:start;margin-bottom:10px}
+.stem-text{line-height:2;min-width:0;overflow-wrap:anywhere}
+.stem-text>[lang=ja]{display:block}
+.inline-note,.stem-text>.vi{display:block;margin-top:6px;font-weight:650;line-height:1.5}
+.inline-note{color:var(--green)}
+.stem-text>.vi{font-weight:500;color:var(--muted)}
 .synonym-target{text-decoration:underline;text-underline-offset:.16em;font-weight:700}
-.inline-note{display:inline;font-weight:650;color:var(--green)}
-.synonym-options{list-style:none;padding:0 0 0 34px;margin:0;display:flex;flex-wrap:wrap;gap:6px 12px}
-.synonym-options li{display:flex;gap:4px;align-items:baseline;padding:4px 8px;border:1px solid var(--line);border-radius:8px}
-@media (max-width:600px){.synonym-options{padding-left:0;display:grid;grid-template-columns:1fr}}
+.synonym-options{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.synonym-options li{display:flex;gap:4px;align-items:baseline;padding:8px 10px;border:1px solid var(--line);border-radius:10px;min-width:0;overflow-wrap:anywhere}
+nav.jump{display:none !important}
+@media (max-width:700px){
+  .synonym-stem{grid-template-columns:28px minmax(0,1fr)}
+  .synonym-options{grid-template-columns:minmax(0,1fr)}
+}
 
 @media screen and (min-width:900px){
   body{max-width:900px;padding-left:28px;padding-right:28px;font-size:18px}
@@ -66,7 +73,7 @@ article:target{border-color:var(--accent)}
   </header>
   <main aria-label="Ngày 3 - Trắc nghiệm đồng nghĩa · 150 câu">
 <h2 id="dong-nghia">Từ đồng nghĩa · 150 câu</h2>
-<nav class="jump" aria-label="Tới nhóm câu"><a href="#s1">1–25</a><a href="#s26">26–50</a><a href="#s51">51–75</a><a href="#s76">76–100</a><a href="#s101">101–125</a><a href="#s126">126–150</a></nav>
+
 <h3 class="period">Tháng 7/2026</h3>
 <article id="s1"><div class="synonym-stem"><span class="qno">1.</span><div class="stem-text"><span lang="ja"><ruby>思<rt>おも</rt></ruby>っていたより<strong class="synonym-target">らくな</strong>アルバイトだった。</span> <strong class="inline-note">nhẹ nhàng, ít vất vả →</strong> <span class="vi">Việc làm thêm này nhẹ nhàng hơn tôi tưởng.</span></div></div><ol class="synonym-options"><li><span class="choice-no">1. </span><span><span lang="ja"><ruby>自由<rt>じゆう</rt></ruby>な</span> <span class="gloss">· <span class="hv">TỰ DO</span> · tự do</span></span></li><li class="correct"><span class="choice-no">2. <span class="tick" aria-label="Đáp án đúng">✓</span></span><span><span lang="ja"><ruby>簡単<rt>かんたん</rt></ruby>な</span> <span class="gloss">· <span class="hv">GIẢN ĐƠN</span> · dễ, đơn giản</span></span></li><li><span class="choice-no">3. </span><span><span lang="ja"><ruby>面白<rt>おもしろ</rt></ruby>い</span> <span class="gloss">· <span class="hv">DIỆN BẠCH</span> · thú vị</span></span></li><li><span class="choice-no">4. </span><span><span lang="ja"><ruby>難<rt>むずか</rt></ruby>しい</span> <span class="gloss">· <span class="hv">NAN</span> · khó</span></span></li></ol></article>
 <article id="s2"><div class="synonym-stem"><span class="qno">2.</span><div class="stem-text"><span lang="ja"><ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>か<strong class="synonym-target">しゃべって</strong>いるようです。</span> <strong class="inline-note">đang nói →</strong> <span class="vi">Hình như anh ấy đang nói gì đó.</span></div></div><ol class="synonym-options"><li class="correct"><span class="choice-no">1. <span class="tick" aria-label="Đáp án đúng">✓</span></span><span><span lang="ja"><ruby>話<rt>はな</rt></ruby>して</span> <span class="gloss">· <span class="hv">THOẠI</span> · nói</span></span></li><li><span class="choice-no">2. </span><span><span lang="ja"><ruby>考<rt>かんが</rt></ruby>えて</span> <span class="gloss">· <span class="hv">KHẢO</span> · suy nghĩ</span></span></li><li><span class="choice-no">3. </span><span><span lang="ja"><ruby>見<rt>み</rt></ruby>て</span> <span class="gloss">· <span class="hv">KIẾN</span> · nhìn</span></span></li><li><span class="choice-no">4. </span><span><span lang="ja"><ruby>探<rt>さが</rt></ruby>して</span> <span class="gloss">· <span class="hv">THÁM</span> · tìm</span></span></li></ol></article>

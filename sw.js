@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'jlpt-n3-';
 const CACHE = 'jlpt-n3-v71-day3-mcq';
-const RELEASE = '64';
+const RELEASE = '65';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',

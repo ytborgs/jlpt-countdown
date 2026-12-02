@@ -1,4 +1,4 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=64';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=65';
 
 const topicId = 'exam-synonym-day-3';
 const entries = [...document.querySelectorAll('main .entry')];
