@@ -8,7 +8,7 @@
   "source_path": "./exam-vocab-day-2-quiz.html",
   "source_data": "data_vocab.json",
   "content_source": "provided_solver_json",
-  "produced_at": "2026-12-02T00:25:59.510540+00:00",
+  "produced_at": "2026-12-02T00:47:59.705081+00:00",
   "item_count": 240,
   "notes": [
     "Đáp án lấy từ solver JSON / HTML review đã cung cấp; không gán official JLPT.",
@@ -46,6 +46,7 @@
           "text": "ってしまった。"
         }
       ],
+      "stem_gloss_vi": "Vì đang vội nên tôi lỡ lên nhầm xe buýt.",
       "target": "（　）",
       "choices": [
         {
@@ -105,7 +106,8 @@
           "kanji_jp": "うっかり",
           "reading": "うっかり",
           "han_viet": "",
-          "meaning_vi": "lỡ, do sơ ý"
+          "meaning_vi": "lỡ, do sơ ý",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -180,6 +182,7 @@
           "text": "しいた。"
         }
       ],
+      "stem_gloss_vi": "Người dự buổi thuyết trình chủ yếu là sinh viên, ngoài ra còn có một ít nội trợ và nhân viên công ty.",
       "target": "（　）",
       "choices": [
         {
@@ -239,7 +242,8 @@
           "kanji_jp": "おもに",
           "reading": "おもに",
           "han_viet": "",
-          "meaning_vi": "chủ yếu"
+          "meaning_vi": "chủ yếu",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -302,6 +306,7 @@
           "text": "た。"
         }
       ],
+      "stem_gloss_vi": "Hai anh em ấy thường đến trường cùng nhau, nhưng hôm nay mỗi người đến riêng.",
       "target": "（　）",
       "choices": [
         {
@@ -361,7 +366,8 @@
           "kanji_jp": "別々に",
           "reading": "べつべつに",
           "han_viet": "BIỆT BIỆT",
-          "meaning_vi": "riêng rẽ"
+          "meaning_vi": "riêng rẽ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -403,6 +409,7 @@
           "text": "ってきてぬれてしまいました。"
         }
       ],
+      "stem_gloss_vi": "Vừa nãy trời còn đẹp, thế mà đột nhiên mưa xuống làm tôi ướt.",
       "target": "（　）",
       "choices": [
         {
@@ -462,7 +469,8 @@
           "kanji_jp": "突然",
           "reading": "とつぜん",
           "han_viet": "ĐỘT NHIÊN",
-          "meaning_vi": "đột nhiên"
+          "meaning_vi": "đột nhiên",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -504,6 +512,7 @@
           "text": "できない。"
         }
       ],
+      "stem_gloss_vi": "Hai anh em ấy có khuôn mặt giống hệt nhau nên khó phân biệt.",
       "target": "（　）",
       "choices": [
         {
@@ -563,7 +572,8 @@
           "kanji_jp": "そっくり",
           "reading": "そっくり",
           "han_viet": "",
-          "meaning_vi": "giống hệt"
+          "meaning_vi": "giống hệt",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -602,6 +612,7 @@
           "text": "った。"
         }
       ],
+      "stem_gloss_vi": "Tôi đang đi dạo quanh phố thì gặp anh Yamamoto.",
       "target": "（　）",
       "choices": [
         {
@@ -661,7 +672,8 @@
           "kanji_jp": "ぶらぶら",
           "reading": "ぶらぶら",
           "han_viet": "",
-          "meaning_vi": "đi dạo, đi loanh quanh"
+          "meaning_vi": "đi dạo, đi loanh quanh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -700,6 +712,7 @@
           "text": "んでいないので、のどが（　）です。"
         }
       ],
+      "stem_gloss_vi": "Từ sáng tôi chưa uống gì nên cổ họng khô khốc.",
       "target": "（　）",
       "choices": [
         {
@@ -759,7 +772,8 @@
           "kanji_jp": "からから",
           "reading": "からから",
           "han_viet": "",
-          "meaning_vi": "khô khốc"
+          "meaning_vi": "khô khốc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -791,6 +805,7 @@
           "text": "になって（　）した。"
         }
       ],
+      "stem_gloss_vi": "Tôi thất vọng vì buổi hòa nhạc mình mong chờ bị hủy.",
       "target": "（　）",
       "choices": [
         {
@@ -850,7 +865,8 @@
           "kanji_jp": "がっかり",
           "reading": "がっかり",
           "han_viet": "",
-          "meaning_vi": "thất vọng"
+          "meaning_vi": "thất vọng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -896,6 +912,7 @@
           "text": "が（　）します。"
         }
       ],
+      "stem_gloss_vi": "Tôi bị cảm và sốt cao nên người choáng váng.",
       "target": "（　）",
       "choices": [
         {
@@ -955,7 +972,8 @@
           "kanji_jp": "ふらふら",
           "reading": "ふらふら",
           "han_viet": "",
-          "meaning_vi": "choáng, loạng choạng"
+          "meaning_vi": "choáng, loạng choạng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1011,6 +1029,7 @@
           "text": "きやすいです。"
         }
       ],
+      "stem_gloss_vi": "Đôi giày này vừa khít chân tôi nên dễ đi.",
       "target": "（　）",
       "choices": [
         {
@@ -1070,7 +1089,8 @@
           "kanji_jp": "ぴったり",
           "reading": "ぴったり",
           "han_viet": "",
-          "meaning_vi": "vừa khít, đúng khớp"
+          "meaning_vi": "vừa khít, đúng khớp",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1144,6 +1164,7 @@
           "text": "れてしまった。"
         }
       ],
+      "stem_gloss_vi": "Vì ngủ quên rồi vội ra khỏi nhà, tôi sơ ý quên đóng cửa sổ phòng.",
       "target": "（　）",
       "choices": [
         {
@@ -1203,7 +1224,8 @@
           "kanji_jp": "うっかり",
           "reading": "うっかり",
           "han_viet": "",
-          "meaning_vi": "lỡ, do sơ ý"
+          "meaning_vi": "lỡ, do sơ ý",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1238,6 +1260,7 @@
           "text": "はいつも（　）だ。"
         }
       ],
+      "stem_gloss_vi": "Đồ ăn của nhà hàng này không ngon nên bên trong lúc nào cũng vắng tanh.",
       "target": "（　）",
       "choices": [
         {
@@ -1297,7 +1320,8 @@
           "kanji_jp": "がらがら",
           "reading": "がらがら",
           "han_viet": "",
-          "meaning_vi": "vắng tanh"
+          "meaning_vi": "vắng tanh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1364,6 +1388,7 @@
           "text": "けそうです。"
         }
       ],
+      "stem_gloss_vi": "Sau khi uống thuốc và nghỉ ngơi, tôi đã đỡ hơn nhiều nên mai có lẽ đi làm được.",
       "target": "（　）",
       "choices": [
         {
@@ -1423,7 +1448,8 @@
           "kanji_jp": "ずいぶん",
           "reading": "ずいぶん",
           "han_viet": "",
-          "meaning_vi": "khá nhiều, đáng kể"
+          "meaning_vi": "khá nhiều, đáng kể",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1458,6 +1484,7 @@
           "text": "できる。"
         }
       ],
+      "stem_gloss_vi": "Ở tòa nhà này, có thể dùng máy tính kiểm tra xem thang máy có vận hành bình thường không.",
       "target": "（　）",
       "choices": [
         {
@@ -1517,7 +1544,8 @@
           "kanji_jp": "正常に",
           "reading": "せいじょうに",
           "han_viet": "CHÍNH THƯỜNG",
-          "meaning_vi": "bình thường, đúng trạng thái"
+          "meaning_vi": "bình thường, đúng trạng thái",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1563,6 +1591,7 @@
           "text": "めた。"
         }
       ],
+      "stem_gloss_vi": "Tôi khẽ đóng cửa để không gây tiếng động vì con đang ngủ.",
       "target": "（　）",
       "choices": [
         {
@@ -1622,7 +1651,8 @@
           "kanji_jp": "そっと",
           "reading": "そっと",
           "han_viet": "",
-          "meaning_vi": "nhẹ nhàng, khẽ"
+          "meaning_vi": "nhẹ nhàng, khẽ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1679,6 +1709,7 @@
           "text": "す。"
         }
       ],
+      "stem_gloss_vi": "Tôi tưởng anh Mori trầm tính, nhưng không ngờ anh ấy rất chủ động và nói nhiều.",
       "target": "（　）",
       "choices": [
         {
@@ -1738,7 +1769,8 @@
           "kanji_jp": "意外に",
           "reading": "いがいに",
           "han_viet": "Ý NGOẠI",
-          "meaning_vi": "bất ngờ, ngoài dự đoán"
+          "meaning_vi": "bất ngờ, ngoài dự đoán",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1791,6 +1823,7 @@
           "text": "った。"
         }
       ],
+      "stem_gloss_vi": "Tôi nắm chặt tay con để con không bị lạc.",
       "target": "（　）",
       "choices": [
         {
@@ -1850,7 +1883,8 @@
           "kanji_jp": "しっかり",
           "reading": "しっかり",
           "han_viet": "",
-          "meaning_vi": "chắc, chặt"
+          "meaning_vi": "chắc, chặt",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -1896,6 +1930,7 @@
           "text": "くなると（　）つきます。"
         }
       ],
+      "stem_gloss_vi": "Đèn ở lối vào sẽ tự bật khi trời tối, kể cả khi không bấm công tắc.",
       "target": "（　）",
       "choices": [
         {
@@ -1955,7 +1990,8 @@
           "kanji_jp": "自動的に",
           "reading": "じどうてきに",
           "han_viet": "TỰ ĐỘNG ĐÍCH",
-          "meaning_vi": "tự động"
+          "meaning_vi": "tự động",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2009,6 +2045,7 @@
           "text": "ってびっくりした。"
         }
       ],
+      "stem_gloss_vi": "Tôi bất ngờ khi tình cờ gặp bạn học tiểu học trên sân ga.",
       "target": "（　）",
       "choices": [
         {
@@ -2068,7 +2105,8 @@
           "kanji_jp": "偶然",
           "reading": "ぐうぜん",
           "han_viet": "NGẪU NHIÊN",
-          "meaning_vi": "tình cờ"
+          "meaning_vi": "tình cờ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2132,6 +2170,7 @@
           "text": "れてきてしまった。"
         }
       ],
+      "stem_gloss_vi": "Vì ngủ quên rồi vội ra khỏi nhà, tôi sơ ý để quên điện thoại.",
       "target": "（　）",
       "choices": [
         {
@@ -2191,7 +2230,8 @@
           "kanji_jp": "うっかり",
           "reading": "うっかり",
           "han_viet": "",
-          "meaning_vi": "lỡ, do sơ ý"
+          "meaning_vi": "lỡ, do sơ ý",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2237,6 +2277,7 @@
           "text": "いた。"
         }
       ],
+      "stem_gloss_vi": "Đèn phòng đột nhiên tắt khiến tôi giật mình.",
       "target": "（　）",
       "choices": [
         {
@@ -2296,7 +2337,8 @@
           "kanji_jp": "突然",
           "reading": "とつぜん",
           "han_viet": "ĐỘT NHIÊN",
-          "meaning_vi": "đột nhiên"
+          "meaning_vi": "đột nhiên",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2345,6 +2387,7 @@
           "text": "が（　）しました。"
         }
       ],
+      "stem_gloss_vi": "Lần đầu phát biểu trước mọi người, tôi căng thẳng đến mức tim đập thình thịch.",
       "target": "（　）",
       "choices": [
         {
@@ -2404,7 +2447,8 @@
           "kanji_jp": "どきどき",
           "reading": "どきどき",
           "han_viet": "",
-          "meaning_vi": "tim đập thình thịch"
+          "meaning_vi": "tim đập thình thịch",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2479,6 +2523,7 @@
           "text": "いた。"
         }
       ],
+      "stem_gloss_vi": "Khi đang đi dạo trong phố lúc du lịch, tôi tình cờ gặp bạn thời sinh viên và rất ngạc nhiên.",
       "target": "（　）",
       "choices": [
         {
@@ -2538,7 +2583,8 @@
           "kanji_jp": "偶然",
           "reading": "ぐうぜん",
           "han_viet": "NGẪU NHIÊN",
-          "meaning_vi": "tình cờ"
+          "meaning_vi": "tình cờ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2594,6 +2640,7 @@
           "text": "は（　）です。"
         }
       ],
+      "stem_gloss_vi": "Đôi giày vừa thử hơi rộng, nhưng đôi này vừa khít.",
       "target": "（　）",
       "choices": [
         {
@@ -2653,7 +2700,8 @@
           "kanji_jp": "ぴったり",
           "reading": "ぴったり",
           "han_viet": "",
-          "meaning_vi": "vừa khít"
+          "meaning_vi": "vừa khít",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2710,6 +2758,7 @@
           "text": "が（　）だ。"
         }
       ],
+      "stem_gloss_vi": "Anh ấy mới sống ở Nhật một năm mà đã nói tiếng Nhật trôi chảy.",
       "target": "（　）",
       "choices": [
         {
@@ -2769,7 +2818,8 @@
           "kanji_jp": "ペラペラ",
           "reading": "ペラペラ",
           "han_viet": "",
-          "meaning_vi": "nói trôi chảy"
+          "meaning_vi": "nói trôi chảy",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2836,6 +2886,7 @@
           "text": "きたい。"
         }
       ],
+      "stem_gloss_vi": "Chuyến này chỉ đi ba ngày nên không có nhiều thời gian, nhưng tôi muốn thăm càng nhiều chùa càng tốt.",
       "target": "（　）",
       "choices": [
         {
@@ -2895,7 +2946,8 @@
           "kanji_jp": "なるべく",
           "reading": "なるべく",
           "han_viet": "",
-          "meaning_vi": "hết mức có thể"
+          "meaning_vi": "hết mức có thể",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -2937,6 +2989,7 @@
           "text": "は、どうなりましたか。"
         }
       ],
+      "stem_gloss_vi": "Việc tôi nhờ qua điện thoại hôm trước giờ thế nào rồi?",
       "target": "（　）",
       "choices": [
         {
@@ -2996,7 +3049,8 @@
           "kanji_jp": "このあいだ",
           "reading": "このあいだ",
           "han_viet": "",
-          "meaning_vi": "hôm trước, dạo trước"
+          "meaning_vi": "hôm trước, dạo trước",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3038,6 +3092,7 @@
           "text": "にすることができません。"
         }
       ],
+      "stem_gloss_vi": "Ý kiến của mọi người mỗi người một khác nên không thể thống nhất.",
       "target": "（　）",
       "choices": [
         {
@@ -3097,7 +3152,8 @@
           "kanji_jp": "ばらばら",
           "reading": "ばらばら",
           "han_viet": "",
-          "meaning_vi": "rời rạc, mỗi người một khác"
+          "meaning_vi": "rời rạc, mỗi người một khác",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3143,6 +3199,7 @@
           "text": "くて、（　）します。"
         }
       ],
+      "stem_gloss_vi": "Răng tôi đau từ tối qua, đau nhói từng cơn.",
       "target": "（　）",
       "choices": [
         {
@@ -3202,7 +3259,8 @@
           "kanji_jp": "ずきずき",
           "reading": "ずきずき",
           "han_viet": "",
-          "meaning_vi": "đau nhói từng cơn"
+          "meaning_vi": "đau nhói từng cơn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3255,6 +3313,7 @@
           "text": "りは（　）だった。"
         }
       ],
+      "stem_gloss_vi": "Lúc đi tôi đi cùng anh Satō, nhưng lúc về mỗi người về riêng.",
       "target": "（　）",
       "choices": [
         {
@@ -3314,7 +3373,8 @@
           "kanji_jp": "別々",
           "reading": "べつべつ",
           "han_viet": "BIỆT BIỆT",
-          "meaning_vi": "riêng rẽ"
+          "meaning_vi": "riêng rẽ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3371,6 +3431,7 @@
           "text": "って、びっくりした。"
         }
       ],
+      "stem_gloss_vi": "Hôm qua tôi tình cờ gặp bạn thời sinh viên ở ga nên rất ngạc nhiên.",
       "target": "（　）",
       "choices": [
         {
@@ -3430,7 +3491,8 @@
           "kanji_jp": "偶然",
           "reading": "ぐうぜん",
           "han_viet": "NGẪU NHIÊN",
-          "meaning_vi": "tình cờ"
+          "meaning_vi": "tình cờ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3476,6 +3538,7 @@
           "text": "つからない。"
         }
       ],
+      "stem_gloss_vi": "Tôi mãi không tìm được đôi giày vừa khít chân.",
       "target": "（　）",
       "choices": [
         {
@@ -3535,7 +3598,8 @@
           "kanji_jp": "ぴったり",
           "reading": "ぴったり",
           "han_viet": "",
-          "meaning_vi": "vừa khít"
+          "meaning_vi": "vừa khít",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3581,6 +3645,7 @@
           "text": "めてだったので、（　）した。"
         }
       ],
+      "stem_gloss_vi": "Vì lần đầu hát trước đông người nên tim tôi đập thình thịch.",
       "target": "（　）",
       "choices": [
         {
@@ -3640,7 +3705,8 @@
           "kanji_jp": "どきどき",
           "reading": "どきどき",
           "han_viet": "",
-          "meaning_vi": "tim đập thình thịch"
+          "meaning_vi": "tim đập thình thịch",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3682,6 +3748,7 @@
           "text": "てしまった。"
         }
       ],
+      "stem_gloss_vi": "Tôi sơ ý ra khỏi nhà mà không khóa cửa.",
       "target": "（　）",
       "choices": [
         {
@@ -3741,7 +3808,8 @@
           "kanji_jp": "うっかり",
           "reading": "うっかり",
           "han_viet": "",
-          "meaning_vi": "sơ ý"
+          "meaning_vi": "sơ ý",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3794,6 +3862,7 @@
           "text": "されていて、きれいですね。"
         }
       ],
+      "stem_gloss_vi": "Phòng chị Tanaka gọn đẹp vì sách và quần áo được sắp xếp ngăn nắp.",
       "target": "（　）",
       "choices": [
         {
@@ -3853,7 +3922,8 @@
           "kanji_jp": "きちんと",
           "reading": "きちんと",
           "han_viet": "",
-          "meaning_vi": "ngăn nắp, đúng cách"
+          "meaning_vi": "ngăn nắp, đúng cách",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -3906,6 +3976,7 @@
           "text": "したことはないそうだ。"
         }
       ],
+      "stem_gloss_vi": "Nghe nói anh Hayashi và anh Mori biết mặt nhau nhưng chưa từng nói chuyện.",
       "target": "（　）",
       "choices": [
         {
@@ -3965,7 +4036,8 @@
           "kanji_jp": "おたがいに",
           "reading": "おたがいに",
           "han_viet": "",
-          "meaning_vi": "lẫn nhau"
+          "meaning_vi": "lẫn nhau",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -4011,6 +4083,7 @@
           "text": "うつもりだ。"
         }
       ],
+      "stem_gloss_vi": "Anh Yamaguchi có thể không dự được buổi tiệc tới, nhưng tôi vẫn định mời anh ấy cho chắc.",
       "target": "（　）",
       "choices": [
         {
@@ -4070,7 +4143,8 @@
           "kanji_jp": "一応",
           "reading": "いちおう",
           "han_viet": "NHẤT ỨNG",
-          "meaning_vi": "tạm thời, cho chắc"
+          "meaning_vi": "tạm thời, cho chắc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -4105,6 +4179,7 @@
           "text": "えられません。"
         }
       ],
+      "stem_gloss_vi": "Dù có nói với tôi nhiều chuyện cùng một lúc, tôi cũng không nhớ nổi.",
       "target": "（　）",
       "choices": [
         {
@@ -4164,7 +4239,8 @@
           "kanji_jp": "一度に",
           "reading": "いちどに",
           "han_viet": "NHẤT ĐỘ",
-          "meaning_vi": "cùng một lúc"
+          "meaning_vi": "cùng một lúc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -4227,6 +4303,7 @@
           "text": "った。"
         }
       ],
+      "stem_gloss_vi": "Tôi không biết chỗ đón taxi nên đi loanh quanh nhà ga.",
       "target": "（　）",
       "choices": [
         {
@@ -4286,7 +4363,8 @@
           "kanji_jp": "うろうろ",
           "reading": "うろうろ",
           "han_viet": "",
-          "meaning_vi": "đi loanh quanh"
+          "meaning_vi": "đi loanh quanh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -4329,6 +4407,7 @@
           "text": "ってください。"
         }
       ],
+      "stem_gloss_vi": "Nguy hiểm đấy, hãy nắm chặt tay lái xe đạp.",
       "target": "（　）",
       "choices": [
         {
@@ -4388,7 +4467,8 @@
           "kanji_jp": "しっかり",
           "reading": "しっかり",
           "han_viet": "",
-          "meaning_vi": "chắc, chặt"
+          "meaning_vi": "chắc, chặt",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -4441,6 +4521,7 @@
           "text": "が（　）します。"
         }
       ],
+      "stem_gloss_vi": "Tôi bị cảm và sốt nên khi rời giường đi lại thì thấy người loạng choạng.",
       "target": "（　）",
       "choices": [
         {
@@ -4500,7 +4581,8 @@
           "kanji_jp": "ふらふら",
           "reading": "ふらふら",
           "han_viet": "",
-          "meaning_vi": "choáng, loạng choạng"
+          "meaning_vi": "choáng, loạng choạng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -4546,6 +4628,7 @@
           "text": "で（　）をもらってきた。"
         }
       ],
+      "stem_gloss_vi": "Để mua xe mới, tôi đã đến cửa hàng lấy catalogue.",
       "target": "（　）",
       "choices": [
         {
@@ -4605,7 +4688,8 @@
           "kanji_jp": "カタログ",
           "reading": "カタログ",
           "han_viet": "",
-          "meaning_vi": "tập giới thiệu sản phẩm"
+          "meaning_vi": "tập giới thiệu sản phẩm",
+          "meaning_en": "catalogue"
         }
       ],
       "source_notes": [
@@ -4644,6 +4728,7 @@
           "text": "を（　）した。"
         }
       ],
+      "stem_gloss_vi": "Tôi có việc đột xuất nên đã hủy đặt chỗ ở nhà hàng.",
       "target": "（　）",
       "choices": [
         {
@@ -4703,7 +4788,8 @@
           "kanji_jp": "キャンセル",
           "reading": "キャンセル",
           "han_viet": "",
-          "meaning_vi": "hủy"
+          "meaning_vi": "hủy",
+          "meaning_en": "cancel"
         }
       ],
       "source_notes": [
@@ -4749,6 +4835,7 @@
           "text": "いた。"
         }
       ],
+      "stem_gloss_vi": "Tôi phỏng vấn vận động viên vô địch rồi viết bài.",
       "target": "（　）",
       "choices": [
         {
@@ -4808,7 +4895,8 @@
           "kanji_jp": "インタビュー",
           "reading": "インタビュー",
           "han_viet": "",
-          "meaning_vi": "cuộc phỏng vấn"
+          "meaning_vi": "cuộc phỏng vấn",
+          "meaning_en": "interview"
         }
       ],
       "source_notes": [
@@ -4850,6 +4938,7 @@
           "text": "か（　）をください。"
         }
       ],
+      "stem_gloss_vi": "Tôi không biết đáp án câu đố, xin hãy cho tôi một gợi ý.",
       "target": "（　）",
       "choices": [
         {
@@ -4909,7 +4998,8 @@
           "kanji_jp": "ヒント",
           "reading": "ヒント",
           "han_viet": "",
-          "meaning_vi": "gợi ý"
+          "meaning_vi": "gợi ý",
+          "meaning_en": "hint"
         }
       ],
       "source_notes": [
@@ -4948,6 +5038,7 @@
           "text": "なくなる。"
         }
       ],
+      "stem_gloss_vi": "Nếu tái chế lon và chai nhựa thay vì vứt đi thì lượng rác sẽ giảm.",
       "target": "（　）",
       "choices": [
         {
@@ -5007,7 +5098,8 @@
           "kanji_jp": "リサイクル",
           "reading": "リサイクル",
           "han_viet": "",
-          "meaning_vi": "tái chế"
+          "meaning_vi": "tái chế",
+          "meaning_en": "recycle"
         }
       ],
       "source_notes": [
@@ -5057,6 +5149,7 @@
           "text": "います。"
         }
       ],
+      "stem_gloss_vi": "Tôi định viết báo cáo lần này về chủ đề môi trường.",
       "target": "（　）",
       "choices": [
         {
@@ -5116,7 +5209,8 @@
           "kanji_jp": "テーマ",
           "reading": "テーマ",
           "han_viet": "",
-          "meaning_vi": "chủ đề"
+          "meaning_vi": "chủ đề",
+          "meaning_en": "theme"
         }
       ],
       "source_notes": [
@@ -5162,6 +5256,7 @@
           "text": "を（　）した。"
         }
       ],
+      "stem_gloss_vi": "Tôi bị thương một ngày trước chuyến đi nên đã hủy đặt chỗ.",
       "target": "（　）",
       "choices": [
         {
@@ -5221,7 +5316,8 @@
           "kanji_jp": "キャンセル",
           "reading": "キャンセル",
           "han_viet": "",
-          "meaning_vi": "hủy"
+          "meaning_vi": "hủy",
+          "meaning_en": "cancel"
         }
       ],
       "source_notes": [
@@ -5260,6 +5356,7 @@
           "text": "らすことができる。"
         }
       ],
+      "stem_gloss_vi": "Nếu tái chế lon và chai nhựa thay vì vứt đi thì có thể giảm lượng rác.",
       "target": "（　）",
       "choices": [
         {
@@ -5319,7 +5416,8 @@
           "kanji_jp": "リサイクル",
           "reading": "リサイクル",
           "han_viet": "",
-          "meaning_vi": "tái chế"
+          "meaning_vi": "tái chế",
+          "meaning_en": "recycle"
         }
       ],
       "source_notes": [
@@ -5372,6 +5470,7 @@
           "text": "をつけたほうがいいことを（　）してあげた。"
         }
       ],
+      "stem_gloss_vi": "Tôi đã khuyên em trai sắp ra nước ngoài lần đầu về những điều cần lưu ý.",
       "target": "（　）",
       "choices": [
         {
@@ -5431,7 +5530,8 @@
           "kanji_jp": "アドバイス",
           "reading": "アドバイス",
           "han_viet": "",
-          "meaning_vi": "lời khuyên"
+          "meaning_vi": "lời khuyên",
+          "meaning_en": "advice"
         }
       ],
       "source_notes": [
@@ -5495,6 +5595,7 @@
           "text": "っている。"
         }
       ],
+      "stem_gloss_vi": "Khi đã có việc làm, tôi định thử sức học ngoại ngữ, vốn là điểm yếu của mình.",
       "target": "（　）",
       "choices": [
         {
@@ -5554,7 +5655,8 @@
           "kanji_jp": "チャレンジ",
           "reading": "チャレンジ",
           "han_viet": "",
-          "meaning_vi": "thử sức"
+          "meaning_vi": "thử sức",
+          "meaning_en": "take on a challenge"
         }
       ],
       "source_notes": [
@@ -5604,6 +5706,7 @@
           "text": "らしい。"
         }
       ],
+      "stem_gloss_vi": "Anh Satō tạo ấn tượng là người trầm tính, nhưng có vẻ thực ra anh ấy rất năng động.",
       "target": "（　）",
       "choices": [
         {
@@ -5663,7 +5766,8 @@
           "kanji_jp": "イメージ",
           "reading": "イメージ",
           "han_viet": "",
-          "meaning_vi": "hình ảnh, ấn tượng"
+          "meaning_vi": "hình ảnh, ấn tượng",
+          "meaning_en": "image, impression"
         }
       ],
       "source_notes": [
@@ -5709,6 +5813,7 @@
           "text": "りましょう。"
         }
       ],
+      "stem_gloss_vi": "Hãy giữ phép lịch sự trên tàu điện và xe buýt, chẳng hạn đừng làm ồn.",
       "target": "（　）",
       "choices": [
         {
@@ -5768,7 +5873,8 @@
           "kanji_jp": "マナー",
           "reading": "マナー",
           "han_viet": "",
-          "meaning_vi": "phép lịch sự, quy tắc ứng xử"
+          "meaning_vi": "phép lịch sự, quy tắc ứng xử",
+          "meaning_en": "manners, etiquette"
         }
       ],
       "source_notes": [
@@ -5821,6 +5927,7 @@
           "text": "ることができる。"
         }
       ],
+      "stem_gloss_vi": "Có thể tận dụng năng lượng gió và mặt trời để tạo ra điện.",
       "target": "（　）",
       "choices": [
         {
@@ -5880,7 +5987,8 @@
           "kanji_jp": "エネルギー",
           "reading": "エネルギー",
           "han_viet": "",
-          "meaning_vi": "năng lượng"
+          "meaning_vi": "năng lượng",
+          "meaning_en": "energy"
         }
       ],
       "source_notes": [
@@ -5919,6 +6027,7 @@
           "text": "れてきてください。"
         }
       ],
+      "stem_gloss_vi": "Tôi sắp dọn dẹp, hãy lấy nước vào cái xô này giúp tôi.",
       "target": "（　）",
       "choices": [
         {
@@ -5978,7 +6087,8 @@
           "kanji_jp": "バケツ",
           "reading": "バケツ",
           "han_viet": "",
-          "meaning_vi": "xô"
+          "meaning_vi": "xô",
+          "meaning_en": "bucket"
         }
       ],
       "source_notes": [
@@ -6045,6 +6155,7 @@
           "text": "えています。"
         }
       ],
+      "stem_gloss_vi": "Tôi tự nghĩ ra toàn bộ thiết kế màu sắc và kiểu dáng của mũ trong cửa hàng này.",
       "target": "（　）",
       "choices": [
         {
@@ -6104,7 +6215,8 @@
           "kanji_jp": "デザイン",
           "reading": "デザイン",
           "han_viet": "",
-          "meaning_vi": "thiết kế"
+          "meaning_vi": "thiết kế",
+          "meaning_en": "design"
         }
       ],
       "source_notes": [
@@ -6164,6 +6276,7 @@
           "text": "しい。"
         }
       ],
+      "stem_gloss_vi": "Anh Mori vui vẻ và có óc hài hước, nên nói chuyện với anh ấy rất vui.",
       "target": "（　）",
       "choices": [
         {
@@ -6223,7 +6336,8 @@
           "kanji_jp": "ユーモア",
           "reading": "ユーモア",
           "han_viet": "",
-          "meaning_vi": "óc hài hước"
+          "meaning_vi": "óc hài hước",
+          "meaning_en": "humour"
         }
       ],
       "source_notes": [
@@ -6283,6 +6397,7 @@
           "text": "に（　）した。"
         }
       ],
+      "stem_gloss_vi": "Ngày mai tôi ra ngoài lúc 7 giờ nên đã đặt chuông báo thức lúc 6 giờ.",
       "target": "（　）",
       "choices": [
         {
@@ -6342,7 +6457,8 @@
           "kanji_jp": "セット",
           "reading": "セット",
           "han_viet": "",
-          "meaning_vi": "cài, đặt"
+          "meaning_vi": "cài, đặt",
+          "meaning_en": "set"
         }
       ],
       "source_notes": [
@@ -6388,6 +6504,7 @@
           "text": "っている。"
         }
       ],
+      "stem_gloss_vi": "Năm sau tôi định thử sức với một điều mới.",
       "target": "（　）",
       "choices": [
         {
@@ -6447,7 +6564,8 @@
           "kanji_jp": "チャレンジ",
           "reading": "チャレンジ",
           "han_viet": "",
-          "meaning_vi": "thử sức"
+          "meaning_vi": "thử sức",
+          "meaning_en": "take on a challenge"
         }
       ],
       "source_notes": [
@@ -6486,6 +6604,7 @@
           "text": "を（　）した。"
         }
       ],
+      "stem_gloss_vi": "Tôi không đi du lịch được nữa nên đã hủy đặt phòng khách sạn.",
       "target": "（　）",
       "choices": [
         {
@@ -6545,7 +6664,8 @@
           "kanji_jp": "キャンセル",
           "reading": "キャンセル",
           "han_viet": "",
-          "meaning_vi": "hủy"
+          "meaning_vi": "hủy",
+          "meaning_en": "cancel"
         }
       ],
       "source_notes": [
@@ -6619,6 +6739,7 @@
           "text": "りました。"
         }
       ],
+      "stem_gloss_vi": "Tối nay tôi nấu món Nhật theo công thức chị Mori đã chỉ.",
       "target": "（　）",
       "choices": [
         {
@@ -6678,7 +6799,8 @@
           "kanji_jp": "レシピ",
           "reading": "レシピ",
           "han_viet": "",
-          "meaning_vi": "công thức nấu ăn"
+          "meaning_vi": "công thức nấu ăn",
+          "meaning_en": "recipe"
         }
       ],
       "source_notes": [
@@ -6731,6 +6853,7 @@
           "text": "くことになった。"
         }
       ],
+      "stem_gloss_vi": "Tôi sẽ viết báo cáo về chủ đề “Những vấn đề xã hội ở nước tôi”.",
       "target": "（　）",
       "choices": [
         {
@@ -6790,7 +6913,8 @@
           "kanji_jp": "テーマ",
           "reading": "テーマ",
           "han_viet": "",
-          "meaning_vi": "chủ đề"
+          "meaning_vi": "chủ đề",
+          "meaning_en": "theme"
         }
       ],
       "source_notes": [
@@ -6839,6 +6963,7 @@
           "text": "しい。"
         }
       ],
+      "stem_gloss_vi": "Tôi không biết đáp án câu đố nên muốn có một gợi ý.",
       "target": "（　）",
       "choices": [
         {
@@ -6898,7 +7023,8 @@
           "kanji_jp": "ヒント",
           "reading": "ヒント",
           "han_viet": "",
-          "meaning_vi": "gợi ý"
+          "meaning_vi": "gợi ý",
+          "meaning_en": "hint"
         }
       ],
       "source_notes": [
@@ -6951,6 +7077,7 @@
           "text": "してください。"
         }
       ],
+      "stem_gloss_vi": "Hãy dùng micro khi nói để mọi người nghe rõ.",
       "target": "（　）",
       "choices": [
         {
@@ -7010,7 +7137,8 @@
           "kanji_jp": "マイク",
           "reading": "マイク",
           "han_viet": "",
-          "meaning_vi": "micro"
+          "meaning_vi": "micro",
+          "meaning_en": "microphone"
         }
       ],
       "source_notes": [
@@ -7059,6 +7187,7 @@
           "text": "い。"
         }
       ],
+      "stem_gloss_vi": "Từ sân bay đến khách sạn này rất thuận tiện nên có nhiều khách nước ngoài.",
       "target": "（　）",
       "choices": [
         {
@@ -7118,7 +7247,8 @@
           "kanji_jp": "アクセス",
           "reading": "アクセス",
           "han_viet": "",
-          "meaning_vi": "sự tiếp cận, đường đi đến"
+          "meaning_vi": "sự tiếp cận, đường đi đến",
+          "meaning_en": "access"
         }
       ],
       "source_notes": [
@@ -7171,6 +7301,7 @@
           "text": "った。"
         }
       ],
+      "stem_gloss_vi": "Tôi đã lập danh sách những thứ sẽ mang theo chuyến đi tuần sau.",
       "target": "（　）",
       "choices": [
         {
@@ -7230,7 +7361,8 @@
           "kanji_jp": "リスト",
           "reading": "リスト",
           "han_viet": "",
-          "meaning_vi": "danh sách"
+          "meaning_vi": "danh sách",
+          "meaning_en": "list"
         }
       ],
       "source_notes": [
@@ -7286,6 +7418,7 @@
           "text": "せない。"
         }
       ],
+      "stem_gloss_vi": "Tôi nhớ rõ nội dung bộ phim ấy, nhưng không nhớ ra tên phim.",
       "target": "（　）",
       "choices": [
         {
@@ -7345,7 +7478,8 @@
           "kanji_jp": "タイトル",
           "reading": "タイトル",
           "han_viet": "",
-          "meaning_vi": "tiêu đề, tên"
+          "meaning_vi": "tiêu đề, tên",
+          "meaning_en": "title"
         }
       ],
       "source_notes": [
@@ -7384,6 +7518,7 @@
           "text": "が（　）がする。"
         }
       ],
+      "stem_gloss_vi": "Trang phục của chị Tanaka trông rất thanh lịch. Dịch theo cách hiểu dự kiến.",
       "target": "（　）",
       "choices": [
         {
@@ -7443,7 +7578,8 @@
           "kanji_jp": "感じ",
           "reading": "かんじ",
           "han_viet": "CẢM",
-          "meaning_vi": "ấn tượng, cảm giác"
+          "meaning_vi": "ấn tượng, cảm giác",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -7498,6 +7634,7 @@
           "text": "だ。"
         }
       ],
+      "stem_gloss_vi": "Muốn thuê căn hộ ở khu này thì cần 50.000 yên mỗi tháng để trả tiền nhà.",
       "target": "（　）",
       "choices": [
         {
@@ -7557,7 +7694,8 @@
           "kanji_jp": "家賃",
           "reading": "やちん",
           "han_viet": "GIA NHẪM",
-          "meaning_vi": "tiền thuê nhà"
+          "meaning_vi": "tiền thuê nhà",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -7599,6 +7737,7 @@
           "text": "に（　）ください。"
         }
       ],
+      "stem_gloss_vi": "Sắp bắt đầu thi rồi, hãy cất từ điển vào cặp.",
       "target": "（　）",
       "choices": [
         {
@@ -7658,7 +7797,8 @@
           "kanji_jp": "しまって",
           "reading": "しまって",
           "han_viet": "",
-          "meaning_vi": "cất vào"
+          "meaning_vi": "cất vào",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -7697,6 +7837,7 @@
           "text": "りたい。"
         }
       ],
+      "stem_gloss_vi": "Tôi muốn biết thời trang mới nhất của giới trẻ Nhật Bản.",
       "target": "（　）",
       "choices": [
         {
@@ -7756,7 +7897,8 @@
           "kanji_jp": "最新",
           "reading": "さいしん",
           "han_viet": "TỐI TÂN",
-          "meaning_vi": "mới nhất"
+          "meaning_vi": "mới nhất",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -7805,6 +7947,7 @@
           "text": "てた。"
         }
       ],
+      "stem_gloss_vi": "Tôi xếp chồng báo và tạp chí không cần nữa, buộc bằng dây rồi vứt đi.",
       "target": "（　）",
       "choices": [
         {
@@ -7864,7 +8007,8 @@
           "kanji_jp": "しばって",
           "reading": "しばって",
           "han_viet": "",
-          "meaning_vi": "buộc"
+          "meaning_vi": "buộc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -7921,6 +8065,7 @@
           "text": "もいる。"
         }
       ],
+      "stem_gloss_vi": "Một số người dùng phàn nàn rằng các nút trên điện thoại này khó bấm.",
       "target": "（　）",
       "choices": [
         {
@@ -7980,7 +8125,8 @@
           "kanji_jp": "不満",
           "reading": "ふまん",
           "han_viet": "BẤT MÃN",
-          "meaning_vi": "bất mãn"
+          "meaning_vi": "bất mãn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8043,6 +8189,7 @@
           "text": "いてください。"
         }
       ],
+      "stem_gloss_vi": "Người tham dự hội thảo hãy ghi địa chỉ, họ tên và ngày mong muốn vào đơn đăng ký.",
       "target": "（　）",
       "choices": [
         {
@@ -8102,7 +8249,8 @@
           "kanji_jp": "申込書",
           "reading": "もうしこみしょ",
           "han_viet": "",
-          "meaning_vi": "đơn đăng ký"
+          "meaning_vi": "đơn đăng ký",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8144,6 +8292,7 @@
           "text": "がかかる。"
         }
       ],
+      "stem_gloss_vi": "Phép tính này phức tạp nên dù dùng máy tính cũng mất thời gian.",
       "target": "（　）",
       "choices": [
         {
@@ -8203,7 +8352,8 @@
           "kanji_jp": "複雑",
           "reading": "ふくざつ",
           "han_viet": "PHỨC TẠP",
-          "meaning_vi": "phức tạp"
+          "meaning_vi": "phức tạp",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8245,6 +8395,7 @@
           "text": "が（　）います。"
         }
       ],
+      "stem_gloss_vi": "Có một con sông lớn chảy qua thị trấn này.",
       "target": "（　）",
       "choices": [
         {
@@ -8304,7 +8455,8 @@
           "kanji_jp": "流れて",
           "reading": "ながれて",
           "han_viet": "LƯU",
-          "meaning_vi": "chảy"
+          "meaning_vi": "chảy",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8357,6 +8509,7 @@
           "text": "わらなかった。"
         }
       ],
+      "stem_gloss_vi": "Ai cũng nêu và bảo vệ ý kiến của mình nên cuộc họp mãi không kết thúc.",
       "target": "（　）",
       "choices": [
         {
@@ -8416,7 +8569,8 @@
           "kanji_jp": "主張",
           "reading": "しゅちょう",
           "han_viet": "CHỦ TRƯƠNG",
-          "meaning_vi": "nêu, khẳng định quan điểm"
+          "meaning_vi": "nêu, khẳng định quan điểm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8455,6 +8609,7 @@
           "text": "ですね。"
         }
       ],
+      "stem_gloss_vi": "Phòng rất gọn vì tài liệu và sách được sắp xếp ngăn nắp.",
       "target": "（　）",
       "choices": [
         {
@@ -8514,7 +8669,8 @@
           "kanji_jp": "整理",
           "reading": "せいり",
           "han_viet": "CHỈNH LÝ",
-          "meaning_vi": "sắp xếp"
+          "meaning_vi": "sắp xếp",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8546,6 +8702,7 @@
           "text": "を（　）います。"
         }
       ],
+      "stem_gloss_vi": "Tôi đang tiết kiệm tiền cho tương lai.",
       "target": "（　）",
       "choices": [
         {
@@ -8605,7 +8762,8 @@
           "kanji_jp": "ためて",
           "reading": "ためて",
           "han_viet": "",
-          "meaning_vi": "tích góp"
+          "meaning_vi": "tích góp",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8655,6 +8813,7 @@
           "text": "っています。"
         }
       ],
+      "stem_gloss_vi": "Tôi đã từ chối nhiều lần mà anh ấy vẫn nài nỉ mãi, khiến tôi rất khó xử.",
       "target": "（　）",
       "choices": [
         {
@@ -8714,7 +8873,8 @@
           "kanji_jp": "しつこく",
           "reading": "しつこく",
           "han_viet": "",
-          "meaning_vi": "dai dẳng, đeo bám"
+          "meaning_vi": "dai dẳng, đeo bám",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8767,6 +8927,7 @@
           "text": "ると（　）につきます。"
         }
       ],
+      "stem_gloss_vi": "Đèn hành lang tự bật khi có người đi qua, kể cả khi không bấm công tắc.",
       "target": "（　）",
       "choices": [
         {
@@ -8826,7 +8987,8 @@
           "kanji_jp": "自動的",
           "reading": "じどうてき",
           "han_viet": "TỰ ĐỘNG ĐÍCH",
-          "meaning_vi": "tự động"
+          "meaning_vi": "tự động",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8868,6 +9030,7 @@
           "text": "つからない。"
         }
       ],
+      "stem_gloss_vi": "Dù tìm thế nào, tôi cũng chỉ tìm được một chiếc găng tay.",
       "target": "（　）",
       "choices": [
         {
@@ -8927,7 +9090,8 @@
           "kanji_jp": "片方",
           "reading": "かたほう",
           "han_viet": "PHIẾN PHƯƠNG",
-          "meaning_vi": "một bên"
+          "meaning_vi": "một bên",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -8962,6 +9126,7 @@
           "text": "みたい。"
         }
       ],
+      "stem_gloss_vi": "Tôi khát khô cổ nên muốn uống gì đó.",
       "target": "（　）",
       "choices": [
         {
@@ -9021,7 +9186,8 @@
           "kanji_jp": "かわいたので",
           "reading": "かわいたので",
           "han_viet": "",
-          "meaning_vi": "vì khô, khát"
+          "meaning_vi": "vì khô, khát",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9078,6 +9244,7 @@
           "text": "まない。"
         }
       ],
+      "stem_gloss_vi": "Vì công trình thi công nên đường tắc, xe không nhích lên được.",
       "target": "（　）",
       "choices": [
         {
@@ -9137,7 +9304,8 @@
           "kanji_jp": "渋滞",
           "reading": "じゅうたい",
           "han_viet": "SÁP TRỆ",
-          "meaning_vi": "ùn tắc"
+          "meaning_vi": "ùn tắc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9183,6 +9351,7 @@
           "text": "いした。"
         }
       ],
+      "stem_gloss_vi": "Tiếng động cơ xe nghe lạ nên tôi đã nhờ sửa.",
       "target": "（　）",
       "choices": [
         {
@@ -9242,7 +9411,8 @@
           "kanji_jp": "おかしい",
           "reading": "おかしい",
           "han_viet": "",
-          "meaning_vi": "khác thường, có vấn đề"
+          "meaning_vi": "khác thường, có vấn đề",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9288,6 +9458,7 @@
           "text": "に（　）した。"
         }
       ],
+      "stem_gloss_vi": "Đồng hồ đã dừng nên tôi thay pin mới.",
       "target": "（　）",
       "choices": [
         {
@@ -9347,7 +9518,8 @@
           "kanji_jp": "交換",
           "reading": "こうかん",
           "han_viet": "GIAO HOÁN",
-          "meaning_vi": "thay thế, trao đổi"
+          "meaning_vi": "thay thế, trao đổi",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9389,6 +9561,7 @@
           "text": "めは（　）だった。"
         }
       ],
+      "stem_gloss_vi": "Ban đầu tôi lo mình có làm được một việc quan trọng như thế này không.",
       "target": "（　）",
       "choices": [
         {
@@ -9448,7 +9621,8 @@
           "kanji_jp": "不安",
           "reading": "ふあん",
           "han_viet": "BẤT AN",
-          "meaning_vi": "lo lắng"
+          "meaning_vi": "lo lắng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9494,6 +9668,7 @@
           "text": "かどうかはわからない。"
         }
       ],
+      "stem_gloss_vi": "Tôi nghe tin đồn anh Hayashi sắp kết hôn nhưng chưa biết có thật không.",
       "target": "（　）",
       "choices": [
         {
@@ -9553,7 +9728,8 @@
           "kanji_jp": "うわさ",
           "reading": "うわさ",
           "han_viet": "",
-          "meaning_vi": "tin đồn"
+          "meaning_vi": "tin đồn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9599,6 +9775,7 @@
           "text": "かわいいとみんなに（　）いる。"
         }
       ],
+      "stem_gloss_vi": "Anh Mori luôn khoe với mọi người rằng thú cưng của mình đáng yêu nhất.",
       "target": "（　）",
       "choices": [
         {
@@ -9658,7 +9835,8 @@
           "kanji_jp": "自慢して",
           "reading": "じまんして",
           "han_viet": "TỰ MẠN",
-          "meaning_vi": "khoe khoang"
+          "meaning_vi": "khoe khoang",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9707,6 +9885,7 @@
           "text": "です。"
         }
       ],
+      "stem_gloss_vi": "Giá cả ở nước này cao nên sinh hoạt vất vả.",
       "target": "（　）",
       "choices": [
         {
@@ -9766,7 +9945,8 @@
           "kanji_jp": "物価",
           "reading": "ぶっか",
           "han_viet": "VẬT GIÁ",
-          "meaning_vi": "mặt bằng giá cả"
+          "meaning_vi": "mặt bằng giá cả",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9798,6 +9978,7 @@
           "text": "いです。"
         }
       ],
+      "stem_gloss_vi": "Tôi bị cảm nên cổ họng không ổn.",
       "target": "（　）",
       "choices": [
         {
@@ -9857,7 +10038,8 @@
           "kanji_jp": "調子",
           "reading": "ちょうし",
           "han_viet": "ĐIỀU TỬ",
-          "meaning_vi": "tình trạng hoạt động, thể trạng"
+          "meaning_vi": "tình trạng hoạt động, thể trạng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9892,6 +10074,7 @@
           "text": "さいサイズをください。"
         }
       ],
+      "stem_gloss_vi": "Chiếc quần này rộng quá, cho tôi cỡ nhỏ hơn một chút.",
       "target": "（　）",
       "choices": [
         {
@@ -9951,7 +10134,8 @@
           "kanji_jp": "緩い",
           "reading": "ゆるい",
           "han_viet": "HOÃN",
-          "meaning_vi": "rộng, lỏng"
+          "meaning_vi": "rộng, lỏng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -9990,6 +10174,7 @@
           "text": "（　）。"
         }
       ],
+      "stem_gloss_vi": "Đã ba năm kể từ khi tôi đến Nhật.",
       "target": "（　）",
       "choices": [
         {
@@ -10049,7 +10234,8 @@
           "kanji_jp": "たちました",
           "reading": "たちました",
           "han_viet": "",
-          "meaning_vi": "đã trôi qua"
+          "meaning_vi": "đã trôi qua",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -10095,6 +10281,7 @@
           "text": "になることです。"
         }
       ],
+      "stem_gloss_vi": "Mục tiêu của chúng tôi là đứng nhất ở giải đấu sắp tới.",
       "target": "（　）",
       "choices": [
         {
@@ -10154,7 +10341,8 @@
           "kanji_jp": "目標",
           "reading": "もくひょう",
           "han_viet": "MỤC TIÊU",
-          "meaning_vi": "mục tiêu"
+          "meaning_vi": "mục tiêu",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -10203,6 +10391,7 @@
           "text": "が（　）。"
         }
       ],
+      "stem_gloss_vi": "Đêm qua, tôi đang ngủ thì tiếng động lớn làm tôi tỉnh giấc.",
       "target": "（　）",
       "choices": [
         {
@@ -10262,7 +10451,8 @@
           "kanji_jp": "覚めた",
           "reading": "さめた",
           "han_viet": "GIÁC",
-          "meaning_vi": "tỉnh dậy"
+          "meaning_vi": "tỉnh dậy",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -10315,6 +10505,7 @@
           "text": "ちてしまった。"
         }
       ],
+      "stem_gloss_vi": "Đáy túi có lỗ nên vài món bánh kẹo tôi bỏ vào đã rơi ra.",
       "target": "（　）",
       "choices": [
         {
@@ -10374,7 +10565,8 @@
           "kanji_jp": "穴",
           "reading": "あな",
           "han_viet": "HUYỆT",
-          "meaning_vi": "lỗ"
+          "meaning_vi": "lỗ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -10438,6 +10630,7 @@
           "text": "かかります。"
         }
       ],
+      "stem_gloss_vi": "Chuyến đi này tốn tổng cộng 15.000 yên, gồm 5.000 yên tiền đi lại và 10.000 yên tiền khách sạn.",
       "target": "（　）",
       "choices": [
         {
@@ -10497,7 +10690,8 @@
           "kanji_jp": "合計",
           "reading": "ごうけい",
           "han_viet": "HỢP KẾ",
-          "meaning_vi": "tổng cộng"
+          "meaning_vi": "tổng cộng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -10543,6 +10737,7 @@
           "text": "けてしまってとても（　）です。"
         }
       ],
+      "stem_gloss_vi": "Hôm nay tôi quyết tâm vô địch, vậy mà lại thua nên rất tiếc và cay cú.",
       "target": "（　）",
       "choices": [
         {
@@ -10602,7 +10797,8 @@
           "kanji_jp": "くやしい",
           "reading": "くやしい",
           "han_viet": "",
-          "meaning_vi": "tiếc nuối, cay cú"
+          "meaning_vi": "tiếc nuối, cay cú",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -10658,6 +10854,7 @@
           "text": "いです。"
         }
       ],
+      "stem_gloss_vi": "Vừa nãy tôi va tay vào góc bàn, giờ vẫn còn hơi đau.",
       "target": "（　）",
       "choices": [
         {
@@ -10717,7 +10914,8 @@
           "kanji_jp": "ぶつけて",
           "reading": "ぶつけて",
           "han_viet": "",
-          "meaning_vi": "va, đập vào"
+          "meaning_vi": "va, đập vào",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -10756,6 +10954,7 @@
           "text": "べてください。"
         }
       ],
+      "stem_gloss_vi": "Hãy xếp ghế trong phòng cách nhau một mét.",
       "target": "（　）",
       "choices": [
         {
@@ -10815,7 +11014,8 @@
           "kanji_jp": "間隔",
           "reading": "かんかく",
           "han_viet": "GIAN CÁCH",
-          "meaning_vi": "khoảng cách"
+          "meaning_vi": "khoảng cách",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -10889,6 +11089,7 @@
           "text": "てください。"
         }
       ],
+      "stem_gloss_vi": "Chủ nhật tuần sau có cuộc thi hùng biện. Đúng ngày thi, hãy đến hội trường lúc 10 giờ sáng.",
       "target": "（　）",
       "choices": [
         {
@@ -10948,7 +11149,8 @@
           "kanji_jp": "当日",
           "reading": "とうじつ",
           "han_viet": "ĐƯƠNG NHẬT",
-          "meaning_vi": "ngày diễn ra"
+          "meaning_vi": "ngày diễn ra",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11011,6 +11213,7 @@
           "text": "ってしまう（　）があります。"
         }
       ],
+      "stem_gloss_vi": "Khi căng thẳng vì phải phát biểu trước mọi người, tôi có tật vô thức chạm vào mũi.",
       "target": "（　）",
       "choices": [
         {
@@ -11070,7 +11273,8 @@
           "kanji_jp": "くせ",
           "reading": "くせ",
           "han_viet": "",
-          "meaning_vi": "thói quen, tật"
+          "meaning_vi": "thói quen, tật",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11112,6 +11316,7 @@
           "text": "で（　）した。"
         }
       ],
+      "stem_gloss_vi": "Chúng tôi trình bày trước mọi người nội dung đã thảo luận trong nhóm.",
       "target": "（　）",
       "choices": [
         {
@@ -11171,7 +11376,8 @@
           "kanji_jp": "発表",
           "reading": "はっぴょう",
           "han_viet": "PHÁT BIỂU",
-          "meaning_vi": "trình bày"
+          "meaning_vi": "trình bày",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11203,6 +11409,7 @@
           "text": "するときは、マナーを（　）。"
         }
       ],
+      "stem_gloss_vi": "Khi đi tàu điện hay xe buýt, hãy giữ phép lịch sự.",
       "target": "（　）",
       "choices": [
         {
@@ -11262,7 +11469,8 @@
           "kanji_jp": "守りましょう",
           "reading": "まもりましょう",
           "han_viet": "THỦ",
-          "meaning_vi": "hãy giữ, tuân thủ"
+          "meaning_vi": "hãy giữ, tuân thủ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11304,6 +11512,7 @@
           "text": "べてください。"
         }
       ],
+      "stem_gloss_vi": "Hãy xếp những tài liệu này theo thứ tự, bắt đầu từ cái mới nhất.",
       "target": "（　）",
       "choices": [
         {
@@ -11363,7 +11572,8 @@
           "kanji_jp": "順番",
           "reading": "じゅんばん",
           "han_viet": "THUẬN PHIÊN",
-          "meaning_vi": "thứ tự"
+          "meaning_vi": "thứ tự",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11409,6 +11619,7 @@
           "text": "っている。"
         }
       ],
+      "stem_gloss_vi": "Em trai tôi phàn nàn rằng bánh của em nhỏ hơn.",
       "target": "（　）",
       "choices": [
         {
@@ -11468,7 +11679,8 @@
           "kanji_jp": "文句",
           "reading": "もんく",
           "han_viet": "VĂN CÚ",
-          "meaning_vi": "lời phàn nàn"
+          "meaning_vi": "lời phàn nàn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11521,6 +11733,7 @@
           "text": "した。"
         }
       ],
+      "stem_gloss_vi": "Tôi quan sát con côn trùng bắt được rồi ghi lại hình dáng và màu sắc.",
       "target": "（　）",
       "choices": [
         {
@@ -11580,7 +11793,8 @@
           "kanji_jp": "観察",
           "reading": "かんさつ",
           "han_viet": "QUAN SÁT",
-          "meaning_vi": "quan sát"
+          "meaning_vi": "quan sát",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11647,6 +11861,7 @@
           "text": "ちてしまった。"
         }
       ],
+      "stem_gloss_vi": "Tôi nhét nhiều sách nặng vào làm túi giấy rách, đồ bên trong rơi ra.",
       "target": "（　）",
       "choices": [
         {
@@ -11706,7 +11921,8 @@
           "kanji_jp": "破れて",
           "reading": "やぶれて",
           "han_viet": "PHÁ",
-          "meaning_vi": "bị rách"
+          "meaning_vi": "bị rách",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11766,6 +11982,7 @@
           "text": "ることができるそうだ。"
         }
       ],
+      "stem_gloss_vi": "Nghe nói trẻ em có thể vào khu vui chơi với mức phí bằng một nửa người lớn.",
       "target": "（　）",
       "choices": [
         {
@@ -11825,7 +12042,8 @@
           "kanji_jp": "料金",
           "reading": "りょうきん",
           "han_viet": "LIỆU KIM",
-          "meaning_vi": "phí, mức tiền phải trả"
+          "meaning_vi": "phí, mức tiền phải trả",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11868,6 +12086,7 @@
           "text": "した。"
         }
       ],
+      "stem_gloss_vi": "Tôi đan áo len mỗi ngày một ít, đến hôm qua cuối cùng cũng xong.",
       "target": "（　）",
       "choices": [
         {
@@ -11927,7 +12146,8 @@
           "kanji_jp": "編んで",
           "reading": "あんで",
           "han_viet": "BIÊN",
-          "meaning_vi": "đan"
+          "meaning_vi": "đan",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -11984,6 +12204,7 @@
           "text": "だ。"
         }
       ],
+      "stem_gloss_vi": "Đối thủ tôi sẽ đấu ở trận tới là nhà vô địch năm ngoái.",
       "target": "（　）",
       "choices": [
         {
@@ -12043,7 +12264,8 @@
           "kanji_jp": "戦う",
           "reading": "たたかう",
           "han_viet": "CHIẾN",
-          "meaning_vi": "thi đấu, chiến đấu"
+          "meaning_vi": "thi đấu, chiến đấu",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12107,6 +12329,7 @@
           "text": "に（　）があります。"
         }
       ],
+      "stem_gloss_vi": "Tôi học kiến trúc nên quan tâm đến cách xây nhà ở Nhật.",
       "target": "（　）",
       "choices": [
         {
@@ -12166,7 +12389,8 @@
           "kanji_jp": "興味",
           "reading": "きょうみ",
           "han_viet": "HƯNG VỊ",
-          "meaning_vi": "sự hứng thú, quan tâm"
+          "meaning_vi": "sự hứng thú, quan tâm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12219,6 +12443,7 @@
           "text": "われることもあるらしい。"
         }
       ],
+      "stem_gloss_vi": "Chị Suzuki hát rất hay nên có khi còn được tưởng là ca sĩ chuyên nghiệp.",
       "target": "（　）",
       "choices": [
         {
@@ -12278,7 +12503,8 @@
           "kanji_jp": "うまい",
           "reading": "うまい",
           "han_viet": "",
-          "meaning_vi": "giỏi, hay"
+          "meaning_vi": "giỏi, hay",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12327,6 +12553,7 @@
           "text": "する（　）があります。"
         }
       ],
+      "stem_gloss_vi": "Tôi đã luyện tập nhiều nên tự tin sẽ vô địch cuộc thi karaoke sắp tới.",
       "target": "（　）",
       "choices": [
         {
@@ -12386,7 +12613,8 @@
           "kanji_jp": "自信",
           "reading": "じしん",
           "han_viet": "TỰ TÍN",
-          "meaning_vi": "sự tự tin"
+          "meaning_vi": "sự tự tin",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12443,6 +12671,7 @@
           "text": "くなっていることがわかった。"
         }
       ],
+      "stem_gloss_vi": "Hôm qua tôi đi kiểm tra mắt ở bệnh viện và biết rằng thị lực đã giảm nhẹ.",
       "target": "（　）",
       "choices": [
         {
@@ -12502,7 +12731,8 @@
           "kanji_jp": "検査",
           "reading": "けんさ",
           "han_viet": "KIỂM TRA",
-          "meaning_vi": "kiểm tra, xét nghiệm"
+          "meaning_vi": "kiểm tra, xét nghiệm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12562,6 +12792,7 @@
           "text": "になる。"
         }
       ],
+      "stem_gloss_vi": "Tôi nghe đồn anh Takada sắp chuyển nhà và muốn biết có thật không.",
       "target": "（　）",
       "choices": [
         {
@@ -12621,7 +12852,8 @@
           "kanji_jp": "うわさ",
           "reading": "うわさ",
           "han_viet": "",
-          "meaning_vi": "tin đồn"
+          "meaning_vi": "tin đồn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12674,6 +12906,7 @@
           "text": "はすぐに（　）くれた。"
         }
       ],
+      "stem_gloss_vi": "Tôi làm mất sách mượn của bố, nhưng khi tôi xin lỗi thì bố tha thứ ngay.",
       "target": "（　）",
       "choices": [
         {
@@ -12733,7 +12966,8 @@
           "kanji_jp": "許して",
           "reading": "ゆるして",
           "han_viet": "HỨA",
-          "meaning_vi": "tha thứ, cho phép"
+          "meaning_vi": "tha thứ, cho phép",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12786,6 +13020,7 @@
           "text": "をした。"
         }
       ],
+      "stem_gloss_vi": "Dịp Tết, họ hàng tụ họp, quây quanh bàn và ăn uống vui vẻ.",
       "target": "（　）",
       "choices": [
         {
@@ -12845,7 +13080,8 @@
           "kanji_jp": "囲み",
           "reading": "かこみ",
           "han_viet": "VI",
-          "meaning_vi": "vây quanh"
+          "meaning_vi": "vây quanh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12880,6 +13116,7 @@
           "text": "れにくいという（　）があります。"
         }
       ],
+      "stem_gloss_vi": "Loại giấy này có đặc điểm là dù ướt cũng khó rách.",
       "target": "（　）",
       "choices": [
         {
@@ -12939,7 +13176,8 @@
           "kanji_jp": "特徴",
           "reading": "とくちょう",
           "han_viet": "ĐẶC TRƯNG",
-          "meaning_vi": "đặc điểm"
+          "meaning_vi": "đặc điểm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -12981,6 +13219,7 @@
           "text": "するのは（　）だ。"
         }
       ],
+      "stem_gloss_vi": "Bài hùng biện lúc nãy của bạn Lee thật xuất sắc, nên bạn ấy chắc chắn sẽ vô địch.",
       "target": "（　）",
       "choices": [
         {
@@ -13040,7 +13279,8 @@
           "kanji_jp": "確実",
           "reading": "かくじつ",
           "han_viet": "XÁC THỰC",
-          "meaning_vi": "chắc chắn"
+          "meaning_vi": "chắc chắn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13100,6 +13340,7 @@
           "text": "くことです。"
         }
       ],
+      "stem_gloss_vi": "Mục đích của cuộc phỏng vấn sắp tới là hỏi mọi người mong muốn gì ở buổi học.",
       "target": "（　）",
       "choices": [
         {
@@ -13159,7 +13400,8 @@
           "kanji_jp": "目的",
           "reading": "もくてき",
           "han_viet": "MỤC ĐÍCH",
-          "meaning_vi": "mục đích"
+          "meaning_vi": "mục đích",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13198,6 +13440,7 @@
           "text": "ってしまった。"
         }
       ],
+      "stem_gloss_vi": "Trong bữa ăn, tôi đánh rơi cái cốc xuống sàn và làm nó vỡ.",
       "target": "（　）",
       "choices": [
         {
@@ -13257,7 +13500,8 @@
           "kanji_jp": "床",
           "reading": "ゆか",
           "han_viet": "SÀNG",
-          "meaning_vi": "sàn"
+          "meaning_vi": "sàn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13307,6 +13551,7 @@
           "text": "ついに（　）するらしい。"
         }
       ],
+      "stem_gloss_vi": "Nghe nói tòa chung cư lớn đang xây trước ga cuối cùng sẽ hoàn thành vào tháng tới.",
       "target": "（　）",
       "choices": [
         {
@@ -13366,7 +13611,8 @@
           "kanji_jp": "完成",
           "reading": "かんせい",
           "han_viet": "HOÀN THÀNH",
-          "meaning_vi": "hoàn thành"
+          "meaning_vi": "hoàn thành",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13429,6 +13675,7 @@
           "text": "い（　）ができている。"
         }
       ],
+      "stem_gloss_vi": "Quán này bán đồ ăn vừa rẻ vừa ngon nên trước cửa lúc nào cũng có hàng dài.",
       "target": "（　）",
       "choices": [
         {
@@ -13488,7 +13735,8 @@
           "kanji_jp": "列",
           "reading": "れつ",
           "han_viet": "LIỆT",
-          "meaning_vi": "hàng người, dãy"
+          "meaning_vi": "hàng người, dãy",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13555,6 +13803,7 @@
           "text": "っている。"
         }
       ],
+      "stem_gloss_vi": "Các nhân vật xuất hiện trong tiểu thuyết này đều có ước mơ mà họ rất yêu quý.",
       "target": "（　）",
       "choices": [
         {
@@ -13614,7 +13863,8 @@
           "kanji_jp": "登場",
           "reading": "とうじょう",
           "han_viet": "ĐĂNG TRƯỜNG",
-          "meaning_vi": "xuất hiện"
+          "meaning_vi": "xuất hiện",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13660,6 +13910,7 @@
           "text": "をしているか（　）してみた。"
         }
       ],
+      "stem_gloss_vi": "Tôi thử tưởng tượng xem 20 năm nữa chúng ta sẽ sống thế nào.",
       "target": "（　）",
       "choices": [
         {
@@ -13719,7 +13970,8 @@
           "kanji_jp": "想像",
           "reading": "そうぞう",
           "han_viet": "TƯỞNG TƯỢNG",
-          "meaning_vi": "tưởng tượng"
+          "meaning_vi": "tưởng tượng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13783,6 +14035,7 @@
           "text": "までという（　）がある。"
         }
       ],
+      "stem_gloss_vi": "Hội trường không lớn lắm nên giới hạn số người tham dự là 50.",
       "target": "（　）",
       "choices": [
         {
@@ -13842,7 +14095,8 @@
           "kanji_jp": "制限",
           "reading": "せいげん",
           "han_viet": "CHẾ HẠN",
-          "meaning_vi": "giới hạn"
+          "meaning_vi": "giới hạn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13885,6 +14139,7 @@
           "text": "になることを（　）にしてがんばっている。"
         }
       ],
+      "stem_gloss_vi": "Vận động viên Mori đang cố gắng với mục tiêu đứng nhất toàn quốc.",
       "target": "（　）",
       "choices": [
         {
@@ -13944,7 +14199,8 @@
           "kanji_jp": "目標",
           "reading": "もくひょう",
           "han_viet": "MỤC TIÊU",
-          "meaning_vi": "mục tiêu"
+          "meaning_vi": "mục tiêu",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -13993,6 +14249,7 @@
           "text": "が（　）している。"
         }
       ],
+      "stem_gloss_vi": "Nước này ít mưa nên không khí lúc nào cũng khô.",
       "target": "（　）",
       "choices": [
         {
@@ -14052,7 +14309,8 @@
           "kanji_jp": "乾燥",
           "reading": "かんそう",
           "han_viet": "KIỀN TÁO",
-          "meaning_vi": "khô, khô ráo"
+          "meaning_vi": "khô, khô ráo",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -14120,6 +14378,7 @@
           "text": "として（　）してきた。"
         }
       ],
+      "stem_gloss_vi": "Thị trấn này từ xưa đã buôn bán sầm uất và phát triển thành một trung tâm kinh tế.",
       "target": "（　）",
       "choices": [
         {
@@ -14179,7 +14438,8 @@
           "kanji_jp": "発展",
           "reading": "はってん",
           "han_viet": "PHÁT TRIỂN",
-          "meaning_vi": "phát triển"
+          "meaning_vi": "phát triển",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -14242,6 +14502,7 @@
           "text": "くなかった。"
         }
       ],
+      "stem_gloss_vi": "Bạn bè bảo bộ phim hay nên tôi đã kỳ vọng, nhưng xem rồi thấy không hay lắm.",
       "target": "（　）",
       "choices": [
         {
@@ -14301,7 +14562,8 @@
           "kanji_jp": "期待",
           "reading": "きたい",
           "han_viet": "KÌ ĐÃI",
-          "meaning_vi": "kỳ vọng"
+          "meaning_vi": "kỳ vọng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -14375,6 +14637,7 @@
           "text": "（　）いた。"
         }
       ],
+      "stem_gloss_vi": "Trong thư từ gửi tới công ty có lẫn một lá thư ghi địa chỉ khác.",
       "target": "（　）",
       "choices": [
         {
@@ -14434,7 +14697,8 @@
           "kanji_jp": "交ざって",
           "reading": "まざって",
           "han_viet": "GIAO",
-          "meaning_vi": "lẫn vào"
+          "meaning_vi": "lẫn vào",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -14483,6 +14747,7 @@
           "text": "をどんどん（　）ください。"
         }
       ],
+      "stem_gloss_vi": "Hãy tiếp tục xếp chồng các đĩa cùng loại lên chiếc đĩa này.",
       "target": "（　）",
       "choices": [
         {
@@ -14542,7 +14807,8 @@
           "kanji_jp": "かさねて",
           "reading": "かさねて",
           "han_viet": "",
-          "meaning_vi": "xếp chồng"
+          "meaning_vi": "xếp chồng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -14591,6 +14857,7 @@
           "text": "が（　）している。"
         }
       ],
+      "stem_gloss_vi": "Nước này ít mưa nên không khí lúc nào cũng khô.",
       "target": "（　）",
       "choices": [
         {
@@ -14650,7 +14917,8 @@
           "kanji_jp": "乾燥",
           "reading": "かんそう",
           "han_viet": "KIỀN TÁO",
-          "meaning_vi": "khô, khô ráo"
+          "meaning_vi": "khô, khô ráo",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -14679,6 +14947,7 @@
           "text": "おうか、まだ（　）います。"
         }
       ],
+      "stem_gloss_vi": "Tôi vẫn đang phân vân nên mua máy tính nào trong hai chiếc.",
       "target": "（　）",
       "choices": [
         {
@@ -14738,7 +15007,8 @@
           "kanji_jp": "まよって",
           "reading": "まよって",
           "han_viet": "",
-          "meaning_vi": "phân vân"
+          "meaning_vi": "phân vân",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -14784,6 +15054,7 @@
           "text": "に（　）するつもりです。"
         }
       ],
+      "stem_gloss_vi": "Sau khi tốt nghiệp đại học, tôi định vào làm ở công ty của chú tôi.",
       "target": "（　）",
       "choices": [
         {
@@ -14843,7 +15114,8 @@
           "kanji_jp": "就職",
           "reading": "しゅうしょく",
           "han_viet": "TỰU CHỨC",
-          "meaning_vi": "vào làm, có việc"
+          "meaning_vi": "vào làm, có việc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -14896,6 +15168,7 @@
           "text": "に（　）してくれます。"
         }
       ],
+      "stem_gloss_vi": "Khi họp bằng tiếng Anh, anh Itō biết tiếng Anh sẽ phiên dịch sang tiếng Nhật giúp chúng tôi.",
       "target": "（　）",
       "choices": [
         {
@@ -14955,7 +15228,8 @@
           "kanji_jp": "通訳",
           "reading": "つうやく",
           "han_viet": "THÔNG DỊCH",
-          "meaning_vi": "phiên dịch nói"
+          "meaning_vi": "phiên dịch nói",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15011,6 +15285,7 @@
           "text": "を（　）。"
         }
       ],
+      "stem_gloss_vi": "Mọi người nói chuyện anh Kobayashi kể là giả, nhưng tôi tin chuyện đó.",
       "target": "（　）",
       "choices": [
         {
@@ -15070,7 +15345,8 @@
           "kanji_jp": "信じます",
           "reading": "しんじます",
           "han_viet": "TÍN",
-          "meaning_vi": "tin"
+          "meaning_vi": "tin",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15105,6 +15381,7 @@
           "text": "はとても（　）だ。"
         }
       ],
+      "stem_gloss_vi": "Khách sạn này luôn dọn dẹp kỹ nên phòng rất sạch sẽ.",
       "target": "（　）",
       "choices": [
         {
@@ -15164,7 +15441,8 @@
           "kanji_jp": "清潔",
           "reading": "せいけつ",
           "han_viet": "THANH KHIẾT",
-          "meaning_vi": "sạch sẽ"
+          "meaning_vi": "sạch sẽ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15231,6 +15509,7 @@
           "text": "うことにした。"
         }
       ],
+      "stem_gloss_vi": "Do làm việc đến muộn, hôm nay tôi thấy ngại nấu cơm nên quyết định mua cơm hộp.",
       "target": "（　）",
       "choices": [
         {
@@ -15290,7 +15569,8 @@
           "kanji_jp": "めんどうくさい",
           "reading": "めんどうくさい",
           "han_viet": "",
-          "meaning_vi": "phiền, ngại làm"
+          "meaning_vi": "phiền, ngại làm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15346,6 +15626,7 @@
           "text": "に（　）しまった。"
         }
       ],
+      "stem_gloss_vi": "Trời nóng quá nên kem mua ở siêu thị đã tan trước khi tôi về đến nhà.",
       "target": "（　）",
       "choices": [
         {
@@ -15405,7 +15686,8 @@
           "kanji_jp": "とけて",
           "reading": "とけて",
           "han_viet": "",
-          "meaning_vi": "tan"
+          "meaning_vi": "tan",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15461,6 +15743,7 @@
           "text": "けてもらった。"
         }
       ],
+      "stem_gloss_vi": "Vì làm mất chìa khóa căn hộ, tôi giải thích sự tình với chủ nhà rồi nhờ mở cửa.",
       "target": "（　）",
       "choices": [
         {
@@ -15520,7 +15803,8 @@
           "kanji_jp": "事情",
           "reading": "じじょう",
           "han_viet": "SỰ TÌNH",
-          "meaning_vi": "sự tình, hoàn cảnh"
+          "meaning_vi": "sự tình, hoàn cảnh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15587,6 +15871,7 @@
           "text": "めます。"
         }
       ],
+      "stem_gloss_vi": "Tôi sẽ hỏi mọi người muốn đi đâu rồi quyết định điểm đến cho chuyến đi tới.",
       "target": "（　）",
       "choices": [
         {
@@ -15646,7 +15931,8 @@
           "kanji_jp": "希望",
           "reading": "きぼう",
           "han_viet": "HY VỌNG",
-          "meaning_vi": "mong muốn"
+          "meaning_vi": "mong muốn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15692,6 +15978,7 @@
           "text": "だ。"
         }
       ],
+      "stem_gloss_vi": "Các nhân vật xuất hiện trong câu chuyện này đều là nữ.",
       "target": "（　）",
       "choices": [
         {
@@ -15751,7 +16038,8 @@
           "kanji_jp": "登場",
           "reading": "とうじょう",
           "han_viet": "ĐĂNG TRƯỜNG",
-          "meaning_vi": "xuất hiện"
+          "meaning_vi": "xuất hiện",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15807,6 +16095,7 @@
           "text": "まで（　）してもらった。"
         }
       ],
+      "stem_gloss_vi": "Vì mua nhiều đồ nên tôi nhờ giao hàng về tận nhà.",
       "target": "（　）",
       "choices": [
         {
@@ -15866,7 +16155,8 @@
           "kanji_jp": "配達",
           "reading": "はいたつ",
           "han_viet": "PHỐI ĐẠT",
-          "meaning_vi": "giao hàng"
+          "meaning_vi": "giao hàng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -15937,6 +16227,7 @@
           "text": "めた。"
         }
       ],
+      "stem_gloss_vi": "Tôi so sánh công việc và lương ở hai công ty rồi chọn công ty mình thấy tốt hơn.",
       "target": "（　）",
       "choices": [
         {
@@ -15996,7 +16287,8 @@
           "kanji_jp": "比較",
           "reading": "ひかく",
           "han_viet": "TỈ GIÁC",
-          "meaning_vi": "so sánh"
+          "meaning_vi": "so sánh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16074,6 +16366,7 @@
           "text": "た。"
         }
       ],
+      "stem_gloss_vi": "Tôi đọc sách đến sáng mà không ngủ, nên hôm nay rất buồn ngủ và ngáp nhiều lần.",
       "target": "（　）",
       "choices": [
         {
@@ -16133,7 +16426,8 @@
           "kanji_jp": "あくび",
           "reading": "あくび",
           "han_viet": "",
-          "meaning_vi": "ngáp"
+          "meaning_vi": "ngáp",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16186,6 +16480,7 @@
           "text": "われた。"
         }
       ],
+      "stem_gloss_vi": "Vì mang món ăn ra chậm nên tôi bị khách phàn nàn.",
       "target": "（　）",
       "choices": [
         {
@@ -16245,7 +16540,8 @@
           "kanji_jp": "文句",
           "reading": "もんく",
           "han_viet": "VĂN CÚ",
-          "meaning_vi": "lời phàn nàn"
+          "meaning_vi": "lời phàn nàn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16306,6 +16602,7 @@
           "text": "のファンに（　）。"
         }
       ],
+      "stem_gloss_vi": "Khi đến nơi thi đấu, vận động viên Tanaka bị đông đảo người hâm mộ đang chờ vây quanh.",
       "target": "（　）",
       "choices": [
         {
@@ -16365,7 +16662,8 @@
           "kanji_jp": "かこまれた",
           "reading": "かこまれた",
           "han_viet": "",
-          "meaning_vi": "bị vây quanh"
+          "meaning_vi": "bị vây quanh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16400,6 +16698,7 @@
           "text": "で（　）されることになりました。"
         }
       ],
+      "stem_gloss_vi": "Giải marathon sẽ bị hoãn vì bão.",
       "target": "（　）",
       "choices": [
         {
@@ -16459,7 +16758,8 @@
           "kanji_jp": "延期",
           "reading": "えんき",
           "han_viet": "DIÊN KÌ",
-          "meaning_vi": "hoãn, dời lịch"
+          "meaning_vi": "hoãn, dời lịch",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16495,6 +16795,7 @@
           "text": "が（　）しまう。"
         }
       ],
+      "stem_gloss_vi": "Nếu không tưới nước hằng ngày thì hoa sẽ héo.",
       "target": "（　）",
       "choices": [
         {
@@ -16554,7 +16855,8 @@
           "kanji_jp": "かれて",
           "reading": "かれて",
           "han_viet": "",
-          "meaning_vi": "héo, khô chết"
+          "meaning_vi": "héo, khô chết",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16603,6 +16905,7 @@
           "text": "いてもおとなしい。"
         }
       ],
+      "stem_gloss_vi": "Con chó được huấn luyện từ nhỏ nên vẫn ngoan khi có đông người.",
       "target": "（　）",
       "choices": [
         {
@@ -16662,7 +16965,8 @@
           "kanji_jp": "訓練",
           "reading": "くんれん",
           "han_viet": "HUẤN LUYỆN",
-          "meaning_vi": "huấn luyện"
+          "meaning_vi": "huấn luyện",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16701,6 +17005,7 @@
           "text": "が（　）。"
         }
       ],
+      "stem_gloss_vi": "Tôi đang bận mà phải chờ lâu thế này, phí thời gian quá.",
       "target": "（　）",
       "choices": [
         {
@@ -16760,7 +17065,8 @@
           "kanji_jp": "もったいない",
           "reading": "もったいない",
           "han_viet": "",
-          "meaning_vi": "đáng tiếc, lãng phí"
+          "meaning_vi": "đáng tiếc, lãng phí",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16820,6 +17126,7 @@
           "text": "えてもらった。"
         }
       ],
+      "stem_gloss_vi": "Bánh ăn ở nhà bạn ngon nên tôi hỏi nguyên liệu và cách làm.",
       "target": "（　）",
       "choices": [
         {
@@ -16879,7 +17186,8 @@
           "kanji_jp": "材料",
           "reading": "ざいりょう",
           "han_viet": "TÀI LIỆU",
-          "meaning_vi": "nguyên liệu"
+          "meaning_vi": "nguyên liệu",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -16932,6 +17240,7 @@
           "text": "まない。"
         }
       ],
+      "stem_gloss_vi": "Công trình thi công làm đường ùn tắc và xe mãi không tiến lên được.",
       "target": "（　）",
       "choices": [
         {
@@ -16991,7 +17300,8 @@
           "kanji_jp": "渋滞",
           "reading": "じゅうたい",
           "han_viet": "SÁP TRỆ",
-          "meaning_vi": "ùn tắc"
+          "meaning_vi": "ùn tắc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17033,6 +17343,7 @@
           "text": "がよくなりました。"
         }
       ],
+      "stem_gloss_vi": "Thuốc phát huy tác dụng nên tôi thấy đỡ hơn một chút.",
       "target": "（　）",
       "choices": [
         {
@@ -17092,7 +17403,8 @@
           "kanji_jp": "効果",
           "reading": "こうか",
           "han_viet": "HIỆU QUẢ",
-          "meaning_vi": "tác dụng, hiệu quả"
+          "meaning_vi": "tác dụng, hiệu quả",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17138,6 +17450,7 @@
           "text": "の（　）をしなければならない。"
         }
       ],
+      "stem_gloss_vi": "Khi về công ty, tôi phải báo cáo chuyến công tác lần này.",
       "target": "（　）",
       "choices": [
         {
@@ -17197,7 +17510,8 @@
           "kanji_jp": "報告",
           "reading": "ほうこく",
           "han_viet": "BÁO CÁO",
-          "meaning_vi": "báo cáo"
+          "meaning_vi": "báo cáo",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17236,6 +17550,7 @@
           "text": "にテニスボールが（　）。"
         }
       ],
+      "stem_gloss_vi": "Quả bóng tennis trúng một người đang xem trận đấu.",
       "target": "（　）",
       "choices": [
         {
@@ -17295,7 +17610,8 @@
           "kanji_jp": "あたった",
           "reading": "あたった",
           "han_viet": "",
-          "meaning_vi": "trúng, va phải"
+          "meaning_vi": "trúng, va phải",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17334,6 +17650,7 @@
           "text": "の（　）だ。"
         }
       ],
+      "stem_gloss_vi": "Mua những thứ không cần là lãng phí tiền.",
       "target": "（　）",
       "choices": [
         {
@@ -17393,7 +17710,8 @@
           "kanji_jp": "無駄",
           "reading": "むだ",
           "han_viet": "VÔ ĐÀ",
-          "meaning_vi": "lãng phí"
+          "meaning_vi": "lãng phí",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17450,6 +17768,7 @@
           "text": "があった。"
         }
       ],
+      "stem_gloss_vi": "Ngày hôm sau khi tôi đến Nhật, trường đại học có buổi giới thiệu về các lớp học.",
       "target": "（　）",
       "choices": [
         {
@@ -17509,7 +17828,8 @@
           "kanji_jp": "翌日",
           "reading": "よくじつ",
           "han_viet": "DỰC NHẬT",
-          "meaning_vi": "ngày kế tiếp"
+          "meaning_vi": "ngày kế tiếp",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17548,6 +17868,7 @@
           "text": "った。"
         }
       ],
+      "stem_gloss_vi": "Tôi mua được một mảnh đất trước ga với giá rẻ.",
       "target": "（　）",
       "choices": [
         {
@@ -17607,7 +17928,8 @@
           "kanji_jp": "土地",
           "reading": "とち",
           "han_viet": "THỔ ĐỊA",
-          "meaning_vi": "đất, mảnh đất"
+          "meaning_vi": "đất, mảnh đất",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17657,6 +17979,7 @@
           "text": "い（　）があるようだ。"
         }
       ],
+      "stem_gloss_vi": "Có vẻ chị Satō có ý chí mạnh mẽ, quyết trở thành nhạc sĩ.",
       "target": "（　）",
       "choices": [
         {
@@ -17716,7 +18039,8 @@
           "kanji_jp": "意志",
           "reading": "いし",
           "han_viet": "Ý CHÍ",
-          "meaning_vi": "ý chí"
+          "meaning_vi": "ý chí",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17776,6 +18100,7 @@
           "text": "：「（　）。」"
         }
       ],
+      "stem_gloss_vi": "Yamada nói “Tôi xong việc rồi, xin phép về trước.” Tanaka đáp “Anh vất vả rồi.”",
       "target": "（　）",
       "choices": [
         {
@@ -17835,7 +18160,8 @@
           "kanji_jp": "おつかれさま",
           "reading": "おつかれさま",
           "han_viet": "",
-          "meaning_vi": "anh chị vất vả rồi"
+          "meaning_vi": "anh chị vất vả rồi",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17877,6 +18203,7 @@
           "text": "ってください。"
         }
       ],
+      "stem_gloss_vi": "Hãy gọt vỏ hành tây và cà rốt trước khi dùng để nấu.",
       "target": "（　）",
       "choices": [
         {
@@ -17936,7 +18263,8 @@
           "kanji_jp": "むいて",
           "reading": "むいて",
           "han_viet": "",
-          "meaning_vi": "gọt, bóc"
+          "meaning_vi": "gọt, bóc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -17971,6 +18299,7 @@
           "text": "やガスなどの（　）があまりありません。"
         }
       ],
+      "stem_gloss_vi": "Nước này không có nhiều tài nguyên như dầu mỏ và khí đốt.",
       "target": "（　）",
       "choices": [
         {
@@ -18030,7 +18359,8 @@
           "kanji_jp": "資源",
           "reading": "しげん",
           "han_viet": "TƯ NGUYÊN",
-          "meaning_vi": "tài nguyên"
+          "meaning_vi": "tài nguyên",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18077,6 +18407,7 @@
           "text": "けてしまって、とても（　）です。"
         }
       ],
+      "stem_gloss_vi": "Dù đã cố hết sức, tôi vẫn thua trận nên rất ấm ức.",
       "target": "（　）",
       "choices": [
         {
@@ -18136,7 +18467,8 @@
           "kanji_jp": "くやしかった",
           "reading": "くやしかった",
           "han_viet": "",
-          "meaning_vi": "tiếc nuối, cay cú"
+          "meaning_vi": "tiếc nuối, cay cú",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18164,6 +18496,7 @@
           "text": "いズボンに（　）ができてしまった。"
         }
       ],
+      "stem_gloss_vi": "Tôi làm đổ cà phê và quần trắng bị một vết ố.",
       "target": "（　）",
       "choices": [
         {
@@ -18223,7 +18556,8 @@
           "kanji_jp": "しみ",
           "reading": "しみ",
           "han_viet": "",
-          "meaning_vi": "vết ố"
+          "meaning_vi": "vết ố",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18276,6 +18610,7 @@
           "text": "く（　）。"
         }
       ],
+      "stem_gloss_vi": "Tôi đập mạnh vào cửa từ ngoài phòng để đánh thức anh trai.",
       "target": "（　）",
       "choices": [
         {
@@ -18335,7 +18670,8 @@
           "kanji_jp": "たたいた",
           "reading": "たたいた",
           "han_viet": "",
-          "meaning_vi": "đập, gõ"
+          "meaning_vi": "đập, gõ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18382,6 +18718,7 @@
           "text": "るそうです。"
         }
       ],
+      "stem_gloss_vi": "Nghe nói họ sẽ làm vạch sang đường ở đây để phòng ngừa tai nạn giao thông.",
       "target": "（　）",
       "choices": [
         {
@@ -18441,7 +18778,8 @@
           "kanji_jp": "防ぐ",
           "reading": "ふせぐ",
           "han_viet": "PHÒNG",
-          "meaning_vi": "phòng ngừa"
+          "meaning_vi": "phòng ngừa",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18476,6 +18814,7 @@
           "text": "みたいです。"
         }
       ],
+      "stem_gloss_vi": "Tôi khô cổ nên muốn uống gì đó.",
       "target": "（　）",
       "choices": [
         {
@@ -18535,7 +18874,8 @@
           "kanji_jp": "かわいた",
           "reading": "かわいた",
           "han_viet": "",
-          "meaning_vi": "khô, khát"
+          "meaning_vi": "khô, khát",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18581,6 +18921,7 @@
           "text": "たちは（　）になりました。"
         }
       ],
+      "stem_gloss_vi": "Anh Tanaka cưới cháu gái tôi nên chúng tôi trở thành họ hàng.",
       "target": "（　）",
       "choices": [
         {
@@ -18640,7 +18981,8 @@
           "kanji_jp": "親戚",
           "reading": "しんせき",
           "han_viet": "THÂN THÍCH",
-          "meaning_vi": "họ hàng"
+          "meaning_vi": "họ hàng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18686,6 +19028,7 @@
           "text": "おうか（　）しまう。"
         }
       ],
+      "stem_gloss_vi": "Có nhiều loại chất tẩy rửa nên tôi phân vân không biết mua loại nào.",
       "target": "（　）",
       "choices": [
         {
@@ -18745,7 +19088,8 @@
           "kanji_jp": "迷って",
           "reading": "まよって",
           "han_viet": "MÊ",
-          "meaning_vi": "phân vân"
+          "meaning_vi": "phân vân",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18784,6 +19128,7 @@
           "text": "を（　）。"
         }
       ],
+      "stem_gloss_vi": "Trời đẹp nên tôi đã phơi đồ giặt ngoài sân.",
       "target": "（　）",
       "choices": [
         {
@@ -18843,7 +19188,8 @@
           "kanji_jp": "干した",
           "reading": "ほした",
           "han_viet": "CAN",
-          "meaning_vi": "phơi"
+          "meaning_vi": "phơi",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18889,6 +19235,7 @@
           "text": "にそっくりだった。"
         }
       ],
+      "stem_gloss_vi": "Người đàn ông xuất hiện trong phim giống hệt bố tôi.",
       "target": "（　）",
       "choices": [
         {
@@ -18948,7 +19295,8 @@
           "kanji_jp": "登場",
           "reading": "とうじょう",
           "han_viet": "ĐĂNG TRƯỜNG",
-          "meaning_vi": "xuất hiện"
+          "meaning_vi": "xuất hiện",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -18990,6 +19338,7 @@
           "text": "いていなかった。"
         }
       ],
+      "stem_gloss_vi": "Tôi yêu cầu phòng phía biển ở khách sạn nhưng không còn phòng trống.",
       "target": "（　）",
       "choices": [
         {
@@ -19049,7 +19398,8 @@
           "kanji_jp": "希望",
           "reading": "きぼう",
           "han_viet": "HY VỌNG",
-          "meaning_vi": "mong muốn, yêu cầu"
+          "meaning_vi": "mong muốn, yêu cầu",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19102,6 +19452,7 @@
           "text": "れない。"
         }
       ],
+      "stem_gloss_vi": "Đêm đến, con chó nhà bên sủa ầm ĩ khiến tôi mãi không ngủ được.",
       "target": "（　）",
       "choices": [
         {
@@ -19161,7 +19512,8 @@
           "kanji_jp": "ほえる",
           "reading": "ほえる",
           "han_viet": "",
-          "meaning_vi": "sủa, tru"
+          "meaning_vi": "sủa, tru",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19221,6 +19573,7 @@
           "text": "がなくても（　）です。"
         }
       ],
+      "stem_gloss_vi": "Trời bắt đầu mưa, nhưng nhà tôi gần nên không có ô cũng chẳng sao.",
       "target": "（　）",
       "choices": [
         {
@@ -19280,7 +19633,8 @@
           "kanji_jp": "平気",
           "reading": "へいき",
           "han_viet": "BÌNH KHÍ",
-          "meaning_vi": "không sao"
+          "meaning_vi": "không sao",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19340,6 +19694,7 @@
           "text": "い。"
         }
       ],
+      "stem_gloss_vi": "Khi mệt vì công việc, tôi thường ăn ngoài vì ngại nấu bữa tối.",
       "target": "（　）",
       "choices": [
         {
@@ -19399,7 +19754,8 @@
           "kanji_jp": "めんどうくさい",
           "reading": "めんどうくさい",
           "han_viet": "",
-          "meaning_vi": "ngại làm, phiền phức"
+          "meaning_vi": "ngại làm, phiền phức",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19459,6 +19815,7 @@
           "text": "てしまう。"
         }
       ],
+      "stem_gloss_vi": "Đêm qua tôi hầu như không ngủ, nên hôm nay buồn ngủ đến mức ngáp liên tục.",
       "target": "（　）",
       "choices": [
         {
@@ -19518,7 +19875,8 @@
           "kanji_jp": "あくび",
           "reading": "あくび",
           "han_viet": "",
-          "meaning_vi": "ngáp"
+          "meaning_vi": "ngáp",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19567,6 +19925,7 @@
           "text": "は（　）です。"
         }
       ],
+      "stem_gloss_vi": "Vẫn còn vài chỗ trống, nên bây giờ vẫn có thể đặt chỗ.",
       "target": "（　）",
       "choices": [
         {
@@ -19626,7 +19985,8 @@
           "kanji_jp": "可能",
           "reading": "かのう",
           "han_viet": "KHẢ NĂNG",
-          "meaning_vi": "có thể"
+          "meaning_vi": "có thể",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19665,6 +20025,7 @@
           "text": "いです。"
         }
       ],
+      "stem_gloss_vi": "Máy tính của tôi cũ nên chạy chậm.",
       "target": "（　）",
       "choices": [
         {
@@ -19724,7 +20085,8 @@
           "kanji_jp": "動作",
           "reading": "どうさ",
           "han_viet": "ĐỘNG TÁC",
-          "meaning_vi": "sự vận hành, thao tác"
+          "meaning_vi": "sự vận hành, thao tác",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19788,6 +20150,7 @@
           "text": "みの（　）だ。"
         }
       ],
+      "stem_gloss_vi": "Hạn đăng ký buổi giới thiệu tuần tới là 12 giờ hôm nay.",
       "target": "（　）",
       "choices": [
         {
@@ -19847,7 +20210,8 @@
           "kanji_jp": "期限",
           "reading": "きげん",
           "han_viet": "KÌ HẠN",
-          "meaning_vi": "hạn chót"
+          "meaning_vi": "hạn chót",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19900,6 +20264,7 @@
           "text": "が（　）なる。"
         }
       ],
+      "stem_gloss_vi": "Sống ở nước ngoài rất vui, nhưng đôi lúc tôi thấy nhớ món ăn quê nhà.",
       "target": "（　）",
       "choices": [
         {
@@ -19959,7 +20324,8 @@
           "kanji_jp": "恋しく",
           "reading": "こいしく",
           "han_viet": "LUYẾN",
-          "meaning_vi": "nhớ nhung"
+          "meaning_vi": "nhớ nhung",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -19998,6 +20364,7 @@
           "text": "がどうなっているか、（　）してみてください。"
         }
       ],
+      "stem_gloss_vi": "Hãy thử tưởng tượng xem thế giới sẽ ra sao sau 100 năm.",
       "target": "（　）",
       "choices": [
         {
@@ -20057,7 +20424,8 @@
           "kanji_jp": "想像",
           "reading": "そうぞう",
           "han_viet": "TƯỞNG TƯỢNG",
-          "meaning_vi": "tưởng tượng"
+          "meaning_vi": "tưởng tượng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -20114,6 +20482,7 @@
           "text": "ってくれた。"
         }
       ],
+      "stem_gloss_vi": "Sáng nay khi tôi đi học, mẹ đứng ngoài ban công vẫy tay tiễn tôi.",
       "target": "（　）",
       "choices": [
         {
@@ -20173,7 +20542,8 @@
           "kanji_jp": "振って",
           "reading": "ふって",
           "han_viet": "CHẤN",
-          "meaning_vi": "vẫy"
+          "meaning_vi": "vẫy",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -20212,6 +20582,7 @@
           "text": "の（　）がなくなってしまった。"
         }
       ],
+      "stem_gloss_vi": "Vì lạnh, các ngón tay tôi bị mất cảm giác.",
       "target": "（　）",
       "choices": [
         {
@@ -20271,7 +20642,8 @@
           "kanji_jp": "感覚",
           "reading": "かんかく",
           "han_viet": "CẢM GIÁC",
-          "meaning_vi": "cảm giác"
+          "meaning_vi": "cảm giác",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -20338,6 +20710,7 @@
           "text": "う。"
         }
       ],
+      "stem_gloss_vi": "Tôi nghĩ đánh răng sau khi ăn là cách hiệu quả nhất để phòng sâu răng.",
       "target": "（　）",
       "choices": [
         {
@@ -20397,7 +20770,8 @@
           "kanji_jp": "効果的",
           "reading": "こうかてき",
           "han_viet": "HIỆU QUẢ ĐÍCH",
-          "meaning_vi": "hiệu quả"
+          "meaning_vi": "hiệu quả",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -20457,6 +20831,7 @@
           "text": "に（　）されている。"
         }
       ],
+      "stem_gloss_vi": "Hành lý được mang lên máy bay này bị giới hạn tối đa 20 kg mỗi người.",
       "target": "（　）",
       "choices": [
         {
@@ -20516,7 +20891,8 @@
           "kanji_jp": "制限",
           "reading": "せいげん",
           "han_viet": "CHẾ HẠN",
-          "meaning_vi": "giới hạn"
+          "meaning_vi": "giới hạn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -20562,6 +20938,7 @@
           "text": "で（　）みた。"
         }
       ],
+      "stem_gloss_vi": "Tôi không biết là đường hay muối nên thử liếm để nếm.",
       "target": "（　）",
       "choices": [
         {
@@ -20621,7 +20998,8 @@
           "kanji_jp": "なめて",
           "reading": "なめて",
           "han_viet": "",
-          "meaning_vi": "liếm"
+          "meaning_vi": "liếm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -20688,6 +21066,7 @@
           "text": "う。"
         }
       ],
+      "stem_gloss_vi": "Tôi hơi sốt và thấy người uể oải nên định nghỉ làm hôm nay.",
       "target": "（　）",
       "choices": [
         {
@@ -20747,7 +21126,8 @@
           "kanji_jp": "だるい",
           "reading": "だるい",
           "han_viet": "",
-          "meaning_vi": "uể oải"
+          "meaning_vi": "uể oải",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -20786,6 +21166,7 @@
           "text": "が（　）している。"
         }
       ],
+      "stem_gloss_vi": "Tuyết lớn khiến tàu ngừng chạy từ sáng.",
       "target": "（　）",
       "choices": [
         {
@@ -20845,7 +21226,8 @@
           "kanji_jp": "運休",
           "reading": "うんきゅう",
           "han_viet": "VẬN HƯU",
-          "meaning_vi": "ngừng vận hành chuyến"
+          "meaning_vi": "ngừng vận hành chuyến",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -20877,6 +21259,7 @@
           "text": "かったので、シャツが（　）でぬれてしまった。"
         }
       ],
+      "stem_gloss_vi": "Hôm nay nóng nên áo tôi ướt đẫm mồ hôi.",
       "target": "（　）",
       "choices": [
         {
@@ -20936,7 +21319,8 @@
           "kanji_jp": "あせ",
           "reading": "あせ",
           "han_viet": "",
-          "meaning_vi": "mồ hôi"
+          "meaning_vi": "mồ hôi",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21003,6 +21387,7 @@
           "text": "が（　）しまった。"
         }
       ],
+      "stem_gloss_vi": "Hôm qua tôi đi ngủ sớm, nhưng giữa đêm có tiếng động lớn làm tôi tỉnh giấc.",
       "target": "（　）",
       "choices": [
         {
@@ -21062,7 +21447,8 @@
           "kanji_jp": "覚めて",
           "reading": "さめて",
           "han_viet": "GIÁC",
-          "meaning_vi": "tỉnh giấc"
+          "meaning_vi": "tỉnh giấc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21115,6 +21501,7 @@
           "text": "かどうか（　）。"
         }
       ],
+      "stem_gloss_vi": "Anh Hayashi hay nói đùa nên chuyện ấy có thật hay không cũng đáng ngờ.",
       "target": "（　）",
       "choices": [
         {
@@ -21174,7 +21561,8 @@
           "kanji_jp": "あやしい",
           "reading": "あやしい",
           "han_viet": "",
-          "meaning_vi": "đáng ngờ"
+          "meaning_vi": "đáng ngờ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21224,6 +21612,7 @@
           "text": "にメールで（　）します。"
         }
       ],
+      "stem_gloss_vi": "Kết quả phỏng vấn hôm nay sẽ được thông báo qua email trong một tuần.",
       "target": "（　）",
       "choices": [
         {
@@ -21283,7 +21672,8 @@
           "kanji_jp": "通知",
           "reading": "つうち",
           "han_viet": "THÔNG TRI",
-          "meaning_vi": "thông báo"
+          "meaning_vi": "thông báo",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21329,6 +21719,7 @@
           "text": "つかる。"
         }
       ],
+      "stem_gloss_vi": "Anh tôi luôn mặc áo sặc sỡ nên từ xa cũng dễ thấy.",
       "target": "（　）",
       "choices": [
         {
@@ -21388,7 +21779,8 @@
           "kanji_jp": "派手な",
           "reading": "はでな",
           "han_viet": "PHÁI THỦ",
-          "meaning_vi": "sặc sỡ, nổi bật"
+          "meaning_vi": "sặc sỡ, nổi bật",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21437,6 +21829,7 @@
           "text": "してください。"
         }
       ],
+      "stem_gloss_vi": "Quy định cấm đỗ xe ở đây, xin hãy di chuyển xe ngay.",
       "target": "（　）",
       "choices": [
         {
@@ -21496,7 +21889,8 @@
           "kanji_jp": "禁止",
           "reading": "きんし",
           "han_viet": "CẤM CHỈ",
-          "meaning_vi": "cấm"
+          "meaning_vi": "cấm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21538,6 +21932,7 @@
           "text": "ててしまうのは（　）。"
         }
       ],
+      "stem_gloss_vi": "Áo khoác này cũ nhưng vẫn mặc được, vứt đi thì phí quá.",
       "target": "（　）",
       "choices": [
         {
@@ -21597,7 +21992,8 @@
           "kanji_jp": "もったいない",
           "reading": "もったいない",
           "han_viet": "",
-          "meaning_vi": "đáng tiếc, lãng phí"
+          "meaning_vi": "đáng tiếc, lãng phí",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21657,6 +22053,7 @@
           "text": "に（　）。"
         }
       ],
+      "stem_gloss_vi": "Tôi giấu quà sinh nhật của em trai trong góc tủ để em không tìm thấy trước ngày sinh nhật.",
       "target": "（　）",
       "choices": [
         {
@@ -21716,7 +22113,8 @@
           "kanji_jp": "隠した",
           "reading": "かくした",
           "han_viet": "ẨN",
-          "meaning_vi": "giấu"
+          "meaning_vi": "giấu",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21783,6 +22181,7 @@
           "text": "った。"
         }
       ],
+      "stem_gloss_vi": "Nhờ ảnh hưởng của một người bạn thích bóng chày, tôi cũng bắt đầu hứng thú với môn này.",
       "target": "（　）",
       "choices": [
         {
@@ -21842,7 +22241,8 @@
           "kanji_jp": "影響",
           "reading": "えいきょう",
           "han_viet": "ẢNH HƯỞNG",
-          "meaning_vi": "ảnh hưởng"
+          "meaning_vi": "ảnh hưởng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -21902,6 +22302,7 @@
           "text": "が（　）です。"
         }
       ],
+      "stem_gloss_vi": "Tôi hát dở nên rất ao ước được như những người hát hay.",
       "target": "（　）",
       "choices": [
         {
@@ -21961,7 +22362,8 @@
           "kanji_jp": "うらやましい",
           "reading": "うらやましい",
           "han_viet": "",
-          "meaning_vi": "ao ước được như, ghen tị"
+          "meaning_vi": "ao ước được như, ghen tị",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22010,6 +22412,7 @@
           "text": "ってきた。"
         }
       ],
+      "stem_gloss_vi": "Vì chỉ còn cách đích một đoạn ngắn, tôi cố chịu đau chân để chạy tới đây.",
       "target": "（　）",
       "choices": [
         {
@@ -22069,7 +22472,8 @@
           "kanji_jp": "我慢",
           "reading": "がまん",
           "han_viet": "NGÃ MẠN",
-          "meaning_vi": "chịu đựng"
+          "meaning_vi": "chịu đựng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22122,6 +22526,7 @@
           "text": "わない。"
         }
       ],
+      "stem_gloss_vi": "Anh Hayashi thường khá thụ động trong các cuộc họp nên ít phát biểu ý kiến.",
       "target": "（　）",
       "choices": [
         {
@@ -22181,7 +22586,8 @@
           "kanji_jp": "消極的",
           "reading": "しょうきょくてき",
           "han_viet": "TIÊU CỰC ĐÍCH",
-          "meaning_vi": "thụ động, thiếu chủ động"
+          "meaning_vi": "thụ động, thiếu chủ động",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22245,6 +22651,7 @@
           "text": "きます。"
         }
       ],
+      "stem_gloss_vi": "Xe buýt này rời ga, đi qua thư viện rồi tới bảo tàng mỹ thuật.",
       "target": "（　）",
       "choices": [
         {
@@ -22304,7 +22711,8 @@
           "kanji_jp": "経由",
           "reading": "けいゆ",
           "han_viet": "KINH DO",
-          "meaning_vi": "đi qua, quá cảnh"
+          "meaning_vi": "đi qua, quá cảnh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22364,6 +22772,7 @@
           "text": "くのを（　）。"
         }
       ],
+      "stem_gloss_vi": "Tôi rất muốn đi hòa nhạc của ca sĩ yêu thích, nhưng vé quá đắt nên đành từ bỏ.",
       "target": "（　）",
       "choices": [
         {
@@ -22423,7 +22832,8 @@
           "kanji_jp": "あきらめた",
           "reading": "あきらめた",
           "han_viet": "",
-          "meaning_vi": "từ bỏ"
+          "meaning_vi": "từ bỏ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22476,6 +22886,7 @@
           "text": "らしくて、とても（　）した。"
         }
       ],
+      "stem_gloss_vi": "Cảnh nhìn từ đỉnh núi quá đẹp khiến tôi rất xúc động.",
       "target": "（　）",
       "choices": [
         {
@@ -22535,7 +22946,8 @@
           "kanji_jp": "感動",
           "reading": "かんどう",
           "han_viet": "CẢM ĐỘNG",
-          "meaning_vi": "xúc động"
+          "meaning_vi": "xúc động",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22595,6 +23007,7 @@
           "text": "っている。"
         }
       ],
+      "stem_gloss_vi": "Cửa hàng này bán xe cũ đã qua sử dụng.",
       "target": "（　）",
       "choices": [
         {
@@ -22654,7 +23067,8 @@
           "kanji_jp": "中古",
           "reading": "ちゅうこ",
           "han_viet": "TRUNG CỔ",
-          "meaning_vi": "đã qua sử dụng"
+          "meaning_vi": "đã qua sử dụng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22717,6 +23131,7 @@
           "text": "にうれしい。"
         }
       ],
+      "stem_gloss_vi": "Lần trước thua trận nên tôi rất ấm ức, còn lần này thắng được nên thật sự vui.",
       "target": "（　）",
       "choices": [
         {
@@ -22776,7 +23191,8 @@
           "kanji_jp": "くやしかった",
           "reading": "くやしかった",
           "han_viet": "",
-          "meaning_vi": "tiếc nuối, cay cú"
+          "meaning_vi": "tiếc nuối, cay cú",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22808,6 +23224,7 @@
           "text": "までの（　）はどのくらいですか。"
         }
       ],
+      "stem_gloss_vi": "Từ đây đến tòa thị chính là bao xa?",
       "target": "（　）",
       "choices": [
         {
@@ -22867,7 +23284,8 @@
           "kanji_jp": "距離",
           "reading": "きょり",
           "han_viet": "CỰ LY",
-          "meaning_vi": "khoảng cách"
+          "meaning_vi": "khoảng cách",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -22902,6 +23320,7 @@
           "text": "を（　）ください。"
         }
       ],
+      "stem_gloss_vi": "Sau khi tắm, hãy dùng chiếc khăn này lau người.",
       "target": "（　）",
       "choices": [
         {
@@ -22961,7 +23380,8 @@
           "kanji_jp": "ふいて",
           "reading": "ふいて",
           "han_viet": "",
-          "meaning_vi": "lau"
+          "meaning_vi": "lau",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23007,6 +23427,7 @@
           "text": "われてしまった。"
         }
       ],
+      "stem_gloss_vi": "Vì giao hàng chậm nên tôi bị khách phàn nàn.",
       "target": "（　）",
       "choices": [
         {
@@ -23066,7 +23487,8 @@
           "kanji_jp": "文句",
           "reading": "もんく",
           "han_viet": "VĂN CÚ",
-          "meaning_vi": "lời phàn nàn"
+          "meaning_vi": "lời phàn nàn",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23126,6 +23548,7 @@
           "text": "れます。"
         }
       ],
+      "stem_gloss_vi": "Từ nhà tôi đến ga là đường dốc nên đi bộ tới ga thấy mệt.",
       "target": "（　）",
       "choices": [
         {
@@ -23185,7 +23608,8 @@
           "kanji_jp": "坂道",
           "reading": "さかみち",
           "han_viet": "BẢN ĐẠO",
-          "meaning_vi": "đường dốc"
+          "meaning_vi": "đường dốc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23231,6 +23655,7 @@
           "text": "をノートに（　）した。"
         }
       ],
+      "stem_gloss_vi": "Tôi ghi kết quả thí nghiệm vào sổ để sau này viết báo cáo.",
       "target": "（　）",
       "choices": [
         {
@@ -23290,7 +23715,8 @@
           "kanji_jp": "記録",
           "reading": "きろく",
           "han_viet": "KÍ LỤC",
-          "meaning_vi": "ghi chép"
+          "meaning_vi": "ghi chép",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23336,6 +23762,7 @@
           "text": "って（　）をしてください。"
         }
       ],
+      "stem_gloss_vi": "Sau khi rửa tay, hãy dùng chiếc cốc đó để súc miệng.",
       "target": "（　）",
       "choices": [
         {
@@ -23395,7 +23822,8 @@
           "kanji_jp": "うがい",
           "reading": "うがい",
           "han_viet": "",
-          "meaning_vi": "súc miệng"
+          "meaning_vi": "súc miệng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23449,6 +23877,7 @@
           "text": "かった。"
         }
       ],
+      "stem_gloss_vi": "Rạp chiếu phim tôi đi cùng bạn hôm qua rất vắng nên còn nhiều ghế trống.",
       "target": "（　）",
       "choices": [
         {
@@ -23508,7 +23937,8 @@
           "kanji_jp": "空席",
           "reading": "くうせき",
           "han_viet": "KHÔNG TỊCH",
-          "meaning_vi": "ghế trống"
+          "meaning_vi": "ghế trống",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23555,6 +23985,7 @@
           "text": "うつもりです。"
         }
       ],
+      "stem_gloss_vi": "Gần đây máy giặt hoạt động không ổn, nên tôi định mua cái mới.",
       "target": "（　）",
       "choices": [
         {
@@ -23614,7 +24045,8 @@
           "kanji_jp": "調子",
           "reading": "ちょうし",
           "han_viet": "ĐIỀU TỬ",
-          "meaning_vi": "tình trạng hoạt động"
+          "meaning_vi": "tình trạng hoạt động",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23667,6 +24099,7 @@
           "text": "（　）した。"
         }
       ],
+      "stem_gloss_vi": "Để ngày mai phát biểu mà không nhìn ghi chú, tôi đã học thuộc toàn bộ bài.",
       "target": "（　）",
       "choices": [
         {
@@ -23726,7 +24159,8 @@
           "kanji_jp": "暗記",
           "reading": "あんき",
           "han_viet": "ÁM KÍ",
-          "meaning_vi": "học thuộc"
+          "meaning_vi": "học thuộc",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23800,6 +24234,7 @@
           "text": "じてしまった。"
         }
       ],
+      "stem_gloss_vi": "Vì đột ngột từ chỗ tối bước ra chỗ sáng nên tôi chói mắt và nhắm mắt lại.",
       "target": "（　）",
       "choices": [
         {
@@ -23859,7 +24294,8 @@
           "kanji_jp": "まぶしくて",
           "reading": "まぶしくて",
           "han_viet": "",
-          "meaning_vi": "chói mắt"
+          "meaning_vi": "chói mắt",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -23926,6 +24362,7 @@
           "text": "たちからとても（　）されている。"
         }
       ],
+      "stem_gloss_vi": "Ông tôi làm việc cho làng nhiều năm nên rất được dân làng kính trọng.",
       "target": "（　）",
       "choices": [
         {
@@ -23985,7 +24422,8 @@
           "kanji_jp": "尊敬",
           "reading": "そんけい",
           "han_viet": "TÔN KÍNH",
-          "meaning_vi": "kính trọng"
+          "meaning_vi": "kính trọng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24027,6 +24465,7 @@
           "text": "みを（　）ことができるそうです。"
         }
       ],
+      "stem_gloss_vi": "Nghe nói thuốc này có thể làm dịu cơn đau răng.",
       "target": "（　）",
       "choices": [
         {
@@ -24086,7 +24525,8 @@
           "kanji_jp": "抑える",
           "reading": "おさえる",
           "han_viet": "ỨC",
-          "meaning_vi": "kiềm, làm dịu"
+          "meaning_vi": "kiềm, làm dịu",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24146,6 +24586,7 @@
           "text": "らせることができる。"
         }
       ],
+      "stem_gloss_vi": "Nhờ công nghệ hiện nay, ngay cả mùa không có tuyết cũng có thể tạo tuyết rơi nhân tạo.",
       "target": "（　）",
       "choices": [
         {
@@ -24205,7 +24646,8 @@
           "kanji_jp": "人工的に",
           "reading": "じんこうてきに",
           "han_viet": "NHÂN CÔNG ĐÍCH",
-          "meaning_vi": "một cách nhân tạo"
+          "meaning_vi": "một cách nhân tạo",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24244,6 +24686,7 @@
           "text": "（　）だ。"
         }
       ],
+      "stem_gloss_vi": "Phòng của tôi hướng đông.",
       "target": "（　）",
       "choices": [
         {
@@ -24303,7 +24746,8 @@
           "kanji_jp": "向き",
           "reading": "むき",
           "han_viet": "HƯỚNG",
-          "meaning_vi": "hướng về"
+          "meaning_vi": "hướng về",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24324,6 +24768,7 @@
           "text": "このオレンジはアメリカ（　）です。"
         }
       ],
+      "stem_gloss_vi": "Quả cam này có xuất xứ từ Mỹ.",
       "target": "（　）",
       "choices": [
         {
@@ -24383,7 +24828,8 @@
           "kanji_jp": "産",
           "reading": "さん",
           "han_viet": "SẢN",
-          "meaning_vi": "sản xuất, xuất xứ"
+          "meaning_vi": "sản xuất, xuất xứ",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24422,6 +24868,7 @@
           "text": "いしたら、（　）くれました。"
         }
       ],
+      "stem_gloss_vi": "Tôi nhờ anh Satō làm việc đó và anh ấy đã nhận lời.",
       "target": "（　）",
       "choices": [
         {
@@ -24481,7 +24928,8 @@
           "kanji_jp": "引き受けて",
           "reading": "ひきうけて",
           "han_viet": "DẪN THỤ",
-          "meaning_vi": "nhận làm"
+          "meaning_vi": "nhận làm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24523,6 +24971,7 @@
           "text": "を（　）ことにした。"
         }
       ],
+      "stem_gloss_vi": "Chúng tôi quyết định làm áp phích kêu gọi mọi người tham gia đại hội thể thao.",
       "target": "（　）",
       "choices": [
         {
@@ -24582,7 +25031,8 @@
           "kanji_jp": "呼びかける",
           "reading": "よびかける",
           "han_viet": "HÔ",
-          "meaning_vi": "kêu gọi"
+          "meaning_vi": "kêu gọi",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24628,6 +25078,7 @@
           "text": "だ。"
         }
       ],
+      "stem_gloss_vi": "Anh Yamaguchi là người có thể hành động bình tĩnh trong mọi tình huống.",
       "target": "（　）",
       "choices": [
         {
@@ -24687,7 +25138,8 @@
           "kanji_jp": "落ちついて",
           "reading": "おちついて",
           "han_viet": "LẠC",
-          "meaning_vi": "bình tĩnh"
+          "meaning_vi": "bình tĩnh",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24740,6 +25192,7 @@
           "text": "くことにした。"
         }
       ],
+      "stem_gloss_vi": "Chúng tôi quyết định hẹn gặp ở ga rồi cùng đi ăn.",
       "target": "（　）",
       "choices": [
         {
@@ -24799,7 +25252,8 @@
           "kanji_jp": "待ち合わせて",
           "reading": "まちあわせて",
           "han_viet": "ĐÃI HỢP",
-          "meaning_vi": "hẹn gặp"
+          "meaning_vi": "hẹn gặp",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24863,6 +25317,7 @@
           "text": "してください。"
         }
       ],
+      "stem_gloss_vi": "Hạn đăng ký là thứ Hai tuần sau, hãy nộp đơn trước hoặc đúng hạn đó.",
       "target": "（　）",
       "choices": [
         {
@@ -24922,7 +25377,8 @@
           "kanji_jp": "締め切り",
           "reading": "しめきり",
           "han_viet": "ĐẾ THIẾT",
-          "meaning_vi": "hạn chót"
+          "meaning_vi": "hạn chót",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -24972,6 +25428,7 @@
           "text": "を（　）。"
         }
       ],
+      "stem_gloss_vi": "Vì được bạn nhờ, tôi đã nhận làm người dẫn chương trình cho đám cưới.",
       "target": "（　）",
       "choices": [
         {
@@ -25031,7 +25488,8 @@
           "kanji_jp": "引き受けた",
           "reading": "ひきうけた",
           "han_viet": "DẪN THỤ",
-          "meaning_vi": "nhận đảm nhiệm"
+          "meaning_vi": "nhận đảm nhiệm",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25059,6 +25517,7 @@
           "text": "（　）にアンケートをした。"
         }
       ],
+      "stem_gloss_vi": "Chúng tôi đã khảo sát những người thường dùng và ưa thích mẫu sofa này.",
       "target": "（　）",
       "choices": [
         {
@@ -25118,7 +25577,8 @@
           "kanji_jp": "者",
           "reading": "しゃ",
           "han_viet": "GIẢ",
-          "meaning_vi": "người thực hiện, đối tượng"
+          "meaning_vi": "người thực hiện, đối tượng",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25185,6 +25645,7 @@
           "text": "っている。"
         }
       ],
+      "stem_gloss_vi": "Tôi định cố gắng học ở trường này để trang bị kiến thức và kỹ năng. Dịch theo cách hiểu dự kiến.",
       "target": "（　）",
       "choices": [
         {
@@ -25244,7 +25705,8 @@
           "kanji_jp": "身につけたい",
           "reading": "みにつけたい",
           "han_viet": "THÂN",
-          "meaning_vi": "muốn tiếp thu, trang bị"
+          "meaning_vi": "muốn tiếp thu, trang bị",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25284,6 +25746,7 @@
           "text": "めるつもりだ。"
         }
       ],
+      "stem_gloss_vi": "Về chuyện du học, tôi định trao đổi kỹ với bố mẹ rồi mới quyết định.",
       "target": "（　）",
       "choices": [
         {
@@ -25343,7 +25806,8 @@
           "kanji_jp": "話し合って",
           "reading": "はなしあって",
           "han_viet": "THOẠI HỢP",
-          "meaning_vi": "bàn bạc với nhau"
+          "meaning_vi": "bàn bạc với nhau",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25399,6 +25863,7 @@
           "text": "ですよ。"
         }
       ],
+      "stem_gloss_vi": "Đường này hẹp nên vượt xe phía trước rất nguy hiểm.",
       "target": "（　）",
       "choices": [
         {
@@ -25458,7 +25923,8 @@
           "kanji_jp": "追い越す",
           "reading": "おいこす",
           "han_viet": "TRUY VIỆT",
-          "meaning_vi": "vượt qua"
+          "meaning_vi": "vượt qua",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25514,6 +25980,7 @@
           "text": "きい。"
         }
       ],
+      "stem_gloss_vi": "Mùa này, chênh lệch nhiệt độ ban ngày và ban đêm rất lớn.",
       "target": "（　）",
       "choices": [
         {
@@ -25573,7 +26040,8 @@
           "kanji_jp": "差",
           "reading": "さ",
           "han_viet": "SAI",
-          "meaning_vi": "chênh lệch"
+          "meaning_vi": "chênh lệch",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25612,6 +26080,7 @@
           "text": "しました。"
         }
       ],
+      "stem_gloss_vi": "Tôi hẹn hò với chồng tôi ba năm rồi mới kết hôn.",
       "target": "（　）",
       "choices": [
         {
@@ -25671,7 +26140,8 @@
           "kanji_jp": "付き合って",
           "reading": "つきあって",
           "han_viet": "PHÓ HỢP",
-          "meaning_vi": "hẹn hò, qua lại"
+          "meaning_vi": "hẹn hò, qua lại",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25738,6 +26208,7 @@
           "text": "する（　）だ。"
         }
       ],
+      "stem_gloss_vi": "Người trước đã trình bày xong nên tiếp theo đến lượt tôi.",
       "target": "（　）",
       "choices": [
         {
@@ -25797,7 +26268,8 @@
           "kanji_jp": "番",
           "reading": "ばん",
           "han_viet": "PHIÊN",
-          "meaning_vi": "lượt, phiên"
+          "meaning_vi": "lượt, phiên",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25825,6 +26297,7 @@
           "text": "はとても（　）がいいので、ほとんどけんかをしないそうです。"
         }
       ],
+      "stem_gloss_vi": "Hai anh em ấy rất hòa thuận nên hầu như không cãi nhau.",
       "target": "（　）",
       "choices": [
         {
@@ -25884,7 +26357,8 @@
           "kanji_jp": "仲",
           "reading": "なか",
           "han_viet": "TRỌNG",
-          "meaning_vi": "mối quan hệ, tình thân"
+          "meaning_vi": "mối quan hệ, tình thân",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -25930,6 +26404,7 @@
           "text": "を（　）。"
         }
       ],
+      "stem_gloss_vi": "Tôi lấy chìa khóa từ trong túi ra để mở cửa nhà.",
       "target": "（　）",
       "choices": [
         {
@@ -25989,7 +26464,8 @@
           "kanji_jp": "取り出した",
           "reading": "とりだした",
           "han_viet": "THỦ XUẤT",
-          "meaning_vi": "lấy ra"
+          "meaning_vi": "lấy ra",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -26045,6 +26521,7 @@
           "text": "はいませんか。"
         }
       ],
+      "stem_gloss_vi": "Có ai nghĩ ra cách hay để giải quyết vấn đề này không?",
       "target": "（　）",
       "choices": [
         {
@@ -26104,7 +26581,8 @@
           "kanji_jp": "思いついた",
           "reading": "おもいついた",
           "han_viet": "TƯ",
-          "meaning_vi": "nghĩ ra"
+          "meaning_vi": "nghĩ ra",
+          "meaning_en": null
         }
       ],
       "source_notes": [
@@ -26181,6 +26659,7 @@
           "text": "い（　）ができている。"
         }
       ],
+      "stem_gloss_vi": "Quán này rất nổi tiếng, trước cửa lúc nào cũng có hàng dài người chờ mở cửa.",
       "target": "（　）",
       "choices": [
         {
@@ -26240,7 +26719,8 @@
           "kanji_jp": "列",
           "reading": "れつ",
           "han_viet": "LIỆT",
-          "meaning_vi": "hàng, dãy"
+          "meaning_vi": "hàng, dãy",
+          "meaning_en": null
         }
       ],
       "source_notes": [

@@ -263,10 +263,15 @@ body.study-flash-active #study-flash-fab{display:none !important}
 /* Answer facts are revealed only after a graded response. */
 .study-answer-summary{margin-top:12px;padding:12px 14px;border-left:3px solid var(--green);border-radius:0 10px 10px 0;background:var(--green-bg)}
 .study-card .study-answer-label{margin:0;font-size:12px;font-weight:750;color:var(--green)}
-.study-card .study-answer-word{margin:8px 0 10px;font-size:25px;line-height:2.1;color:var(--text);font-weight:700}
+.study-card .study-answer-head{margin:8px 0 10px;font-size:25px;line-height:2.1;color:var(--text);font-weight:700;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 4px}
+.study-card .study-answer-key{flex:0 0 auto}
+.study-card .study-answer-word{margin:0;font-size:inherit;line-height:inherit;color:inherit;font-weight:inherit}
 .study-answer-word ruby{ruby-position:over;ruby-align:center}.study-answer-word rt{font-size:.55em;font-weight:400;color:var(--muted)}
 .study-card .study-answer-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 12px;margin:0;font-size:14px;line-height:1.7}
+.study-card .study-answer-extra{margin-top:12px;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--green) 28%,var(--line))}
+.study-card .study-answer-facts dt{color:var(--muted);font-size:12px;font-weight:650}
 .study-card .study-answer-facts dt,.study-card .study-answer-facts dd{margin:0;line-height:1.7}
+.study-card .study-answer-facts dd{overflow-wrap:anywhere}
 
 /* Preserve the existing flow outside desktop sessions. */
 .study-question-content{display:contents}
@@ -291,8 +296,9 @@ body.study-flash-active #study-flash-fab{display:none !important}
   .study-session-card>.study-answer-reveal{grid-area:answer;min-width:0}
   .study-session-card .study-answer-summary{margin:0;padding:14px 16px}
   .study-session-card .study-answer-label{font-size:13px}
-  .study-session-card .study-answer-word{font-size:34px;line-height:1.9;margin:6px 0 10px}
+  .study-session-card .study-answer-head{font-size:34px;line-height:1.9;margin:6px 0 10px}
   .study-session-card .study-answer-facts{font-size:18px;gap:6px 12px}
+  .study-session-card .study-answer-facts dt{font-size:13px}
   .study-session-card>.study-explain-toggle{grid-area:explain;justify-self:start;margin:0;font-size:16px;min-height:44px}
   .study-session-card .study-star-hint{font-size:16px;line-height:1.7;margin:10px 0}
   .study-session-card .study-section{font-size:14px;line-height:1.6}

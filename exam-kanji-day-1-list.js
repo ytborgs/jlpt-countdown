@@ -1,4 +1,4 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=61';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=62';
 
 const topicId = 'exam-kanji-day-1-list';
 const entries = [...document.querySelectorAll('main .entry')];

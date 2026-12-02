@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=61';
-import { topicCatalogProgress } from './study-storage.js?v=61';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=61';
+import { createGrammarCard, createRubyText } from './grammar.js?v=62';
+import { topicCatalogProgress } from './study-storage.js?v=62';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=62';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -25,27 +25,89 @@ export const filterStudy = (items, query) =>
 export const topicNotice = topic =>
   (topic.notice || '').replace(/(?:Cần )?UI type=reading(?: \(xem PROMPT\))?\.\s*/g, '');
 
+/** Pull sentence gloss from structured field or explanation text. */
+export function sentenceGloss(item) {
+  const direct = (item.stem_gloss_vi || item.question_trans || '').trim();
+  if (direct) return direct;
+  const match = String(item.explanation || '').match(/^Dịch:\s*(.+)$/m);
+  return match ? match[1].trim() : '';
+}
+
+/** One-line tip for quick reveal (not the full modal detail). */
+export function quickExplanation(item) {
+  const notes = Array.isArray(item.source_notes)
+    ? item.source_notes.map(note => String(note || '').trim()).filter(Boolean)
+    : [];
+  if (notes.length) return notes[0];
+  const lines = String(item.explanation || '')
+    .split('\n')
+    .map(line => line.trim())
+    .filter(Boolean)
+    .filter(line => !/^(Đáp án theo tài liệu|Câu:|Dịch:)/.test(line));
+  return lines[0] || '';
+}
+
 /** Source-backed answer facts, mounted only after a graded selection. */
 export function createAnswerSummary(item) {
-  if (!hasAnswer(item) || !Array.isArray(item.answer_details)) return null;
-  const rows = item.answer_details.filter(row => row && isCorrectAnswer(item, row.key) && row.kanji_jp);
-  if (!rows.length) return null;
+  if (!hasAnswer(item)) return null;
+  const answers = (item.choices || []).filter(choice => isCorrectAnswer(item, choice.key));
+  if (!answers.length) return null;
+  const detailsByKey = Object.fromEntries(
+    (Array.isArray(item.answer_details) ? item.answer_details : [])
+      .filter(row => row && row.key != null)
+      .map(row => [String(row.key), row])
+  );
+  const analysisByKey = Object.fromEntries(
+    (Array.isArray(item.choice_analyses) ? item.choice_analyses : [])
+      .filter(row => row && row.key != null)
+      .map(row => [String(row.key), row])
+  );
   const summary = el('div', '', 'study-answer-summary');
   summary.append(el('p', 'Đáp án đúng', 'study-answer-label'));
   const seen = new Set();
-  for (const row of rows) {
-    const signature = JSON.stringify([row.kanji_jp, row.reading, row.han_viet, row.meaning_vi]);
+  for (const choice of answers) {
+    const key = String(choice.key);
+    const detail = detailsByKey[key] || {};
+    const analysis = analysisByKey[key] || {};
+    const jp = (detail.kanji_jp || choice.text_jp || '').trim();
+    const reading = (detail.reading || '').trim();
+    const hanViet = (detail.han_viet || '').trim();
+    const meaning = (detail.meaning_vi || analysis.meaning_vi || item.meaning_vi || '').trim();
+    const meaningEn = (detail.meaning_en || analysis.meaning_en || item.meaning_en || '').trim();
+    const signature = JSON.stringify([key, jp, reading, hanViet, meaning, meaningEn]);
     if (seen.has(signature)) continue;
     seen.add(signature);
-    summary.append(createRubyText('p', row.kanji_jp,
-      row.reading ? [{ text: row.kanji_jp, reading: row.reading }] : undefined, 'study-answer-word'));
+    const head = el('p', '', 'study-answer-head');
+    head.append(el('span', key + '. ', 'study-answer-key'));
+    head.append(createRubyText(
+      'span',
+      jp || key,
+      reading && jp ? [{ text: jp, reading }] : undefined,
+      'study-answer-word'
+    ));
+    summary.append(head);
     const facts = el('dl', '', 'study-answer-facts');
     for (const [label, value, lang] of [
-      ['Cách đọc', row.reading, 'ja'], ['Hán–Việt', row.han_viet], ['Nghĩa', row.meaning_vi],
+      ['Cách đọc', reading, 'ja'],
+      ['Hán–Việt', hanViet],
+      ['Nghĩa', meaning],
+      ['English', meaningEn, 'en'],
     ]) {
       if (value) facts.append(el('dt', label), el('dd', value, '', lang));
     }
-    summary.append(facts);
+    if (facts.childNodes.length) summary.append(facts);
+  }
+  const gloss = sentenceGloss(item);
+  const tip = quickExplanation(item);
+  if (gloss || tip) {
+    const extra = el('dl', '', 'study-answer-facts study-answer-extra');
+    if (gloss) {
+      extra.append(el('dt', 'Dịch câu'), el('dd', gloss));
+    }
+    if (tip) {
+      extra.append(el('dt', 'Giải thích'), el('dd', tip));
+    }
+    summary.append(extra);
   }
   return summary;
 }
@@ -449,14 +511,20 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
         resultBadge.className = 'study-result ' + (correct ? 'study-result-ok' : 'study-result-bad');
         resultBadge.textContent = correct ? '✓ Đúng' : '✗ Sai';
         resultBadge.hidden = false;
-        const answerLead = isStar
-          ? (correct ? 'Chính xác. Phương án tại ★: ' : 'Chưa đúng. Phương án tại ★: ')
-          : (correct ? 'Chính xác. ' : 'Chưa đúng. Đáp án: ');
-        feedback.textContent = answerLead + answers.map(option => option.key + '. ' + option.text_jp).join(' / ') + '. ' + (item.meaning_vi || '');
+        // Keep status short; answer + nghĩa + tip live in the reveal panel.
+        if (isStar) {
+          const answerLead = correct ? 'Chính xác. Phương án tại ★: ' : 'Chưa đúng. Phương án tại ★: ';
+          feedback.textContent = answerLead + answers.map(option => option.key + '. ' + option.text_jp).join(' / ') + '.';
+        } else {
+          feedback.textContent = correct ? 'Chính xác.' : 'Chưa đúng.';
+        }
         const summary = createAnswerSummary(item);
         if (summary) {
           answerSummary.replaceChildren(summary);
           answerSummary.hidden = false;
+        } else {
+          answerSummary.replaceChildren();
+          answerSummary.hidden = true;
         }
         showExplanation(String(choice.key));
         if (!restoring) onSelect(item, String(choice.key));

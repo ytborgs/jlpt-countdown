@@ -89,7 +89,8 @@ Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; k
 | [Ngày 1 - Trắc nghiệm kanji: tài liệu đọc](https://ytborgs.github.io/jlpt-countdown/exam-kanji-day-1.html) | 215 câu với đáp án/chú giải hiển thị sẵn. | Đọc ôn, chuyển mốc câu và bấm Ôn nhanh để làm bài. |
 | [Ngày 1 - Trắc nghiệm kanji: làm bài](https://ytborgs.github.io/jlpt-countdown/study.html#kanji-day-1-quiz) | 215 câu, dùng hệ thống practice chung. | Lọc câu sai, Phiên, giải thích; sau chọn hiện Kanji, cách đọc, Hán–Việt và nghĩa của đáp án đúng. |
 | [Ngày 2 - Danh sách từ vựng](https://ytborgs.github.io/jlpt-countdown/exam-vocab-day-2.html) | 540 từ; 496 mục hiện có Hán–Việt; giữ cách đọc, nghĩa và XH theo dữ liệu. | Đã nhớ từng từ và bộ đếm; desktop 3 cột từ 900px, mobile một cột với Kanji 26px, XH sát phải. |
-| Ngày 2 - Trắc nghiệm từ vựng | **Sắp có**, chưa có bộ đề để làm bài. | Không coi danh sách từ vựng là bộ trắc nghiệm đã triển khai. |
+| [Ngày 2 - Trắc nghiệm từ vựng: tài liệu đọc](https://ytborgs.github.io/jlpt-countdown/exam-vocab-day-2-quiz.html) | 240 câu MCQ; HV IN HOA; katakana kèm EN khi có. | Đọc ôn đáp án/chú giải; chuyển sang Ôn nhanh để làm bài. |
+| [Ngày 2 - Trắc nghiệm từ vựng: làm bài](https://ytborgs.github.io/jlpt-countdown/study.html#vocab-day-2-quiz) | 240 câu, practice chung (Phiên / 2 phiên). | Sau khi chọn: hiện ngay đáp án đúng + nghĩa + giải thích ngắn; bấm **Xem giải thích** nếu muốn chi tiết. |
 
 **Đã nhớ** trên hai trang danh sách được lưu riêng theo từng trang, không tự chuyển thành điểm trắc nghiệm. Nhãn **XH** được giữ theo tài liệu nguồn, không phải số lần người dùng đã ôn.
 

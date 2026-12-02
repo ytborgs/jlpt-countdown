@@ -310,6 +310,7 @@ def build_quiz_item(q: dict) -> dict:
                     "reading": option_reading(detail.get("jp_furi") or ""),
                     "han_viet": hv,
                     "meaning_vi": meaning or None,
+                    "meaning_en": meaning_en or None,
                 }
             )
         choices.append({"key": key, "text_jp": face})
@@ -347,6 +348,7 @@ def build_quiz_item(q: dict) -> dict:
     )
     if notes:
         explanation += "\n" + "\n".join(notes)
+    stem_gloss = (q.get("question_trans") or "").strip()
     item = {
         "id": f"vocab-day-2-q-{no:03d}",
         "type": "practice",
@@ -355,6 +357,7 @@ def build_quiz_item(q: dict) -> dict:
         "mondai": q.get("mondai"),
         "stem_jp": stem_jp,
         "stem_ruby": stem_ruby,
+        "stem_gloss_vi": stem_gloss or None,
         "target": target,
         "choices": choices,
         "correct_answer": answers[0],
