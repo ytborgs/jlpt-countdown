@@ -17,7 +17,7 @@
   "notes": [
     "Extract từ PDF đáp án Kanji ôn tủ ngày 1.",
     "File tên 300 nhưng nội dung PDF ghi 282 mục — giữ đúng 282.",
-    "Hán Việt lấy từ cột HV trong PDF (title-case).",
+    "Hán Việt lấy từ cột HV trong PDF (IN HOA).",
     "Chuẩn hóa Kangxi radical → kanji Nhật (kèm 黑→黒).",
     "HTML review: exam-kanji-day-1-list.html."
   ],

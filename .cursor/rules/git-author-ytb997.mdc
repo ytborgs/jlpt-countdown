@@ -28,4 +28,4 @@ Khi hoàn thành một thay đổi trên branch feature (trừ khi user bảo d�
 4. Merge PR (`gh pr merge --merge` hoặc squash nếu repo đang dùng squash — ưu tiên cùng kiểu PR gần đây).
 5. Trả URL PR / merge cho user.
 
-Không force-push `main`. Không merge nếu CI/check bắt buộc đang fail (trừ khi user yêu cầu rõ).
+Không force-push `main` **trừ khi** user yêu cầu rõ (vd. scrub history / gỡ path cá nhân đã lọt). Không merge nếu CI/check bắt buộc đang fail (trừ khi user yêu cầu rõ).

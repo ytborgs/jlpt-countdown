@@ -13,3 +13,14 @@
 - Giữ ID/key lưu tiến độ và thông tin nguồn đáp án; không tự bổ sung đáp án chưa có căn cứ.
 - Với trang được sinh từ script, sửa generator và giữ các liên kết CSS/JS để không mất layout hoặc ghi nhớ khi tái tạo.
 - Chạy kiểm tra phù hợp với thay đổi; xem `.github/workflows/pages.yml` để biết các bước CI hiện tại. Không commit `_work` hoặc runtime cục bộ.
+
+## Không lộ thông tin cá nhân / tổ chức
+
+- Không hardcode path máy, username, tên tổ chức/trung tâm vào code, data, README hay commit.
+- PDF/JSON nguồn local: env (`N3_VOCAB_DAY2_PDF_DIR`, `N3_VOCAB_DAY2_DATA`, `N3_KANJI_DAY1_PDF_DIR`, …) hoặc `study-materials/` trong repo.
+- Chi tiết: `.cursor/rules/repo-hygiene-exam-prep.mdc`.
+
+## Ôn tủ — Hán Việt & katakana
+
+- HV trên HTML/JSON ôn tủ: **IN HOA** (giữ casing nguồn; không title-case khi render).
+- Mục katakana: thêm tiếng Anh (`meaning_en`, `lang="en"`) khi nguồn có; không bịa.

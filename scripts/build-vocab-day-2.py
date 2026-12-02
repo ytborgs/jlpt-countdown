@@ -31,24 +31,25 @@ KANJI_RE = re.compile(r"[\u3400-\u9fff々]")
 EXTRA_HV_PATH = ROOT / "scripts" / "data" / "hanviet-chars-extra.json"
 
 
-def title_hv(syllable: str) -> str:
+def upper_hv(syllable: str) -> str:
+    """Normalize one HV syllable to FULL UPPERCASE (N3 / exam-prep rule)."""
     s = syllable.strip()
     if not s:
         return ""
     # Single-char dictionaries sometimes append gloss words ("NIỆM Ý").
     s = s.split()[0]
-    return s[:1].upper() + s[1:].lower()
+    return s.upper()
 
 
 # Overrides for known-bad / incomplete entries in study-data/kanji.json.
 HV_CORRECTIONS = {
-    "希": "Hy",
-    "坂": "Bản",
+    "希": "HY",
+    "坂": "BẢN",
 }
 
 
 def load_char_hv() -> dict[str, str]:
-    """Char → Hán Việt (title case). kanji.json < extra map < corrections."""
+    """Char → Hán Việt (UPPERCASE). kanji.json < extra map < corrections."""
     out: dict[str, str] = {}
     kanji_path = ROOT / "study-data" / "kanji.json"
     if kanji_path.exists():
@@ -58,15 +59,15 @@ def load_char_hv() -> dict[str, str]:
             ch = row.get("kanji_jp") or row.get("character") or row.get("kanji")
             hv = row.get("han_viet")
             if ch and len(ch) == 1 and hv:
-                out[ch] = title_hv(str(hv))
+                out[ch] = upper_hv(str(hv))
     if EXTRA_HV_PATH.exists():
         extra = json.loads(EXTRA_HV_PATH.read_text(encoding="utf-8"))
         for ch, hv in extra.items():
             if not hv:
                 continue
-            out[ch] = title_hv(str(hv))
+            out[ch] = upper_hv(str(hv))
     for ch, hv in HV_CORRECTIONS.items():
-        out[ch] = title_hv(hv)
+        out[ch] = upper_hv(hv)
     return out
 
 

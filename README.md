@@ -315,7 +315,7 @@ Với sửa lỗi không đổi cách dùng, chỉ cập nhật README nếu hư
 3. Nếu chỉnh trang sinh tự động, sửa cả generator để lần tái tạo sau giữ CSS, JS, Hán–Việt và Đã nhớ.
 4. Chạy validator và test phù hợp; kiểm tra diff không vô tình đưa `_work` hoặc dữ liệu trung gian vào repo.
 
-Các generator hiện có: `scripts/build-kanji-day-1.py`, `scripts/build-kanji-day-1-list.py`, `scripts/build-vocab-day-2.py`. Một số cần PDF cục bộ, `pypdf` và đường dẫn nguồn trên máy tác giả; không coi đây là bước bắt buộc để chạy website.
+Các generator hiện có: `scripts/build-kanji-day-1.py`, `scripts/build-kanji-day-1-list.py`, `scripts/build-vocab-day-2.py`, `scripts/build-vocab-day-2-quiz.py`. PDF/JSON nguồn local qua env (`N3_KANJI_DAY1_PDF_DIR`, `N3_VOCAB_DAY2_PDF_DIR`, `N3_VOCAB_DAY2_DATA`) hoặc `study-materials/…` trong repo — không hardcode path máy. HV trên trang ôn tủ/quiz: IN HOA; katakana kèm EN khi nguồn có. Không coi bước regenerate là bắt buộc để chạy website.
 
 ### Phiên bản tài nguyên
 

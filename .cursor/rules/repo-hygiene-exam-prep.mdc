@@ -1,0 +1,30 @@
+---
+description: Không lộ path/cá nhân/tổ chức trên GitHub; HV IN HOA + EN cho katakana (ôn tủ)
+alwaysApply: true
+---
+
+# Repo hygiene & ôn tủ (jlpt-countdown)
+
+## Không đưa thông tin cá nhân / tổ chức lên GitHub
+
+- **Cấm** hardcode trong repo (code, script, JSON, HTML, README, commit message):
+  - đường dẫn máy (`/Users/…`, `CloudDocs`, `Mobile Documents`, Desktop…)
+  - username / email cá nhân ngoài identity ship đã quy ước
+  - tên tổ chức / trung tâm / thương hiệu nguồn tài liệu riêng
+- Nguồn PDF/JSON local: dùng biến môi trường hoặc path tương đối trong repo, ví dụ:
+  - `N3_VOCAB_DAY2_PDF_DIR`, `N3_VOCAB_DAY2_DATA`
+  - `N3_KANJI_DAY1_PDF_DIR`
+- Fallback trong script chỉ được trỏ `study-materials/…` trong repo hoặc báo thiếu env — **không** fallback path máy cá nhân.
+- Trước commit/push: `rg` nhanh các chuỗi nhạy cảm; nếu đã lọt history và user yêu cầu scrub → rewrite + force-push theo chỉ thị user (ngoại lệ so với “không force-push main” mặc định).
+
+## Ôn tủ / quiz HTML — Hán Việt & katakana
+
+Khi build hoặc sửa trang ôn tủ / quiz (`exam-*-day-*`, generator `scripts/build-*-day-*`):
+
+1. **Hán Việt = âm HV, viết IN HOA toàn bộ** (vd. `BIỆT BIỆT`, `TƯƠNG ĐÀM`).  
+   Giữ nguyên casing nguồn nếu đã IN HOA; **không** title-case / sentence-case khi render HTML/JSON quiz.
+2. **Katakana** (không có HV): kèm **tiếng Anh** khi nguồn có (`meaning_en`), hiển thị với `lang="en"`. Nghĩa VI vẫn ở mục/riêng nếu có.
+3. Không bịa EN/HV; thiếu → để trống hoặc `needs_verify`, không bịa.
+4. Sửa trang sinh tự động → sửa generator tương ứng rồi mới regenerate.
+
+Tham chiếu HV N3: skill/rule workspace N3 `han-viet-rules.md` / `n3-han-viet`.

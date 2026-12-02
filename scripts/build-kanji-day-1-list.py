@@ -48,16 +48,17 @@ def find_pdf() -> Path:
     return hits[0]
 
 
-def title_hv(syllable: str) -> str:
+def upper_hv(syllable: str) -> str:
+    """One HV syllable → FULL UPPERCASE (exam-prep / N3 rule)."""
     s = syllable.strip()
     if not s:
         return ""
     s = s.split()[0]
-    return s[:1].upper() + s[1:].lower()
+    return s.upper()
 
 
-def title_hv_phrase(text: str) -> str:
-    return " ".join(title_hv(part) for part in text.split() if part.strip())
+def upper_hv_phrase(text: str) -> str:
+    return " ".join(upper_hv(part) for part in text.split() if part.strip())
 
 
 def normalize_jp(text: str) -> str:
@@ -88,7 +89,7 @@ def parse_items(pdf: Path) -> list[dict]:
         lemma = normalize_jp(m.group(2).strip())
         reading = re.sub(r"\s+", "", m.group(3).strip())
         meaning = m.group(4).strip()
-        han_viet = title_hv_phrase(m.group(5).strip())
+        han_viet = upper_hv_phrase(m.group(5).strip())
         xh = int(m.group(6))
         items.append(
             {
@@ -266,7 +267,7 @@ def main() -> None:
         "notes": [
             "Extract từ PDF đáp án Kanji ôn tủ ngày 1.",
             "File tên 300 nhưng nội dung PDF ghi 282 mục — giữ đúng 282.",
-            "Hán Việt lấy từ cột HV trong PDF (title-case).",
+            "Hán Việt lấy từ cột HV trong PDF (IN HOA).",
             "Chuẩn hóa Kangxi radical → kanji Nhật (kèm 黑→黒).",
             "HTML review: exam-kanji-day-1-list.html.",
         ],
