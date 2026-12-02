@@ -109,6 +109,24 @@ def resolve_html_dir() -> Path:
     )
 
 
+def relocate_answer_ticks(inner: str) -> str:
+    """Move ✓ out of choice-no so it can sit as a trailing badge (no overlap)."""
+
+    def repl(match: re.Match[str]) -> str:
+        open_li, choice_open, num, tick, body = match.groups()
+        return f"{open_li}{choice_open}{num}</span>{body}{tick}"
+
+    return re.sub(
+        r'(<li\b[^>]*\bcorrect\b[^>]*>)\s*'
+        r'(<span class="choice-no">)(\d+\.\s*)'
+        r'(<span class="tick"[^>]*>✓</span>)</span>'
+        r'(.*?)(?=</li>)',
+        repl,
+        inner,
+        flags=re.I | re.S,
+    )
+
+
 def extract_main_inner(raw: str) -> str:
     m = re.search(r"<main\b[^>]*>(.*)</main>", raw, flags=re.I | re.S)
     if not m:
@@ -118,6 +136,7 @@ def extract_main_inner(raw: str) -> str:
     inner = re.sub(r"<header\b.*?</header>", "", inner, flags=re.I | re.S)
     # Source ships a second jump nav without gaps between <a>; header already has pills.
     inner = re.sub(r'<nav\b[^>]*class="jump"[^>]*>.*?</nav>', "", inner, flags=re.I | re.S)
+    inner = relocate_answer_ticks(inner)
     return inner.strip()
 
 
@@ -224,15 +243,16 @@ USAGE_CSS = """
 h3{font-size:1.02em;margin:0 0 10px;font-weight:650;line-height:1.7}
 h3 [lang=ja],h3 ruby{line-height:2}
 .usage-options{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.usage-options li{display:block;position:relative;padding:10px 10px 10px 36px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}
-.usage-options .choice-no{position:absolute;inset-inline-start:10px;top:10px}
-.usage-options li>[lang=ja]{line-height:2;display:block}
-.usage-options .vi{display:block;margin-top:6px;font-size:.95em;line-height:1.55}
+.usage-options li{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;column-gap:8px;row-gap:6px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}
+.usage-options .choice-no{grid-column:1;padding-top:.45em;line-height:1.2}
+.usage-options li>[lang=ja]{grid-column:2;line-height:2;min-width:0}
+.usage-options .vi{grid-column:2;display:block;margin:0;font-size:.95em;line-height:1.55}
+.usage-options .tick{grid-column:3;grid-row:1;align-self:center;margin:0;font-size:1.2em;line-height:1}
 .target-vi s{text-decoration:line-through}
 nav.jump{display:none !important}
 @media (max-width:700px){
   article{padding:12px 10px}
-  .usage-options li{padding-left:32px}
+  .usage-options li{grid-template-columns:1.5rem minmax(0,1fr) auto;padding:10px}
 }
 """
 
@@ -245,7 +265,10 @@ SYNONYM_CSS = """
 .stem-text>.vi{font-weight:500;color:var(--muted)}
 .synonym-target{text-decoration:underline;text-underline-offset:.16em;font-weight:700}
 .synonym-options{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.synonym-options li{display:flex;gap:4px;align-items:baseline;padding:8px 10px;border:1px solid var(--line);border-radius:10px;min-width:0;overflow-wrap:anywhere}
+.synonym-options li{display:grid;grid-template-columns:1.6rem minmax(0,1fr) auto;column-gap:8px;align-items:baseline;padding:8px 10px;border:1px solid var(--line);border-radius:10px;min-width:0;overflow-wrap:anywhere}
+.synonym-options .choice-no{grid-column:1;line-height:1.2}
+.synonym-options li>span:not(.choice-no):not(.tick){grid-column:2;min-width:0}
+.synonym-options .tick{grid-column:3;align-self:center;margin:0;font-size:1.15em;line-height:1}
 nav.jump{display:none !important}
 @media (max-width:700px){
   .synonym-stem{grid-template-columns:28px minmax(0,1fr)}
