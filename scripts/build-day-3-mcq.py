@@ -116,6 +116,8 @@ def extract_main_inner(raw: str) -> str:
     inner = m.group(1)
     # Drop original in-page nav/header leftovers if any slipped into main.
     inner = re.sub(r"<header\b.*?</header>", "", inner, flags=re.I | re.S)
+    # Source ships a second jump nav without gaps between <a>; header already has pills.
+    inner = re.sub(r'<nav\b[^>]*class="jump"[^>]*>.*?</nav>', "", inner, flags=re.I | re.S)
     return inner.strip()
 
 
@@ -219,23 +221,36 @@ article:target{{border-color:var(--accent)}}
 
 
 USAGE_CSS = """
-h3{font-size:1em;margin:0 0 8px;font-weight:650;line-height:1.55}
-.usage-options{list-style:none;padding:0;margin:0;display:grid;gap:6px}
-.usage-options li{display:block;position:relative;padding:6px 8px 6px 34px;border:1px solid var(--line);border-radius:8px}
-.usage-options .choice-no{position:absolute;inset-inline-start:8px;top:6px}
-.usage-options li>[lang=ja]{line-height:1.65;display:block}
-.usage-options .vi{display:block;margin-top:4px;font-size:.95em;line-height:1.55}
+h3{font-size:1.02em;margin:0 0 10px;font-weight:650;line-height:1.7}
+h3 [lang=ja],h3 ruby{line-height:2}
+.usage-options{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.usage-options li{display:block;position:relative;padding:10px 10px 10px 36px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}
+.usage-options .choice-no{position:absolute;inset-inline-start:10px;top:10px}
+.usage-options li>[lang=ja]{line-height:2;display:block}
+.usage-options .vi{display:block;margin-top:6px;font-size:.95em;line-height:1.55}
 .target-vi s{text-decoration:line-through}
+nav.jump{display:none !important}
+@media (max-width:700px){
+  article{padding:12px 10px}
+  .usage-options li{padding-left:32px}
+}
 """
 
 SYNONYM_CSS = """
-.synonym-stem{display:grid;grid-template-columns:34px minmax(0,1fr);gap:6px;align-items:baseline;margin-bottom:8px}
-.stem-text{line-height:1.7}
+.synonym-stem{display:grid;grid-template-columns:34px minmax(0,1fr);gap:6px;align-items:start;margin-bottom:10px}
+.stem-text{line-height:2;min-width:0;overflow-wrap:anywhere}
+.stem-text>[lang=ja]{display:block}
+.inline-note,.stem-text>.vi{display:block;margin-top:6px;font-weight:650;line-height:1.5}
+.inline-note{color:var(--green)}
+.stem-text>.vi{font-weight:500;color:var(--muted)}
 .synonym-target{text-decoration:underline;text-underline-offset:.16em;font-weight:700}
-.inline-note{display:inline;font-weight:650;color:var(--green)}
-.synonym-options{list-style:none;padding:0 0 0 34px;margin:0;display:flex;flex-wrap:wrap;gap:6px 12px}
-.synonym-options li{display:flex;gap:4px;align-items:baseline;padding:4px 8px;border:1px solid var(--line);border-radius:8px}
-@media (max-width:600px){.synonym-options{padding-left:0;display:grid;grid-template-columns:1fr}}
+.synonym-options{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.synonym-options li{display:flex;gap:4px;align-items:baseline;padding:8px 10px;border:1px solid var(--line);border-radius:10px;min-width:0;overflow-wrap:anywhere}
+nav.jump{display:none !important}
+@media (max-width:700px){
+  .synonym-stem{grid-template-columns:28px minmax(0,1fr)}
+  .synonym-options{grid-template-columns:minmax(0,1fr)}
+}
 """
 
 
@@ -275,13 +290,16 @@ def parse_usage_items(tree: Node, review_path: str) -> list[dict]:
             if correct:
                 reason_bits.append("Được đánh dấu ✓ trong tài liệu.")
                 answers.append(key)
+                # Quick reveal shows the headword, not the whole example sentence.
                 answer_details.append(
                     {
                         "key": key,
-                        "kanji_jp": face,
-                        "reading": text(ja, reading=True).strip() if ja else "",
+                        "kanji_jp": stem_jp,
+                        "reading": text(head_jp, reading=True).strip() if head_jp else "",
                         "han_viet": (text(hv_node).strip() if hv_node else "") or None,
                         "meaning_vi": gloss_text or None,
+                        "example_jp": face,
+                        "example_vi": vi_text or None,
                     }
                 )
             else:

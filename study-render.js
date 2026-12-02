@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=64';
-import { topicCatalogProgress } from './study-storage.js?v=64';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=64';
+import { createGrammarCard, createRubyText } from './grammar.js?v=65';
+import { topicCatalogProgress } from './study-storage.js?v=65';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=65';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -47,6 +47,13 @@ export function quickExplanation(item) {
   return lines[0] || '';
 }
 
+const canInlineRuby = (jp, reading) => {
+  if (!jp || !reading || reading === jp) return false;
+  // Whole-sentence ruby (usage MCQ legacy) collapses and overlaps on wrap.
+  if (jp.length > 18 || /[。、]/.test(jp) || reading.length > 24) return false;
+  return !/[\u3400-\u9fff々]/.test(reading);
+};
+
 /** Source-backed answer facts, mounted only after a graded selection. */
 export function createAnswerSummary(item) {
   if (!hasAnswer(item)) return null;
@@ -65,6 +72,7 @@ export function createAnswerSummary(item) {
   const summary = el('div', '', 'study-answer-summary');
   summary.append(el('p', 'Đáp án đúng', 'study-answer-label'));
   const seen = new Set();
+  let sentenceFromChoice = '';
   for (const choice of answers) {
     const key = String(choice.key);
     const detail = detailsByKey[key] || {};
@@ -74,17 +82,19 @@ export function createAnswerSummary(item) {
     const hanViet = (detail.han_viet || '').trim();
     const meaning = (detail.meaning_vi || analysis.meaning_vi || item.meaning_vi || '').trim();
     const meaningEn = (detail.meaning_en || analysis.meaning_en || item.meaning_en || '').trim();
+    if (!sentenceFromChoice) {
+      sentenceFromChoice = (detail.example_vi || analysis.meaning_vi || '').trim();
+    }
     const signature = JSON.stringify([key, jp, reading, hanViet, meaning, meaningEn]);
     if (seen.has(signature)) continue;
     seen.add(signature);
     const head = el('p', '', 'study-answer-head');
     head.append(el('span', key + '. ', 'study-answer-key'));
-    head.append(createRubyText(
-      'span',
-      jp || key,
-      reading && jp ? [{ text: jp, reading }] : undefined,
-      'study-answer-word'
-    ));
+    if (canInlineRuby(jp, reading)) {
+      head.append(createRubyText('span', jp || key, [{ text: jp, reading }], 'study-answer-word'));
+    } else {
+      head.append(el('span', jp || key, 'study-answer-word', 'ja'));
+    }
     summary.append(head);
     const facts = el('dl', '', 'study-answer-facts');
     for (const [label, value, lang] of [
@@ -97,17 +107,20 @@ export function createAnswerSummary(item) {
     }
     if (facts.childNodes.length) summary.append(facts);
   }
-  const gloss = sentenceGloss(item);
+  // Usage MCQ: stem_gloss is the word sense; sentence translation lives on the correct choice.
+  const gloss = item.subtype === 'usage_mcq'
+    ? (sentenceFromChoice || '')
+    : sentenceGloss(item);
   const tip = quickExplanation(item);
   if (gloss || tip) {
     const extra = el('dl', '', 'study-answer-facts study-answer-extra');
-    if (gloss) {
-      extra.append(el('dt', 'Dịch câu'), el('dd', gloss));
+    if (gloss && gloss !== tip) {
+      extra.append(el('dt', item.subtype === 'usage_mcq' ? 'Dịch đáp án' : 'Dịch câu'), el('dd', gloss));
     }
     if (tip) {
       extra.append(el('dt', 'Giải thích'), el('dd', tip));
     }
-    summary.append(extra);
+    if (extra.childNodes.length) summary.append(extra);
   }
   return summary;
 }
@@ -410,6 +423,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
     if (!hasBody) card.append(el('span', 'Cần đối chiếu', 'study-badge'));
   } else if (item.type === 'practice') {
     const isStar = item.subtype === 'star_rearrange';
+    if (item.subtype) card.dataset.subtype = item.subtype;
     const resultBadge = el('span', '', 'study-result');
     resultBadge.hidden = true;
     card.append(resultBadge);

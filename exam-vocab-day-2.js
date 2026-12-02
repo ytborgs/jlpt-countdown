@@ -1,4 +1,4 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=64';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=65';
 
 const topicId = 'exam-vocab-day-2';
 const entries = [...document.querySelectorAll('main .entry')];

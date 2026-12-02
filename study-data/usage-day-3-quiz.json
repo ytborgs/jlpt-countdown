@@ -6,9 +6,9 @@
   "level": "N3",
   "source_file": "VODI_NGAY_3_DAP_AN_CACH_DUNG_TU.html",
   "source_path": "./exam-usage-day-3.html",
-  "source_content_sha256": "7a92b3bc7b1dc6ec28fc738eab0e417d2a835e10278142a587406c53b909f6bc",
+  "source_content_sha256": "132b54b5ddb73579459e823efcb60820c9d9952ecd124e13b188a80f7a9111ef",
   "content_source": "provided_html",
-  "produced_at": "2026-12-02T15:51:59.251219+00:00",
+  "produced_at": "2026-12-02T15:57:35.882909+00:00",
   "producer": "scripts/build-day-3-mcq.py",
   "item_count": 140,
   "needs_verify_count": 0,
@@ -86,10 +86,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "薬局は、あの赤い大きな看板があるお店です。",
-          "reading": "やっきょくは、あのあかいおおきなかんばんがあるおみせです。",
+          "kanji_jp": "看板",
+          "reading": "かんばん",
           "han_viet": "KHÁN BẢN",
-          "meaning_vi": "biển hiệu"
+          "meaning_vi": "biển hiệu",
+          "example_jp": "薬局は、あの赤い大きな看板があるお店です。",
+          "example_vi": "Hiệu thuốc là cửa hàng có tấm biển hiệu lớn màu đỏ kia."
         }
       ],
       "source_notes": [
@@ -167,10 +169,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "新しくできたスーパーでアルバイトを募集している。",
-          "reading": "あたらしくできたスーパーでアルバイトをぼしゅうしている。",
+          "kanji_jp": "募集",
+          "reading": "ぼしゅう",
           "han_viet": "MỘ TẬP",
-          "meaning_vi": "tuyển, kêu gọi đăng ký"
+          "meaning_vi": "tuyển, kêu gọi đăng ký",
+          "example_jp": "新しくできたスーパーでアルバイトを募集している。",
+          "example_vi": "Siêu thị mới mở đang tuyển người làm thêm."
         }
       ],
       "source_notes": [
@@ -248,10 +252,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "私たちは毎日、電気やガスなどのエネルギーを消費している。",
-          "reading": "わたしたちはまいにち、でんきやガスなどのエネルギーをしょうひしている。",
+          "kanji_jp": "消費",
+          "reading": "しょうひ",
           "han_viet": "TIÊU PHÍ",
-          "meaning_vi": "tiêu thụ"
+          "meaning_vi": "tiêu thụ",
+          "example_jp": "私たちは毎日、電気やガスなどのエネルギーを消費している。",
+          "example_vi": "Hằng ngày chúng ta tiêu thụ năng lượng như điện và khí đốt."
         }
       ],
       "source_notes": [
@@ -339,10 +345,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "中村さんとは、2 年前に友達の結婚式で知り合いました。",
-          "reading": "なかむらさんとは、2 ねんまえにともだちのけっこんしきでしりあいました。",
+          "kanji_jp": "知り合う",
+          "reading": "しりあう",
           "han_viet": "TRI HỢP",
-          "meaning_vi": "làm quen"
+          "meaning_vi": "làm quen",
+          "example_jp": "中村さんとは、2 年前に友達の結婚式で知り合いました。",
+          "example_vi": "Tôi làm quen với anh Nakamura hai năm trước tại đám cưới bạn."
         }
       ],
       "source_notes": [
@@ -420,10 +428,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "部屋の内側から鍵がかかっているので、中に入れません。",
-          "reading": "へやのうちがわからかぎがかかっているので、なかにいれません。",
+          "kanji_jp": "内側",
+          "reading": "うちがわ",
           "han_viet": "NỘI TRẮC",
-          "meaning_vi": "mặt trong"
+          "meaning_vi": "mặt trong",
+          "example_jp": "部屋の内側から鍵がかかっているので、中に入れません。",
+          "example_vi": "Cửa phòng bị khóa từ bên trong nên không vào được."
         }
       ],
       "source_notes": [
@@ -501,10 +511,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "調査によると、この国の人口は今後減少するそうだ。",
-          "reading": "ちょうさによると、このくにのじんこうはこんごげんしょうするそうだ。",
+          "kanji_jp": "減少",
+          "reading": "げんしょう",
           "han_viet": "GIẢM THIỂU",
-          "meaning_vi": "giảm"
+          "meaning_vi": "giảm",
+          "example_jp": "調査によると、この国の人口は今後減少するそうだ。",
+          "example_vi": "Theo khảo sát, dân số nước này sẽ giảm."
         }
       ],
       "source_notes": [
@@ -582,10 +594,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "明日、社長から重大な発表があるそうだ。",
-          "reading": "あした、しゃちょうからじゅうだいなはっぴょうがあるそうだ。",
+          "kanji_jp": "重大",
+          "reading": "じゅうだい",
           "han_viet": "TRỌNG ĐẠI",
-          "meaning_vi": "hệ trọng, nghiêm trọng"
+          "meaning_vi": "hệ trọng, nghiêm trọng",
+          "example_jp": "明日、社長から重大な発表があるそうだ。",
+          "example_vi": "Nghe nói ngày mai giám đốc có thông báo hệ trọng."
         }
       ],
       "source_notes": [
@@ -662,10 +676,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "床に落としてしまい、資料がばらばらになってしまった。",
-          "reading": "ゆかにおとしてしまい、しりょうがばらばらになってしまった。",
+          "kanji_jp": "ばらばら",
+          "reading": "ばらばら",
           "han_viet": null,
-          "meaning_vi": "rời rạc, rơi tứ tung"
+          "meaning_vi": "rời rạc, rơi tứ tung",
+          "example_jp": "床に落としてしまい、資料がばらばらになってしまった。",
+          "example_vi": "Tôi làm rơi xuống sàn nên tài liệu rơi tứ tung."
         }
       ],
       "source_notes": [
@@ -743,10 +759,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "じゃがいもは皮をむかないで、そのままゆでます。",
-          "reading": "じゃがいもはかわをむかないで、そのままゆでます。",
+          "kanji_jp": "皮",
+          "reading": "かわ",
           "han_viet": "BÌ",
-          "meaning_vi": "da, vỏ mềm"
+          "meaning_vi": "da, vỏ mềm",
+          "example_jp": "じゃがいもは皮をむかないで、そのままゆでます。",
+          "example_vi": "Luộc nguyên củ khoai tây, không gọt vỏ."
         }
       ],
       "source_notes": [
@@ -823,10 +841,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "レストランで食事の後にデザートをオーダーした。",
-          "reading": "レストランでしょくじのあとにデザートをオーダーした。",
+          "kanji_jp": "オーダー",
+          "reading": "オーダー",
           "han_viet": null,
-          "meaning_vi": "gọi món · order"
+          "meaning_vi": "gọi món · order",
+          "example_jp": "レストランで食事の後にデザートをオーダーした。",
+          "example_vi": "Tôi gọi món tráng miệng sau bữa ăn ở nhà hàng."
         }
       ],
       "source_notes": [
@@ -904,10 +924,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "この手紙の内容は、ほかの人には秘密にしてください。",
-          "reading": "このてがみのないようは、ほかのひとにはひみつにしてください。",
+          "kanji_jp": "内容",
+          "reading": "ないよう",
           "han_viet": "NỘI DUNG",
-          "meaning_vi": "nội dung"
+          "meaning_vi": "nội dung",
+          "example_jp": "この手紙の内容は、ほかの人には秘密にしてください。",
+          "example_vi": "Xin giữ bí mật nội dung thư này."
         }
       ],
       "source_notes": [
@@ -985,10 +1007,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "彼は有名なロック歌手だったが、今は活動していない。",
-          "reading": "かれはゆうめいなロックかしゅだったが、いまはかつどうしていない。",
+          "kanji_jp": "活動",
+          "reading": "かつどう",
           "han_viet": "HOẠT ĐỘNG",
-          "meaning_vi": "hoạt động"
+          "meaning_vi": "hoạt động",
+          "example_jp": "彼は有名なロック歌手だったが、今は活動していない。",
+          "example_vi": "Anh ấy từng là ca sĩ rock nổi tiếng, giờ đã ngừng hoạt động."
         }
       ],
       "source_notes": [
@@ -1076,10 +1100,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "大好きなこの曲を聞くと、いつも気持ちが落ち着きます。",
-          "reading": "だいすきなこのきょくをきくと、いつもきもちがおちつきます。",
+          "kanji_jp": "落ち着く",
+          "reading": "おちつく",
           "han_viet": "LẠC TRỨ",
-          "meaning_vi": "bình tĩnh, lắng lại"
+          "meaning_vi": "bình tĩnh, lắng lại",
+          "example_jp": "大好きなこの曲を聞くと、いつも気持ちが落ち着きます。",
+          "example_vi": "Nghe bài hát yêu thích này, tôi luôn thấy lòng bình tĩnh lại."
         }
       ],
       "source_notes": [
@@ -1156,10 +1182,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "今日は疲れているので、朝までぐっすり眠れそうだ。",
-          "reading": "きょうはつかれているので、あさまでぐっすりねむれそうだ。",
+          "kanji_jp": "ぐっすり",
+          "reading": "ぐっすり",
           "han_viet": null,
-          "meaning_vi": "say, sâu giấc"
+          "meaning_vi": "say, sâu giấc",
+          "example_jp": "今日は疲れているので、朝までぐっすり眠れそうだ。",
+          "example_vi": "Hôm nay mệt nên có lẽ tôi sẽ ngủ say đến sáng."
         }
       ],
       "source_notes": [
@@ -1237,10 +1265,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "森さんはおとなしい性格で、自分の意見はあまり言いません。",
-          "reading": "もりさんはおとなしいせいかくで、じぶんのいけんはあまりいいません。",
+          "kanji_jp": "性格",
+          "reading": "せいかく",
           "han_viet": "TÍNH CÁCH",
-          "meaning_vi": "tính cách"
+          "meaning_vi": "tính cách",
+          "example_jp": "森さんはおとなしい性格で、自分の意見はあまり言いません。",
+          "example_vi": "Anh Mori có tính cách hiền, ít nói ý kiến riêng."
         }
       ],
       "source_notes": [
@@ -1318,10 +1348,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "その仕事は医学の知識がないとできない。",
-          "reading": "そのしごとはいがくのちしきがないとできない。",
+          "kanji_jp": "知識",
+          "reading": "ちしき",
           "han_viet": "TRI THỨC",
-          "meaning_vi": "kiến thức"
+          "meaning_vi": "kiến thức",
+          "example_jp": "その仕事は医学の知識がないとできない。",
+          "example_vi": "Việc đó đòi hỏi phải có kiến thức y học."
         }
       ],
       "source_notes": [
@@ -1398,10 +1430,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "この広場で歌を歌うと声がよくひびく。",
-          "reading": "このひろばでうたをうたうとこえがよくひびく。",
+          "kanji_jp": "ひびく",
+          "reading": "ひびく",
           "han_viet": null,
-          "meaning_vi": "vang, dội"
+          "meaning_vi": "vang, dội",
+          "example_jp": "この広場で歌を歌うと声がよくひびく。",
+          "example_vi": "Hát ở quảng trường này, tiếng rất vang."
         }
       ],
       "source_notes": [
@@ -1479,10 +1513,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "今建てている家が完成したら、ぜひ遊びに来てください。",
-          "reading": "いまたてているいえがかんせいしたら、ぜひあそびにきてください。",
+          "kanji_jp": "完成",
+          "reading": "かんせい",
           "han_viet": "HOÀN THÀNH",
-          "meaning_vi": "hoàn thành"
+          "meaning_vi": "hoàn thành",
+          "example_jp": "今建てている家が完成したら、ぜひ遊びに来てください。",
+          "example_vi": "Nhà đang xây mà hoàn thành thì nhớ ghé chơi nhé."
         }
       ],
       "source_notes": [
@@ -1559,10 +1595,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "寝坊をして、あわてて家を出たので、携帯電話を忘れてきてしまった。",
-          "reading": "ねぼうをして、あわてていえをでたので、けいたいでんわをわすれてきてしまった。",
+          "kanji_jp": "あわてる",
+          "reading": "あわてる",
           "han_viet": null,
-          "meaning_vi": "cuống quýt"
+          "meaning_vi": "cuống quýt",
+          "example_jp": "寝坊をして、あわてて家を出たので、携帯電話を忘れてきてしまった。",
+          "example_vi": "Ngủ quên, tôi cuống quýt ra khỏi nhà và bỏ quên điện thoại."
         }
       ],
       "source_notes": [
@@ -1640,10 +1678,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "服はインターネットの写真だけではなく、実物を見てから買いたい。",
-          "reading": "ふくはインターネットのしゃしんだけではなく、じつぶつをみてからかいたい。",
+          "kanji_jp": "実物",
+          "reading": "じつぶつ",
           "han_viet": "THỰC VẬT",
-          "meaning_vi": "vật thật"
+          "meaning_vi": "vật thật",
+          "example_jp": "服はインターネットの写真だけではなく、実物を見てから買いたい。",
+          "example_vi": "Tôi muốn xem cả đồ thật, ngoài ảnh trên mạng, rồi mới mua áo."
         }
       ],
       "source_notes": [
@@ -1721,10 +1761,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "母は医者で、毎日たくさんの患者を診察している。",
-          "reading": "はははいしゃで、まいにちたくさんのかんじゃをしんさつしている。",
+          "kanji_jp": "診察",
+          "reading": "しんさつ",
           "han_viet": "CHẨN SÁT",
-          "meaning_vi": "khám bệnh"
+          "meaning_vi": "khám bệnh",
+          "example_jp": "母は医者で、毎日たくさんの患者を診察している。",
+          "example_vi": "Mẹ tôi là bác sĩ, mỗi ngày khám bệnh cho nhiều người."
         }
       ],
       "source_notes": [
@@ -1809,10 +1851,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "次の旅行の行き先を、今夜家族で話し合うつもりだ。",
-          "reading": "つぎのりょこうのいきさきを、こんやかぞくではなしあうつもりだ。",
+          "kanji_jp": "行き先",
+          "reading": "いきさき",
           "han_viet": "HÀNH TIÊN",
-          "meaning_vi": "điểm đến"
+          "meaning_vi": "điểm đến",
+          "example_jp": "次の旅行の行き先を、今夜家族で話し合うつもりだ。",
+          "example_vi": "Tối nay gia đình tôi sẽ bàn về điểm đến chuyến du lịch tới."
         }
       ],
       "source_notes": [
@@ -1900,10 +1944,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "都合が悪くなったので、レストランの予約を取り消した。",
-          "reading": "つごうがわるくなったので、レストランのよやくをとりけした。",
+          "kanji_jp": "取り消す",
+          "reading": "とりけす",
           "han_viet": "THỦ TIÊU",
-          "meaning_vi": "hủy bỏ"
+          "meaning_vi": "hủy bỏ",
+          "example_jp": "都合が悪くなったので、レストランの予約を取り消した。",
+          "example_vi": "Tôi bận đột xuất nên đã hủy đặt chỗ ở nhà hàng."
         }
       ],
       "source_notes": [
@@ -1981,10 +2027,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "娘と息子は、共通の趣味を持っていて、とても仲がいい。",
-          "reading": "むすめとむすこは、きょうつうのしゅみをもっていて、とてもなかがいい。",
+          "kanji_jp": "共通",
+          "reading": "きょうつう",
           "han_viet": "CỘNG THÔNG",
-          "meaning_vi": "chung"
+          "meaning_vi": "chung",
+          "example_jp": "娘と息子は、共通の趣味を持っていて、とても仲がいい。",
+          "example_vi": "Con gái và con trai tôi có sở thích chung nên rất thân nhau."
         }
       ],
       "source_notes": [
@@ -2065,10 +2113,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "旅行に持っていく物をスーツケースに詰めておきます。",
-          "reading": "りょこうにもっていくものをスーツケースにつめておきます。",
+          "kanji_jp": "詰める",
+          "reading": "つめる",
           "han_viet": "CẬT",
-          "meaning_vi": "nhét, xếp chặt"
+          "meaning_vi": "nhét, xếp chặt",
+          "example_jp": "旅行に持っていく物をスーツケースに詰めておきます。",
+          "example_vi": "Tôi xếp đồ đi du lịch vào va li trước."
         }
       ],
       "source_notes": [
@@ -2146,10 +2196,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "技術が進歩して、人々の生活は便利になった。",
-          "reading": "ぎじゅつがしんぽして、ひとびとのせいかつはべんりになった。",
+          "kanji_jp": "進歩",
+          "reading": "しんぽ",
           "han_viet": "TIẾN BỘ",
-          "meaning_vi": "tiến bộ"
+          "meaning_vi": "tiến bộ",
+          "example_jp": "技術が進歩して、人々の生活は便利になった。",
+          "example_vi": "Kỹ thuật tiến bộ làm đời sống tiện lợi hơn."
         }
       ],
       "source_notes": [
@@ -2230,10 +2282,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "昨日、駅で観光客に英語で話しかけられた。",
-          "reading": "きのう、えきでかんこうきゃくにえいごではなしかけられた。",
+          "kanji_jp": "話しかける",
+          "reading": "はなしかける",
           "han_viet": "THOẠI",
-          "meaning_vi": "bắt chuyện"
+          "meaning_vi": "bắt chuyện",
+          "example_jp": "昨日、駅で観光客に英語で話しかけられた。",
+          "example_vi": "Hôm qua ở ga tôi được khách du lịch bắt chuyện bằng tiếng Anh."
         }
       ],
       "source_notes": [
@@ -2311,10 +2365,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "息子の学校は、海外の人たちと交流する機会が多いようだ。",
-          "reading": "むすこのがっこうは、かいがいのひとたちとこうりゅうするきかいがおおいようだ。",
+          "kanji_jp": "交流",
+          "reading": "こうりゅう",
           "han_viet": "GIAO LƯU",
-          "meaning_vi": "giao lưu"
+          "meaning_vi": "giao lưu",
+          "example_jp": "息子の学校は、海外の人たちと交流する機会が多いようだ。",
+          "example_vi": "Trường con trai tôi có nhiều dịp giao lưu với người nước ngoài."
         }
       ],
       "source_notes": [
@@ -2392,10 +2448,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "事故で道が渋滞していたので、遅刻してしまった。",
-          "reading": "じこでみちがじゅうたいしていたので、ちこくしてしまった。",
+          "kanji_jp": "渋滞",
+          "reading": "じゅうたい",
           "han_viet": "SÁP TRỆ",
-          "meaning_vi": "ùn tắc"
+          "meaning_vi": "ùn tắc",
+          "example_jp": "事故で道が渋滞していたので、遅刻してしまった。",
+          "example_vi": "Đường ùn tắc vì tai nạn nên tôi đến muộn."
         }
       ],
       "source_notes": [
@@ -2472,10 +2530,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "遊んでいる私たちを見て、祖母はうれしそうにこにこしていた。",
-          "reading": "あそんでいるわたしたちをみて、そぼはうれしそうにこにこしていた。",
+          "kanji_jp": "にこにこ",
+          "reading": "にこにこ",
           "han_viet": null,
-          "meaning_vi": "cười tươi"
+          "meaning_vi": "cười tươi",
+          "example_jp": "遊んでいる私たちを見て、祖母はうれしそうにこにこしていた。",
+          "example_vi": "Nhìn chúng tôi chơi, bà vui vẻ cười tươi."
         }
       ],
       "source_notes": [
@@ -2553,10 +2613,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "この町は歴史的な建物が多く、観光地として発展してきた。",
-          "reading": "このまちはれきしてきなたてものがおおく、かんこうちとしてはってんしてきた。",
+          "kanji_jp": "発展",
+          "reading": "はってん",
           "han_viet": "PHÁT TRIỂN",
-          "meaning_vi": "phát triển"
+          "meaning_vi": "phát triển",
+          "example_jp": "この町は歴史的な建物が多く、観光地として発展してきた。",
+          "example_vi": "Thị trấn có nhiều công trình lịch sử, đã phát triển thành điểm du lịch."
         }
       ],
       "source_notes": [
@@ -2633,10 +2695,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "生まれた子を初めてだいたとき、とても小さくて軽いと感じた。",
-          "reading": "うまれたこをはじめてだいたとき、とてもちいさくてかるいとかんじた。",
+          "kanji_jp": "だく",
+          "reading": "だく",
           "han_viet": null,
-          "meaning_vi": "ôm, bế"
+          "meaning_vi": "ôm, bế",
+          "example_jp": "生まれた子を初めてだいたとき、とても小さくて軽いと感じた。",
+          "example_vi": "Khi lần đầu bế con mới sinh, tôi thấy con nhỏ và nhẹ."
         }
       ],
       "source_notes": [
@@ -2714,10 +2778,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "牛乳を原料にして、チーズやバターが作られます。",
-          "reading": "ぎゅうにゅうをげんりょうにして、チーズやバターがつくられます。",
+          "kanji_jp": "原料",
+          "reading": "げんりょう",
           "han_viet": "NGUYÊN LIỆU",
-          "meaning_vi": "nguyên liệu thô"
+          "meaning_vi": "nguyên liệu thô",
+          "example_jp": "牛乳を原料にして、チーズやバターが作られます。",
+          "example_vi": "Sữa làm nguyên liệu để sản xuất phô mai và bơ."
         }
       ],
       "source_notes": [
@@ -2795,10 +2861,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "今年の夏は異常な暑さで、エアコンがよく売れたそうだ。",
-          "reading": "ことしのなつはいじょうなあつさで、エアコンがよくうれたそうだ。",
+          "kanji_jp": "異常",
+          "reading": "いじょう",
           "han_viet": "DỊ THƯỜNG",
-          "meaning_vi": "bất thường"
+          "meaning_vi": "bất thường",
+          "example_jp": "今年の夏は異常な暑さで、エアコンがよく売れたそうだ。",
+          "example_vi": "Hè này nóng bất thường, nghe nói máy lạnh bán chạy."
         }
       ],
       "source_notes": [
@@ -2879,10 +2947,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "子どもの運動会が大切な会議と重なった、見に行けない。",
-          "reading": "こどものうんどうかいがたいせつなかいぎとかさなった、みにいけない。",
+          "kanji_jp": "重なる",
+          "reading": "かさなる",
           "han_viet": "TRỌNG",
-          "meaning_vi": "chồng, trùng"
+          "meaning_vi": "chồng, trùng",
+          "example_jp": "子どもの運動会が大切な会議と重なった、見に行けない。",
+          "example_vi": "Hội thao của con trùng với cuộc họp quan trọng nên tôi không đi xem được."
         }
       ],
       "source_notes": [
@@ -2963,10 +3033,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "台風が来そうなので、あしたの登山を諦めることにした。",
-          "reading": "たいふうがきそうなので、あしたのとざんをあきらめることにした。",
+          "kanji_jp": "諦める",
+          "reading": "あきらめる",
           "han_viet": "ĐẾ",
-          "meaning_vi": "từ bỏ"
+          "meaning_vi": "từ bỏ",
+          "example_jp": "台風が来そうなので、あしたの登山を諦めることにした。",
+          "example_vi": "Có vẻ bão sắp đến nên tôi quyết định từ bỏ chuyến leo núi ngày mai."
         }
       ],
       "source_notes": [
@@ -3044,10 +3116,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "あしたは息子と一緒にパーティーに参加するつもりだ。",
-          "reading": "あしたはむすこといっしょにパーティーにさんかするつもりだ。",
+          "kanji_jp": "参加",
+          "reading": "さんか",
           "han_viet": "THAM GIA",
-          "meaning_vi": "tham gia"
+          "meaning_vi": "tham gia",
+          "example_jp": "あしたは息子と一緒にパーティーに参加するつもりだ。",
+          "example_vi": "Ngày mai tôi định cùng con trai tham gia buổi tiệc."
         }
       ],
       "source_notes": [
@@ -3128,10 +3202,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "この町は以前から外国人との交流が盛んだ。",
-          "reading": "このまちはいぜんからがいこくじんとのこうりゅうがさかんだ。",
+          "kanji_jp": "盛ん",
+          "reading": "さかん",
           "han_viet": "THỊNH",
-          "meaning_vi": "sôi nổi, phát triển mạnh"
+          "meaning_vi": "sôi nổi, phát triển mạnh",
+          "example_jp": "この町は以前から外国人との交流が盛んだ。",
+          "example_vi": "Thị trấn này từ trước đã giao lưu sôi nổi với người nước ngoài."
         }
       ],
       "source_notes": [
@@ -3209,10 +3285,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "机の引き出しを整理して、いらない物を捨てました。",
-          "reading": "つくえのひきだしをせいりして、いらないものをすてました。",
+          "kanji_jp": "整理",
+          "reading": "せいり",
           "han_viet": "CHỈNH LÝ",
-          "meaning_vi": "sắp xếp, dọn gọn"
+          "meaning_vi": "sắp xếp, dọn gọn",
+          "example_jp": "机の引き出しを整理して、いらない物を捨てました。",
+          "example_vi": "Tôi sắp xếp ngăn bàn rồi vứt đồ không cần."
         }
       ],
       "source_notes": [
@@ -3300,10 +3378,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "さっき店の前を自転車で通り過ぎたのは、木村さんだと思う。",
-          "reading": "さっきみせのまえをじてんしゃでとおりすぎたのは、きむらさんだとおもう。",
+          "kanji_jp": "通り過ぎる",
+          "reading": "とおりすぎる",
           "han_viet": "THÔNG QUÁ",
-          "meaning_vi": "đi ngang qua"
+          "meaning_vi": "đi ngang qua",
+          "example_jp": "さっき店の前を自転車で通り過ぎたのは、木村さんだと思う。",
+          "example_vi": "Tôi nghĩ người vừa đạp xe đi ngang qua quán là anh Kimura."
         }
       ],
       "source_notes": [
@@ -3381,10 +3461,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "あしたは駅前に7 時に集合してください。",
-          "reading": "あしたはえきまえに7 じにしゅうごうしてください。",
+          "kanji_jp": "集合",
+          "reading": "しゅうごう",
           "han_viet": "TẬP HỢP",
-          "meaning_vi": "tập trung"
+          "meaning_vi": "tập trung",
+          "example_jp": "あしたは駅前に7 時に集合してください。",
+          "example_vi": "Mai hãy tập trung trước ga lúc 7 giờ."
         }
       ],
       "source_notes": [
@@ -3462,10 +3544,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "あの店に行けば、中古のカメラが安く買えますよ。",
-          "reading": "あのみせにいけば、ちゅうこのカメラがやすくかえますよ。",
+          "kanji_jp": "中古",
+          "reading": "ちゅうこ",
           "han_viet": "TRUNG CỔ",
-          "meaning_vi": "đã qua sử dụng"
+          "meaning_vi": "đã qua sử dụng",
+          "example_jp": "あの店に行けば、中古のカメラが安く買えますよ。",
+          "example_vi": "Đến quán kia bạn có thể mua máy ảnh đã qua sử dụng giá rẻ."
         }
       ],
       "source_notes": [
@@ -3553,10 +3637,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "マラソンで前の人を追い抜くときに、腕がぶつかってしまった。",
-          "reading": "マラソンでまえのひとをおいぬくときに、うでがぶつかってしまった。",
+          "kanji_jp": "追い抜く",
+          "reading": "おいぬく",
           "han_viet": "TRUY BẠT",
-          "meaning_vi": "vượt qua"
+          "meaning_vi": "vượt qua",
+          "example_jp": "マラソンで前の人を追い抜くときに、腕がぶつかってしまった。",
+          "example_vi": "Khi vượt người phía trước trong cuộc marathon, hai cánh tay va nhau."
         }
       ],
       "source_notes": [
@@ -3634,10 +3720,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "ここに申込書の書き方の見本があるので、参考にしてください。",
-          "reading": "ここにもうしこみしょのかきかたのみほんがあるので、さんこうにしてください。",
+          "kanji_jp": "見本",
+          "reading": "みほん",
           "han_viet": "KIẾN BẢN",
-          "meaning_vi": "mẫu"
+          "meaning_vi": "mẫu",
+          "example_jp": "ここに申込書の書き方の見本があるので、参考にしてください。",
+          "example_vi": "Đây có mẫu cách điền đơn để tham khảo."
         }
       ],
       "source_notes": [
@@ -3714,10 +3802,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "体がだるくて起きられない。",
-          "reading": "からだがだるくておきられない。",
+          "kanji_jp": "だるい",
+          "reading": "だるい",
           "han_viet": null,
-          "meaning_vi": "uể oải"
+          "meaning_vi": "uể oải",
+          "example_jp": "体がだるくて起きられない。",
+          "example_vi": "Người tôi uể oải nên không dậy nổi."
         }
       ],
       "source_notes": [
@@ -3794,10 +3884,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "安いのがなくて、1 万円もオーバーしてしまった。",
-          "reading": "やすいのがなくて、1 まんえんもオーバーしてしまった。",
+          "kanji_jp": "オーバー",
+          "reading": "オーバー",
           "han_viet": null,
-          "meaning_vi": "vượt mức · go over"
+          "meaning_vi": "vượt mức · go over",
+          "example_jp": "安いのがなくて、1 万円もオーバーしてしまった。",
+          "example_vi": "Không có món rẻ nên tôi vượt ngân sách tới 10.000 yên."
         }
       ],
       "source_notes": [
@@ -3875,10 +3967,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "ここは景色のいい場所だが、駅から遠いという欠点がある。",
-          "reading": "ここはけしきのいいばしょだが、えきからとおいというけってんがある。",
+          "kanji_jp": "欠点",
+          "reading": "けってん",
           "han_viet": "KHUYẾT ĐIỂM",
-          "meaning_vi": "nhược điểm"
+          "meaning_vi": "nhược điểm",
+          "example_jp": "ここは景色のいい場所だが、駅から遠いという欠点がある。",
+          "example_vi": "Chỗ này đẹp nhưng có nhược điểm là xa ga."
         }
       ],
       "source_notes": [
@@ -3959,10 +4053,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "引っ越してきたばかりで、近くにまだ親しい人はいない。",
-          "reading": "ひっこしてきたばかりで、ちかくにまだしたしいひとはいない。",
+          "kanji_jp": "親しい",
+          "reading": "したしい",
           "han_viet": "THÂN",
-          "meaning_vi": "thân thiết"
+          "meaning_vi": "thân thiết",
+          "example_jp": "引っ越してきたばかりで、近くにまだ親しい人はいない。",
+          "example_vi": "Tôi vừa dọn đến nên chưa có ai thân thiết ở gần."
         }
       ],
       "source_notes": [
@@ -4043,10 +4139,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "明日帰国するので、かばんに洋服やお土産を詰めた。",
-          "reading": "あしたきこくするので、かばんにようふくやおみやげをつめた。",
+          "kanji_jp": "詰める",
+          "reading": "つめる",
           "han_viet": "CẬT",
-          "meaning_vi": "xếp, nhét vào"
+          "meaning_vi": "xếp, nhét vào",
+          "example_jp": "明日帰国するので、かばんに洋服やお土産を詰めた。",
+          "example_vi": "Mai về nước nên tôi xếp quần áo và quà vào túi."
         }
       ],
       "source_notes": [
@@ -4124,10 +4222,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "この会社は、家から会社までの交通費を支給してくれる。",
-          "reading": "このかいしゃは、いえからかいしゃまでのこうつうひをしきゅうしてくれる。",
+          "kanji_jp": "支給",
+          "reading": "しきゅう",
           "han_viet": "CHI CẤP",
-          "meaning_vi": "chi trả, cấp phát"
+          "meaning_vi": "chi trả, cấp phát",
+          "example_jp": "この会社は、家から会社までの交通費を支給してくれる。",
+          "example_vi": "Công ty chi trả tiền đi lại từ nhà đến chỗ làm."
         }
       ],
       "source_notes": [
@@ -4205,10 +4305,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "この美術館は団体で見学を申し込むと料金が割引になる。",
-          "reading": "このびじゅつかんはだんたいでけんがくをもうしこむとりょうきんがわりびきになる。",
+          "kanji_jp": "割引",
+          "reading": "わりびき",
           "han_viet": "CÁT DẪN",
-          "meaning_vi": "giảm giá"
+          "meaning_vi": "giảm giá",
+          "example_jp": "この美術館は団体で見学を申し込むと料金が割引になる。",
+          "example_vi": "Bảo tàng giảm giá vé nếu đăng ký tham quan theo đoàn."
         }
       ],
       "source_notes": [
@@ -4289,10 +4391,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "家に着いたとき、電車に忘れ物をしたことに気づいた。",
-          "reading": "いえについたとき、でんしゃにわすれものをしたことにきづいた。",
+          "kanji_jp": "気づく",
+          "reading": "きづく",
           "han_viet": "KHÍ",
-          "meaning_vi": "nhận ra"
+          "meaning_vi": "nhận ra",
+          "example_jp": "家に着いたとき、電車に忘れ物をしたことに気づいた。",
+          "example_vi": "Về đến nhà, tôi nhận ra mình để quên đồ trên tàu."
         }
       ],
       "source_notes": [
@@ -4370,10 +4474,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "栄養が足りないと風邪をひきやすくなるから、食事には気をつけている。",
-          "reading": "えいようがたりないとかぜをひきやすくなるから、しょくじにはきをつけている。",
+          "kanji_jp": "栄養",
+          "reading": "えいよう",
           "han_viet": "VINH DƯỠNG",
-          "meaning_vi": "dinh dưỡng"
+          "meaning_vi": "dinh dưỡng",
+          "example_jp": "栄養が足りないと風邪をひきやすくなるから、食事には気をつけている。",
+          "example_vi": "Thiếu dinh dưỡng dễ bị cảm nên tôi chú ý ăn uống."
         }
       ],
       "source_notes": [
@@ -4450,10 +4556,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "熱があるから、立って歩くと少し体がふらふらする。",
-          "reading": "ねつがあるから、たってあるくとすこしからだがふらふらする。",
+          "kanji_jp": "ふらふら",
+          "reading": "ふらふら",
           "han_viet": null,
-          "meaning_vi": "loạng choạng"
+          "meaning_vi": "loạng choạng",
+          "example_jp": "熱があるから、立って歩くと少し体がふらふらする。",
+          "example_vi": "Vì sốt nên đứng dậy đi lại tôi hơi loạng choạng."
         }
       ],
       "source_notes": [
@@ -4531,10 +4639,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "あしたから一週間、仕事で東京に滞在します。",
-          "reading": "あしたからいっしゅうかん、しごとでとうきょうにたいざいします。",
+          "kanji_jp": "滞在",
+          "reading": "たいざい",
           "han_viet": "TRỆ TẠI",
-          "meaning_vi": "lưu trú"
+          "meaning_vi": "lưu trú",
+          "example_jp": "あしたから一週間、仕事で東京に滞在します。",
+          "example_vi": "Từ mai tôi lưu trú ở Tokyo một tuần để làm việc."
         }
       ],
       "source_notes": [
@@ -4612,10 +4722,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "祖父は、毎日運動をしているので、今でもとても健康だ。",
-          "reading": "そふは、まいにちうんどうをしているので、いまでもとてもけんこうだ。",
+          "kanji_jp": "健康",
+          "reading": "けんこう",
           "han_viet": "KIỆN KHANG",
-          "meaning_vi": "khỏe mạnh"
+          "meaning_vi": "khỏe mạnh",
+          "example_jp": "祖父は、毎日運動をしているので、今でもとても健康だ。",
+          "example_vi": "Ông tôi tập thể dục hằng ngày nên vẫn rất khỏe mạnh."
         }
       ],
       "source_notes": [
@@ -4693,10 +4805,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "高橋さんは、今度の留学セミナーに参加しますか。",
-          "reading": "たかはしさんは、こんどのりゅうがくセミナーにさんかしますか。",
+          "kanji_jp": "参加",
+          "reading": "さんか",
           "han_viet": "THAM GIA",
-          "meaning_vi": "tham gia"
+          "meaning_vi": "tham gia",
+          "example_jp": "高橋さんは、今度の留学セミナーに参加しますか。",
+          "example_vi": "Bạn có tham gia hội thảo du học lần tới không, anh Takahashi?"
         }
       ],
       "source_notes": [
@@ -4774,10 +4888,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "来月の中旬には帰国するつもりです。",
-          "reading": "らいげつのちゅうじゅんにはきこくするつもりです。",
+          "kanji_jp": "中旬",
+          "reading": "ちゅうじゅん",
           "han_viet": "TRUNG TUẦN",
-          "meaning_vi": "giữa tháng"
+          "meaning_vi": "giữa tháng",
+          "example_jp": "来月の中旬には帰国するつもりです。",
+          "example_vi": "Tôi định về nước vào giữa tháng sau."
         }
       ],
       "source_notes": [
@@ -4865,10 +4981,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "好きな音楽を聞いていると、気持ちが落ち着く。",
-          "reading": "すきなおんがくをきいていると、きもちがおちつく。",
+          "kanji_jp": "落ち着く",
+          "reading": "おちつく",
           "han_viet": "LẠC TRỨ",
-          "meaning_vi": "bình tĩnh, dịu lại"
+          "meaning_vi": "bình tĩnh, dịu lại",
+          "example_jp": "好きな音楽を聞いていると、気持ちが落ち着く。",
+          "example_vi": "Nghe nhạc mình thích, tâm trạng tôi dịu lại."
         }
       ],
       "source_notes": [
@@ -4945,10 +5063,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "夜になると、隣の家の犬がほえるので、とてもうるさい。",
-          "reading": "よるになると、となりのいえのいぬがほえるので、とてもうるさい。",
+          "kanji_jp": "ほえる",
+          "reading": "ほえる",
           "han_viet": null,
-          "meaning_vi": "sủa, gầm"
+          "meaning_vi": "sủa, gầm",
+          "example_jp": "夜になると、隣の家の犬がほえるので、とてもうるさい。",
+          "example_vi": "Đêm đến chó nhà bên sủa, rất ồn."
         }
       ],
       "source_notes": [
@@ -5026,10 +5146,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "アンケートの結果について、今日の会議で報告があった。",
-          "reading": "アンケートのけっかについて、きょうのかいぎでほうこくがあった。",
+          "kanji_jp": "報告",
+          "reading": "ほうこく",
           "han_viet": "BÁO CÁO",
-          "meaning_vi": "báo cáo"
+          "meaning_vi": "báo cáo",
+          "example_jp": "アンケートの結果について、今日の会議で報告があった。",
+          "example_vi": "Tại cuộc họp hôm nay có báo cáo về kết quả khảo sát."
         }
       ],
       "source_notes": [
@@ -5107,10 +5229,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "会場は満員で、座れない人もたくさんいた。",
-          "reading": "かいじょうはまんいんで、すわれないひともたくさんいた。",
+          "kanji_jp": "満員",
+          "reading": "まんいん",
           "han_viet": "MÃN VIÊN",
-          "meaning_vi": "kín chỗ"
+          "meaning_vi": "kín chỗ",
+          "example_jp": "会場は満員で、座れない人もたくさんいた。",
+          "example_vi": "Hội trường kín chỗ, nhiều người không có ghế ngồi."
         }
       ],
       "source_notes": [
@@ -5194,10 +5318,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "牛乳に卵と砂糖を入れたら、よくかき混ぜてください。",
-          "reading": "ぎゅうにゅうにたまごとさとうをいれたら、よくかきまぜてください。",
+          "kanji_jp": "かき混ぜる",
+          "reading": "かきまぜる",
           "han_viet": "HỖN",
-          "meaning_vi": "khuấy trộn"
+          "meaning_vi": "khuấy trộn",
+          "example_jp": "牛乳に卵と砂糖を入れたら、よくかき混ぜてください。",
+          "example_vi": "Cho trứng, đường vào sữa rồi khuấy đều."
         }
       ],
       "source_notes": [
@@ -5275,10 +5401,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "火災が発生したときのために、みんなで避難訓練をした。",
-          "reading": "かさいがはっせいしたときのために、みんなでひなんくんれんをした。",
+          "kanji_jp": "発生",
+          "reading": "はっせい",
           "han_viet": "PHÁT SINH",
-          "meaning_vi": "phát sinh, xảy ra"
+          "meaning_vi": "phát sinh, xảy ra",
+          "example_jp": "火災が発生したときのために、みんなで避難訓練をした。",
+          "example_vi": "Chúng tôi tập sơ tán để phòng khi xảy ra hỏa hoạn."
         }
       ],
       "source_notes": [
@@ -5362,10 +5490,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "あの夫婦は、どんなときでもお互いに協力し合って生きてきた。",
-          "reading": "あのふうふは、どんなときでもおたがいにきょうりょくしあっていきてきた。",
+          "kanji_jp": "お互いに",
+          "reading": "おたがいに",
           "han_viet": "HỖ",
-          "meaning_vi": "lẫn nhau"
+          "meaning_vi": "lẫn nhau",
+          "example_jp": "あの夫婦は、どんなときでもお互いに協力し合って生きてきた。",
+          "example_vi": "Hai vợ chồng ấy luôn hợp tác và giúp đỡ lẫn nhau."
         }
       ],
       "source_notes": [
@@ -5443,10 +5573,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "この図書館は50 年前に建築されたそうで、現在修理が行われている。",
-          "reading": "このとしょかんは50 ねんまえにけんちくされたそうで、げんざいしゅうりがおこなわれている。",
+          "kanji_jp": "建築",
+          "reading": "けんちく",
           "han_viet": "KIẾN TRÚC",
-          "meaning_vi": "xây dựng, kiến trúc"
+          "meaning_vi": "xây dựng, kiến trúc",
+          "example_jp": "この図書館は50 年前に建築されたそうで、現在修理が行われている。",
+          "example_vi": "Thư viện này được xây 50 năm trước và đang được sửa."
         }
       ],
       "source_notes": [
@@ -5527,10 +5659,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "私の家では、生ごみは庭に穴を掘って埋めている。",
-          "reading": "わたしのいえでは、なまごみはにわにあなをほってうめている。",
+          "kanji_jp": "埋める",
+          "reading": "うめる",
           "han_viet": "MAI",
-          "meaning_vi": "chôn, lấp"
+          "meaning_vi": "chôn, lấp",
+          "example_jp": "私の家では、生ごみは庭に穴を掘って埋めている。",
+          "example_vi": "Nhà tôi đào hố ngoài vườn để chôn rác hữu cơ."
         }
       ],
       "source_notes": [
@@ -5608,10 +5742,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "K 社のパソコンに重大な問題が見つかり、回収することになったらしい。",
-          "reading": "K しゃのパソコンにじゅうだいなもんだいがみつかり、かいしゅうすることになったらしい。",
+          "kanji_jp": "重大",
+          "reading": "じゅうだい",
           "han_viet": "TRỌNG ĐẠI",
-          "meaning_vi": "hệ trọng, nghiêm trọng"
+          "meaning_vi": "hệ trọng, nghiêm trọng",
+          "example_jp": "K 社のパソコンに重大な問題が見つかり、回収することになったらしい。",
+          "example_vi": "Máy tính hãng K có vấn đề nghiêm trọng, nghe nói sẽ thu hồi."
         }
       ],
       "source_notes": [
@@ -5689,10 +5825,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "台風が来るので、明日の試合は来週に延期するそうだ。",
-          "reading": "たいふうがくるので、あしたのしあいはらいしゅうにえんきするそうだ。",
+          "kanji_jp": "延期",
+          "reading": "えんき",
           "han_viet": "DIÊN KÌ",
-          "meaning_vi": "hoãn"
+          "meaning_vi": "hoãn",
+          "example_jp": "台風が来るので、明日の試合は来週に延期するそうだ。",
+          "example_vi": "Do bão sắp đến, trận ngày mai được hoãn sang tuần sau."
         }
       ],
       "source_notes": [
@@ -5780,10 +5918,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "佐藤さんとは、10 年前に旅行先で知り合った。",
-          "reading": "さとうさんとは、10 ねんまえにりょこうさきでしりあった。",
+          "kanji_jp": "知り合う",
+          "reading": "しりあう",
           "han_viet": "TRI HỢP",
-          "meaning_vi": "làm quen"
+          "meaning_vi": "làm quen",
+          "example_jp": "佐藤さんとは、10 年前に旅行先で知り合った。",
+          "example_vi": "Tôi làm quen với anh Satō tại nơi du lịch 10 năm trước."
         }
       ],
       "source_notes": [
@@ -5861,10 +6001,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "祖父は、毎日運動をしているので、今でもとても健康だ。",
-          "reading": "そふは、まいにちうんどうをしているので、いまでもとてもけんこうだ。",
+          "kanji_jp": "健康",
+          "reading": "けんこう",
           "han_viet": "KIỆN KHANG",
-          "meaning_vi": "khỏe mạnh"
+          "meaning_vi": "khỏe mạnh",
+          "example_jp": "祖父は、毎日運動をしているので、今でもとても健康だ。",
+          "example_vi": "Ông tôi tập thể dục hằng ngày nên vẫn rất khỏe mạnh."
         }
       ],
       "source_notes": [
@@ -5942,10 +6084,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "高橋さんは、今度の留学セミナーに参加しますか。",
-          "reading": "たかはしさんは、こんどのりゅうがくセミナーにさんかしますか。",
+          "kanji_jp": "参加",
+          "reading": "さんか",
           "han_viet": "THAM GIA",
-          "meaning_vi": "tham gia"
+          "meaning_vi": "tham gia",
+          "example_jp": "高橋さんは、今度の留学セミナーに参加しますか。",
+          "example_vi": "Bạn có tham gia hội thảo du học lần tới không, anh Takahashi?"
         }
       ],
       "source_notes": [
@@ -6023,10 +6167,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "来月の中旬には帰国するつもりです。",
-          "reading": "らいげつのちゅうじゅんにはきこくするつもりです。",
+          "kanji_jp": "中旬",
+          "reading": "ちゅうじゅん",
           "han_viet": "TRUNG TUẦN",
-          "meaning_vi": "giữa tháng"
+          "meaning_vi": "giữa tháng",
+          "example_jp": "来月の中旬には帰国するつもりです。",
+          "example_vi": "Tôi định về nước vào giữa tháng sau."
         }
       ],
       "source_notes": [
@@ -6114,10 +6260,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "好きな音楽を聞いていると、気持ちが落ち着く。",
-          "reading": "すきなおんがくをきいていると、きもちがおちつく。",
+          "kanji_jp": "落ち着く",
+          "reading": "おちつく",
           "han_viet": "LẠC TRỨ",
-          "meaning_vi": "bình tĩnh, dịu lại"
+          "meaning_vi": "bình tĩnh, dịu lại",
+          "example_jp": "好きな音楽を聞いていると、気持ちが落ち着く。",
+          "example_vi": "Nghe nhạc mình thích, tâm trạng tôi dịu lại."
         }
       ],
       "source_notes": [
@@ -6194,10 +6342,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "夜になると、隣の家の犬がほえるので、とてもうるさい。",
-          "reading": "よるになると、となりのいえのいぬがほえるので、とてもうるさい。",
+          "kanji_jp": "ほえる",
+          "reading": "ほえる",
           "han_viet": null,
-          "meaning_vi": "sủa, gầm"
+          "meaning_vi": "sủa, gầm",
+          "example_jp": "夜になると、隣の家の犬がほえるので、とてもうるさい。",
+          "example_vi": "Đêm đến chó nhà bên sủa, rất ồn."
         }
       ],
       "source_notes": [
@@ -6275,10 +6425,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "アンケートの結果について、今日の会議で報告があった。",
-          "reading": "アンケートのけっかについて、きょうのかいぎでほうこくがあった。",
+          "kanji_jp": "報告",
+          "reading": "ほうこく",
           "han_viet": "BÁO CÁO",
-          "meaning_vi": "báo cáo"
+          "meaning_vi": "báo cáo",
+          "example_jp": "アンケートの結果について、今日の会議で報告があった。",
+          "example_vi": "Tại cuộc họp hôm nay có báo cáo về kết quả khảo sát."
         }
       ],
       "source_notes": [
@@ -6356,10 +6508,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "会場は満員で、座れない人もたくさんいた。",
-          "reading": "かいじょうはまんいんで、すわれないひともたくさんいた。",
+          "kanji_jp": "満員",
+          "reading": "まんいん",
           "han_viet": "MÃN VIÊN",
-          "meaning_vi": "kín chỗ"
+          "meaning_vi": "kín chỗ",
+          "example_jp": "会場は満員で、座れない人もたくさんいた。",
+          "example_vi": "Hội trường kín chỗ, nhiều người không có ghế ngồi."
         }
       ],
       "source_notes": [
@@ -6443,10 +6597,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "牛乳に卵と砂糖を入れたら、よくかき混ぜてください。",
-          "reading": "ぎゅうにゅうにたまごとさとうをいれたら、よくかきまぜてください。",
+          "kanji_jp": "かき混ぜる",
+          "reading": "かきまぜる",
           "han_viet": "HỖN",
-          "meaning_vi": "khuấy trộn"
+          "meaning_vi": "khuấy trộn",
+          "example_jp": "牛乳に卵と砂糖を入れたら、よくかき混ぜてください。",
+          "example_vi": "Cho trứng, đường vào sữa rồi khuấy đều."
         }
       ],
       "source_notes": [
@@ -6524,10 +6680,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "火災が発生したときのために、みんなで避難訓練をした。",
-          "reading": "かさいがはっせいしたときのために、みんなでひなんくんれんをした。",
+          "kanji_jp": "発生",
+          "reading": "はっせい",
           "han_viet": "PHÁT SINH",
-          "meaning_vi": "phát sinh, xảy ra"
+          "meaning_vi": "phát sinh, xảy ra",
+          "example_jp": "火災が発生したときのために、みんなで避難訓練をした。",
+          "example_vi": "Chúng tôi tập sơ tán để phòng khi xảy ra hỏa hoạn."
         }
       ],
       "source_notes": [
@@ -6611,10 +6769,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "あの夫婦は、どんなときでもお互いに協力し合って生きてきた。",
-          "reading": "あのふうふは、どんなときでもおたがいにきょうりょくしあっていきてきた。",
+          "kanji_jp": "お互いに",
+          "reading": "おたがいに",
           "han_viet": "HỖ",
-          "meaning_vi": "lẫn nhau"
+          "meaning_vi": "lẫn nhau",
+          "example_jp": "あの夫婦は、どんなときでもお互いに協力し合って生きてきた。",
+          "example_vi": "Hai vợ chồng ấy luôn hợp tác và giúp đỡ lẫn nhau."
         }
       ],
       "source_notes": [
@@ -6692,10 +6852,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "この図書館は50 年前に建築されたそうで、現在修理が行われている。",
-          "reading": "このとしょかんは50 ねんまえにけんちくされたそうで、げんざいしゅうりがおこなわれている。",
+          "kanji_jp": "建築",
+          "reading": "けんちく",
           "han_viet": "KIẾN TRÚC",
-          "meaning_vi": "xây dựng, kiến trúc"
+          "meaning_vi": "xây dựng, kiến trúc",
+          "example_jp": "この図書館は50 年前に建築されたそうで、現在修理が行われている。",
+          "example_vi": "Thư viện này được xây 50 năm trước và đang được sửa."
         }
       ],
       "source_notes": [
@@ -6776,10 +6938,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "私の家では、生ごみは庭に穴を掘って埋めている。",
-          "reading": "わたしのいえでは、なまごみはにわにあなをほってうめている。",
+          "kanji_jp": "埋める",
+          "reading": "うめる",
           "han_viet": "MAI",
-          "meaning_vi": "chôn, lấp"
+          "meaning_vi": "chôn, lấp",
+          "example_jp": "私の家では、生ごみは庭に穴を掘って埋めている。",
+          "example_vi": "Nhà tôi đào hố ngoài vườn để chôn rác hữu cơ."
         }
       ],
       "source_notes": [
@@ -6857,10 +7021,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "K 社のパソコンに重大な問題が見つかり、回収することになったらしい。",
-          "reading": "K しゃのパソコンにじゅうだいなもんだいがみつかり、かいしゅうすることになったらしい。",
+          "kanji_jp": "重大",
+          "reading": "じゅうだい",
           "han_viet": "TRỌNG ĐẠI",
-          "meaning_vi": "hệ trọng, nghiêm trọng"
+          "meaning_vi": "hệ trọng, nghiêm trọng",
+          "example_jp": "K 社のパソコンに重大な問題が見つかり、回収することになったらしい。",
+          "example_vi": "Máy tính hãng K có vấn đề nghiêm trọng, nghe nói sẽ thu hồi."
         }
       ],
       "source_notes": [
@@ -6938,10 +7104,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "台風が来るので、明日の試合は来週に延期するそうだ。",
-          "reading": "たいふうがくるので、あしたのしあいはらいしゅうにえんきするそうだ。",
+          "kanji_jp": "延期",
+          "reading": "えんき",
           "han_viet": "DIÊN KÌ",
-          "meaning_vi": "hoãn"
+          "meaning_vi": "hoãn",
+          "example_jp": "台風が来るので、明日の試合は来週に延期するそうだ。",
+          "example_vi": "Do bão sắp đến, trận ngày mai được hoãn sang tuần sau."
         }
       ],
       "source_notes": [
@@ -7029,10 +7197,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "佐藤さんとは、10 年前に旅行先で知り合った。",
-          "reading": "さとうさんとは、10 ねんまえにりょこうさきでしりあった。",
+          "kanji_jp": "知り合う",
+          "reading": "しりあう",
           "han_viet": "TRI HỢP",
-          "meaning_vi": "làm quen"
+          "meaning_vi": "làm quen",
+          "example_jp": "佐藤さんとは、10 年前に旅行先で知り合った。",
+          "example_vi": "Tôi làm quen với anh Satō tại nơi du lịch 10 năm trước."
         }
       ],
       "source_notes": [
@@ -7110,10 +7280,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "東京から京都までの距離は何キロメートルか調べてみた。",
-          "reading": "とうきょうからきょうとまでのきょりはなんキロメートルかしらべてみた。",
+          "kanji_jp": "距離",
+          "reading": "きょり",
           "han_viet": "CỰ LY",
-          "meaning_vi": "khoảng cách"
+          "meaning_vi": "khoảng cách",
+          "example_jp": "東京から京都までの距離は何キロメートルか調べてみた。",
+          "example_vi": "Tôi thử xem khoảng cách từ Tokyo đến Kyoto là bao nhiêu ki-lô-mét."
         }
       ],
       "source_notes": [
@@ -7191,10 +7363,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "いろいろな国の文化を子どもたちに紹介する活動に参加した。",
-          "reading": "いろいろなくにのぶんかをこどもたちにしょうかいするかつどうにさんかした。",
+          "kanji_jp": "活動",
+          "reading": "かつどう",
           "han_viet": "HOẠT ĐỘNG",
-          "meaning_vi": "hoạt động"
+          "meaning_vi": "hoạt động",
+          "example_jp": "いろいろな国の文化を子どもたちに紹介する活動に参加した。",
+          "example_vi": "Tôi tham gia hoạt động giới thiệu văn hóa nhiều nước cho trẻ em."
         }
       ],
       "source_notes": [
@@ -7275,10 +7449,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "私の学校はスポーツが盛んで、みんないろいろなスポーツをしている。",
-          "reading": "わたしのがっこうはスポーツがさかんで、みんないろいろなスポーツをしている。",
+          "kanji_jp": "盛ん",
+          "reading": "さかん",
           "han_viet": "THỊNH",
-          "meaning_vi": "sôi nổi, thịnh hành"
+          "meaning_vi": "sôi nổi, thịnh hành",
+          "example_jp": "私の学校はスポーツが盛んで、みんないろいろなスポーツをしている。",
+          "example_vi": "Thể thao ở trường tôi rất sôi nổi, ai cũng chơi nhiều môn."
         }
       ],
       "source_notes": [
@@ -7356,10 +7532,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "意味のよく似ていることばを区別して覚えるのは難しい。",
-          "reading": "いみのよくにていることばをくべつしておぼえるのはむずかしい。",
+          "kanji_jp": "区別",
+          "reading": "くべつ",
           "han_viet": "KHU BIỆT",
-          "meaning_vi": "phân biệt"
+          "meaning_vi": "phân biệt",
+          "example_jp": "意味のよく似ていることばを区別して覚えるのは難しい。",
+          "example_vi": "Khó phân biệt và ghi nhớ các từ có nghĩa gần nhau."
         }
       ],
       "source_notes": [
@@ -7440,10 +7618,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "妹より後に家を出たが、駅の近くで追いついた。",
-          "reading": "いもうとよりあとにいえをでたが、えきのちかくでおいついた。",
+          "kanji_jp": "追いつく",
+          "reading": "おいつく",
           "han_viet": "TRUY",
-          "meaning_vi": "đuổi kịp"
+          "meaning_vi": "đuổi kịp",
+          "example_jp": "妹より後に家を出たが、駅の近くで追いついた。",
+          "example_vi": "Tôi ra khỏi nhà sau em gái nhưng đuổi kịp em gần ga."
         }
       ],
       "source_notes": [
@@ -7521,10 +7701,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "わたしが勤めている高校では、図書室の利用者がかなり減少している。",
-          "reading": "わたしがつとめているこうこうでは、としょしつのりようしゃがかなりげんしょうしている。",
+          "kanji_jp": "減少",
+          "reading": "げんしょう",
           "han_viet": "GIẢM THIỂU",
-          "meaning_vi": "suy giảm"
+          "meaning_vi": "suy giảm",
+          "example_jp": "わたしが勤めている高校では、図書室の利用者がかなり減少している。",
+          "example_vi": "Trường cấp ba nơi tôi làm có số người dùng thư viện giảm khá nhiều."
         }
       ],
       "source_notes": [
@@ -7605,10 +7787,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "今回の留学では多くの知識を身につけることができたと思う。",
-          "reading": "こんかいのりゅうがくではおおくのちしきをみにつけることができたとおもう。",
+          "kanji_jp": "身につける",
+          "reading": "みにつける",
           "han_viet": "THÂN",
-          "meaning_vi": "tiếp thu, trang bị"
+          "meaning_vi": "tiếp thu, trang bị",
+          "example_jp": "今回の留学では多くの知識を身につけることができたと思う。",
+          "example_vi": "Tôi nghĩ mình đã tiếp thu được nhiều kiến thức trong chuyến du học."
         }
       ],
       "source_notes": [
@@ -7686,10 +7870,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "新しい冷蔵庫は高いので先輩から中古をもらったが、問題なく使えそうだ。",
-          "reading": "あたらしいれいぞうこはたかいのでせんぱいからちゅうこをもらったが、もんだいなくつかえそうだ。",
+          "kanji_jp": "中古",
+          "reading": "ちゅうこ",
           "han_viet": "TRUNG CỔ",
-          "meaning_vi": "đã qua sử dụng"
+          "meaning_vi": "đã qua sử dụng",
+          "example_jp": "新しい冷蔵庫は高いので先輩から中古をもらったが、問題なく使えそうだ。",
+          "example_vi": "Tủ lạnh mới đắt nên tôi nhận chiếc đã qua sử dụng từ anh khóa trên, có vẻ dùng tốt."
         }
       ],
       "source_notes": [
@@ -7770,10 +7956,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "友人に映画に行こうと言われたが、用事があるので誘いを断った。",
-          "reading": "ゆうじんにえいがにいこうといわれたが、ようじがあるのでさそいをことわった。",
+          "kanji_jp": "断る",
+          "reading": "ことわる",
           "han_viet": "ĐOẠN",
-          "meaning_vi": "từ chối"
+          "meaning_vi": "từ chối",
+          "example_jp": "友人に映画に行こうと言われたが、用事があるので誘いを断った。",
+          "example_vi": "Bạn rủ đi xem phim nhưng tôi có việc nên từ chối lời mời."
         }
       ],
       "source_notes": [
@@ -7861,10 +8049,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "送ってくださった資料は、本日確かに受け取りました。",
-          "reading": "おくってくださったしりょうは、ほんじつたしかにうけとりました。",
+          "kanji_jp": "受け取る",
+          "reading": "うけとる",
           "han_viet": "THỤ THỦ",
-          "meaning_vi": "nhận lấy"
+          "meaning_vi": "nhận lấy",
+          "example_jp": "送ってくださった資料は、本日確かに受け取りました。",
+          "example_vi": "Hôm nay tôi đã nhận được tài liệu bạn gửi."
         }
       ],
       "source_notes": [
@@ -7942,10 +8132,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "図書館の本は、内容によって分類され、番号が付けられている。",
-          "reading": "としょかんのほんは、ないようによってぶんるいされ、ばんごうがつけられている。",
+          "kanji_jp": "分類",
+          "reading": "ぶんるい",
           "han_viet": "PHÂN LOẠI",
-          "meaning_vi": "phân loại"
+          "meaning_vi": "phân loại",
+          "example_jp": "図書館の本は、内容によって分類され、番号が付けられている。",
+          "example_vi": "Sách thư viện được phân loại theo nội dung và đánh số."
         }
       ],
       "source_notes": [
@@ -8033,10 +8225,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "先輩から頼まれた仕事を引き受けることにした。",
-          "reading": "せんぱいからたのまれたしごとをひきうけることにした。",
+          "kanji_jp": "引き受ける",
+          "reading": "ひきうける",
           "han_viet": "DẪN THỤ",
-          "meaning_vi": "nhận đảm nhiệm"
+          "meaning_vi": "nhận đảm nhiệm",
+          "example_jp": "先輩から頼まれた仕事を引き受けることにした。",
+          "example_vi": "Tôi quyết định nhận làm việc anh khóa trên nhờ."
         }
       ],
       "source_notes": [
@@ -8114,10 +8308,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "このホテルには、以前、有名な作家が滞在していたそうだ。",
-          "reading": "このホテルには、いぜん、ゆうめいなさっかがたいざいしていたそうだ。",
+          "kanji_jp": "滞在",
+          "reading": "たいざい",
           "han_viet": "TRỆ TẠI",
-          "meaning_vi": "lưu trú"
+          "meaning_vi": "lưu trú",
+          "example_jp": "このホテルには、以前、有名な作家が滞在していたそうだ。",
+          "example_vi": "Nghe nói trước đây một nhà văn nổi tiếng từng lưu trú tại khách sạn này."
         }
       ],
       "source_notes": [
@@ -8194,10 +8390,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "先週、大勢の人の前でスピーチをしたとき、緊張で胸がどきどきした。",
-          "reading": "せんしゅう、おおぜいのひとのまえでスピーチをしたとき、きんちょうでむねがどきどきした。",
+          "kanji_jp": "どきどき",
+          "reading": "どきどき",
           "han_viet": null,
-          "meaning_vi": "tim đập thình thịch"
+          "meaning_vi": "tim đập thình thịch",
+          "example_jp": "先週、大勢の人の前でスピーチをしたとき、緊張で胸がどきどきした。",
+          "example_vi": "Tuần trước phát biểu trước đông người, vì căng thẳng nên tim đập thình thịch."
         }
       ],
       "source_notes": [
@@ -8274,10 +8472,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "一週間以上も水をやるのを忘れたので、庭の花がかれてしまった。",
-          "reading": "いっしゅうかんいじょうもみずをやるのをわすれたので、にわのはながかれてしまった。",
+          "kanji_jp": "かれる",
+          "reading": "かれる",
           "han_viet": null,
-          "meaning_vi": "héo, khô chết"
+          "meaning_vi": "héo, khô chết",
+          "example_jp": "一週間以上も水をやるのを忘れたので、庭の花がかれてしまった。",
+          "example_vi": "Quên tưới hơn một tuần nên hoa ngoài vườn héo."
         }
       ],
       "source_notes": [
@@ -8355,10 +8555,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "部屋から急に人が飛び出してきたので、ぶつかりそうになった。",
-          "reading": "へやからきゅうにひとがとびだしてきたので、ぶつかりそうになった。",
+          "kanji_jp": "急",
+          "reading": "きゅう",
           "han_viet": "CẤP",
-          "meaning_vi": "đột ngột"
+          "meaning_vi": "đột ngột",
+          "example_jp": "部屋から急に人が飛び出してきたので、ぶつかりそうになった。",
+          "example_vi": "Có người đột ngột lao ra khỏi phòng, suýt va vào tôi."
         }
       ],
       "source_notes": [
@@ -8436,10 +8638,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "鍋のお湯が沸騰したら、とうふを入れて火を少し弱くしてください。",
-          "reading": "なべのおゆがふっとうしたら、とうふをいれてひをすこしよわくしてください。",
+          "kanji_jp": "沸騰",
+          "reading": "ふっとう",
           "han_viet": "PHẤT ĐẰNG",
-          "meaning_vi": "sôi"
+          "meaning_vi": "sôi",
+          "example_jp": "鍋のお湯が沸騰したら、とうふを入れて火を少し弱くしてください。",
+          "example_vi": "Khi nước trong nồi sôi, hãy cho đậu phụ vào rồi vặn nhỏ lửa."
         }
       ],
       "source_notes": [
@@ -8516,10 +8720,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "けがは良くなったが、腕を伸ばしたりまげたりすると、まだ少し痛む。",
-          "reading": "けがはよくなったが、うでをのばしたりまげたりすると、まだすこしいたむ。",
+          "kanji_jp": "まげる",
+          "reading": "まげる",
           "han_viet": null,
-          "meaning_vi": "uốn, gập"
+          "meaning_vi": "uốn, gập",
+          "example_jp": "けがは良くなったが、腕を伸ばしたりまげたりすると、まだ少し痛む。",
+          "example_vi": "Vết thương đã đỡ nhưng duỗi hoặc gập tay vẫn hơi đau."
         }
       ],
       "source_notes": [
@@ -8597,10 +8803,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "営業のため、来週一週間、課長とアメリカに出張します。",
-          "reading": "えいぎょうのため、らいしゅういっしゅうかん、かちょうとアメリカにしゅっちょうします。",
+          "kanji_jp": "出張",
+          "reading": "しゅっちょう",
           "han_viet": "XUẤT TRƯƠNG",
-          "meaning_vi": "đi công tác"
+          "meaning_vi": "đi công tác",
+          "example_jp": "営業のため、来週一週間、課長とアメリカに出張します。",
+          "example_vi": "Tuần sau tôi đi công tác ở Mỹ một tuần cùng trưởng phòng để làm việc kinh doanh."
         }
       ],
       "source_notes": [
@@ -8681,10 +8889,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "仕事で失敗してしまったが、友人が慰めてくれたので元気が出た。",
-          "reading": "しごとでしっぱいしてしまったが、ゆうじんがなぐさめてくれたのでげんきがでた。",
+          "kanji_jp": "慰める",
+          "reading": "なぐさめる",
           "han_viet": "ÚY",
-          "meaning_vi": "an ủi"
+          "meaning_vi": "an ủi",
+          "example_jp": "仕事で失敗してしまったが、友人が慰めてくれたので元気が出た。",
+          "example_vi": "Tôi làm hỏng việc nhưng được bạn an ủi nên lấy lại tinh thần."
         }
       ],
       "source_notes": [
@@ -8762,10 +8972,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "このメールの内容は、まだ誰にも話さないでください。",
-          "reading": "このメールのないようは、まだだれにもはなさないでください。",
+          "kanji_jp": "内容",
+          "reading": "ないよう",
           "han_viet": "NỘI DUNG",
-          "meaning_vi": "nội dung"
+          "meaning_vi": "nội dung",
+          "example_jp": "このメールの内容は、まだ誰にも話さないでください。",
+          "example_vi": "Xin đừng kể nội dung email này cho ai."
         }
       ],
       "source_notes": [
@@ -8843,10 +9055,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "この町は海に近く、外国との貿易によって発展してきた。",
-          "reading": "このまちはうみにちかく、がいこくとのぼうえきによってはってんしてきた。",
+          "kanji_jp": "発展",
+          "reading": "はってん",
           "han_viet": "PHÁT TRIỂN",
-          "meaning_vi": "phát triển"
+          "meaning_vi": "phát triển",
+          "example_jp": "この町は海に近く、外国との貿易によって発展してきた。",
+          "example_vi": "Thị trấn gần biển và đã phát triển nhờ buôn bán với nước ngoài."
         }
       ],
       "source_notes": [
@@ -8927,10 +9141,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "この技術は、約200 年前に外国から伝わったそうです。",
-          "reading": "このぎじゅつは、やく200 ねんまえにがいこくからつたわったそうです。",
+          "kanji_jp": "伝わる",
+          "reading": "つたわる",
           "han_viet": "TRUYỀN",
-          "meaning_vi": "truyền đến, truyền lại"
+          "meaning_vi": "truyền đến, truyền lại",
+          "example_jp": "この技術は、約200 年前に外国から伝わったそうです。",
+          "example_vi": "Nghe nói kỹ thuật này được truyền từ nước ngoài vào khoảng 200 năm trước."
         }
       ],
       "source_notes": [
@@ -9007,10 +9223,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "そんなにどならなくても、ちゃんと聞こえるよ。",
-          "reading": "そんなにどならなくても、ちゃんときこえるよ。",
+          "kanji_jp": "どなる",
+          "reading": "どなる",
           "han_viet": null,
-          "meaning_vi": "quát to"
+          "meaning_vi": "quát to",
+          "example_jp": "そんなにどならなくても、ちゃんと聞こえるよ。",
+          "example_vi": "Không cần quát to vậy, tôi nghe rõ mà."
         }
       ],
       "source_notes": [
@@ -9088,10 +9306,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "指定の期限までに代金の振り込みがない場合、注文はキャンセルされます。",
-          "reading": "していのきげんまでにだいきんのふりこみがないばあい、ちゅうもんはキャンセルされます。",
+          "kanji_jp": "期限",
+          "reading": "きげん",
           "han_viet": "KÌ HẠN",
-          "meaning_vi": "hạn chót"
+          "meaning_vi": "hạn chót",
+          "example_jp": "指定の期限までに代金の振り込みがない場合、注文はキャンセルされます。",
+          "example_vi": "Không chuyển tiền trước hạn chót quy định thì đơn sẽ bị hủy."
         }
       ],
       "source_notes": [
@@ -9169,10 +9389,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "今日は、夕方病院に行かなければいけないので、会社を早退した。",
-          "reading": "きょうは、ゆうがたびょういんにいかなければいけないので、かいしゃをそうたいした。",
+          "kanji_jp": "早退",
+          "reading": "そうたい",
           "han_viet": "TẢO THOÁI",
-          "meaning_vi": "về sớm"
+          "meaning_vi": "về sớm",
+          "example_jp": "今日は、夕方病院に行かなければいけないので、会社を早退した。",
+          "example_vi": "Hôm nay tôi về sớm khỏi công ty vì chiều phải đi bệnh viện."
         }
       ],
       "source_notes": [
@@ -9250,10 +9472,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "科学技術が進歩して、人々の生活は便利になりました。",
-          "reading": "かがくぎじゅつがしんぽして、ひとびとのせいかつはべんりになりました。",
+          "kanji_jp": "進歩",
+          "reading": "しんぽ",
           "han_viet": "TIẾN BỘ",
-          "meaning_vi": "tiến bộ"
+          "meaning_vi": "tiến bộ",
+          "example_jp": "科学技術が進歩して、人々の生活は便利になりました。",
+          "example_vi": "Khoa học kỹ thuật tiến bộ làm đời sống tiện lợi hơn."
         }
       ],
       "source_notes": [
@@ -9334,10 +9558,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "授業を欠席した人がいたので、資料が何人分か余っている。",
-          "reading": "じゅぎょうをけっせきしたひとがいたので、しりょうがなんにんぶんかあまっている。",
+          "kanji_jp": "余る",
+          "reading": "あまる",
           "han_viet": "DƯ",
-          "meaning_vi": "dư, thừa"
+          "meaning_vi": "dư, thừa",
+          "example_jp": "授業を欠席した人がいたので、資料が何人分か余っている。",
+          "example_vi": "Có người nghỉ học nên dư tài liệu cho vài người."
         }
       ],
       "source_notes": [
@@ -9415,10 +9641,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "広告の効果があったようで、今月はお客さんが多かった。",
-          "reading": "こうこくのこうかがあったようで、こんげつはおきゃくさんがおおかった。",
+          "kanji_jp": "効果",
+          "reading": "こうか",
           "han_viet": "HIỆU QUẢ",
-          "meaning_vi": "hiệu quả, tác dụng"
+          "meaning_vi": "hiệu quả, tác dụng",
+          "example_jp": "広告の効果があったようで、今月はお客さんが多かった。",
+          "example_vi": "Có vẻ quảng cáo có hiệu quả, tháng này đông khách."
         }
       ],
       "source_notes": [
@@ -9495,10 +9723,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "机の上にジュースをこぼして、ノートを汚してしまいました。",
-          "reading": "つくえのうえにジュースをこぼして、ノートをよごしてしまいました。",
+          "kanji_jp": "こぼす",
+          "reading": "こぼす",
           "han_viet": null,
-          "meaning_vi": "làm đổ, làm tràn"
+          "meaning_vi": "làm đổ, làm tràn",
+          "example_jp": "机の上にジュースをこぼして、ノートを汚してしまいました。",
+          "example_vi": "Tôi làm đổ nước ép lên bàn và làm bẩn vở."
         }
       ],
       "source_notes": [
@@ -9576,10 +9806,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "ここに新しい空港が建設される予定です。",
-          "reading": "ここにあたらしいくうこうがけんせつされるよていです。",
+          "kanji_jp": "建設",
+          "reading": "けんせつ",
           "han_viet": "KIẾN THIẾT",
-          "meaning_vi": "xây dựng"
+          "meaning_vi": "xây dựng",
+          "example_jp": "ここに新しい空港が建設される予定です。",
+          "example_vi": "Dự định xây dựng sân bay mới ở đây."
         }
       ],
       "source_notes": [
@@ -9660,10 +9892,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "専門学校でいろいろな技術を身につけて、いい会社に入りたい。",
-          "reading": "せんもんがっこうでいろいろなぎじゅつをみにつけて、いいかいしゃにはいりたい。",
+          "kanji_jp": "身につける",
+          "reading": "みにつける",
           "han_viet": "THÂN",
-          "meaning_vi": "trang bị, tiếp thu"
+          "meaning_vi": "trang bị, tiếp thu",
+          "example_jp": "専門学校でいろいろな技術を身につけて、いい会社に入りたい。",
+          "example_vi": "Tôi muốn tiếp thu nhiều kỹ thuật ở trường nghề rồi vào công ty tốt."
         }
       ],
       "source_notes": [
@@ -9741,10 +9975,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "この二つの洗剤を混ぜると危険なガスが発生するので、気をつけてください。",
-          "reading": "このふたつのせんざいをまぜるときけんなガスがはっせいするので、きをつけてください。",
+          "kanji_jp": "発生",
+          "reading": "はっせい",
           "han_viet": "PHÁT SINH",
-          "meaning_vi": "phát sinh, sinh ra"
+          "meaning_vi": "phát sinh, sinh ra",
+          "example_jp": "この二つの洗剤を混ぜると危険なガスが発生するので、気をつけてください。",
+          "example_vi": "Trộn hai chất tẩy này sẽ sinh ra khí nguy hiểm, hãy cẩn thận."
         }
       ],
       "source_notes": [
@@ -9821,10 +10057,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "ロープを強くにぎっていたせいで、手が赤くなってしまった。",
-          "reading": "ロープをつよくにぎっていたせいで、てがあかくなってしまった。",
+          "kanji_jp": "にぎる",
+          "reading": "にぎる",
           "han_viet": null,
-          "meaning_vi": "nắm chặt"
+          "meaning_vi": "nắm chặt",
+          "example_jp": "ロープを強くにぎっていたせいで、手が赤くなってしまった。",
+          "example_vi": "Vì nắm chặt sợi dây thừng nên tay tôi đỏ lên."
         }
       ],
       "source_notes": [
@@ -9901,10 +10139,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "朝から熱があって体がだるかったので、会社を休みました。",
-          "reading": "あさからねつがあってからだがだるかったので、かいしゃをやすみました。",
+          "kanji_jp": "だるい",
+          "reading": "だるい",
           "han_viet": null,
-          "meaning_vi": "uể oải"
+          "meaning_vi": "uể oải",
+          "example_jp": "朝から熱があって体がだるかったので、会社を休みました。",
+          "example_vi": "Sáng sốt, người uể oải nên tôi nghỉ làm."
         }
       ],
       "source_notes": [
@@ -9982,10 +10222,12 @@
       "answer_details": [
         {
           "key": "3",
-          "kanji_jp": "スピーチ大会の参加者を募集しています。",
-          "reading": "スピーチたいかいのさんかしゃをぼしゅうしています。",
+          "kanji_jp": "募集",
+          "reading": "ぼしゅう",
           "han_viet": "MỘ TẬP",
-          "meaning_vi": "tuyển, kêu gọi đăng ký"
+          "meaning_vi": "tuyển, kêu gọi đăng ký",
+          "example_jp": "スピーチ大会の参加者を募集しています。",
+          "example_vi": "Chúng tôi đang tuyển người tham gia cuộc thi hùng biện."
         }
       ],
       "source_notes": [
@@ -10063,10 +10305,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "飲み終わって空になったビンはここに置いてください。",
-          "reading": "のみおわってからになったビンはここにおいてください。",
+          "kanji_jp": "空",
+          "reading": "から",
           "han_viet": "KHÔNG",
-          "meaning_vi": "rỗng, trống"
+          "meaning_vi": "rỗng, trống",
+          "example_jp": "飲み終わって空になったビンはここに置いてください。",
+          "example_vi": "Chai uống hết đã rỗng thì hãy để ở đây."
         }
       ],
       "source_notes": [
@@ -10144,10 +10388,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "この団体は、日本文化を紹介するために、文化教室を開くなどの活動をしている。",
-          "reading": "このだんたいは、にほんぶんかをしょうかいするために、ぶんかきょうしつをひらくなどのかつどうをしている。",
+          "kanji_jp": "活動",
+          "reading": "かつどう",
           "han_viet": "HOẠT ĐỘNG",
-          "meaning_vi": "hoạt động"
+          "meaning_vi": "hoạt động",
+          "example_jp": "この団体は、日本文化を紹介するために、文化教室を開くなどの活動をしている。",
+          "example_vi": "Tổ chức này thực hiện hoạt động giới thiệu văn hóa Nhật như mở lớp văn hóa."
         }
       ],
       "source_notes": [
@@ -10232,10 +10478,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "仕事中に外出するときは、必ず誰かに行き先を伝えておいてください。",
-          "reading": "しごとちゅうにがいしゅつするときは、かならずだれかにいきさきをつたえておいてください。",
+          "kanji_jp": "行き先",
+          "reading": "いきさき",
           "han_viet": "HÀNH TIÊN",
-          "meaning_vi": "điểm đến"
+          "meaning_vi": "điểm đến",
+          "example_jp": "仕事中に外出するときは、必ず誰かに行き先を伝えておいてください。",
+          "example_vi": "Ra ngoài trong giờ làm, nhớ báo điểm đến cho ai đó."
         }
       ],
       "source_notes": [
@@ -10313,10 +10561,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "このバスは市役所を経由して駅へ向かいます。",
-          "reading": "このバスはしやくしょをけいゆしてえきへむかいます。",
+          "kanji_jp": "経由",
+          "reading": "けいゆ",
           "han_viet": "KINH DO",
-          "meaning_vi": "đi qua, qua trung gian"
+          "meaning_vi": "đi qua, qua trung gian",
+          "example_jp": "このバスは市役所を経由して駅へ向かいます。",
+          "example_vi": "Xe buýt này đi qua tòa thị chính rồi hướng về nhà ga."
         }
       ],
       "source_notes": [
@@ -10397,10 +10647,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "ほかに約束があったので、パーティーの誘いを断りました。",
-          "reading": "ほかにやくそくがあったので、パーティーのさそいをことわりました。",
+          "kanji_jp": "断る",
+          "reading": "ことわる",
           "han_viet": "ĐOẠN",
-          "meaning_vi": "từ chối"
+          "meaning_vi": "từ chối",
+          "example_jp": "ほかに約束があったので、パーティーの誘いを断りました。",
+          "example_vi": "Tôi đã có hẹn khác nên từ chối lời mời dự tiệc."
         }
       ],
       "source_notes": [
@@ -10477,10 +10729,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "ズボンがゆるいので、ベルトをきつくしめた。",
-          "reading": "ズボンがゆるいので、ベルトをきつくしめた。",
+          "kanji_jp": "ゆるい",
+          "reading": "ゆるい",
           "han_viet": null,
-          "meaning_vi": "lỏng, rộng"
+          "meaning_vi": "lỏng, rộng",
+          "example_jp": "ズボンがゆるいので、ベルトをきつくしめた。",
+          "example_vi": "Quần rộng nên tôi thắt chặt thắt lưng."
         }
       ],
       "source_notes": [
@@ -10558,10 +10812,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "短気の性格の人は、この仕事にはあまり向かない。",
-          "reading": "たんきのせいかくのひとは、このしごとにはあまりむかない。",
+          "kanji_jp": "性格",
+          "reading": "せいかく",
           "han_viet": "TÍNH CÁCH",
-          "meaning_vi": "tính cách"
+          "meaning_vi": "tính cách",
+          "example_jp": "短気の性格の人は、この仕事にはあまり向かない。",
+          "example_vi": "Người có tính cách nóng nảy không hợp việc này lắm."
         }
       ],
       "source_notes": [
@@ -10649,10 +10905,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "わたしの大学では、毎年大勢の留学生を受け入れています。",
-          "reading": "わたしのだいがくでは、まいとしおおぜいのりゅうがくせいをうけいれています。",
+          "kanji_jp": "受け入れる",
+          "reading": "うけいれる",
           "han_viet": "THỤ NHẬP",
-          "meaning_vi": "tiếp nhận"
+          "meaning_vi": "tiếp nhận",
+          "example_jp": "わたしの大学では、毎年大勢の留学生を受け入れています。",
+          "example_vi": "Đại học của tôi tiếp nhận rất nhiều du học sinh mỗi năm."
         }
       ],
       "source_notes": [
@@ -10729,10 +10987,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "仕事が残っているけど、そろそろ12 時なので昼休みにしよう。",
-          "reading": "しごとがのこっているけど、そろそろ12 じなのでひるやすみにしよう。",
+          "kanji_jp": "そろそろ",
+          "reading": "そろそろ",
           "han_viet": null,
-          "meaning_vi": "sắp, gần đến lúc"
+          "meaning_vi": "sắp, gần đến lúc",
+          "example_jp": "仕事が残っているけど、そろそろ12 時なので昼休みにしよう。",
+          "example_vi": "Việc còn dở nhưng sắp 12 giờ rồi, nghỉ trưa thôi."
         }
       ],
       "source_notes": [
@@ -10809,10 +11069,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "階段でころんでけがをした。",
-          "reading": "かいだんでころんでけがをした。",
+          "kanji_jp": "ころぶ",
+          "reading": "ころぶ",
           "han_viet": null,
-          "meaning_vi": "ngã, té"
+          "meaning_vi": "ngã, té",
+          "example_jp": "階段でころんでけがをした。",
+          "example_vi": "Tôi ngã ở cầu thang và bị thương."
         }
       ],
       "source_notes": [
@@ -10890,10 +11152,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "「この書類、30 部コピーしておいて」と秘書に指示した。",
-          "reading": "「このしょるい、30 ぶコピーしておいて」とひしょにしじした。",
+          "kanji_jp": "指示",
+          "reading": "しじ",
           "han_viet": "CHỈ THỊ",
-          "meaning_vi": "chỉ thị, giao việc"
+          "meaning_vi": "chỉ thị, giao việc",
+          "example_jp": "「この書類、30 部コピーしておいて」と秘書に指示した。",
+          "example_vi": "Tôi chỉ thị thư ký photocopy 30 bản tài liệu."
         }
       ],
       "source_notes": [
@@ -10974,10 +11238,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "国に帰る友人を空港まで見送った。",
-          "reading": "くににかえるゆうじんをくうこうまでみおくった。",
+          "kanji_jp": "見送る",
+          "reading": "みおくる",
           "han_viet": "KIẾN TỐNG",
-          "meaning_vi": "tiễn"
+          "meaning_vi": "tiễn",
+          "example_jp": "国に帰る友人を空港まで見送った。",
+          "example_vi": "Tôi tiễn bạn về nước ra tận sân bay."
         }
       ],
       "source_notes": [
@@ -11058,10 +11324,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "近所の公園にはいろいろな花が植えてある。",
-          "reading": "きんじょのこうえんにはいろいろなはながうえてある。",
+          "kanji_jp": "植える",
+          "reading": "うえる",
           "han_viet": "THỰC",
-          "meaning_vi": "trồng"
+          "meaning_vi": "trồng",
+          "example_jp": "近所の公園にはいろいろな花が植えてある。",
+          "example_vi": "Công viên gần nhà có trồng nhiều loại hoa."
         }
       ],
       "source_notes": [
@@ -11139,10 +11407,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "小川さんは正直な人で、決してうそは言いません。",
-          "reading": "おがわさんはしょうじきなひとで、けっしてうそはいいません。",
+          "kanji_jp": "正直",
+          "reading": "しょうじき",
           "han_viet": "CHÍNH TRỰC",
-          "meaning_vi": "thật thà, trung thực"
+          "meaning_vi": "thật thà, trung thực",
+          "example_jp": "小川さんは正直な人で、決してうそは言いません。",
+          "example_vi": "Anh Ogawa rất thật thà, tuyệt đối không nói dối."
         }
       ],
       "source_notes": [
@@ -11230,10 +11500,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "火事のとき落ち着いて行動しよう。",
-          "reading": "かじのときおちついてこうどうしよう。",
+          "kanji_jp": "落ち着く",
+          "reading": "おちつく",
           "han_viet": "LẠC TRỨ",
-          "meaning_vi": "bình tĩnh"
+          "meaning_vi": "bình tĩnh",
+          "example_jp": "火事のとき落ち着いて行動しよう。",
+          "example_vi": "Khi hỏa hoạn hãy bình tĩnh hành động."
         }
       ],
       "source_notes": [
@@ -11310,10 +11582,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "小麦粉やバターをきちんとはかってケーキを作った。",
-          "reading": "こむぎこなやバターをきちんとはかってケーキをつくった。",
+          "kanji_jp": "はかる",
+          "reading": "はかる",
           "han_viet": null,
-          "meaning_vi": "đo, cân"
+          "meaning_vi": "đo, cân",
+          "example_jp": "小麦粉やバターをきちんとはかってケーキを作った。",
+          "example_vi": "Tôi cân bột mì và bơ cẩn thận để làm bánh."
         }
       ],
       "source_notes": [
@@ -11390,10 +11664,12 @@
       "answer_details": [
         {
           "key": "2",
-          "kanji_jp": "木村さんはユーモアがあって、いっしょにいると楽しい。",
-          "reading": "きむらさんはユーモアがあって、いっしょにいるとたのしい。",
+          "kanji_jp": "ユーモア",
+          "reading": "ユーモア",
           "han_viet": null,
-          "meaning_vi": "óc hài hước · humor"
+          "meaning_vi": "óc hài hước · humor",
+          "example_jp": "木村さんはユーモアがあって、いっしょにいると楽しい。",
+          "example_vi": "Anh Kimura có óc hài hước, ở bên anh ấy rất vui."
         }
       ],
       "source_notes": [
@@ -11471,10 +11747,12 @@
       "answer_details": [
         {
           "key": "1",
-          "kanji_jp": "地球の未来のために環境問題について考えよう。",
-          "reading": "ちきゅうのみらいのためにかんきょうもんだいについてかんがえよう。",
+          "kanji_jp": "未来",
+          "reading": "みらい",
           "han_viet": "VỊ LAI",
-          "meaning_vi": "tương lai"
+          "meaning_vi": "tương lai",
+          "example_jp": "地球の未来のために環境問題について考えよう。",
+          "example_vi": "Hãy nghĩ về vấn đề môi trường vì tương lai của Trái Đất."
         }
       ],
       "source_notes": [
@@ -11551,10 +11829,12 @@
       "answer_details": [
         {
           "key": "4",
-          "kanji_jp": "夫と息子は顔だけでなく声までそっくりです。",
-          "reading": "おっととむすこはかおだけでなくこえまでそっくりです。",
+          "kanji_jp": "そっくり",
+          "reading": "そっくり",
           "han_viet": null,
-          "meaning_vi": "giống hệt"
+          "meaning_vi": "giống hệt",
+          "example_jp": "夫と息子は顔だけでなく声までそっくりです。",
+          "example_vi": "Chồng và con trai tôi giống hệt nhau cả khuôn mặt lẫn giọng nói."
         }
       ],
       "source_notes": [
