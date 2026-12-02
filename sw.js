@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v71-day3-mcq';
+const CACHE = 'jlpt-n3-v72-home-countdown-only';
 const RELEASE = '66';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',

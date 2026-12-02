@@ -33,7 +33,7 @@ Web app hỗ trợ ôn JLPT N3: đếm ngược đến ngày thi, tra cứu ng�
 | Cá nhân hóa | Tên hiển thị; giao diện Theo hệ thống / Sáng / Tối. |
 | Web app | Responsive PC/mobile, thêm biểu tượng mở web trên màn hình chính, cache offline và thông báo cập nhật. |
 
-Countdown hiện hướng tới **00:00 ngày 06/12/2026 theo giờ Việt Nam (UTC+7)**; đây là mốc ngày thi, không phải giờ bắt đầu ca thi. Thời gian tính từ đồng hồ thiết bị và cập nhật mỗi giây khi trang mở. Thanh tiến độ bắt đầu từ 05/10/2026.
+Countdown hiện hướng tới **00:00 ngày 06/12/2026 theo giờ Việt Nam (UTC+7)**; đây là mốc ngày thi, không phải giờ bắt đầu ca thi. Thời gian tính từ đồng hồ thiết bị và cập nhật mỗi giây khi trang mở. Trang Home không hiển thị thanh tiến trình hay dòng “Chặng nước rút từ 05/10”.
 
 <a id="huong-dan"></a>
 ## Hướng dẫn học
