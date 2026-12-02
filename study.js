@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=59';
+} from './study-storage.js?v=60';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=59';
+} from './study-render.js?v=60';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=59';
+} from './study-session.js?v=60';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=59';
+} from './study-flash.js?v=60';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -149,11 +149,12 @@ export const EXAM_PREP_MATERIALS = [{
 }, {
   id: 'vocab-day-2-quiz',
   title: 'Ngày 2 - Trắc nghiệm từ vựng',
+  count: 240,
   unit: 'câu',
-  badge: 'Sắp có',
-  description: 'Bộ câu hỏi trắc nghiệm từ vựng ngày 2 · sẽ bổ sung khi có file đề.',
+  badge: 'Tài liệu ôn nhanh',
+  description: '240 câu từ vựng N3 · Phó từ, katakana, từ vựng, từ ghép · đáp án và giải thích để ôn nhanh.',
   section: 'Ôn tủ trước thi',
-  comingSoon: true,
+  href: './exam-vocab-day-2-quiz.html',
 }];
 
 export const STUDY_GROUPS = [
@@ -436,14 +437,14 @@ async function startStudy() {
     progress.hidden = !show;
     if (!show) return;
     if (gradable.length) {
-      const ok = gradable.filter(item => results.get(item.id) === 'ok').length;
-      const bad = gradable.filter(item => results.get(item.id) === 'wrong').length;
-      const total = gradable.length;
+    const ok = gradable.filter(item => results.get(item.id) === 'ok').length;
+    const bad = gradable.filter(item => results.get(item.id) === 'wrong').length;
+    const total = gradable.length;
       progressText.textContent = `${ok} đúng · ${bad} sai · ${total - ok - bad}/${total}`;
-      progressBar.setAttribute('aria-valuenow', String(total ? Math.round((ok + bad) / total * 100) : 0));
+    progressBar.setAttribute('aria-valuenow', String(total ? Math.round((ok + bad) / total * 100) : 0));
       progressBar.setAttribute('aria-valuetext', `Đúng ${ok}, sai ${bad}, còn ${total - ok - bad} trên ${total}`);
-      okFill.style.width = (total ? ok / total * 100 : 0) + '%';
-      badFill.style.width = (total ? bad / total * 100 : 0) + '%';
+    okFill.style.width = (total ? ok / total * 100 : 0) + '%';
+    badFill.style.width = (total ? bad / total * 100 : 0) + '%';
       retryWrong.disabled = !bad;
       session20.disabled = !gradable.some(item => !results.has(item.id));
     } else {
@@ -1038,9 +1039,22 @@ async function startStudy() {
       search.placeholder = topic ? 'Tìm tiếng Nhật hoặc nghĩa tiếng Việt…' : 'Tìm tài liệu hoặc nhóm…';
       if (topic) {
         const packBack = resolvePackReturn(topic.id, collections);
-        const reviewBack = topic.id === 'kanji-day-1-quiz' ? './exam-kanji-day-1.html' : '';
+        const reviewBack = topic.id === 'kanji-day-1-quiz'
+          ? './exam-kanji-day-1.html'
+          : topic.id === 'vocab-day-2-quiz'
+            ? './exam-vocab-day-2-quiz.html'
+            : '';
         back.href = packBack || reviewBack || '#';
-        back.setAttribute('aria-label', packBack ? 'Về thư mục tổng hợp' : reviewBack ? 'Về Ngày 1 - Trắc nghiệm kanji' : 'Về danh mục tài liệu');
+        back.setAttribute(
+          'aria-label',
+          packBack
+            ? 'Về thư mục tổng hợp'
+            : topic.id === 'vocab-day-2-quiz'
+              ? 'Về Ngày 2 - Trắc nghiệm từ vựng'
+              : reviewBack
+                ? 'Về Ngày 1 - Trắc nghiệm kanji'
+                : 'Về danh mục tài liệu',
+        );
         const crumbs = [{ label: 'Tài liệu ôn tập', href: '#' }];
         if (packBack) {
           const parsed = parseStudyHash(packBack);

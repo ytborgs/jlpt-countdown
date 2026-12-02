@@ -23,14 +23,16 @@ assert.equal((html.match(/class="entry"/g) || []).length, 540);
 assert.ok((html.match(/class="hv"/g) || []).length >= 490);
 assert.match(html, /Hán Việt · nghĩa tiếng Việt/);
 assert.match(html, /Ngày 2 - Danh sách từ vựng/);
-assert.match(html, /Trắc nghiệm ngày 2 sẽ bổ sung sau/);
+assert.match(html, /exam-vocab-day-2-quiz\.html/);
+assert.doesNotMatch(html, /Trắc nghiệm ngày 2 sẽ bổ sung sau/);
 assert.doesNotMatch(html, /Kanji ngày 2/);
 assert.match(study, /id: 'vocab-day-2'/);
 assert.match(study, /id: 'vocab-day-2-quiz'/);
-assert.match(study, /comingSoon: true/);
 assert.match(study, /exam-vocab-day-2\.html/);
+assert.match(study, /exam-vocab-day-2-quiz\.html/);
 assert.match(study, /Hán Việt, nghĩa Việt/);
-console.log(`test-vocab-day-2 PASS: 540 entries, ${withHv} with HV, day-2 list/quiz wiring`);
+assert.doesNotMatch(study, /comingSoon:\s*true/);
+console.log(`test-vocab-day-2 PASS: 540 entries, ${withHv} with HV, day-2 list+quiz wiring`);
 
 // Data regeneration must retain the page-specific layout and memory controls.
 assert.match(html, /<link rel="stylesheet" href="[.]\/exam-vocab-day-2[.]css">/);
