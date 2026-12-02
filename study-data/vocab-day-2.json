@@ -20,7 +20,7 @@
     "STT 370: reading trong PDF in trùng lemma 建てる → sửa thành たてる (needs_verify).",
     "Hán Việt ghép từ âm từng chữ (kanji.json + scripts/data/hanviet-chars-extra.json); kokuji không có HV chuẩn bị bỏ qua trong chuỗi.",
     "HV có dữ liệu: 496/540; HV incomplete/needs_verify: 9.",
-    "HTML review: exam-vocab-day-2.html. Trắc nghiệm ngày 2 sẽ thêm sau khi có file đề."
+    "HTML review: exam-vocab-day-2.html. Trắc nghiệm: exam-vocab-day-2-quiz.html."
   ],
   "items": [
     {

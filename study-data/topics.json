@@ -557,5 +557,16 @@
     "path": "./study-data/kanji-day-1-quiz.json",
     "group": "practice",
     "gradable": true
+  },
+  {
+    "id": "vocab-day-2-quiz",
+    "title": "Ngày 2 - Trắc nghiệm từ vựng",
+    "description": "240 câu phó từ, katakana, từ vựng và từ ghép từ tài liệu ôn tủ ngày 2. Chọn đáp án, xem giải thích và ôn lại câu sai.",
+    "notice": "Một số câu có đáp án dự kiến (needs_verify) theo ghi chú nguồn .",
+    "count": 240,
+    "unit": "câu",
+    "path": "./study-data/vocab-day-2-quiz.json",
+    "group": "practice",
+    "gradable": true
   }
 ]

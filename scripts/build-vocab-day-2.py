@@ -255,8 +255,8 @@ def build_html(items: list[dict]) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b1729">
-  <script src="./theme.js?v=59"></script>
-  <link rel="stylesheet" href="./theme.css?v=59">
+  <script src="./theme.js?v=60"></script>
+  <link rel="stylesheet" href="./theme.css?v=60">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Ngày 2 - Danh sách từ vựng · Ôn tủ trước thi</title>
   <style>
@@ -310,7 +310,7 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
   <header class="review-header">
     <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
     <h1>Ngày 2 - Danh sách từ vựng</h1>
-    <p>Ôn tủ trước thi · 540 từ vựng N3 trúng tủ<br>Từ · cách đọc · Hán Việt · nghĩa tiếng Việt · cột XH theo tài liệu nguồn. Trắc nghiệm ngày 2 sẽ bổ sung sau.</p>
+    <p>Ôn tủ trước thi · 540 từ vựng N3 trúng tủ<br>Từ · cách đọc · Hán Việt · nghĩa tiếng Việt · cột XH theo tài liệu nguồn.</p>
     <nav class="review-jumps" aria-label="Tới nhóm từ">{jump_html}</nav>
   </header>
   <main aria-label="540 từ Ngày 2 - Danh sách từ vựng">
@@ -359,7 +359,7 @@ def main() -> None:
             "Hán Việt ghép từ âm từng chữ (kanji.json + scripts/data/hanviet-chars-extra.json); "
             "kokuji không có HV chuẩn bị bỏ qua trong chuỗi.",
             f"HV có dữ liệu: {hv_ok}/540; HV incomplete/needs_verify: {hv_miss}.",
-            "HTML review: exam-vocab-day-2.html. Trắc nghiệm ngày 2 sẽ thêm sau khi có file đề.",
+            "HTML review: exam-vocab-day-2.html. Trắc nghiệm: exam-vocab-day-2-quiz.html.",
         ],
         "items": items,
     }
