@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=62';
+} from './study-storage.js?v=63';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=62';
+} from './study-render.js?v=63';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=62';
+} from './study-session.js?v=63';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=62';
+} from './study-flash.js?v=63';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -155,6 +155,15 @@ export const EXAM_PREP_MATERIALS = [{
   description: '240 câu từ vựng N3 · Phó từ, katakana, từ vựng, từ ghép · đáp án và giải thích để ôn nhanh.',
   section: 'Ôn tủ trước thi',
   href: './exam-vocab-day-2-quiz.html',
+}, {
+  id: 'synonym-day-3',
+  title: 'Ngày 3 - 100 câu đồng nghĩa',
+  count: 100,
+  unit: 'câu',
+  badge: 'Danh sách',
+  description: '100 cặp đồng nghĩa N3 trúng tủ · Từ, đồng nghĩa, cách đọc, Hán Việt và nghĩa Việt.',
+  section: 'Ôn tủ trước thi',
+  href: './exam-synonym-day-3.html',
 }];
 
 export const STUDY_GROUPS = [

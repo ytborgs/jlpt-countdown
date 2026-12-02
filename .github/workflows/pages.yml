@@ -51,6 +51,8 @@ jobs:
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-kanji-day-1.mjs
       - name: Vocab day 2 review sheet
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-vocab-day-2.mjs
+      - name: Synonym day 3 review sheet
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-synonym-day-3.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

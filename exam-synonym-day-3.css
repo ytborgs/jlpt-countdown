@@ -1,0 +1,60 @@
+/* Dense desktop synonym review; keep the mobile and print layouts. */
+@media screen and (min-width: 900px) {
+  body {
+    max-width: 1600px;
+    padding-inline: 28px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+  .review-header { padding-top: 6px; padding-bottom: 10px; margin-bottom: 14px; }
+  .review-back { min-height: 34px; font-size: 14px; }
+  .review-header h1 { font-size: 28px; margin: 0 0 4px; }
+  .review-header p { font-size: 13px; margin-bottom: 8px; }
+  .review-jumps { flex-wrap: wrap; overflow: visible; gap: 5px; padding: 0; }
+  .review-jumps a { min-height: 30px; padding: 3px 10px; font-size: 12px; }
+  main { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 14px; align-items: stretch; }
+  .entry {
+    min-width: 0;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 8px;
+    padding: 10px 12px;
+    margin: 0;
+    border-radius: 10px;
+  }
+  .entry .body { min-width: 0; }
+  .no { font-size: 13px; padding-top: 10px; }
+  .lemma { gap: 4px 8px; line-height: 1.75; }
+  .lemma [lang=ja], .lemma ruby { font-size: 22px; }
+  .lemma:has(ruby rt) > .reading { display: none; }
+  .reading { font-size: 15px; }
+  .meaning { font-size: 16px; line-height: 1.5; margin-top: 2px; overflow-wrap: anywhere; }
+  .entry:target { box-shadow: inset 0 0 0 1px var(--accent); }
+}
+
+@media screen and (max-width: 899px) {
+  .lemma > .reading { width: 100%; }
+}
+
+.entry .body { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; align-items: center; }
+.entry .lemma { grid-column: 1 / -1; }
+.entry .meaning { grid-column: 1; }
+.review-known-toggle { grid-column: 2; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 13px; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.review-known-toggle input { width: 18px; height: 18px; margin: 0; accent-color: var(--green); cursor: pointer; }
+.review-known-toggle:has(input:checked) { color: var(--green); }
+.review-known-toggle input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.entry.is-known { border-color: var(--green); }
+.review-header .review-known-count { margin: 6px 0 0; font-size: 13px; line-height: 1.5; color: var(--green); }
+@media screen and (max-width: 899px) {
+  .entry { grid-template-columns: 25px minmax(0, 1fr); gap: 7px; padding: 10px 12px; border-radius: 12px; margin-bottom: 8px; }
+  .no { font-size: 14px; padding-top: 12px; }
+  .lemma { gap: 4px 8px; line-height: 1.75; }
+  .lemma [lang=ja], .lemma ruby { font-size: 24px; }
+  .lemma:has(ruby rt) > .reading { display: none; }
+  .reading { font-size: 15px; }
+  .meaning { font-size: 16px; line-height: 1.5; margin-top: 0; overflow-wrap: anywhere; }
+}
+@media print {
+  .review-known-toggle, .review-known-count { display: none; }
+  .entry .body { display: block; }
+  .entry.is-known { border-color: #ccc; }
+}

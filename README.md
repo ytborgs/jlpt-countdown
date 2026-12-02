@@ -29,7 +29,7 @@ Web app hỗ trợ ôn JLPT N3: đếm ngược đến ngày thi, tra cứu ng�
 | Tài liệu ôn tập | 52 bộ, tìm kiếm, lọc nhóm, tiến độ trên thẻ danh mục và lối vào theo thư mục collection. |
 | Luyện bài | Danh sách hoặc Phiên một câu/lần, chấm đúng/sai, modal giải thích, lọc câu sai và lưu lựa chọn. |
 | Ghi nhớ | Đã thuộc/Chưa thuộc, bộ lọc và Ôn nhanh bằng flashcard cho các bộ học không phải practice. |
-| Ôn tủ trước thi | Danh sách Kanji ngày 1, 215 câu Kanji và danh sách 540 từ vựng ngày 2. |
+| Ôn tủ trước thi | Kanji ngày 1, từ vựng ngày 2, 100 câu đồng nghĩa ngày 3. |
 | Cá nhân hóa | Tên hiển thị; giao diện Theo hệ thống / Sáng / Tối. |
 | Web app | Responsive PC/mobile, thêm biểu tượng mở web trên màn hình chính, cache offline và thông báo cập nhật. |
 
@@ -91,6 +91,7 @@ Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; k
 | [Ngày 2 - Danh sách từ vựng](https://ytborgs.github.io/jlpt-countdown/exam-vocab-day-2.html) | 540 từ; 496 mục hiện có Hán–Việt; giữ cách đọc, nghĩa và XH theo dữ liệu. | Đã nhớ từng từ và bộ đếm; desktop 3 cột từ 900px, mobile một cột với Kanji 26px, XH sát phải. |
 | [Ngày 2 - Trắc nghiệm từ vựng: tài liệu đọc](https://ytborgs.github.io/jlpt-countdown/exam-vocab-day-2-quiz.html) | 240 câu MCQ; HV IN HOA; katakana kèm EN khi có. | Đọc ôn đáp án/chú giải; chuyển sang Ôn nhanh để làm bài. |
 | [Ngày 2 - Trắc nghiệm từ vựng: làm bài](https://ytborgs.github.io/jlpt-countdown/study.html#vocab-day-2-quiz) | 240 câu, practice chung (Phiên / 2 phiên). | Sau khi chọn: hiện ngay đáp án đúng + nghĩa + giải thích ngắn; bấm **Xem giải thích** nếu muốn chi tiết. |
+| [Ngày 3 - 100 câu đồng nghĩa](https://ytborgs.github.io/jlpt-countdown/exam-synonym-day-3.html) | 100 cặp đồng nghĩa; HV IN HOA khi có. | Đã nhớ từng câu; desktop 3 cột, mobile một cột. |
 
 **Đã nhớ** trên hai trang danh sách được lưu riêng theo từng trang, không tự chuyển thành điểm trắc nghiệm. Nhãn **XH** được giữ theo tài liệu nguồn, không phải số lần người dùng đã ôn.
 
@@ -257,7 +258,7 @@ node scripts/test-module-upgrade.mjs
 Các test có import module kèm `?v=` dùng hook có sẵn:
 
 ```bash
-for test in test-storage-merge test-star-rearrange test-collections-nav test-kanji-day-1 test-kanji-day-1-list test-vocab-day-2; do
+for test in test-storage-merge test-star-rearrange test-collections-nav test-kanji-day-1 test-kanji-day-1-list test-vocab-day-2 test-synonym-day-3; do
   node --import ./scripts/strip-asset-query-hook.mjs "scripts/$test.mjs" || exit 1
 done
 ```
@@ -316,7 +317,7 @@ Với sửa lỗi không đổi cách dùng, chỉ cập nhật README nếu hư
 3. Nếu chỉnh trang sinh tự động, sửa cả generator để lần tái tạo sau giữ CSS, JS, Hán–Việt và Đã nhớ.
 4. Chạy validator và test phù hợp; kiểm tra diff không vô tình đưa `_work` hoặc dữ liệu trung gian vào repo.
 
-Các generator hiện có: `scripts/build-kanji-day-1.py`, `scripts/build-kanji-day-1-list.py`, `scripts/build-vocab-day-2.py`, `scripts/build-vocab-day-2-quiz.py`. PDF/JSON nguồn local qua env (`N3_KANJI_DAY1_PDF_DIR`, `N3_VOCAB_DAY2_PDF_DIR`, `N3_VOCAB_DAY2_DATA`) hoặc `study-materials/…` trong repo — không hardcode path máy. HV trên trang ôn tủ/quiz: IN HOA; katakana kèm EN khi nguồn có. Không coi bước regenerate là bắt buộc để chạy website.
+Các generator hiện có: `scripts/build-kanji-day-1.py`, `scripts/build-kanji-day-1-list.py`, `scripts/build-vocab-day-2.py`, `scripts/build-vocab-day-2-quiz.py`, `scripts/build-synonym-day-3.py`. PDF/JSON nguồn local qua env (`N3_KANJI_DAY1_PDF_DIR`, `N3_VOCAB_DAY2_PDF_DIR`, `N3_VOCAB_DAY2_DATA`, `N3_SYNONYM_DAY3_PDF_DIR`) hoặc `study-materials/…` trong repo — không hardcode path máy. HV trên trang ôn tủ/quiz: IN HOA; katakana kèm EN khi nguồn có. Không coi bước regenerate là bắt buộc để chạy website.
 
 ### Phiên bản tài nguyên
 

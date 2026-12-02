@@ -1,7 +1,7 @@
 /** Flashcard mode helpers + controller factory. */
 
-import { createRubyText } from './grammar.js?v=62';
-import { el, highlightTargetInExample } from './study-render.js?v=62';
+import { createRubyText } from './grammar.js?v=63';
+import { el, highlightTargetInExample } from './study-render.js?v=63';
 
 export const shuffleItems = items => {
   const list = [...items];

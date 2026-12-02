@@ -14,6 +14,7 @@ alwaysApply: true
 - Nguồn PDF/JSON local: dùng biến môi trường hoặc path tương đối trong repo, ví dụ:
   - `N3_VOCAB_DAY2_PDF_DIR`, `N3_VOCAB_DAY2_DATA`
   - `N3_KANJI_DAY1_PDF_DIR`
+  - `N3_SYNONYM_DAY3_PDF_DIR`
 - Fallback trong script chỉ được trỏ `study-materials/…` trong repo hoặc báo thiếu env — **không** fallback path máy cá nhân.
 - Trước commit/push: `rg` nhanh các chuỗi nhạy cảm; nếu đã lọt history và user yêu cầu scrub → rewrite + force-push theo chỉ thị user (ngoại lệ so với “không force-push main” mặc định).
 
