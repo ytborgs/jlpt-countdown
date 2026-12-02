@@ -477,7 +477,7 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 <body>
   <header class="review-header">
     <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
-    <h1>Ngày 3 - 100 câu đồng nghĩa</h1>
+    <div class="review-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px"><h1 style="margin:2px 0 8px">Ngày 3 - 100 câu đồng nghĩa</h1><a class="review-quick" href="./exam-synonym-day-3-quiz.html" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:999px;background:var(--accent);color:var(--bg);font-size:14px;font-weight:750;text-decoration:none;white-space:nowrap;flex-shrink:0">Trắc nghiệm →</a></div>
     <p>Ôn tủ trước thi · 100 cặp đồng nghĩa N3 trúng tủ<br>Từ · đồng nghĩa · cách đọc · Hán Việt · nghĩa tiếng Việt.</p>
     <nav class="review-jumps" aria-label="Tới nhóm câu">{jump_html}</nav>
   </header>

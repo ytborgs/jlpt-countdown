@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=63';
+} from './study-storage.js?v=64';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=63';
+} from './study-render.js?v=64';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=63';
+} from './study-session.js?v=64';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=63';
+} from './study-flash.js?v=64';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -164,6 +164,24 @@ export const EXAM_PREP_MATERIALS = [{
   description: '100 cặp đồng nghĩa N3 trúng tủ · Từ, đồng nghĩa, cách đọc, Hán Việt và nghĩa Việt.',
   section: 'Ôn tủ trước thi',
   href: './exam-synonym-day-3.html',
+}, {
+  id: 'usage-day-3',
+  title: 'Ngày 3 - Cách dùng đúng của từ',
+  count: 140,
+  unit: 'câu',
+  badge: 'Tài liệu ôn nhanh',
+  description: '140 câu chọn câu dùng đúng · Hán Việt, nghĩa, đáp án và gợi ý sửa.',
+  section: 'Ôn tủ trước thi',
+  href: './exam-usage-day-3.html',
+}, {
+  id: 'synonym-day-3-quiz',
+  title: 'Ngày 3 - Trắc nghiệm đồng nghĩa',
+  count: 150,
+  unit: 'câu',
+  badge: 'Tài liệu ôn nhanh',
+  description: '150 câu đồng nghĩa · Furigana, Hán Việt, EN khi có, đáp án để ôn nhanh.',
+  section: 'Ôn tủ trước thi',
+  href: './exam-synonym-day-3-quiz.html',
 }];
 
 export const STUDY_GROUPS = [
@@ -1048,21 +1066,24 @@ async function startStudy() {
       search.placeholder = topic ? 'Tìm tiếng Nhật hoặc nghĩa tiếng Việt…' : 'Tìm tài liệu hoặc nhóm…';
       if (topic) {
         const packBack = resolvePackReturn(topic.id, collections);
-        const reviewBack = topic.id === 'kanji-day-1-quiz'
-          ? './exam-kanji-day-1.html'
-          : topic.id === 'vocab-day-2-quiz'
-            ? './exam-vocab-day-2-quiz.html'
-            : '';
+        const reviewBack = ({
+          'kanji-day-1-quiz': './exam-kanji-day-1.html',
+          'vocab-day-2-quiz': './exam-vocab-day-2-quiz.html',
+          'usage-day-3-quiz': './exam-usage-day-3.html',
+          'synonym-day-3-quiz': './exam-synonym-day-3-quiz.html',
+        })[topic.id] || '';
+        const reviewBackLabel = ({
+          'kanji-day-1-quiz': 'Về Ngày 1 - Trắc nghiệm kanji',
+          'vocab-day-2-quiz': 'Về Ngày 2 - Trắc nghiệm từ vựng',
+          'usage-day-3-quiz': 'Về Ngày 3 - Cách dùng đúng của từ',
+          'synonym-day-3-quiz': 'Về Ngày 3 - Trắc nghiệm đồng nghĩa',
+        })[topic.id] || '';
         back.href = packBack || reviewBack || '#';
         back.setAttribute(
           'aria-label',
           packBack
             ? 'Về thư mục tổng hợp'
-            : topic.id === 'vocab-day-2-quiz'
-              ? 'Về Ngày 2 - Trắc nghiệm từ vựng'
-              : reviewBack
-                ? 'Về Ngày 1 - Trắc nghiệm kanji'
-                : 'Về danh mục tài liệu',
+            : reviewBackLabel || (reviewBack ? 'Về tài liệu ôn tủ' : 'Về danh mục tài liệu'),
         );
         const crumbs = [{ label: 'Tài liệu ôn tập', href: '#' }];
         if (packBack) {

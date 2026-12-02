@@ -568,5 +568,27 @@
     "path": "./study-data/vocab-day-2-quiz.json",
     "group": "practice",
     "gradable": true
+  },
+  {
+    "id": "usage-day-3-quiz",
+    "title": "Ngày 3 - Cách dùng đúng của từ",
+    "description": "140 câu chọn câu dùng đúng từ tài liệu ôn tủ ngày 3. Chọn đáp án, xem giải thích và ôn lại câu sai.",
+    "notice": "Đáp án theo HTML đáp án được cung cấp; không gán official JLPT.",
+    "count": 140,
+    "unit": "câu",
+    "path": "./study-data/usage-day-3-quiz.json",
+    "group": "practice",
+    "gradable": true
+  },
+  {
+    "id": "synonym-day-3-quiz",
+    "title": "Ngày 3 - Trắc nghiệm đồng nghĩa",
+    "description": "150 câu đồng nghĩa từ tài liệu ôn tủ ngày 3. Chọn đáp án, xem giải thích và ôn lại câu sai.",
+    "notice": "Câu 16 và 104 không có ✓ trong nguồn (needs_verify / không chấm).",
+    "count": 150,
+    "unit": "câu",
+    "path": "./study-data/synonym-day-3-quiz.json",
+    "group": "practice",
+    "gradable": true
   }
 ]

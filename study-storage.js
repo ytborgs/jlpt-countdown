@@ -1,6 +1,6 @@
 /** Local study progress / known / catalog UI state. No DOM. */
 
-import { hasAnswer, isCorrectAnswer } from './study-session.js?v=63';
+import { hasAnswer, isCorrectAnswer } from './study-session.js?v=64';
 
 export const STORAGE_KEY = 'jlpt-study-progress-v1';
 export const KNOWN_KEY = 'jlpt-study-known-v1';

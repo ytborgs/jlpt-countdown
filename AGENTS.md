@@ -17,7 +17,7 @@
 ## Không lộ thông tin cá nhân / tổ chức
 
 - Không hardcode path máy, username, tên tổ chức/trung tâm vào code, data, README hay commit.
-- PDF/JSON nguồn local: env (`N3_VOCAB_DAY2_PDF_DIR`, `N3_VOCAB_DAY2_DATA`, `N3_KANJI_DAY1_PDF_DIR`, `N3_SYNONYM_DAY3_PDF_DIR`, …) hoặc `study-materials/` trong repo.
+- PDF/JSON/HTML nguồn local: env (`N3_VOCAB_DAY2_PDF_DIR`, `N3_VOCAB_DAY2_DATA`, `N3_KANJI_DAY1_PDF_DIR`, `N3_SYNONYM_DAY3_PDF_DIR`, `N3_DAY3_HTML_DIR`, …) hoặc `study-materials/` trong repo.
 - Chi tiết: `.cursor/rules/repo-hygiene-exam-prep.mdc`.
 
 ## Ôn tủ — Hán Việt & katakana
