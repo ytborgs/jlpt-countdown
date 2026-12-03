@@ -352,3 +352,9 @@ body.study-flash-active #study-flash-fab{display:none !important}
   }
   .study-exam-prep-quiz .study-card .study-answer-label { font-size: 14px; }
 }
+
+/* Compact optional statistics on grammar review cards. */
+.grammar-exam-stats { font-size: 13px; color: var(--muted); margin: 6px 0 10px; }
+.grammar-exam-stats > summary { cursor: pointer; padding: 6px 0; }
+.grammar-exam-stats-list { margin: 6px 0; padding-left: 20px; line-height: 1.6; }
+.grammar-exam-stats-note { font-size: 12px; margin: 6px 0; }
