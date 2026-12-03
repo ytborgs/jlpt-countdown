@@ -53,3 +53,6 @@ assert.match(sharedCss, /\.entry\[hidden\][^{]*\{\s*display:\s*none\s*!important
 for (const [prefix,count] of [['kanji-day-1-list-',89],['vocab-day-2-',170],['synonym-day-3-',38]]) {
   assert.equal(Object.entries(stats.by_id).filter(([id,m])=>id.startsWith(prefix)&&matchesExamFilter('trong-diem',m.trong_diem,false)).length,count);
 }
+
+assert.match(sharedCss, /main \.entry \.xh\s*\{\s*display:\s*none\s*!important/);
+assert.doesNotMatch(fs.readFileSync(path.join(ROOT,'exam-prep-list-stats.js'),'utf8'), /Chỉ số tài liệu ban đầu/);

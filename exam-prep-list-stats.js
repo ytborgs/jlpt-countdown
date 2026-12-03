@@ -23,7 +23,7 @@ export async function attachExamPrepStats() {
   bar.after(status);
   const nav = document.querySelector('.review-jumps');
   const help = node('details', '', 'exam-filter-help');
-  help.append(node('summary', 'Cách xác định trọng điểm'), node('p', 'Trọng điểm: hạng 1–300 theo dữ liệu phân tích 32 kỳ. S: hạng 1–100; A: 101–300. XH là chỉ số trong tài liệu ban đầu, không đồng nhất với số kỳ thi. Các vai trò xuất hiện có thể chồng lặp; thống kê không bảo đảm trúng đề.'));
+  help.append(node('summary', 'Cách xác định trọng điểm'), node('p', 'Trọng điểm: hạng 1–300 theo dữ liệu phân tích 32 kỳ. S: hạng 1–100; A: 101–300. Các vai trò xuất hiện có thể chồng lặp; thống kê không bảo đảm trúng đề.'));
   status.after(help);
   for (const [mode,label] of [['unknown','Chưa thuộc'],['known','Đã thuộc']]) {
     if (!bar.querySelector('[data-filter="'+mode+'"]')) {
@@ -71,7 +71,6 @@ export async function attachExamPrepStats() {
     if (!doc.by_id || typeof doc.by_id !== 'object' || !Object.keys(doc.by_id).length) throw Error('stats empty');
     for (const entry of entries) {
       const meta = doc.by_id[entry.dataset.itemId];
-      const xh = entry.querySelector('.xh');
       const meaning = entry.querySelector('.meaning');
       if (!meaning) continue;
       const details = node('details', '', 'entry-exam-stats');
@@ -89,12 +88,6 @@ export async function attachExamPrepStats() {
         const last = String(meta.last_exam || '').match(/^(\d{4})-T(07|12)$/);
         if (last) parts.push('Kỳ gần nhất theo xếp hạng: ' + Number(last[2]) + '/' + last[1]);
         details.append(node('p', parts.join(' · ')));
-      } else if (xh) {
-        details.append(node('summary','Thông tin tài liệu'));
-      }
-      if (xh) {
-        details.append(node('p','Chỉ số tài liệu ban đầu: ' + xh.textContent.trim() + ' (không phải số kỳ trong thống kê 32 kỳ).'));
-        xh.hidden = true;
       }
       if (details.childNodes.length) meaning.after(details);
     }

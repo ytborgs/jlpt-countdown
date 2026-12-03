@@ -55,3 +55,6 @@ main .entry[hidden], .review-jumps[hidden], .xh[hidden] { display: none !importa
 .entry-exam-stats summary::before { content: '▸ '; }
 .entry-exam-stats[open] summary::before { content: '▾ '; }
 .entry-exam-stats:not([open]) > p { display: none; }
+
+/* Legacy source weights are retained in data, not shown in study cards. */
+main .entry .xh { display: none !important; }
