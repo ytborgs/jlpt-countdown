@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=67';
+} from './study-storage.js?v=68';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=67';
+} from './study-render.js?v=68';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=67';
+} from './study-session.js?v=68';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=67';
+} from './study-flash.js?v=68';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -120,6 +120,24 @@ export function buildPracticeSessionQueue(items, selections, results, opts = {})
 
 /** Standalone review sheets keep the supplied answers and annotations intact. */
 export const EXAM_PREP_MATERIALS = [{
+  id: 'final-review',
+  title: 'Tổng ôn trước giờ thi',
+  count: 100,
+  unit: 'mục',
+  badge: 'Ưu tiên',
+  description: 'Top 100 · tái dùng · ngữ pháp S · bẫy kanji · kỹ thuật · lọc Đã nhớ (đồng bộ Ngày 1–3 khi khớp).',
+  section: 'Ôn tủ trước thi',
+  href: './exam-final-review.html',
+}, {
+  id: 'final-review-quiz',
+  title: 'Tổng ôn — 43 câu luyện',
+  count: 43,
+  unit: 'câu',
+  badge: 'Trắc nghiệm',
+  description: 'Câu biên soạn theo kiến thức tái dùng; không phải đề gốc.',
+  section: 'Ôn tủ trước thi',
+  href: './study.html#final-review-quiz',
+}, {
   id: 'kanji-day-1-list',
   title: 'Ngày 1 - Danh sách Kanji',
   count: 282,
@@ -185,6 +203,7 @@ export const EXAM_PREP_MATERIALS = [{
 }];
 
 const EXAM_PREP_QUIZ_LINKS = {
+  'final-review-quiz': './exam-final-review.html',
   'kanji-day-1-quiz': './exam-kanji-day-1.html',
   'vocab-day-2-quiz': './exam-vocab-day-2-quiz.html',
   'usage-day-3-quiz': './exam-usage-day-3.html',
@@ -1078,6 +1097,7 @@ async function startStudy() {
         const packBack = resolvePackReturn(topic.id, collections);
         const reviewBack = EXAM_PREP_QUIZ_LINKS[topic.id] || '';
         const reviewBackLabel = ({
+          'final-review-quiz': 'Về Tổng ôn trước giờ thi',
           'kanji-day-1-quiz': 'Về Ngày 1 - Trắc nghiệm kanji',
           'vocab-day-2-quiz': 'Về Ngày 2 - Trắc nghiệm từ vựng',
           'usage-day-3-quiz': 'Về Ngày 3 - Cách dùng đúng của từ',

@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=67';
-import { topicCatalogProgress } from './study-storage.js?v=67';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=67';
+import { createGrammarCard, createRubyText } from './grammar.js?v=68';
+import { topicCatalogProgress } from './study-storage.js?v=68';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=68';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -119,6 +119,14 @@ export function createAnswerSummary(item) {
     }
     if (tip) {
       extra.append(el('dt', 'Giải thích'), el('dd', tip));
+    }
+    const origin = String(item.answer_source || '').trim();
+    const hist = String(item.historical_answer_source || '').trim();
+    if (origin === 'ai_compiled' || hist) {
+      const bits = [];
+      if (origin === 'ai_compiled') bits.push('Câu luyện biên soạn (ai_compiled)');
+      if (hist) bits.push(`Đáp án gốc tham khảo: ${hist}`);
+      extra.append(el('dt', 'Nguồn đáp án'), el('dd', bits.join(' · ')));
     }
     if (extra.childNodes.length) summary.append(extra);
   }

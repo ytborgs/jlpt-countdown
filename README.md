@@ -87,6 +87,8 @@ Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; d
 
 | Tài liệu | Nội dung | Cách học |
 | --- | --- | --- |
+| [Tổng ôn trước giờ thi](https://ytborgs.github.io/jlpt-countdown/exam-final-review.html) | Top 100, tái dùng 43, ngữ pháp S, bẫy, kỹ thuật; lọc Top 100/300/Mới/Đã nhớ. | Đã nhớ đồng bộ Ngày 1–3 khi khớp từ+đọc+nghĩa; thống kê kỳ trong `<details>`. |
+| [Tổng ôn — 43 câu luyện](https://ytborgs.github.io/jlpt-countdown/study.html#final-review-quiz) | Câu biên soạn (`ai_compiled`), không phải đề gốc. | Chấm bình thường; giải thích có nguồn đáp án gốc tham khảo. |
 | [Ngày 1 - Danh sách Kanji](https://ytborgs.github.io/jlpt-countdown/exam-kanji-day-1-list.html) | 282 mục: cách đọc, Hán–Việt, nghĩa Việt, XH. | Đã nhớ từng mục, bộ đếm và lưu trên thiết bị; desktop 3 cột, mobile một cột với Kanji lớn. Bên cạnh chữ đậm có furigana là bản chữ nét thường, màu nhạt, không furigana để luyện nhận diện như đề thi. Nút **Trắc nghiệm →** mở tài liệu 215 câu ngày 1; tiếp tục bằng **Ôn nhanh** để làm bài. |
 | [Ngày 1 - Trắc nghiệm kanji: tài liệu đọc](https://ytborgs.github.io/jlpt-countdown/exam-kanji-day-1.html) | 215 câu với đáp án/chú giải hiển thị sẵn. | Đọc ôn, chuyển mốc câu và bấm Ôn nhanh để làm bài. |
 | [Ngày 1 - Trắc nghiệm kanji: làm bài](https://ytborgs.github.io/jlpt-countdown/study.html#kanji-day-1-quiz) | 215 câu, dùng hệ thống practice chung. | Lọc câu sai, Phiên, giải thích; sau chọn hiện Kanji, cách đọc, Hán–Việt và nghĩa của đáp án đúng. |

@@ -548,6 +548,17 @@
     "gradable": false
   },
   {
+    "id": "final-review-quiz",
+    "title": "Tổng ôn — 43 câu tái dùng (biên soạn)",
+    "description": "Câu luyện theo 43 điểm tái dùng; answer_source=ai_compiled, không phải key đề gốc.",
+    "notice": "Tham chiếu kỳ/câu gốc chỉ trong giải thích.",
+    "count": 43,
+    "unit": "câu",
+    "path": "./study-data/final-review-quiz.json",
+    "group": "practice",
+    "gradable": true
+  },
+  {
     "id": "kanji-day-1-quiz",
     "title": "Ngày 1 - Trắc nghiệm kanji",
     "description": "215 câu đọc và viết Kanji từ tài liệu ôn tủ ngày 1. Chọn đáp án, xem giải thích và ôn lại câu sai.",
