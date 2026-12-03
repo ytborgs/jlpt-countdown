@@ -51,11 +51,11 @@ def vocab_entry(idx: int, row: dict, *, section: str) -> str:
         tags.append('<span class="tag tag-sync">Đồng bộ Ngày 1–3</span>')
     stats = row.get("stats") or {}
     stat_line = (
-        f'<details class="entry-stats"><summary>Thống kê kỳ</summary>'
+        f'<details class="entry-stats"><summary>Thống kê các kỳ thi</summary>'
         f'<p>Xuất hiện: {int(stats.get("exams_appeared", 0))} · '
         f"Hỏi trực tiếp: {int(stats.get('exams_tested', 0))} · "
-        f"PA nhiễu: {int(stats.get('exams_distractor', 0))}</p></details>"
-    )
+        f"Số kỳ xuất hiện trong phương án sai: {int(stats.get('exams_distractor', 0))}</p></details>"
+    ) if stats else ""
     meaning_html = f'<span class="hv">{hv}</span><span class="sep"> · </span><span class="vi">{meaning}</span>' if hv else f'<span class="vi">{meaning}</span>'
     return (
         f'<section id="v{rank}" class="entry" data-section="{section}" data-rank="{rank}" '
@@ -71,19 +71,27 @@ def vocab_entry(idx: int, row: dict, *, section: str) -> str:
     )
 
 
-def reuse_card(row: dict, idx: int) -> str:
-    ref = row.get("ref") or ""
-    target = esc(row.get("target") or "")
-    reused = esc(row.get("reused_from") or "")
-    rtype = esc(row.get("reuse_type") or "")
+def reuse_card(row: dict, idx: int, question: dict) -> str:
+    labels = {"A": "Câu hỏi từng xuất hiện giống nguyên văn",
+              "B": "Cùng câu hỏi, thay đổi phương án lựa chọn",
+              "C": "Cùng từ và bộ phương án, đổi câu ví dụ"}
+    label = labels[str(row["reuse_type"])[0]]
+    correct = next(c for c in question["choices"] if c["key"] == question["correct_answer"])
+    analysis = next(a for a in question["choice_analyses"] if a["key"] == question["correct_answer"])
+    example = question.get("completed_jp") or question["stem_jp"].replace("（　）", correct["text_jp"]).replace("＿", "")
     return (
-        f'<article class="reuse-card" id="r{idx}"><h3 lang="ja">{target}</h3>'
-        f"<p><strong>{ref}</strong> ← {reused}</p>"
-        f'<p class="meta">{rtype}</p></article>'
+        f'<article class="reuse-card" id="r{idx}"><h3 lang="ja">{esc(row["target"])}</h3>'
+        f'<details><summary>Xem ví dụ và giải thích</summary>'
+        f'<p lang="ja" class="review-example">{esc(example)}</p>'
+        f'<p>{esc(question.get("stem_gloss_vi"))}</p>'
+        f'<p><strong>Đáp án:</strong> <span lang="ja">{esc(correct["text_jp"])}</span> — {esc(analysis["reason_vi"])}</p>'
+        f'<p class="meta">{esc(label)} · Tham chiếu: {esc(row["ref"])} và {esc(row["reused_from"])}</p>'
+        f'</details></article>'
     )
 
 
-def build_html(bundle: dict, quiz_count: int) -> str:
+def build_html(bundle: dict, questions: list[dict]) -> str:
+    quiz_count = len(questions)
     rel = release_id()
     top100 = bundle.get("top100") or []
     top300 = bundle.get("top300_verified") or []
@@ -94,7 +102,8 @@ def build_html(bundle: dict, quiz_count: int) -> str:
     tech = bundle.get("techniques") or {}
     disclaimer = bundle.get("disclaimer") or ""
 
-    reuse_html = "".join(reuse_card(r, i + 1) for i, r in enumerate(reuse))
+    questions_by_ref = {q["exam_refs"][0]: q for q in questions}
+    reuse_html = "".join(reuse_card(r, i + 1, questions_by_ref[r["ref"]]) for i, r in enumerate(reuse))
     top100_html = "".join(vocab_entry(i + 1, r, section="top100") for i, r in enumerate(top100))
     top300_html = "".join(vocab_entry(r["rank"], r, section="top300") for r in top300)
 
@@ -141,6 +150,23 @@ def build_html(bundle: dict, quiz_count: int) -> str:
     <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
     <h1>Tổng ôn trước giờ thi</h1>
     <p class="disclaimer">{esc(disclaimer)}</p>
+    <nav class="review-jumps" aria-label="Mục ôn">
+      <a href="#sec-top100">Từ vựng</a>
+      <a href="#sec-reuse">Kiến thức lặp lại</a>
+      <a href="#sec-grammar">Ngữ pháp</a>
+      <a href="#sec-traps">Bẫy</a>
+      <a href="#sec-tech">Kỹ thuật</a>
+      <a href="./study.html#final-review-quiz">{quiz_count} câu luyện</a>
+    </nav>
+  </header>
+  <main>
+    <section class="study-guide" aria-label="Cách học">
+      <h2>Học theo 3 bước</h2>
+      <ol><li><a href="#sec-top100">Ôn 100 từ ưu tiên</a>: tự nhớ cách đọc và nghĩa, đánh dấu Đã nhớ; lọc Chưa thuộc để học tiếp.</li><li><a href="./study.html#final-review-quiz">Làm 43 câu luyện tập</a>: chọn đáp án trước khi xem giải thích, làm lại câu sai.</li><li><a href="#sec-grammar">Ôn 10 nhóm ngữ pháp</a>, rồi xem bẫy Kanji và mẹo đọc, nghe.</li></ol>
+      <p class="lede">Không cần học thuộc mã phân loại hay năm thi. Nếu còn thời gian, ôn thêm từ vựng bổ sung.</p>
+    </section>
+    <section id="sec-top100" class="block">
+      <h2>1. 100 từ vựng ưu tiên</h2>
     <p class="review-known-count" aria-live="polite"></p>
     <div class="filter-bar" role="toolbar" aria-label="Bộ lọc">
       <button type="button" class="filter-chip is-active" data-filter="all">Tất cả</button>
@@ -151,24 +177,7 @@ def build_html(bundle: dict, quiz_count: int) -> str:
       <button type="button" class="filter-chip" data-filter="unknown">Chưa thuộc</button>
       <button type="button" class="filter-chip" data-filter="known">Đã thuộc</button>
     </div>
-    <p class="disclaimer">Thiếu ở Ngày 1–3: không tìm thấy mặt chữ trong danh sách Ngày 1–3. Chưa đồng bộ: chưa có mapping chính xác (gồm cả mục thiếu), nên "Đã nhớ" chỉ lưu ở trang này.</p>
-    <nav class="review-jumps" aria-label="Mục ôn">
-      <a href="#sec-reuse">Tái dùng</a>
-      <a href="#sec-top100">Top 100</a>
-      <a href="#sec-grammar">Ngữ pháp</a>
-      <a href="#sec-traps">Bẫy</a>
-      <a href="#sec-tech">Kỹ thuật</a>
-      <a href="./study.html#final-review-quiz">{quiz_count} câu luyện</a>
-    </nav>
-  </header>
-  <main>
-    <section id="sec-reuse" class="block">
-      <h2>Điểm tái dùng ({len(reuse)})</h2>
-      <p class="lede">Thống kê đề: {reuse_kinds["A"]} trùng nguyên văn · {reuse_kinds["B"]} cùng câu đổi PA · {reuse_kinds["C"]} cùng PA, câu mới. Bộ luyện viết lại câu mới, không đăng nguyên văn đề. <a href="./study.html#final-review-quiz">Luyện {quiz_count} câu biên soạn</a>.</p>
-      <div class="reuse-grid">{reuse_html}</div>
-    </section>
-    <section id="sec-top100" class="block">
-      <h2>Top 100 từ vựng (hạng S)</h2>
+    <details class="review-help"><summary>Giải thích bộ lọc</summary><p class="disclaimer">Thiếu ở Ngày 1–3: không tìm thấy mặt chữ trong danh sách Ngày 1–3. Chưa đồng bộ: chưa có liên kết chính xác (gồm cả mục thiếu), nên "Đã nhớ" chỉ lưu ở trang này.</p></details>
       <div class="entry-list" data-list="top100">{top100_html}</div>
     </section>
   <section id="sec-top300" class="block" hidden>
@@ -176,20 +185,28 @@ def build_html(bundle: dict, quiz_count: int) -> str:
       <p class="lede">Chỉ hiển thị mục đã đối chiếu chính xác; mục chưa kiểm chứng không được thêm để đủ 200.</p>
       <div class="entry-list" data-list="top300">{top300_html}</div>
     </section>
+    <section id="sec-reuse" class="block">
+      <h2>2. Kiến thức từng được hỏi lại ({len(reuse)})</h2>
+      <p class="lede">{len(reuse)} trường hợp kiến thức từng được hỏi lại trong các bản đề. Làm bài luyện trước, rồi mở ví dụ và giải thích để củng cố.</p>
+      <p><a class="review-cta" href="./study.html#final-review-quiz">Bắt đầu {len(reuse)} câu luyện →</a></p>
+      <details class="review-help"><summary>Các dạng lặp lại nghĩa là gì?</summary><ul><li>{reuse_kinds["A"]} trường hợp: câu hỏi từng xuất hiện giống nguyên văn.</li><li>{reuse_kinds["B"]} trường hợp: cùng câu hỏi nhưng thay đổi phương án lựa chọn.</li><li>{reuse_kinds["C"]} trường hợp: cùng từ và bộ phương án nhưng đổi câu ví dụ.</li></ul><p>Thống kê dựa trên bản đề gõ lại của bên thứ ba, không chứng minh ban tổ chức dùng lại đề. Câu luyện trên web do AI biên soạn, chưa có người review, không phải đề gốc.</p></details>
+      <div class="reuse-grid">{reuse_html}</div>
+    </section>
     <section id="sec-grammar" class="block">
-      <h2>10 mẫu ngữ pháp hạng S</h2>
-      <table class="data-table"><thead><tr><th>Mẫu</th><th>Nghĩa</th><th>Kỳ</th><th>Gần nhất</th></tr></thead>
+      <h2>3. 10 nhóm ngữ pháp ưu tiên</h2>
+      <p class="lede">Học cấu trúc và ví dụ tại <a href="./study.html#grammar-day-4">Ngày 4 – Ngữ pháp</a>, rồi <a href="./study.html#grammar-day-4-quiz">luyện 50 câu</a>.</p>
+      <table class="data-table"><thead><tr><th>Mẫu</th><th>Nghĩa</th><th>Số kỳ*</th><th>Gần nhất</th></tr></thead>
       <tbody>{grammar_rows}</tbody></table>
-      <h3>Cặp dễ nhầm</h3>
-      <table class="data-table compact"><thead><tr><th>Đúng</th><th>Nhiễu</th><th>Kỳ</th></tr></thead>
-      <tbody>{conf_rows}</tbody></table>
+      <p class="lede">*Số kỳ mẫu được nhận diện chỉ ở phương án đúng (xấp xỉ).</p><details class="review-help"><summary>Mẫu từng xuất hiện cùng nhau trong đáp án và phương án sai</summary>
+      <table class="data-table compact"><thead><tr><th>Mẫu ở đáp án đúng</th><th>Mẫu ở phương án sai</th><th>Số kỳ</th></tr></thead>
+      <tbody>{conf_rows}</tbody></table></details>
     </section>
     <section id="sec-traps" class="block">
-      <h2>Luật bẫy 漢字読み / 表記</h2>
+      <h2>4. Bẫy đọc và viết Kanji</h2>
       <ul class="trap-list">{trap_html}</ul>
     </section>
     <section id="sec-tech" class="block">
-      <h2>Kỹ thuật làm bài (tóm tắt)</h2>
+      <h2>5. Mẹo đọc hiểu và nghe hiểu</h2>
       {tech_html}
     </section>
   </main>
@@ -356,6 +373,23 @@ body {
   body { max-width: 1000px; font-size: 16px; }
   .reuse-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Study-first layout */
+.review-header { position: static; }
+.study-guide { padding: 12px 0; }
+.study-guide h2 { font-size: 19px; margin: 0; }
+.study-guide ol { padding-left: 1.4em; margin: 8px 0; }
+.study-guide li { margin: 6px 0; }
+.study-guide a, .block a { color: var(--accent); }
+.review-cta { display: inline-block; padding: 10px 0; font-weight: 700; }
+.review-help { margin: 8px 0; font-size: 14px; }
+.review-help summary, .reuse-card summary { cursor: pointer; color: var(--accent); padding: 6px 0; }
+.reuse-card h3, .entry .lemma-words { font-size: 22px; }
+.review-example { font-size: 18px; }
+.entry .meaning { font-size: 16px; }
+.entry[hidden], .block[hidden] { display: none !important; }
+.block { scroll-margin-top: 16px; }
+.data-table { overflow-wrap: anywhere; }
 """
 
 
@@ -473,7 +507,7 @@ def main() -> None:
     }
     out_json = ROOT / "study-data" / "final-review-quiz.json"
     out_json.write_text(json.dumps(quiz_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (ROOT / "exam-final-review.html").write_text(build_html(bundle, len(items)), encoding="utf-8")
+    (ROOT / "exam-final-review.html").write_text(build_html(bundle, items), encoding="utf-8")
     (ROOT / "exam-final-review.js").write_text(build_js(), encoding="utf-8")
     (ROOT / "exam-final-review.css").write_text(build_css(), encoding="utf-8")
     print(f"wrote final-review-quiz.json ({len(items)}), exam-final-review.* (release {rel})")

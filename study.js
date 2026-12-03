@@ -143,7 +143,7 @@ export const EXAM_PREP_MATERIALS = [{
   count: 282,
   unit: 'mục',
   badge: 'Danh sách',
-  description: 'Cách đọc, Hán Việt, nghĩa và lọc trọng điểm.',
+  description: 'Cách đọc, Hán Việt, nghĩa Việt và lọc trọng điểm.',
   section: 'Ôn tủ trước thi',
   href: './exam-kanji-day-1-list.html',
 }, {
@@ -161,7 +161,7 @@ export const EXAM_PREP_MATERIALS = [{
   count: 540,
   unit: 'từ',
   badge: 'Danh sách',
-  description: 'Cách đọc, Hán Việt, nghĩa và lọc trọng điểm.',
+  description: 'Cách đọc, Hán Việt, nghĩa Việt và lọc trọng điểm.',
   section: 'Ôn tủ trước thi',
   href: './exam-vocab-day-2.html',
 }, {

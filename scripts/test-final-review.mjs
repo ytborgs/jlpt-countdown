@@ -157,3 +157,8 @@ console.log(`test-final-review PASS (${data.items.length} câu, thiếu ${missin
 const prepBlock = study.split('export const EXAM_PREP_MATERIALS = [')[1].split('const EXAM_PREP_QUIZ_LINKS')[0];
 assert.deepEqual([...prepBlock.matchAll(/id: '([^']+)'/g)].map(m => m[1]), ["final-review","final-review-quiz","kanji-day-1-list","kanji-day-1","vocab-day-2","vocab-day-2-quiz","synonym-day-3","synonym-day-3-quiz","usage-day-3","grammar-day-4","grammar-day-4-quiz"]);
 console.log('test-exam-prep-order PASS');
+
+assert.ok(html.indexOf('id="sec-top100"') < html.indexOf('id="sec-reuse"'));
+assert.ok(html.includes('Học theo 3 bước'));
+assert.ok(!/A_trung_nguyen_van|B_cung_cau_doi_PA|C_cung_tu_va_bo_PA_cau_moi/.test(html));
+assert.equal((html.match(/Xem ví dụ và giải thích/g) || []).length, data.items.length);
