@@ -12,6 +12,24 @@ const node = (tag, text, cls) => {
   if (cls) n.className = cls;
   return n;
 };
+export function examListStatsText(meta) {
+  const lines = [];
+  const count = (key, label) => {
+    if (Number.isInteger(meta[key]) && meta[key] >= 0) lines.push(label + ': ' + meta[key] + '/32 kỳ');
+  };
+  count('exams_appeared', 'Số kỳ có từ xuất hiện');
+  count('exams_tested_direct', 'Số kỳ được hỏi trực tiếp');
+  count('exams_correct_option', 'Số kỳ có từ trong đáp án đúng');
+  count('exams_distractor', 'Số kỳ có từ trong phương án sai');
+  if (Number.isInteger(meta.rank)) lines.push('Thứ hạng ưu tiên ôn tập: ' + meta.rank);
+  const last = String(meta.last_exam || '').match(/^(\d{4})-T(07|12)$/);
+  if (last) lines.push('Kỳ gần nhất theo xếp hạng: tháng ' + Number(last[2]) + '/' + last[1]);
+  const headline = Number.isInteger(meta.exams_tested_direct) && meta.exams_tested_direct > 0
+    ? 'Được hỏi trực tiếp trong ' + meta.exams_tested_direct + ' kỳ'
+    : Number.isInteger(meta.exams_appeared) ? 'Xuất hiện trong ' + meta.exams_appeared + ' kỳ' : 'Thống kê các kỳ thi';
+  return { summary: (meta.trong_diem ? 'Trọng điểm · ' : '') + headline, lines };
+}
+
 export async function attachExamPrepStats() {
   const entries = [...document.querySelectorAll('main .entry[data-item-id]')];
   const bar = document.querySelector('.filter-bar');
@@ -77,17 +95,12 @@ export async function attachExamPrepStats() {
       const isPriority = !!meta && meta.trong_diem === true;
       entry.dataset.trongDiem = isPriority ? '1' : '0';
       if (meta) {
-        const summary = node('summary', (isPriority ? 'Trọng điểm · ' : '') + meta.exams_appeared + '/32 kỳ xuất hiện');
-        details.append(summary);
-        const parts = [
-          'Hỏi trực tiếp: ' + meta.exams_tested_direct + ' kỳ',
-          'Ở phương án đúng: ' + meta.exams_correct_option + ' kỳ',
-          'Ở phương án sai: ' + meta.exams_distractor + ' kỳ'
-        ];
-        if (meta.rank != null) parts.push('Hạng ưu tiên: ' + meta.rank);
-        const last = String(meta.last_exam || '').match(/^(\d{4})-T(07|12)$/);
-        if (last) parts.push('Kỳ gần nhất theo xếp hạng: ' + Number(last[2]) + '/' + last[1]);
-        details.append(node('p', parts.join(' · ')));
+        const info = examListStatsText(meta);
+        details.append(node('summary', info.summary));
+        const list = node('ul', '', 'entry-exam-stats-list');
+        for (const line of info.lines) list.append(node('li', line));
+        details.append(list);
+
       }
       if (details.childNodes.length) meaning.after(details);
     }

@@ -56,3 +56,9 @@ for (const [prefix,count] of [['kanji-day-1-list-',89],['vocab-day-2-',170],['sy
 
 assert.match(sharedCss, /main \.entry \.xh\s*\{\s*display:\s*none\s*!important/);
 assert.doesNotMatch(fs.readFileSync(path.join(ROOT,'exam-prep-list-stats.js'),'utf8'), /Chỉ số tài liệu ban đầu/);
+
+const { examListStatsText } = await import('../exam-prep-list-stats.js');
+const display = examListStatsText(stats.by_id['kanji-day-1-list-002']);
+assert.equal(display.summary, 'Trọng điểm · Được hỏi trực tiếp trong 3 kỳ');
+assert.ok(display.lines.includes('Số kỳ có từ xuất hiện: 9/32 kỳ'));
+assert.ok(display.lines.includes('Kỳ gần nhất theo xếp hạng: tháng 12/2022'));

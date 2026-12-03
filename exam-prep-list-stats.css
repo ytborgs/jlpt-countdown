@@ -58,3 +58,5 @@ main .entry[hidden], .review-jumps[hidden], .xh[hidden] { display: none !importa
 
 /* Legacy source weights are retained in data, not shown in study cards. */
 main .entry .xh { display: none !important; }
+
+.entry-exam-stats-list { margin: 6px 0; padding-left: 18px; line-height: 1.65; }
