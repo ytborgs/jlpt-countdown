@@ -151,7 +151,7 @@ def build_html(items: list[dict], release: str) -> str:
         meaning = html.escape(item["meaning_vi"])
         xh = item["xh"]
         sections.append(
-            f'<section id="c{stt}" class="entry">'
+            f'<section id="c{stt}" class="entry" data-item-id="{item["id"]}">'
             f'<div class="no">{stt}.</div>'
             f'<div class="body">'
             f'<div class="lemma">{lemma_html}'
@@ -221,6 +221,7 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 @page{{size:A4;margin:8mm}}
   </style>
   <link rel="stylesheet" href="./exam-kanji-day-1-list.css?v={release}">
+  <link rel="stylesheet" href="./exam-prep-list-stats.css?v={release}">
   <script src="./register-sw.js" defer></script>
 </head>
 <body>
@@ -228,6 +229,10 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
     <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
     <div class="review-title-row"><h1>Ngày 1 - Danh sách Kanji</h1><a class="review-quick" href="./exam-kanji-day-1.html">Trắc nghiệm →</a></div>
     <p>Ôn tủ trước thi · {len(items)} mục Kanji N3 trúng tủ<br>Từ · cách đọc · Hán Việt · nghĩa tiếng Việt · cột XH theo tài liệu nguồn.</p>
+    <div class="filter-bar" role="toolbar" aria-label="Lọc danh sách">
+      <button type="button" class="filter-chip is-active" data-filter="all">Tất cả</button>
+      <button type="button" class="filter-chip" data-filter="trong-diem">Trọng điểm</button>
+    </div>
     <nav class="review-jumps" aria-label="Tới nhóm chữ">{jump_html}</nav>
   </header>
   <main aria-label="{len(items)} mục Ngày 1 - Danh sách Kanji">
