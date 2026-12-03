@@ -58,3 +58,18 @@
   .entry .body { display: block; }
   .entry.is-known { border-color: #ccc; }
 }
+
+/* Read the full synonym pair without furigana, as it appears in an exam. */
+.entry .lemma-plain-pair {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin: 2px 0 6px;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+@media screen and (max-width: 899px) {
+  .entry .lemma-plain-pair { font-size: 24px; }
+}

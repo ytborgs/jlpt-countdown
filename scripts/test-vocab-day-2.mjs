@@ -35,7 +35,7 @@ assert.doesNotMatch(study, /comingSoon:\s*true/);
 console.log(`test-vocab-day-2 PASS: 540 entries, ${withHv} with HV, day-2 list+quiz wiring`);
 
 // Data regeneration must retain the page-specific layout and memory controls.
-assert.match(html, /<link rel="stylesheet" href="[.]\/exam-vocab-day-2[.]css">/);
+assert.match(html, /<link rel="stylesheet" href="[.]\/exam-vocab-day-2[.]css[?]v=\d+-plain-2">/);
 assert.match(html, /<script type="module" src="[.]\/exam-vocab-day-2[.]js"><\/script>/);
 const css = fs.readFileSync(path.join(ROOT, 'exam-vocab-day-2.css'), 'utf8');
 assert.match(css, /repeat\(3, minmax\(0, 1fr\)\)/);

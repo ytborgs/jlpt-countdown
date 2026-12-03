@@ -71,6 +71,15 @@ const register = read('register-sw.js');
 if (!register.includes('SKIP_WAITING')) errors.push('register-sw.js missing SKIP_WAITING flow');
 if (!register.includes('jlpt-sw-update')) errors.push('register-sw.js missing update banner');
 
+// Review CSS must have a fresh, release-scoped URL in both HTML and precache.
+for (const name of ['exam-vocab-day-2', 'exam-synonym-day-3']) {
+  const asset = `${name}.css?v=${RELEASE}-plain-2`;
+  if (!read(`${name}.html`).includes(asset)) errors.push(`${name}: review CSS version mismatch`);
+  if (!sw.includes(`${name}.css?v=${RELEASE}-plain-2`) && !sw.includes(`${name}.css?v=\${RELEASE}-plain-2`)) {
+    errors.push(`sw.js missing versioned ${name} CSS`);
+  }
+}
+
 if (errors.length) {
   console.error('check-asset-versions FAIL:', errors.length);
   for (const line of errors) console.error(' -', line);

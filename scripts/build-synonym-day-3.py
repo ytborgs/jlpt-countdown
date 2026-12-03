@@ -404,6 +404,12 @@ def build_html(items: list[dict]) -> str:
         stt = item["stt"]
         left = ruby_word(item["lemma_jp"], item["lemma_reading"])
         right = ruby_word(item["synonym_jp"], item["synonym_reading"])
+        plain_pair = (
+            '<div class="lemma-plain-pair" lang="ja" aria-hidden="true">'
+            + html.escape(item["lemma_jp"]) + " ＝ " + html.escape(item["synonym_jp"])
+            + "</div>"
+            if KANJI_RE.search(item["lemma_jp"] + item["synonym_jp"]) else ""
+        )
         reading_bits = []
         if item["lemma_reading"] and item["lemma_reading"] != item["lemma_jp"]:
             reading_bits.append(html.escape(item["lemma_reading"]))
@@ -422,6 +428,7 @@ def build_html(items: list[dict]) -> str:
             f'<span class="eq" aria-hidden="true">＝</span>{right}'
             f"{reading_html}"
             f"</div>"
+            f"{plain_pair}"
             f'<div class="meaning">{meaning_html(item)}</div>'
             f"</div></section>"
         )
@@ -470,7 +477,7 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 }}
 @page{{size:A4;margin:8mm}}
   </style>
-  <link rel="stylesheet" href="./exam-synonym-day-3.css">
+  <link rel="stylesheet" href="./exam-synonym-day-3.css?v={release}-plain-2">
   <script type="module" src="./exam-synonym-day-3.js"></script>
   <script src="./register-sw.js" defer></script>
 </head>

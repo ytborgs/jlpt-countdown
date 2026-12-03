@@ -227,6 +227,11 @@ def chunk_jumps(total: int, size: int = 30) -> list[tuple[int, int]]:
 
 
 def build_html(items: list[dict]) -> str:
+    release_path = ROOT / "release.js"
+    release_match = re.search(r"RELEASE = '(\d+)'", release_path.read_text(encoding="utf-8"))
+    if not release_match:
+        raise ValueError("Cannot determine asset release from release.js")
+    release = release_match.group(1)
     jumps = chunk_jumps(len(items), 30)
     jump_html = " ".join(
         f'<a href="#c{a}">{a}–{b}</a>' for a, b in jumps
@@ -235,8 +240,14 @@ def build_html(items: list[dict]) -> str:
     for item in items:
         stt = item["stt"]
         lemma_html = ruby_phrase(item["lemma_jp"], item["reading"])
-        lemma_plain = html.escape(item["lemma_jp"])
-        reading_plain = html.escape(item["reading"])
+        lemma_plain = (
+            f'<span class="lemma-plain" lang="ja" aria-hidden="true">{html.escape(item["lemma_jp"])}</span>'
+            if has_kanji(item["lemma_jp"]) else ""
+        )
+        reading_html = (
+            f'<span class="reading">{html.escape(item["reading"])}</span>'
+            if item["reading"] and item["reading"] != item["lemma_jp"] else ""
+        )
         hv = (item.get("han_viet") or "").strip()
         meaning = html.escape(item["meaning_vi"])
         if hv:
@@ -252,9 +263,9 @@ def build_html(items: list[dict]) -> str:
             f'<section id="c{stt}" class="entry">'
             f'<div class="no">{stt}.</div>'
             f'<div class="body">'
-            f'<div class="lemma">{lemma_html}'
-            f'<span class="lemma-plain" lang="ja" aria-hidden="true">{lemma_plain}</span>'
-            f'<span class="reading">{reading_plain}</span>'
+            f'<div class="lemma"><span class="lemma-words">{lemma_html}'
+            f'{lemma_plain}'
+            f'{reading_html}</span>'
             f'<span class="xh" title="Độ xuất hiện / trọng số trong list">XH {xh}</span>'
             f"</div>"
             f'<div class="meaning">{meaning_html}</div>'
@@ -267,8 +278,8 @@ def build_html(items: list[dict]) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b1729">
-  <script src="./theme.js?v=60"></script>
-  <link rel="stylesheet" href="./theme.css?v=60">
+  <script src="./theme.js?v={release}"></script>
+  <link rel="stylesheet" href="./theme.css?v={release}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Ngày 2 - Danh sách từ vựng · Ôn tủ trước thi</title>
   <style>
@@ -314,7 +325,7 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 }}
 @page{{size:A4;margin:8mm}}
   </style>
-  <link rel="stylesheet" href="./exam-vocab-day-2.css">
+  <link rel="stylesheet" href="./exam-vocab-day-2.css?v={release}-plain-2">
   <script type="module" src="./exam-vocab-day-2.js"></script>
   <script src="./register-sw.js" defer></script>
 </head>

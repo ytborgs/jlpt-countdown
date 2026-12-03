@@ -68,3 +68,10 @@
   font-weight: 400;
   color: var(--muted);
 }
+
+/* Let the words wrap within their own column, leaving XH at the right edge. */
+.entry .lemma { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+.lemma-words { min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.lemma-words:has(ruby rt) > .reading { display: none; }
+.entry .lemma > .xh { margin-left: 0; }
+.lemma-words > .lemma-plain { font-weight: 400; color: var(--muted); overflow-wrap: anywhere; }

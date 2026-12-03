@@ -1,10 +1,10 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v74-vocab-plain-copy';
+const CACHE = 'jlpt-n3-v75-synonym-plain-vocab-layout';
 const RELEASE = '66';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',
-  './settings.html', './profile.html', './exam-kanji-day-1.html', './exam-kanji-day-1-list.html', './exam-kanji-day-1-list.css', './exam-kanji-day-1-list.js', './exam-vocab-day-2.html', './exam-vocab-day-2.css', './exam-vocab-day-2.js', './exam-vocab-day-2-quiz.html', './exam-synonym-day-3.html', './exam-synonym-day-3.css', './exam-synonym-day-3.js', './exam-usage-day-3.html', './exam-synonym-day-3-quiz.html', `./settings.css?v=${RELEASE}`, './settings.js',
+  './settings.html', './profile.html', './exam-kanji-day-1.html', './exam-kanji-day-1-list.html', './exam-kanji-day-1-list.css', './exam-kanji-day-1-list.js', './exam-vocab-day-2.html', `./exam-vocab-day-2.css?v=${RELEASE}-plain-2`, './exam-vocab-day-2.js', './exam-vocab-day-2-quiz.html', './exam-synonym-day-3.html', `./exam-synonym-day-3.css?v=${RELEASE}-plain-2`, './exam-synonym-day-3.js', './exam-usage-day-3.html', './exam-synonym-day-3-quiz.html', `./settings.css?v=${RELEASE}`, './settings.js',
   './study.html', `./study.css?v=${RELEASE}`, `./study.js?v=${RELEASE}`,
   `./study-storage.js?v=${RELEASE}`, `./study-session.js?v=${RELEASE}`,
   `./study-render.js?v=${RELEASE}`, `./study-flash.js?v=${RELEASE}`,
