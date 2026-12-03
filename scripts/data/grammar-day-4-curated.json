@@ -201,8 +201,8 @@
       "source_pattern": "させる 使役",
       "pattern": "～させる（{使役|しえき}）",
       "meaning": "Bắt / cho (ai) làm; làm cho (ai cảm thấy)",
-      "structure": "Nhóm I: V（cột a）＋せる（書く→書かせる）; Nhóm II: V＋させる; する→させる、来る→来させる",
-      "usage": "Người trên bắt hoặc cho phép người dưới làm (người làm đi với に／を). Với động từ cảm xúc: làm cho ai đó cảm thấy (心配させる、驚かせる).",
+      "structure": "Nhóm I: đổi âm cuối sang hàng a + せる (書く→書かせる, 買う→買わせる); nhóm II: bỏ る + させる (食べる→食べさせる); する→させる、来る→来させる（こさせる）",
+      "usage": "Chủ thể khiến hoặc cho phép người khác làm một việc; người thực hiện đi với に hoặc を tùy cấu trúc. Cũng dùng để diễn tả việc khiến ai có cảm xúc (心配させる、驚かせる).",
       "example": "{母|はは}は{毎日|まいにち}{弟|おとうと}に{野菜|やさい}を{食|た}べさせる。",
       "example_vi": "Ngày nào mẹ cũng bắt em trai ăn rau.",
       "distinction": "～させられる (使役受身): chủ ngữ là người bị bắt làm. ～させてください／～させていただく: xin phép mình được làm.",
@@ -769,11 +769,11 @@
       "source_pattern": "たがる/がる",
       "pattern": "～たがる／～がる",
       "meaning": "(Người thứ ba) muốn…; tỏ ra, có vẻ (cảm giác)",
-      "structure": "Vます＋たがる; イA（bỏ い）／ナA＋がる（寒がる、怖がる、残念がる）",
+      "structure": "V thể ます bỏ ます + たがる; tính từ い bỏ い / tính từ な bỏ な + がる (寒がる、怖がる、残念がる)",
       "usage": "Diễn tả mong muốn/cảm giác của người thứ ba qua biểu hiện bên ngoài. Đối tượng của ～がる đi với を (犬を怖がる).",
       "example": "{息子|むすこ}はいつも{新|あたら}しいゲームを{買|か}いたがる。",
       "example_vi": "Con trai tôi lúc nào cũng muốn mua trò chơi mới.",
-      "distinction": "Ngôi 1 dùng ～たい／～い (私は犬が怖い); ngôi 3 dùng ～たがる／～がる (妹は犬を怖がる). Chú ý trợ từ が → を.",
+      "distinction": "～たい／tính từ cảm xúc thường diễn tả cảm xúc trực tiếp; ～たがる／～がる nhấn mạnh biểu hiện quan sát được của người khác. Không phải mọi câu ngôi thứ ba đều bắt buộc dùng ～がる.",
       "match_tokens": [
         "がっ",
         "がる"
@@ -793,7 +793,7 @@
           ],
           [
             "くて",
-            "怖い đi với が (犬が怖い); 犬を怖くて sai trợ từ, và dùng cho ngôi 1."
+            "怖い thường đi với が khi chỉ đối tượng gây sợ (犬が怖い). Trong câu này 犬を phù hợp với động từ 怖がる, không phù hợp với 怖くて."
           ],
           [
             "たくて",
@@ -1332,7 +1332,7 @@
       "pattern": "～に{従|したが}って／～につれて",
       "meaning": "Càng… càng; cùng với (sự thay đổi); theo (chỉ dẫn)",
       "structure": "Vる／N（chỉ biến đổi）＋に従って／につれて; N（chỉ dẫn）＋に従って",
-      "usage": "A thay đổi kéo theo B thay đổi tương ứng. に従って còn nghĩa 'tuân theo' (指示に従って). Vế sau không dùng ý chí/mệnh lệnh.",
+      "usage": "Ở nghĩa biến đổi, A thay đổi kéo theo B thay đổi tương ứng; vế sau thường diễn tả sự thay đổi, không phải mệnh lệnh. に従って còn có nghĩa tuân theo chỉ dẫn (指示に従って), khi đó có thể dùng với hành động có ý chí.",
       "example": "{年|とし}をとるにつれて、{体力|たいりょく}が{落|お}ちてきた。",
       "example_vi": "Càng có tuổi, thể lực càng giảm sút.",
       "distinction": "～に比べて: so sánh hai đối tượng (mẫu 24). ～たびに: mỗi lần (mẫu 49). したがって (liên từ) = do đó.",
@@ -1713,7 +1713,7 @@
       "source_pattern": "させられる 使役受身",
       "pattern": "～させられる（{使役受身|しえきうけみ}）",
       "meaning": "Bị bắt (phải) làm",
-      "structure": "Nhóm I: V（cột a）＋される／せられる（飲む→飲まされる）; Nhóm II: V＋させられる; する→させられる、来る→来させられる",
+      "structure": "Nhóm I: hàng a + せられる (書く→書かせられる); nhiều động từ rút gọn thành hàng a + される (飲む→飲まされる, 買う→買わされる), trừ động từ kết thúc bằng す (話す→話させられる). Nhóm II: bỏ る + させられる (食べる→食べさせられる); する→させられる、来る→来させられる（こさせられる）",
       "usage": "Chủ ngữ là người bị bắt làm việc mình không muốn; người bắt làm đi với に.",
       "example": "{子|こ}どものころ、{毎日|まいにち}ピアノを{練習|れんしゅう}させられた。",
       "example_vi": "Hồi nhỏ, ngày nào tôi cũng bị bắt tập piano.",

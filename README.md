@@ -358,3 +358,7 @@ Khi đổi JS/CSS/data/HTML được cache, tăng `CACHE` trong `sw.js`; thêm t
 4. Mở website, nhận bản cập nhật và kiểm tra trang/tính năng vừa đổi; thử tải lại giữ tiến độ.
 
 Ứng dụng được phục vụ dưới `/jlpt-countdown/`; giữ đường dẫn tài nguyên tương đối để chạy đúng trên project Pages và localhost.
+
+### Chuẩn hóa giao diện ôn tủ
+
+Các thẻ học và phần giải thích chỉ hiển thị kiến thức cần học; thông báo nguồn lặp lại được ẩn ở nhóm Ôn tủ. Metadata nguồn, trạng thái kiểm chứng và cảnh báo câu không chấm vẫn được giữ. Một số cách đọc, nghĩa từ và cấu trúc ngữ pháp được hiệu chỉnh theo review ngôn ngữ; không gán trạng thái người review.
