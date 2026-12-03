@@ -34,7 +34,7 @@ export async function attachExamPrepStats() {
       `<p>Kỳ xuất hiện: ${meta.exams_appeared ?? 0} · ` +
       `Hỏi trực tiếp: ${meta.exams_tested_direct ?? 0} · ` +
       `PA đúng: ${meta.exams_correct_option ?? 0} · ` +
-      `PA nhiễu: ${meta.exams_distractor ?? 0}` +
+      `Số kỳ xuất hiện trong phương án sai: ${meta.exams_distractor ?? 0}` +
       (meta.last_exam ? ` · Gần nhất ${meta.last_exam}` : '') +
       '</p>';
     const meaning = entry.querySelector('.meaning');
