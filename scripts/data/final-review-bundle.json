@@ -1,0 +1,5532 @@
+{
+  "schema_version": "1.0",
+  "produced_at": "2026-12-03T14:34:57.942486+00:00",
+  "top100": [
+    {
+      "rank": 1,
+      "jp": "うっかり",
+      "kana": "うっかり",
+      "hanviet": "",
+      "meaning_vi": "lơ đễnh, vô ý",
+      "tier": "S",
+      "n_exams_direct": 12,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 13,
+        "exams_tested": 4,
+        "exams_distractor": 8
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 2,
+      "jp": "努力",
+      "kana": "どりょく",
+      "hanviet": "NỖ LỰC",
+      "meaning_vi": "nỗ lực",
+      "tier": "S",
+      "n_exams_direct": 9,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c3",
+          "id": "kanji-day-1-list-003"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c321",
+          "id": "vocab-day-2-321"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 10,
+        "exams_tested": 4,
+        "exams_distractor": 5
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 3,
+      "jp": "期待",
+      "kana": "きたい",
+      "hanviet": "KỲ ĐÃI",
+      "meaning_vi": "kỳ vọng",
+      "tier": "S",
+      "n_exams_direct": 9,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c4",
+          "id": "vocab-day-2-004"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 13,
+        "exams_tested": 3,
+        "exams_distractor": 6
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 4,
+      "jp": "急ぐ",
+      "kana": "いそぐ",
+      "hanviet": "CẤP",
+      "meaning_vi": "vội",
+      "tier": "S",
+      "n_exams_direct": 9,
+      "last_exam": "2025-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 9,
+        "exams_tested": 0,
+        "exams_distractor": 8
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 5,
+      "jp": "規則",
+      "kana": "きそく",
+      "hanviet": "QUY TẮC",
+      "meaning_vi": "quy tắc",
+      "tier": "S",
+      "n_exams_direct": 8,
+      "last_exam": "2024-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c12",
+          "id": "kanji-day-1-list-012"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 14,
+        "exams_tested": 3,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 6,
+      "jp": "引き受ける",
+      "kana": "ひきうける",
+      "hanviet": "DẪN THỤ",
+      "meaning_vi": "nhận lấy (việc)",
+      "tier": "S",
+      "n_exams_direct": 8,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c2",
+          "id": "vocab-day-2-002"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 13,
+        "exams_tested": 3,
+        "exams_distractor": 5
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 7,
+      "jp": "ぐっすり",
+      "kana": "ぐっすり",
+      "hanviet": "",
+      "meaning_vi": "say giấc",
+      "tier": "S",
+      "n_exams_direct": 8,
+      "last_exam": "2024-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 9,
+        "exams_tested": 1,
+        "exams_distractor": 7
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 8,
+      "jp": "はっきり",
+      "kana": "はっきり",
+      "hanviet": "",
+      "meaning_vi": "rõ ràng",
+      "tier": "S",
+      "n_exams_direct": 8,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 10,
+        "exams_tested": 0,
+        "exams_distractor": 8
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 9,
+      "jp": "包む",
+      "kana": "つつむ",
+      "hanviet": "BAO",
+      "meaning_vi": "gói, bọc",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c1",
+          "id": "kanji-day-1-list-001"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c68",
+          "id": "vocab-day-2-068"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 5,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 10,
+      "jp": "どきどき",
+      "kana": "どきどき",
+      "hanviet": "",
+      "meaning_vi": "hồi hộp, tim đập thình thịch",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2025-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 11,
+        "exams_tested": 4,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 11,
+      "jp": "ふらふら",
+      "kana": "ふらふら",
+      "hanviet": "",
+      "meaning_vi": "choáng váng",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 8,
+        "exams_tested": 3,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 12,
+      "jp": "簡単",
+      "kana": "かんたん",
+      "hanviet": "GIẢN ĐƠN",
+      "meaning_vi": "đơn giản",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 17,
+        "exams_tested": 0,
+        "exams_distractor": 4
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 13,
+      "jp": "文句",
+      "kana": "もんく",
+      "hanviet": "VĂN CÚ",
+      "meaning_vi": "lời phàn nàn",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c3",
+          "id": "vocab-day-2-003"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 11,
+        "exams_tested": 3,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 14,
+      "jp": "そっと",
+      "kana": "そっと",
+      "hanviet": "",
+      "meaning_vi": "nhẹ nhàng, lặng lẽ",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2025-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c83",
+          "id": "synonym-day-3-083"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 3,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 15,
+      "jp": "希望",
+      "kana": "きぼう",
+      "hanviet": "HY VỌNG",
+      "meaning_vi": "nguyện vọng, hy vọng",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2023-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c1",
+          "id": "vocab-day-2-001"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 29,
+        "exams_tested": 3,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 16,
+      "jp": "すぐに",
+      "kana": "すぐに",
+      "hanviet": "",
+      "meaning_vi": "ngay lập tức",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2024-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 0,
+        "exams_distractor": 6
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 17,
+      "jp": "アイディア",
+      "kana": "アイディア",
+      "hanviet": "",
+      "meaning_vi": "ý tưởng (≈ 案)",
+      "tier": "S",
+      "n_exams_direct": 7,
+      "last_exam": "2021-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 12,
+        "exams_tested": 0,
+        "exams_distractor": 6
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 18,
+      "jp": "欠点",
+      "kana": "けってん",
+      "hanviet": "KHIẾM ĐIỂM",
+      "meaning_vi": "khuyết điểm",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2023-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c179",
+          "id": "kanji-day-1-list-179"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c421",
+          "id": "vocab-day-2-421"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c14",
+          "id": "synonym-day-3-014"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 5,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 19,
+      "jp": "疲れる",
+      "kana": "つかれる",
+      "hanviet": "BÌ",
+      "meaning_vi": "mệt",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2018-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c49",
+          "id": "kanji-day-1-list-049"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 2,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 20,
+      "jp": "大変",
+      "kana": "たいへん",
+      "hanviet": "ĐẠI BIẾN",
+      "meaning_vi": "vất vả",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2025-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 30,
+        "exams_tested": 0,
+        "exams_distractor": 2
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 21,
+      "jp": "しっかり",
+      "kana": "しっかり",
+      "hanviet": "",
+      "meaning_vi": "chặt, chắc chắn",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 16,
+        "exams_tested": 3,
+        "exams_distractor": 3
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 22,
+      "jp": "ぴったり",
+      "kana": "ぴったり",
+      "hanviet": "",
+      "meaning_vi": "vừa khít",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 12,
+        "exams_tested": 3,
+        "exams_distractor": 3
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 23,
+      "jp": "命令",
+      "kana": "めいれい",
+      "hanviet": "MỆNH LỆNH",
+      "meaning_vi": "mệnh lệnh; lệnh",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c24",
+          "id": "kanji-day-1-list-024"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c154",
+          "id": "vocab-day-2-154"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 3,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 24,
+      "jp": "活動",
+      "kana": "かつどう",
+      "hanviet": "HOẠT ĐỘNG",
+      "meaning_vi": "hoạt động",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2024-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c188",
+          "id": "vocab-day-2-188"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 15,
+        "exams_tested": 3,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 25,
+      "jp": "キャンセル",
+      "kana": "キャンセル",
+      "hanviet": "",
+      "meaning_vi": "huỷ",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2022-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 16,
+        "exams_tested": 3,
+        "exams_distractor": 3
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 26,
+      "jp": "観察",
+      "kana": "かんさつ",
+      "hanviet": "QUAN SÁT",
+      "meaning_vi": "quan sát",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c247",
+          "id": "kanji-day-1-list-247"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c32",
+          "id": "vocab-day-2-032"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 14,
+        "exams_tested": 2,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 27,
+      "jp": "正常",
+      "kana": "せいじょう",
+      "hanviet": "CHÍNH THƯỜNG",
+      "meaning_vi": "bình thường",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c180",
+          "id": "kanji-day-1-list-180"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c25",
+          "id": "vocab-day-2-025"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 2,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 28,
+      "jp": "つまらない",
+      "kana": "つまらない",
+      "hanviet": "",
+      "meaning_vi": "nhàm chán; không hay",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2025-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 10,
+        "exams_tested": 0,
+        "exams_distractor": 4
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 29,
+      "jp": "やっと",
+      "kana": "やっと",
+      "hanviet": "",
+      "meaning_vi": "cuối cùng cũng",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2024-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 0,
+        "exams_distractor": 4
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 30,
+      "jp": "なるべく",
+      "kana": "なるべく",
+      "hanviet": "",
+      "meaning_vi": "càng ~ càng tốt",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2023-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 15,
+        "exams_tested": 2,
+        "exams_distractor": 4
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 31,
+      "jp": "守る",
+      "kana": "まもる",
+      "hanviet": "THỦ",
+      "meaning_vi": "tuân thủ, giữ (quy tắc)",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2022-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c17",
+          "id": "vocab-day-2-017"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 2,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 32,
+      "jp": "資源",
+      "kana": "しげん",
+      "hanviet": "TƯ NGUYÊN",
+      "meaning_vi": "tài nguyên",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2022-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c33",
+          "id": "vocab-day-2-033"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 10,
+        "exams_tested": 2,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 33,
+      "jp": "ぺらぺら",
+      "kana": "ぺらぺら",
+      "hanviet": "",
+      "meaning_vi": "(nói) trôi chảy, lưu loát",
+      "tier": "S",
+      "n_exams_direct": 6,
+      "last_exam": "2025-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 1,
+        "exams_distractor": 5
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 34,
+      "jp": "性格",
+      "kana": "せいかく",
+      "hanviet": "TÍNH CÁCH",
+      "meaning_vi": "tính cách",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c153",
+          "id": "kanji-day-1-list-153"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 8,
+        "exams_tested": 5,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 35,
+      "jp": "不安",
+      "kana": "ふあん",
+      "hanviet": "BẤT AN",
+      "meaning_vi": "lo lắng, bất an",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2024-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c275",
+          "id": "vocab-day-2-275"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c17",
+          "id": "synonym-day-3-017"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 15,
+        "exams_tested": 4,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 36,
+      "jp": "想像",
+      "kana": "そうぞう",
+      "hanviet": "TƯỞNG TƯỢNG",
+      "meaning_vi": "tưởng tượng",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2023-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c155",
+          "id": "kanji-day-1-list-155"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c19",
+          "id": "vocab-day-2-019"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 4,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 37,
+      "jp": "逃げる",
+      "kana": "にげる",
+      "hanviet": "ĐÀO",
+      "meaning_vi": "chạy trốn",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2023-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c14",
+          "id": "kanji-day-1-list-014"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c219",
+          "id": "vocab-day-2-219"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 38,
+      "jp": "心配",
+      "kana": "しんぱい",
+      "hanviet": "TÂM PHỐI",
+      "meaning_vi": "lo lắng",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2023-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c150",
+          "id": "kanji-day-1-list-150"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 17,
+        "exams_tested": 1,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 39,
+      "jp": "疑う",
+      "kana": "うたがう",
+      "hanviet": "NGHI",
+      "meaning_vi": "nghi ngờ",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2023-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c10",
+          "id": "kanji-day-1-list-010"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c93",
+          "id": "vocab-day-2-093"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c72",
+          "id": "synonym-day-3-072"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 4,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 40,
+      "jp": "困る",
+      "kana": "こまる",
+      "hanviet": "KHỐN",
+      "meaning_vi": "khó khăn, bí",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2025-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c26",
+          "id": "kanji-day-1-list-026"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 3,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 41,
+      "jp": "通知",
+      "kana": "つうち",
+      "hanviet": "THÔNG TRI",
+      "meaning_vi": "thông báo",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2025-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c71",
+          "id": "kanji-day-1-list-071"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c109",
+          "id": "vocab-day-2-109"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 3,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 42,
+      "jp": "盛ん",
+      "kana": "さかん",
+      "hanviet": "THỊNH",
+      "meaning_vi": "phát triển, thịnh vượng",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2024-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c10",
+          "id": "vocab-day-2-010"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 3,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 43,
+      "jp": "順番",
+      "kana": "じゅんばん",
+      "hanviet": "THUẬN PHIÊN",
+      "meaning_vi": "thứ tự",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2024-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c114",
+          "id": "vocab-day-2-114"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 12,
+        "exams_tested": 3,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 44,
+      "jp": "さっそく",
+      "kana": "さっそく",
+      "hanviet": "TẢO TỐC",
+      "meaning_vi": "ngay lập tức",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2024-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c4",
+          "id": "synonym-day-3-004"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 11,
+        "exams_tested": 3,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 45,
+      "jp": "検査",
+      "kana": "けんさ",
+      "hanviet": "KIỂM TRA",
+      "meaning_vi": "kiểm tra; xét nghiệm",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2023-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c40",
+          "id": "kanji-day-1-list-040"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c185",
+          "id": "vocab-day-2-185"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 8,
+        "exams_tested": 3,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 46,
+      "jp": "理由",
+      "kana": "りゆう",
+      "hanviet": "LÝ DO",
+      "meaning_vi": "lý do",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2022-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c210",
+          "id": "kanji-day-1-list-210"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 26,
+        "exams_tested": 1,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 47,
+      "jp": "そっくり",
+      "kana": "そっくり",
+      "hanviet": "",
+      "meaning_vi": "giống hệt",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2020-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 3,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 48,
+      "jp": "ばらばら",
+      "kana": "ばらばら",
+      "hanviet": "",
+      "meaning_vi": "rời rạc; phân tán",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2025-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 2,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 49,
+      "jp": "セット",
+      "kana": "セット",
+      "hanviet": "",
+      "meaning_vi": "bộ; cài đặt (hẹn giờ)",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2024-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 2,
+        "exams_distractor": 3
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 50,
+      "jp": "自動的",
+      "kana": "じどうてき",
+      "hanviet": "TỰ ĐỘNG ĐÍCH",
+      "meaning_vi": "tự động",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2024-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c103",
+          "id": "vocab-day-2-103"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 2,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 51,
+      "jp": "ヒント",
+      "kana": "ヒント",
+      "hanviet": "",
+      "meaning_vi": "gợi ý",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2023-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 2,
+        "exams_distractor": 3
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 52,
+      "jp": "がっかり",
+      "kana": "がっかり",
+      "hanviet": "",
+      "meaning_vi": "thất vọng",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2022-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c65",
+          "id": "synonym-day-3-065"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 8,
+        "exams_tested": 2,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 53,
+      "jp": "発生",
+      "kana": "はっせい",
+      "hanviet": "PHÁT SINH",
+      "meaning_vi": "phát sinh",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2022-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c8",
+          "id": "vocab-day-2-008"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 2,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 54,
+      "jp": "いつも",
+      "kana": "いつも",
+      "hanviet": "",
+      "meaning_vi": "thường ngày; luôn",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2022-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 0,
+        "exams_distractor": 3
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 55,
+      "jp": "栄養",
+      "kana": "えいよう",
+      "hanviet": "DINH DƯỠNG",
+      "meaning_vi": "dinh dưỡng",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2022-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c84",
+          "id": "vocab-day-2-084"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 13,
+        "exams_tested": 2,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 56,
+      "jp": "値段",
+      "kana": "ねだん",
+      "hanviet": "TRỊ ĐOẠN",
+      "meaning_vi": "giá cả",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2020-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c96",
+          "id": "kanji-day-1-list-096"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c305",
+          "id": "vocab-day-2-305"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 15,
+        "exams_tested": 1,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 57,
+      "jp": "積極的",
+      "kana": "せっきょくてき",
+      "hanviet": "TÍCH CỰC ĐÍCH",
+      "meaning_vi": "tích cực",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2019-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c98",
+          "id": "vocab-day-2-098"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 11,
+        "exams_tested": 2,
+        "exams_distractor": 3
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 58,
+      "jp": "納得",
+      "kana": "なっとく",
+      "hanviet": "NẠP ĐẮC",
+      "meaning_vi": "chấp nhận, đồng tình",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c205",
+          "id": "vocab-day-2-205"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 9,
+        "exams_tested": 1,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 59,
+      "jp": "満足",
+      "kana": "まんぞく",
+      "hanviet": "MÃN TÚC",
+      "meaning_vi": "hài lòng",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2025-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 16,
+        "exams_tested": 1,
+        "exams_distractor": 4
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 60,
+      "jp": "探す",
+      "kana": "さがす",
+      "hanviet": "THAM",
+      "meaning_vi": "tìm",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 0,
+        "exams_distractor": 5
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 61,
+      "jp": "サービス",
+      "kana": "サービス",
+      "hanviet": "",
+      "meaning_vi": "dịch vụ",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2023-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 19,
+        "exams_tested": 0,
+        "exams_distractor": 5
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 62,
+      "jp": "サイン",
+      "kana": "サイン",
+      "hanviet": "",
+      "meaning_vi": "chữ ký; ký tên",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2023-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 0,
+        "exams_distractor": 5
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 63,
+      "jp": "カット",
+      "kana": "カット",
+      "hanviet": "",
+      "meaning_vi": "cắt (tóc), cắt bớt",
+      "tier": "S",
+      "n_exams_direct": 5,
+      "last_exam": "2019-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 0,
+        "exams_distractor": 5
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 64,
+      "jp": "大きさ",
+      "kana": "おおきさ",
+      "hanviet": "ĐẠI",
+      "meaning_vi": "độ lớn",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 0,
+        "exams_distractor": 0
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 65,
+      "jp": "整理",
+      "kana": "せいり",
+      "hanviet": "CHỈNH LÝ",
+      "meaning_vi": "sắp xếp",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c404",
+          "id": "vocab-day-2-404"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c43",
+          "id": "synonym-day-3-043"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 16,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 66,
+      "jp": "暗記",
+      "kana": "あんき",
+      "hanviet": "ÁM KÝ",
+      "meaning_vi": "học thuộc lòng",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 67,
+      "jp": "清潔",
+      "kana": "せいけつ",
+      "hanviet": "THANH KHIẾT",
+      "meaning_vi": "sạch sẽ",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c89",
+          "id": "vocab-day-2-089"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c98",
+          "id": "synonym-day-3-098"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 68,
+      "jp": "預ける",
+      "kana": "あずける",
+      "hanviet": "DỰ",
+      "meaning_vi": "gửi, giao giữ",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c78",
+          "id": "kanji-day-1-list-078"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c37",
+          "id": "vocab-day-2-037"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 69,
+      "jp": "記録",
+      "kana": "きろく",
+      "hanviet": "KÝ LỤC",
+      "meaning_vi": "biên bản / ghi chép",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c13",
+          "id": "kanji-day-1-list-013"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c491",
+          "id": "vocab-day-2-491"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 10,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 70,
+      "jp": "過去",
+      "kana": "かこ",
+      "hanviet": "QUÁ KHỨ",
+      "meaning_vi": "quá khứ",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2024-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c74",
+          "id": "kanji-day-1-list-074"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 71,
+      "jp": "断る",
+      "kana": "ことわる",
+      "hanviet": "ĐOẠN",
+      "meaning_vi": "từ chối",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2023-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c163",
+          "id": "kanji-day-1-list-163"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c405",
+          "id": "vocab-day-2-405"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 72,
+      "jp": "得意",
+      "kana": "とくい",
+      "hanviet": "ĐẮC Ý",
+      "meaning_vi": "giỏi, sở trường",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2023-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c32",
+          "id": "kanji-day-1-list-032"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c13",
+          "id": "synonym-day-3-013"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 11,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 73,
+      "jp": "渋滞",
+      "kana": "じゅうたい",
+      "hanviet": "SÁP TRỆ",
+      "meaning_vi": "kẹt xe",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2023-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 10,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 74,
+      "jp": "短気",
+      "kana": "たんき",
+      "hanviet": "ĐOẢN KHÍ",
+      "meaning_vi": "nóng nảy",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2023-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c220",
+          "id": "kanji-day-1-list-220"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c22",
+          "id": "synonym-day-3-022"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 4,
+        "exams_distractor": 0
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 75,
+      "jp": "しゃべる",
+      "kana": "しゃべる",
+      "hanviet": "",
+      "meaning_vi": "nói chuyện, nói huyên thuyên",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 76,
+      "jp": "まぶしい",
+      "kana": "まぶしい",
+      "hanviet": "",
+      "meaning_vi": "chói mắt",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 77,
+      "jp": "平均",
+      "kana": "へいきん",
+      "hanviet": "BÌNH QUÂN",
+      "meaning_vi": "trung bình",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c146",
+          "id": "kanji-day-1-list-146"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c77",
+          "id": "vocab-day-2-077"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 78,
+      "jp": "広告",
+      "kana": "こうこく",
+      "hanviet": "QUẢNG CÁO",
+      "meaning_vi": "quảng cáo",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c31",
+          "id": "kanji-day-1-list-031"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c163",
+          "id": "vocab-day-2-163"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 11,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 79,
+      "jp": "計算",
+      "kana": "けいさん",
+      "hanviet": "KẾ TOÁN",
+      "meaning_vi": "tính toán",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c66",
+          "id": "kanji-day-1-list-066"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c489",
+          "id": "vocab-day-2-489"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 80,
+      "jp": "修理",
+      "kana": "しゅうり",
+      "hanviet": "TU LÝ",
+      "meaning_vi": "sửa chữa",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c302",
+          "id": "vocab-day-2-302"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 17,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 81,
+      "jp": "冗談",
+      "kana": "じょうだん",
+      "hanviet": "NHŨNG ĐÀM",
+      "meaning_vi": "chuyện đùa",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c62",
+          "id": "vocab-day-2-062"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 82,
+      "jp": "指導",
+      "kana": "しどう",
+      "hanviet": "CHỈ ĐẠO",
+      "meaning_vi": "hướng dẫn",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 14,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 83,
+      "jp": "教える",
+      "kana": "おしえる",
+      "hanviet": "GIÁO",
+      "meaning_vi": "dạy, nói cho biết",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T12",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 0,
+        "exams_distractor": 1
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 84,
+      "jp": "スケジュール",
+      "kana": "スケジュール",
+      "hanviet": "",
+      "meaning_vi": "lịch trình; schedule",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c18",
+          "id": "synonym-day-3-018"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 85,
+      "jp": "早退",
+      "kana": "そうたい",
+      "hanviet": "TẢO THOÁI",
+      "meaning_vi": "về sớm (khỏi nơi làm/ học)",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c408",
+          "id": "vocab-day-2-408"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c100",
+          "id": "synonym-day-3-100"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 86,
+      "jp": "減少",
+      "kana": "げんしょう",
+      "hanviet": "GIẢM THIỂU",
+      "meaning_vi": "giảm",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2025-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c196",
+          "id": "kanji-day-1-list-196"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c191",
+          "id": "vocab-day-2-191"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 87,
+      "jp": "延期",
+      "kana": "えんき",
+      "hanviet": "DIÊN KỲ",
+      "meaning_vi": "hoãn lại",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2024-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c164",
+          "id": "vocab-day-2-164"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c70",
+          "id": "synonym-day-3-070"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 88,
+      "jp": "偶然",
+      "kana": "ぐうぜん",
+      "hanviet": "NGẪU NHIÊN",
+      "meaning_vi": "tình cờ",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2024-T07",
+      "in_day13": false,
+      "sync_targets": [],
+      "is_new_to_day": true,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": true
+    },
+    {
+      "rank": 89,
+      "jp": "完成",
+      "kana": "かんせい",
+      "hanviet": "HOÀN THÀNH",
+      "meaning_vi": "hoàn thành",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2024-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c141",
+          "id": "kanji-day-1-list-141"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c160",
+          "id": "vocab-day-2-160"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 11,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 90,
+      "jp": "退屈",
+      "kana": "たいくつ",
+      "hanviet": "THOÁI KHUẤT",
+      "meaning_vi": "chán",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2024-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c515",
+          "id": "vocab-day-2-515"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c3",
+          "id": "synonym-day-3-003"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 91,
+      "jp": "だるい",
+      "kana": "だるい",
+      "hanviet": "",
+      "meaning_vi": "uể oải, rã rời",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2023-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c258",
+          "id": "vocab-day-2-258"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 92,
+      "jp": "制限",
+      "kana": "せいげん",
+      "hanviet": "CHẾ HẠN",
+      "meaning_vi": "giới hạn",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2023-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c14",
+          "id": "vocab-day-2-014"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 6,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 93,
+      "jp": "親しい",
+      "kana": "したしい",
+      "hanviet": "THÂN",
+      "meaning_vi": "thân thiết",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2023-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c215",
+          "id": "vocab-day-2-215"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 94,
+      "jp": "予定",
+      "kana": "よてい",
+      "hanviet": "DỰ ĐỊNH",
+      "meaning_vi": "dự định",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2022-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c287",
+          "id": "vocab-day-2-287"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 28,
+        "exams_tested": 0,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 95,
+      "jp": "発展",
+      "kana": "はってん",
+      "hanviet": "PHÁT TRIỂN",
+      "meaning_vi": "phát triển",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2022-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c94",
+          "id": "vocab-day-2-094"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 5,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 96,
+      "jp": "登場",
+      "kana": "とうじょう",
+      "hanviet": "ĐĂNG TRƯỜNG",
+      "meaning_vi": "xuất hiện, lên sân khấu",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2022-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c9",
+          "id": "vocab-day-2-009"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 7,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 97,
+      "jp": "きつい",
+      "kana": "きつい",
+      "hanviet": "",
+      "meaning_vi": "vất vả, chặt, gắt",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2021-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c27",
+          "id": "synonym-day-3-027"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 98,
+      "jp": "報告",
+      "kana": "ほうこく",
+      "hanviet": "BÁO CÁO",
+      "meaning_vi": "báo cáo",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2021-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c73",
+          "id": "vocab-day-2-073"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c31",
+          "id": "synonym-day-3-031"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 15,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 99,
+      "jp": "回収",
+      "kana": "かいしゅう",
+      "hanviet": "HỒI THU",
+      "meaning_vi": "thu hồi, thu gom",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2020-T12",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c155",
+          "id": "vocab-day-2-155"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c36",
+          "id": "synonym-day-3-036"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 9,
+        "exams_tested": 3,
+        "exams_distractor": 1
+      },
+      "missing_from_day": false
+    },
+    {
+      "rank": 100,
+      "jp": "あくび",
+      "kana": "あくび",
+      "hanviet": "",
+      "meaning_vi": "ngáp",
+      "tier": "S",
+      "n_exams_direct": 4,
+      "last_exam": "2026-T07",
+      "in_day13": true,
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c116",
+          "id": "vocab-day-2-116"
+        }
+      ],
+      "is_new_to_day": false,
+      "stats": {
+        "exams_appeared": 4,
+        "exams_tested": 2,
+        "exams_distractor": 2
+      },
+      "missing_from_day": false
+    }
+  ],
+  "top100_missing_count": 25,
+  "top100_exact_sync_count": 65,
+  "top300_verified": [
+    {
+      "rank": 102,
+      "jp": "事情",
+      "kana": "じじょう",
+      "hanviet": "SỰ TÌNH",
+      "meaning_vi": "hoàn cảnh, lý do",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c55",
+          "id": "vocab-day-2-055"
+        }
+      ]
+    },
+    {
+      "rank": 103,
+      "jp": "区別",
+      "kana": "くべつ",
+      "hanviet": "KHU BIỆT",
+      "meaning_vi": "phân biệt",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c69",
+          "id": "vocab-day-2-069"
+        }
+      ]
+    },
+    {
+      "rank": 104,
+      "jp": "ぺこぺこ",
+      "kana": "ぺこぺこ",
+      "hanviet": "",
+      "meaning_vi": "đói meo",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c42",
+          "id": "synonym-day-3-042"
+        }
+      ]
+    },
+    {
+      "rank": 105,
+      "jp": "苦しい",
+      "kana": "くるしい",
+      "hanviet": "KHỔ",
+      "meaning_vi": "khổ sở",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c239",
+          "id": "kanji-day-1-list-239"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c104",
+          "id": "vocab-day-2-104"
+        }
+      ]
+    },
+    {
+      "rank": 106,
+      "jp": "方向",
+      "kana": "ほうこう",
+      "hanviet": "PHƯƠNG HƯỚNG",
+      "meaning_vi": "phương hướng",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c37",
+          "id": "kanji-day-1-list-037"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c180",
+          "id": "vocab-day-2-180"
+        }
+      ]
+    },
+    {
+      "rank": 108,
+      "jp": "滞在",
+      "kana": "たいざい",
+      "hanviet": "TRỆ TẠI",
+      "meaning_vi": "lưu trú",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c90",
+          "id": "vocab-day-2-090"
+        }
+      ]
+    },
+    {
+      "rank": 109,
+      "jp": "影響",
+      "kana": "えいきょう",
+      "hanviet": "ẢNH HƯỞNG",
+      "meaning_vi": "ảnh hưởng",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c377",
+          "id": "vocab-day-2-377"
+        }
+      ]
+    },
+    {
+      "rank": 110,
+      "jp": "我慢",
+      "kana": "がまん",
+      "hanviet": "NGÃ MẠN",
+      "meaning_vi": "nhịn, chịu đựng",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c21",
+          "id": "vocab-day-2-021"
+        }
+      ]
+    },
+    {
+      "rank": 111,
+      "jp": "共通",
+      "kana": "きょうつう",
+      "hanviet": "CỘNG THÔNG",
+      "meaning_vi": "chung; điểm chung",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c98",
+          "id": "kanji-day-1-list-098"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c60",
+          "id": "vocab-day-2-060"
+        }
+      ]
+    },
+    {
+      "rank": 112,
+      "jp": "手伝う",
+      "kana": "てつだう",
+      "hanviet": "THỦ TRUYỀN",
+      "meaning_vi": "giúp",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c389",
+          "id": "vocab-day-2-389"
+        }
+      ]
+    },
+    {
+      "rank": 113,
+      "jp": "ずいぶん",
+      "kana": "ずいぶん",
+      "hanviet": "",
+      "meaning_vi": "khá; rất (nhiều hơn nghĩ)",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c19",
+          "id": "synonym-day-3-019"
+        }
+      ]
+    },
+    {
+      "rank": 116,
+      "jp": "効果",
+      "kana": "こうか",
+      "hanviet": "HIỆU QUẢ",
+      "meaning_vi": "hiệu quả",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c66",
+          "id": "vocab-day-2-066"
+        }
+      ]
+    },
+    {
+      "rank": 117,
+      "jp": "重ねる",
+      "kana": "かさねる",
+      "hanviet": "TRỌNG",
+      "meaning_vi": "chồng lên",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c76",
+          "id": "kanji-day-1-list-076"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c11",
+          "id": "vocab-day-2-011"
+        }
+      ]
+    },
+    {
+      "rank": 118,
+      "jp": "健康",
+      "kana": "けんこう",
+      "hanviet": "KIỆN KHANG",
+      "meaning_vi": "sức khoẻ",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c97",
+          "id": "kanji-day-1-list-097"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c306",
+          "id": "vocab-day-2-306"
+        }
+      ]
+    },
+    {
+      "rank": 119,
+      "jp": "印象",
+      "kana": "いんしょう",
+      "hanviet": "ẤN TƯỢNG",
+      "meaning_vi": "ấn tượng",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c115",
+          "id": "kanji-day-1-list-115"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c71",
+          "id": "vocab-day-2-071"
+        }
+      ]
+    },
+    {
+      "rank": 120,
+      "jp": "間隔",
+      "kana": "かんかく",
+      "hanviet": "GIAN CÁCH",
+      "meaning_vi": "khoảng cách",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c34",
+          "id": "vocab-day-2-034"
+        }
+      ]
+    },
+    {
+      "rank": 121,
+      "jp": "集中",
+      "kana": "しゅうちゅう",
+      "hanviet": "TẬP TRUNG",
+      "meaning_vi": "tập trung",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c274",
+          "id": "kanji-day-1-list-274"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c228",
+          "id": "vocab-day-2-228"
+        }
+      ]
+    },
+    {
+      "rank": 122,
+      "jp": "結ぶ",
+      "kana": "むすぶ",
+      "hanviet": "KẾT",
+      "meaning_vi": "buộc, thắt",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c56",
+          "id": "kanji-day-1-list-056"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c207",
+          "id": "vocab-day-2-207"
+        }
+      ]
+    },
+    {
+      "rank": 123,
+      "jp": "人工的",
+      "kana": "じんこうてき",
+      "hanviet": "NHÂN CÔNG ĐÍCH",
+      "meaning_vi": "nhân tạo",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c56",
+          "id": "vocab-day-2-056"
+        }
+      ]
+    },
+    {
+      "rank": 125,
+      "jp": "線",
+      "kana": "せん",
+      "hanviet": "TUYẾN",
+      "meaning_vi": "đường kẻ; line",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c233",
+          "id": "kanji-day-1-list-233"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c209",
+          "id": "vocab-day-2-209"
+        }
+      ]
+    },
+    {
+      "rank": 126,
+      "jp": "伝言",
+      "kana": "でんごん",
+      "hanviet": "TRUYỀN NGÔN",
+      "meaning_vi": "lời nhắn",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c90",
+          "id": "kanji-day-1-list-090"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c59",
+          "id": "vocab-day-2-059"
+        }
+      ]
+    },
+    {
+      "rank": 127,
+      "jp": "派手",
+      "kana": "はで",
+      "hanviet": "PHÁI THỦ",
+      "meaning_vi": "loè loẹt",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c28",
+          "id": "vocab-day-2-028"
+        }
+      ]
+    },
+    {
+      "rank": 128,
+      "jp": "禁止",
+      "kana": "きんし",
+      "hanviet": "CẤM CHỈ",
+      "meaning_vi": "cấm",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c97",
+          "id": "vocab-day-2-097"
+        }
+      ]
+    },
+    {
+      "rank": 129,
+      "jp": "反対",
+      "kana": "はんたい",
+      "hanviet": "PHẢN ĐỐI",
+      "meaning_vi": "phản đối",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c72",
+          "id": "vocab-day-2-072"
+        }
+      ]
+    },
+    {
+      "rank": 131,
+      "jp": "原因",
+      "kana": "げんいん",
+      "hanviet": "NGUYÊN NHÂN",
+      "meaning_vi": "nguyên nhân",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c116",
+          "id": "kanji-day-1-list-116"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c16",
+          "id": "vocab-day-2-016"
+        }
+      ]
+    },
+    {
+      "rank": 132,
+      "jp": "応援",
+      "kana": "おうえん",
+      "hanviet": "ỨNG VIỆN",
+      "meaning_vi": "cổ vũ",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c18",
+          "id": "vocab-day-2-018"
+        }
+      ]
+    },
+    {
+      "rank": 133,
+      "jp": "注文",
+      "kana": "ちゅうもん",
+      "hanviet": "CHÚ VĂN",
+      "meaning_vi": "gọi món",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c27",
+          "id": "vocab-day-2-027"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c80",
+          "id": "synonym-day-3-080"
+        }
+      ]
+    },
+    {
+      "rank": 134,
+      "jp": "関心",
+      "kana": "かんしん",
+      "hanviet": "QUAN TÂM",
+      "meaning_vi": "sự quan tâm",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c273",
+          "id": "kanji-day-1-list-273"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c35",
+          "id": "vocab-day-2-035"
+        }
+      ]
+    },
+    {
+      "rank": 137,
+      "jp": "だらしない",
+      "kana": "だらしない",
+      "hanviet": "",
+      "meaning_vi": "luộm thuộm, cẩu thả",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c46",
+          "id": "vocab-day-2-046"
+        }
+      ]
+    },
+    {
+      "rank": 140,
+      "jp": "進行",
+      "kana": "しんこう",
+      "hanviet": "TIẾN HÀNH",
+      "meaning_vi": "diễn tiến, tiến hành",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c222",
+          "id": "vocab-day-2-222"
+        }
+      ]
+    },
+    {
+      "rank": 143,
+      "jp": "準備",
+      "kana": "じゅんび",
+      "hanviet": "CHUẨN BỊ",
+      "meaning_vi": "chuẩn bị",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c193",
+          "id": "vocab-day-2-193"
+        }
+      ]
+    },
+    {
+      "rank": 145,
+      "jp": "計画",
+      "kana": "けいかく",
+      "hanviet": "KẾ HOẠCH",
+      "meaning_vi": "kế hoạch",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c217",
+          "id": "vocab-day-2-217"
+        }
+      ]
+    },
+    {
+      "rank": 146,
+      "jp": "競争",
+      "kana": "きょうそう",
+      "hanviet": "CẠNH TRANH",
+      "meaning_vi": "cạnh tranh",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c101",
+          "id": "vocab-day-2-101"
+        }
+      ]
+    },
+    {
+      "rank": 147,
+      "jp": "結果",
+      "kana": "けっか",
+      "hanviet": "KẾT QUẢ",
+      "meaning_vi": "kết quả",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c465",
+          "id": "vocab-day-2-465"
+        }
+      ]
+    },
+    {
+      "rank": 148,
+      "jp": "気分",
+      "kana": "きぶん",
+      "hanviet": "KHÍ PHÂN",
+      "meaning_vi": "tâm trạng, cảm giác",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c26",
+          "id": "vocab-day-2-026"
+        }
+      ]
+    },
+    {
+      "rank": 149,
+      "jp": "サイズ",
+      "kana": "サイズ",
+      "hanviet": "",
+      "meaning_vi": "kích cỡ",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c11",
+          "id": "synonym-day-3-011"
+        }
+      ]
+    },
+    {
+      "rank": 150,
+      "jp": "内側",
+      "kana": "うちがわ",
+      "hanviet": "NỘI TRẮC",
+      "meaning_vi": "phía trong",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c99",
+          "id": "kanji-day-1-list-099"
+        }
+      ]
+    },
+    {
+      "rank": 153,
+      "jp": "浅い",
+      "kana": "あさい",
+      "hanviet": "THIỂN",
+      "meaning_vi": "nông",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c45",
+          "id": "kanji-day-1-list-045"
+        }
+      ]
+    },
+    {
+      "rank": 154,
+      "jp": "おしまい",
+      "kana": "おしまい",
+      "hanviet": "",
+      "meaning_vi": "kết thúc, xong",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c33",
+          "id": "synonym-day-3-033"
+        }
+      ]
+    },
+    {
+      "rank": 155,
+      "jp": "さっき",
+      "kana": "さっき",
+      "hanviet": "",
+      "meaning_vi": "lúc nãy",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c75",
+          "id": "synonym-day-3-075"
+        }
+      ]
+    },
+    {
+      "rank": 156,
+      "jp": "キッチン",
+      "kana": "キッチン",
+      "hanviet": "",
+      "meaning_vi": "nhà bếp (≈ 台所)",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c41",
+          "id": "synonym-day-3-041"
+        }
+      ]
+    },
+    {
+      "rank": 158,
+      "jp": "中古",
+      "kana": "ちゅうこ",
+      "hanviet": "TRUNG CỔ",
+      "meaning_vi": "đồ đã qua sử dụng",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c280",
+          "id": "vocab-day-2-280"
+        }
+      ]
+    },
+    {
+      "rank": 159,
+      "jp": "呼吸",
+      "kana": "こきゅう",
+      "hanviet": "HÔ HẤP",
+      "meaning_vi": "hơi thở, hô hấp",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c4",
+          "id": "kanji-day-1-list-004"
+        }
+      ]
+    },
+    {
+      "rank": 160,
+      "jp": "経つ",
+      "kana": "たつ",
+      "hanviet": "KINH",
+      "meaning_vi": "trôi qua (thời gian)",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c257",
+          "id": "vocab-day-2-257"
+        }
+      ]
+    },
+    {
+      "rank": 161,
+      "jp": "薬局",
+      "kana": "やっきょく",
+      "hanviet": "DƯỢC CỤC",
+      "meaning_vi": "hiệu thuốc",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c11",
+          "id": "kanji-day-1-list-011"
+        }
+      ]
+    },
+    {
+      "rank": 162,
+      "jp": "落ち着く",
+      "kana": "おちつく",
+      "hanviet": "LẠC TRƯỚC",
+      "meaning_vi": "bình tĩnh, ổn định",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c477",
+          "id": "vocab-day-2-477"
+        }
+      ]
+    },
+    {
+      "rank": 163,
+      "jp": "逆",
+      "kana": "ぎゃく",
+      "hanviet": "NGHỊCH",
+      "meaning_vi": "ngược lại",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c261",
+          "id": "kanji-day-1-list-261"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c59",
+          "id": "synonym-day-3-059"
+        }
+      ]
+    },
+    {
+      "rank": 165,
+      "jp": "経由",
+      "kana": "けいゆ",
+      "hanviet": "KINH DO",
+      "meaning_vi": "đi qua (điểm trung gian)",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c463",
+          "id": "vocab-day-2-463"
+        }
+      ]
+    },
+    {
+      "rank": 166,
+      "jp": "帰宅",
+      "kana": "きたく",
+      "hanviet": "QUY TRẠCH",
+      "meaning_vi": "về nhà",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c5",
+          "id": "kanji-day-1-list-005"
+        }
+      ]
+    },
+    {
+      "rank": 167,
+      "jp": "空",
+      "kana": "から",
+      "hanviet": "KHÔNG",
+      "meaning_vi": "rỗng",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c227",
+          "id": "kanji-day-1-list-227"
+        }
+      ]
+    },
+    {
+      "rank": 168,
+      "jp": "細かい",
+      "kana": "こまかい",
+      "hanviet": "TẾ",
+      "meaning_vi": "nhỏ, mịn, tỉ mỉ",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c55",
+          "id": "kanji-day-1-list-055"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c252",
+          "id": "vocab-day-2-252"
+        }
+      ]
+    },
+    {
+      "rank": 169,
+      "jp": "制服",
+      "kana": "せいふく",
+      "hanviet": "CHẾ PHỤC",
+      "meaning_vi": "đồng phục",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c21",
+          "id": "kanji-day-1-list-021"
+        }
+      ]
+    },
+    {
+      "rank": 170,
+      "jp": "必ず",
+      "kana": "かならず",
+      "hanviet": "TẤT",
+      "meaning_vi": "nhất định",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c34",
+          "id": "kanji-day-1-list-034"
+        }
+      ]
+    },
+    {
+      "rank": 171,
+      "jp": "恋しい",
+      "kana": "こいしい",
+      "hanviet": "LUYẾN",
+      "meaning_vi": "nhớ; khát khao",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c6",
+          "id": "kanji-day-1-list-006"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c171",
+          "id": "vocab-day-2-171"
+        }
+      ]
+    },
+    {
+      "rank": 172,
+      "jp": "留守",
+      "kana": "るす",
+      "hanviet": "LƯU THỦ",
+      "meaning_vi": "vắng nhà",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c9",
+          "id": "kanji-day-1-list-009"
+        }
+      ]
+    },
+    {
+      "rank": 173,
+      "jp": "覚える",
+      "kana": "おぼえる",
+      "hanviet": "GIÁC",
+      "meaning_vi": "nhớ",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c244",
+          "id": "kanji-day-1-list-244"
+        }
+      ]
+    },
+    {
+      "rank": 176,
+      "jp": "原料",
+      "kana": "げんりょう",
+      "hanviet": "NGUYÊN LIỆU",
+      "meaning_vi": "nguyên liệu (thô)",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c117",
+          "id": "kanji-day-1-list-117"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c145",
+          "id": "vocab-day-2-145"
+        }
+      ]
+    },
+    {
+      "rank": 177,
+      "jp": "現在",
+      "kana": "げんざい",
+      "hanviet": "HIỆN TẠI",
+      "meaning_vi": "hiện tại",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c8",
+          "id": "kanji-day-1-list-008"
+        }
+      ]
+    },
+    {
+      "rank": 179,
+      "jp": "複雑",
+      "kana": "ふくざつ",
+      "hanviet": "PHỨC TẠP",
+      "meaning_vi": "phức tạp",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c65",
+          "id": "kanji-day-1-list-065"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c480",
+          "id": "vocab-day-2-480"
+        }
+      ]
+    },
+    {
+      "rank": 180,
+      "jp": "信じる",
+      "kana": "しんじる",
+      "hanviet": "TÍN",
+      "meaning_vi": "tin",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c92",
+          "id": "kanji-day-1-list-092"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c141",
+          "id": "vocab-day-2-141"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c60",
+          "id": "synonym-day-3-060"
+        }
+      ]
+    },
+    {
+      "rank": 181,
+      "jp": "出張",
+      "kana": "しゅっちょう",
+      "hanviet": "XUẤT TRƯƠNG",
+      "meaning_vi": "đi công tác",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c102",
+          "id": "kanji-day-1-list-102"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c317",
+          "id": "vocab-day-2-317"
+        }
+      ]
+    },
+    {
+      "rank": 182,
+      "jp": "くたびれる",
+      "kana": "くたびれる",
+      "hanviet": "",
+      "meaning_vi": "mệt rã rời",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c73",
+          "id": "synonym-day-3-073"
+        }
+      ]
+    },
+    {
+      "rank": 183,
+      "jp": "多少",
+      "kana": "たしょう",
+      "hanviet": "ĐA THIỂU",
+      "meaning_vi": "ít nhiều",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c54",
+          "id": "synonym-day-3-054"
+        }
+      ]
+    },
+    {
+      "rank": 184,
+      "jp": "消費",
+      "kana": "しょうひ",
+      "hanviet": "TIÊU PHÍ",
+      "meaning_vi": "tiêu thụ",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c437",
+          "id": "vocab-day-2-437"
+        }
+      ]
+    },
+    {
+      "rank": 185,
+      "jp": "変化",
+      "kana": "へんか",
+      "hanviet": "BIẾN HOÁ",
+      "meaning_vi": "sự thay đổi",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c133",
+          "id": "kanji-day-1-list-133"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c342",
+          "id": "vocab-day-2-342"
+        }
+      ]
+    },
+    {
+      "rank": 187,
+      "jp": "配る",
+      "kana": "くばる",
+      "hanviet": "PHỐI",
+      "meaning_vi": "phát",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c271",
+          "id": "kanji-day-1-list-271"
+        }
+      ]
+    },
+    {
+      "rank": 188,
+      "jp": "ゆるい",
+      "kana": "ゆるい",
+      "hanviet": "",
+      "meaning_vi": "lỏng, lỏng lẻo",
+      "sync_targets": [
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c5",
+          "id": "synonym-day-3-005"
+        }
+      ]
+    },
+    {
+      "rank": 189,
+      "jp": "列",
+      "kana": "れつ",
+      "hanviet": "LIỆT",
+      "meaning_vi": "hàng, dãy",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c63",
+          "id": "vocab-day-2-063"
+        }
+      ]
+    },
+    {
+      "rank": 190,
+      "jp": "悔しい",
+      "kana": "くやしい",
+      "hanviet": "HỐI",
+      "meaning_vi": "cay cú",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c5",
+          "id": "vocab-day-2-005"
+        }
+      ]
+    },
+    {
+      "rank": 191,
+      "jp": "感動",
+      "kana": "かんどう",
+      "hanviet": "CẢM ĐỘNG",
+      "meaning_vi": "xúc động",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c173",
+          "id": "vocab-day-2-173"
+        }
+      ]
+    },
+    {
+      "rank": 192,
+      "jp": "移す",
+      "kana": "うつす",
+      "hanviet": "DI",
+      "meaning_vi": "chuyển (đi)",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c223",
+          "id": "kanji-day-1-list-223"
+        }
+      ]
+    },
+    {
+      "rank": 193,
+      "jp": "苦労",
+      "kana": "くろう",
+      "hanviet": "KHỔ LAO",
+      "meaning_vi": "vất vả",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c475",
+          "id": "vocab-day-2-475"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c99",
+          "id": "synonym-day-3-099"
+        }
+      ]
+    },
+    {
+      "rank": 194,
+      "jp": "重大",
+      "kana": "じゅうだい",
+      "hanviet": "TRỌNG ĐẠI",
+      "meaning_vi": "hệ trọng",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c530",
+          "id": "vocab-day-2-530"
+        }
+      ]
+    },
+    {
+      "rank": 195,
+      "jp": "内容",
+      "kana": "ないよう",
+      "hanviet": "NỘI DUNG",
+      "meaning_vi": "nội dung",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c143",
+          "id": "vocab-day-2-143"
+        }
+      ]
+    },
+    {
+      "rank": 196,
+      "jp": "振る",
+      "kana": "ふる",
+      "hanviet": "CHẤN",
+      "meaning_vi": "vẫy",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c81",
+          "id": "vocab-day-2-081"
+        }
+      ]
+    },
+    {
+      "rank": 197,
+      "jp": "裏",
+      "kana": "うら",
+      "hanviet": "LÝ",
+      "meaning_vi": "mặt sau, phía sau",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c63",
+          "id": "kanji-day-1-list-063"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c478",
+          "id": "vocab-day-2-478"
+        }
+      ]
+    },
+    {
+      "rank": 198,
+      "jp": "解決",
+      "kana": "かいけつ",
+      "hanviet": "GIẢI QUYẾT",
+      "meaning_vi": "giải quyết",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c250",
+          "id": "kanji-day-1-list-250"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c216",
+          "id": "vocab-day-2-216"
+        }
+      ]
+    },
+    {
+      "rank": 199,
+      "jp": "交流",
+      "kana": "こうりゅう",
+      "hanviet": "GIAO LƯU",
+      "meaning_vi": "giao lưu",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c85",
+          "id": "kanji-day-1-list-085"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c290",
+          "id": "vocab-day-2-290"
+        }
+      ]
+    },
+    {
+      "rank": 200,
+      "jp": "夫婦",
+      "kana": "ふうふ",
+      "hanviet": "PHU PHỤ",
+      "meaning_vi": "vợ chồng",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c138",
+          "id": "kanji-day-1-list-138"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c347",
+          "id": "vocab-day-2-347"
+        }
+      ]
+    },
+    {
+      "rank": 201,
+      "jp": "進歩",
+      "kana": "しんぽ",
+      "hanviet": "TIẾN BỘ",
+      "meaning_vi": "tiến bộ",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c221",
+          "id": "vocab-day-2-221"
+        }
+      ]
+    },
+    {
+      "rank": 203,
+      "jp": "しみ",
+      "kana": "しみ",
+      "hanviet": "",
+      "meaning_vi": "vết bẩn; vết ố",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c124",
+          "id": "vocab-day-2-124"
+        }
+      ]
+    },
+    {
+      "rank": 207,
+      "jp": "自然",
+      "kana": "しぜん",
+      "hanviet": "TỰ NHIÊN",
+      "meaning_vi": "thiên nhiên",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c59",
+          "id": "kanji-day-1-list-059"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c213",
+          "id": "vocab-day-2-213"
+        }
+      ]
+    },
+    {
+      "rank": 208,
+      "jp": "成績",
+      "kana": "せいせき",
+      "hanviet": "THÀNH TÍCH",
+      "meaning_vi": "thành tích, điểm số",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c156",
+          "id": "kanji-day-1-list-156"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c387",
+          "id": "vocab-day-2-387"
+        }
+      ]
+    },
+    {
+      "rank": 209,
+      "jp": "目標",
+      "kana": "もくひょう",
+      "hanviet": "MỤC TIÊU",
+      "meaning_vi": "mục tiêu",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c95",
+          "id": "vocab-day-2-095"
+        }
+      ]
+    },
+    {
+      "rank": 210,
+      "jp": "位置",
+      "kana": "いち",
+      "hanviet": "VỊ TRÍ",
+      "meaning_vi": "vị trí",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c91",
+          "id": "kanji-day-1-list-091"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c298",
+          "id": "vocab-day-2-298"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c78",
+          "id": "synonym-day-3-078"
+        }
+      ]
+    },
+    {
+      "rank": 211,
+      "jp": "協力",
+      "kana": "きょうりょく",
+      "hanviet": "HIỆP LỰC",
+      "meaning_vi": "hợp sức",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c113",
+          "id": "kanji-day-1-list-113"
+        }
+      ]
+    },
+    {
+      "rank": 212,
+      "jp": "応募",
+      "kana": "おうぼ",
+      "hanviet": "ỨNG MỘ",
+      "meaning_vi": "ứng tuyển",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c151",
+          "id": "kanji-day-1-list-151"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c168",
+          "id": "vocab-day-2-168"
+        }
+      ]
+    },
+    {
+      "rank": 213,
+      "jp": "組む",
+      "kana": "くむ",
+      "hanviet": "TỔ",
+      "meaning_vi": "bắt chéo, ghép",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c461",
+          "id": "vocab-day-2-461"
+        }
+      ]
+    },
+    {
+      "rank": 215,
+      "jp": "消極的",
+      "kana": "しょうきょくてき",
+      "hanviet": "TIÊU CỰC",
+      "meaning_vi": "thụ động, tiêu cực",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c189",
+          "id": "vocab-day-2-189"
+        }
+      ]
+    },
+    {
+      "rank": 216,
+      "jp": "難しい",
+      "kana": "むずかしい",
+      "hanviet": "NAN",
+      "meaning_vi": "khó",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c276",
+          "id": "kanji-day-1-list-276"
+        }
+      ]
+    },
+    {
+      "rank": 218,
+      "jp": "完全",
+      "kana": "かんぜん",
+      "hanviet": "HOÀN TOÀN",
+      "meaning_vi": "hoàn toàn",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c351",
+          "id": "vocab-day-2-351"
+        }
+      ]
+    },
+    {
+      "rank": 219,
+      "jp": "帯",
+      "kana": "おび",
+      "hanviet": "ĐỚI",
+      "meaning_vi": "obi, đai lưng",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c162",
+          "id": "vocab-day-2-162"
+        }
+      ]
+    },
+    {
+      "rank": 221,
+      "jp": "当然",
+      "kana": "とうぜん",
+      "hanviet": "ĐƯƠNG NHIÊN",
+      "meaning_vi": "đương nhiên",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c375",
+          "id": "vocab-day-2-375"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c62",
+          "id": "synonym-day-3-062"
+        }
+      ]
+    },
+    {
+      "rank": 222,
+      "jp": "時差",
+      "kana": "じさ",
+      "hanviet": "THỜI SAI",
+      "meaning_vi": "chênh lệch múi giờ",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c181",
+          "id": "vocab-day-2-181"
+        }
+      ]
+    },
+    {
+      "rank": 223,
+      "jp": "決心",
+      "kana": "けっしん",
+      "hanviet": "QUYẾT TÂM",
+      "meaning_vi": "quyết tâm",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c427",
+          "id": "vocab-day-2-427"
+        }
+      ]
+    },
+    {
+      "rank": 224,
+      "jp": "申請",
+      "kana": "しんせい",
+      "hanviet": "THÂN THỈNH",
+      "meaning_vi": "đăng ký / xin phép",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c92",
+          "id": "vocab-day-2-092"
+        }
+      ]
+    },
+    {
+      "rank": 225,
+      "jp": "合図",
+      "kana": "あいず",
+      "hanviet": "HỢP ĐỒ",
+      "meaning_vi": "tín hiệu",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c122",
+          "id": "kanji-day-1-list-122"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c150",
+          "id": "vocab-day-2-150"
+        }
+      ]
+    },
+    {
+      "rank": 226,
+      "jp": "囲む",
+      "kana": "かこむ",
+      "hanviet": "VI",
+      "meaning_vi": "bao quanh",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c6",
+          "id": "vocab-day-2-006"
+        }
+      ]
+    },
+    {
+      "rank": 227,
+      "jp": "感情的",
+      "kana": "かんじょうてき",
+      "hanviet": "CẢM TÌNH ĐÍCH",
+      "meaning_vi": "cảm tính",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c174",
+          "id": "vocab-day-2-174"
+        }
+      ]
+    },
+    {
+      "rank": 228,
+      "jp": "縮小",
+      "kana": "しゅくしょう",
+      "hanviet": "SÚC TIỂU",
+      "meaning_vi": "thu nhỏ, cắt giảm",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c102",
+          "id": "vocab-day-2-102"
+        }
+      ]
+    },
+    {
+      "rank": 229,
+      "jp": "閉じる",
+      "kana": "とじる",
+      "hanviet": "BẾ",
+      "meaning_vi": "đóng, khép",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c111",
+          "id": "vocab-day-2-111"
+        }
+      ]
+    },
+    {
+      "rank": 230,
+      "jp": "怖い",
+      "kana": "こわい",
+      "hanviet": "BỐ",
+      "meaning_vi": "sợ, đáng sợ",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c123",
+          "id": "vocab-day-2-123"
+        }
+      ]
+    },
+    {
+      "rank": 231,
+      "jp": "指定",
+      "kana": "してい",
+      "hanviet": "CHỈ ĐỊNH",
+      "meaning_vi": "chỉ định",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c177",
+          "id": "vocab-day-2-177"
+        },
+        {
+          "topic": "exam-synonym-day-3",
+          "entry": "c16",
+          "id": "synonym-day-3-016"
+        }
+      ]
+    },
+    {
+      "rank": 232,
+      "jp": "移動",
+      "kana": "いどう",
+      "hanviet": "DI ĐỘNG",
+      "meaning_vi": "di chuyển",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c204",
+          "id": "vocab-day-2-204"
+        }
+      ]
+    },
+    {
+      "rank": 233,
+      "jp": "感覚",
+      "kana": "かんかく",
+      "hanviet": "CẢM GIÁC",
+      "meaning_vi": "cảm giác",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c20",
+          "id": "vocab-day-2-020"
+        }
+      ]
+    },
+    {
+      "rank": 234,
+      "jp": "受け取る",
+      "kana": "うけとる",
+      "hanviet": "THỤ THỦ",
+      "meaning_vi": "nhận lấy",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c149",
+          "id": "vocab-day-2-149"
+        }
+      ]
+    },
+    {
+      "rank": 235,
+      "jp": "離す",
+      "kana": "はなす",
+      "hanviet": "LY",
+      "meaning_vi": "tách ra",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c36",
+          "id": "vocab-day-2-036"
+        }
+      ]
+    },
+    {
+      "rank": 237,
+      "jp": "傷",
+      "kana": "きず",
+      "hanviet": "THƯƠNG",
+      "meaning_vi": "vết thương, vết xước",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c13",
+          "id": "vocab-day-2-013"
+        }
+      ]
+    },
+    {
+      "rank": 238,
+      "jp": "立派",
+      "kana": "りっぱ",
+      "hanviet": "LẬP PHÁI",
+      "meaning_vi": "xuất sắc, đàng hoàng",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c100",
+          "id": "vocab-day-2-100"
+        }
+      ]
+    },
+    {
+      "rank": 239,
+      "jp": "実力",
+      "kana": "じつりょく",
+      "hanviet": "THỰC LỰC",
+      "meaning_vi": "thực lực",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c142",
+          "id": "kanji-day-1-list-142"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c352",
+          "id": "vocab-day-2-352"
+        }
+      ]
+    },
+    {
+      "rank": 240,
+      "jp": "貯金",
+      "kana": "ちょきん",
+      "hanviet": "TRỮ KIM",
+      "meaning_vi": "tiền tiết kiệm",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c256",
+          "id": "kanji-day-1-list-256"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c106",
+          "id": "vocab-day-2-106"
+        }
+      ]
+    },
+    {
+      "rank": 241,
+      "jp": "かかる",
+      "kana": "かかる",
+      "hanviet": "",
+      "meaning_vi": "mắc (bệnh)",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c118",
+          "id": "vocab-day-2-118"
+        }
+      ]
+    },
+    {
+      "rank": 242,
+      "jp": "しゃっくり",
+      "kana": "しゃっくり",
+      "hanviet": "",
+      "meaning_vi": "nấc cụt",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c125",
+          "id": "vocab-day-2-125"
+        }
+      ]
+    },
+    {
+      "rank": 244,
+      "jp": "賛成",
+      "kana": "さんせい",
+      "hanviet": "TÁN THÀNH",
+      "meaning_vi": "tán thành",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c500",
+          "id": "vocab-day-2-500"
+        }
+      ]
+    },
+    {
+      "rank": 246,
+      "jp": "都合",
+      "kana": "つごう",
+      "hanviet": "ĐÔ HỢP",
+      "meaning_vi": "sự thuận tiện",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c528",
+          "id": "vocab-day-2-528"
+        }
+      ]
+    },
+    {
+      "rank": 249,
+      "jp": "感想",
+      "kana": "かんそう",
+      "hanviet": "CẢM TƯỞNG",
+      "meaning_vi": "cảm tưởng",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c386",
+          "id": "vocab-day-2-386"
+        }
+      ]
+    },
+    {
+      "rank": 251,
+      "jp": "壁",
+      "kana": "かべ",
+      "hanviet": "BÍCH",
+      "meaning_vi": "bức tường",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c74",
+          "id": "vocab-day-2-074"
+        }
+      ]
+    },
+    {
+      "rank": 252,
+      "jp": "歓迎",
+      "kana": "かんげい",
+      "hanviet": "HOAN NGHÊNH",
+      "meaning_vi": "hoan nghênh",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c24",
+          "id": "vocab-day-2-024"
+        }
+      ]
+    },
+    {
+      "rank": 253,
+      "jp": "直す",
+      "kana": "なおす",
+      "hanviet": "TRỰC",
+      "meaning_vi": "sửa",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c201",
+          "id": "vocab-day-2-201"
+        }
+      ]
+    },
+    {
+      "rank": 256,
+      "jp": "十分",
+      "kana": "じゅうぶん",
+      "hanviet": "THẬP PHÂN",
+      "meaning_vi": "đầy đủ, đủ",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c144",
+          "id": "vocab-day-2-144"
+        }
+      ]
+    },
+    {
+      "rank": 257,
+      "jp": "驚く",
+      "kana": "おどろく",
+      "hanviet": "KINH",
+      "meaning_vi": "ngạc nhiên",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c115",
+          "id": "vocab-day-2-115"
+        }
+      ]
+    },
+    {
+      "rank": 266,
+      "jp": "部品",
+      "kana": "ぶひん",
+      "hanviet": "BỘ PHẨM",
+      "meaning_vi": "linh kiện",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c110",
+          "id": "vocab-day-2-110"
+        }
+      ]
+    },
+    {
+      "rank": 269,
+      "jp": "故障",
+      "kana": "こしょう",
+      "hanviet": "CỐ CHƯỚNG",
+      "meaning_vi": "hỏng hóc",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c22",
+          "id": "vocab-day-2-022"
+        }
+      ]
+    },
+    {
+      "rank": 271,
+      "jp": "秘密",
+      "kana": "ひみつ",
+      "hanviet": "BÍ MẬT",
+      "meaning_vi": "bí mật",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c202",
+          "id": "vocab-day-2-202"
+        }
+      ]
+    },
+    {
+      "rank": 272,
+      "jp": "連絡",
+      "kana": "れんらく",
+      "hanviet": "LIÊN LẠC",
+      "meaning_vi": "liên lạc",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c220",
+          "id": "vocab-day-2-220"
+        }
+      ]
+    },
+    {
+      "rank": 276,
+      "jp": "恥ずかしい",
+      "kana": "はずかしい",
+      "hanviet": "SỈ",
+      "meaning_vi": "xấu hổ",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c265",
+          "id": "vocab-day-2-265"
+        }
+      ]
+    },
+    {
+      "rank": 278,
+      "jp": "交換",
+      "kana": "こうかん",
+      "hanviet": "GIAO HOÁN",
+      "meaning_vi": "trao đổi",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c289",
+          "id": "vocab-day-2-289"
+        }
+      ]
+    },
+    {
+      "rank": 279,
+      "jp": "勝つ",
+      "kana": "かつ",
+      "hanviet": "THẮNG",
+      "meaning_vi": "thắng",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c110",
+          "id": "kanji-day-1-list-110"
+        }
+      ]
+    },
+    {
+      "rank": 280,
+      "jp": "右折",
+      "kana": "うせつ",
+      "hanviet": "HỮU CHIẾT",
+      "meaning_vi": "rẽ phải",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c119",
+          "id": "kanji-day-1-list-119"
+        }
+      ]
+    },
+    {
+      "rank": 281,
+      "jp": "悲しい",
+      "kana": "かなしい",
+      "hanviet": "BI",
+      "meaning_vi": "buồn",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c154",
+          "id": "kanji-day-1-list-154"
+        }
+      ]
+    },
+    {
+      "rank": 282,
+      "jp": "知り合う",
+      "kana": "しりあう",
+      "hanviet": "TRI HỢP",
+      "meaning_vi": "làm quen",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c96",
+          "id": "vocab-day-2-096"
+        }
+      ]
+    },
+    {
+      "rank": 283,
+      "jp": "種類",
+      "kana": "しゅるい",
+      "hanviet": "CHỦNG LOẠI",
+      "meaning_vi": "loại",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c226",
+          "id": "kanji-day-1-list-226"
+        }
+      ]
+    },
+    {
+      "rank": 286,
+      "jp": "調子",
+      "kana": "ちょうし",
+      "hanviet": "ĐIỀU TỬ",
+      "meaning_vi": "tình trạng, trạng thái",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c497",
+          "id": "vocab-day-2-497"
+        }
+      ]
+    },
+    {
+      "rank": 288,
+      "jp": "他人",
+      "kana": "たにん",
+      "hanviet": "THA NHÂN",
+      "meaning_vi": "người khác",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c86",
+          "id": "kanji-day-1-list-086"
+        }
+      ]
+    },
+    {
+      "rank": 289,
+      "jp": "懐かしい",
+      "kana": "なつかしい",
+      "hanviet": "HOÀI",
+      "meaning_vi": "hoài niệm",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c262",
+          "id": "vocab-day-2-262"
+        }
+      ]
+    },
+    {
+      "rank": 290,
+      "jp": "泣く",
+      "kana": "なく",
+      "hanviet": "KHẤP",
+      "meaning_vi": "khóc",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c44",
+          "id": "kanji-day-1-list-044"
+        }
+      ]
+    },
+    {
+      "rank": 291,
+      "jp": "減る",
+      "kana": "へる",
+      "hanviet": "GIẢM",
+      "meaning_vi": "giảm",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c438",
+          "id": "vocab-day-2-438"
+        }
+      ]
+    },
+    {
+      "rank": 292,
+      "jp": "目的",
+      "kana": "もくてき",
+      "hanviet": "MỤC ĐÍCH",
+      "meaning_vi": "mục đích",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c200",
+          "id": "vocab-day-2-200"
+        }
+      ]
+    },
+    {
+      "rank": 293,
+      "jp": "確実",
+      "kana": "かくじつ",
+      "hanviet": "XÁC THỰC",
+      "meaning_vi": "chắc chắn",
+      "sync_targets": [
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c457",
+          "id": "vocab-day-2-457"
+        }
+      ]
+    },
+    {
+      "rank": 295,
+      "jp": "郵便",
+      "kana": "ゆうびん",
+      "hanviet": "BƯU TIỆN",
+      "meaning_vi": "thư; bưu phẩm",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c269",
+          "id": "kanji-day-1-list-269"
+        }
+      ]
+    },
+    {
+      "rank": 296,
+      "jp": "可能",
+      "kana": "かのう",
+      "hanviet": "KHẢ NĂNG",
+      "meaning_vi": "có thể",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c118",
+          "id": "kanji-day-1-list-118"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c330",
+          "id": "vocab-day-2-330"
+        }
+      ]
+    },
+    {
+      "rank": 297,
+      "jp": "坂道",
+      "kana": "さかみち",
+      "hanviet": "PHẢN ĐẠO",
+      "meaning_vi": "đường dốc",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c129",
+          "id": "kanji-day-1-list-129"
+        },
+        {
+          "topic": "exam-vocab-day-2",
+          "entry": "c339",
+          "id": "vocab-day-2-339"
+        }
+      ]
+    },
+    {
+      "rank": 298,
+      "jp": "涙",
+      "kana": "なみだ",
+      "hanviet": "LỆ",
+      "meaning_vi": "nước mắt",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c46",
+          "id": "kanji-day-1-list-046"
+        }
+      ]
+    },
+    {
+      "rank": 299,
+      "jp": "育てる",
+      "kana": "そだてる",
+      "hanviet": "DỤC",
+      "meaning_vi": "nuôi dạy",
+      "sync_targets": [
+        {
+          "topic": "exam-kanji-day-1-list",
+          "entry": "c57",
+          "id": "kanji-day-1-list-057"
+        }
+      ]
+    }
+  ],
+  "grammar_top10": [
+    {
+      "pattern": "ても/でも",
+      "function_group": "Đối lập",
+      "meaning_vi": "dù",
+      "n_exams_tested": 27,
+      "n_tested": 53,
+      "n_exams_tested_strict": 19,
+      "n_tested_strict": 27,
+      "n_distractor": 56,
+      "tested_by_subtype": "{'文の組み立て': 16, '文法形式判断': 27, '文章の文法': 10}",
+      "n_exams_reading_ctx": 23,
+      "n_exams_listening_ctx": 25,
+      "last_tested": "jlpt-n3-2026-T07",
+      "question_ids": [
+        "jlpt-n3-2012-T07#37",
+        "jlpt-n3-2012-T07#39",
+        "jlpt-n3-2013-T07#48",
+        "jlpt-n3-2013-T12#56",
+        "jlpt-n3-2014-T12#45",
+        "jlpt-n3-2016-T07#41",
+        "jlpt-n3-2016-T12#38",
+        "jlpt-n3-2016-T12#45",
+        "jlpt-n3-2016-T12#47",
+        "jlpt-n3-2017-T07#44",
+        "jlpt-n3-2017-T12#45",
+        "jlpt-n3-2017-T12#54",
+        "jlpt-n3-2017-T12#58",
+        "jlpt-n3-2019-T07#38",
+        "jlpt-n3-2020-T12#41",
+        "jlpt-n3-2020-T12#55",
+        "jlpt-n3-2021-T07#40",
+        "jlpt-n3-2021-T07#45",
+        "jlpt-n3-2021-T12#54",
+        "jlpt-n3-2022-T07#54",
+        "jlpt-n3-2022-T12#40",
+        "jlpt-n3-2022-T12#48",
+        "jlpt-n3-2023-T07#54",
+        "jlpt-n3-2024-T12#55",
+        "jlpt-n3-2025-T07#54",
+        "jlpt-n3-2025-T12#55",
+        "jlpt-n3-2026-T07#40"
+      ],
+      "rank": 1,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 19 kỳ (27 câu); có trong PA đúng 27 kỳ; PA sai 56 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "でも/けれども/だが",
+      "function_group": "Liên từ: đối lập",
+      "meaning_vi": "nhưng",
+      "n_exams_tested": 13,
+      "n_tested": 13,
+      "n_exams_tested_strict": 11,
+      "n_tested_strict": 11,
+      "n_distractor": 6,
+      "tested_by_subtype": "{'文法形式判断': 2, '文章の文法': 9, '文の組み立て': 2}",
+      "n_exams_reading_ctx": 21,
+      "n_exams_listening_ctx": 16,
+      "last_tested": "jlpt-n3-2025-T12",
+      "question_ids": [
+        "jlpt-n3-2012-T07#37",
+        "jlpt-n3-2013-T12#56",
+        "jlpt-n3-2014-T12#45",
+        "jlpt-n3-2016-T12#54",
+        "jlpt-n3-2017-T12#58",
+        "jlpt-n3-2020-T12#55",
+        "jlpt-n3-2021-T12#54",
+        "jlpt-n3-2022-T07#54",
+        "jlpt-n3-2023-T07#54",
+        "jlpt-n3-2024-T12#55",
+        "jlpt-n3-2025-T12#55"
+      ],
+      "rank": 2,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 11 kỳ (11 câu); có trong PA đúng 13 kỳ; PA sai 6 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "てくれる/てくださる",
+      "function_group": "Cho nhận",
+      "meaning_vi": "(ai) làm cho mình",
+      "n_exams_tested": 14,
+      "n_tested": 19,
+      "n_exams_tested_strict": 8,
+      "n_tested_strict": 9,
+      "n_distractor": 14,
+      "tested_by_subtype": "{'文法形式判断': 8, '文章の文法': 7, '文の組み立て': 4}",
+      "n_exams_reading_ctx": 23,
+      "n_exams_listening_ctx": 23,
+      "last_tested": "jlpt-n3-2025-T12",
+      "question_ids": [
+        "jlpt-n3-2013-T12#58",
+        "jlpt-n3-2014-T07#57",
+        "jlpt-n3-2014-T12#55",
+        "jlpt-n3-2015-T07#41",
+        "jlpt-n3-2015-T07#42",
+        "jlpt-n3-2016-T07#48",
+        "jlpt-n3-2019-T07#57",
+        "jlpt-n3-2022-T07#47",
+        "jlpt-n3-2024-T07#54"
+      ],
+      "rank": 3,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 8 kỳ (9 câu); có trong PA đúng 14 kỳ; PA sai 14 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "てしまう/ちゃう",
+      "function_group": "Hoàn thành/Tiếc",
+      "meaning_vi": "lỡ/ xong",
+      "n_exams_tested": 15,
+      "n_tested": 19,
+      "n_exams_tested_strict": 7,
+      "n_tested_strict": 8,
+      "n_distractor": 9,
+      "tested_by_subtype": "{'文の組み立て': 5, '文法形式判断': 12, '文章の文法': 2}",
+      "n_exams_reading_ctx": 23,
+      "n_exams_listening_ctx": 20,
+      "last_tested": "jlpt-n3-2025-T12",
+      "question_ids": [
+        "jlpt-n3-2014-T12#47",
+        "jlpt-n3-2016-T12#55",
+        "jlpt-n3-2017-T07#43",
+        "jlpt-n3-2017-T07#48",
+        "jlpt-n3-2018-T07#46",
+        "jlpt-n3-2019-T07#42",
+        "jlpt-n3-2021-T07#46",
+        "jlpt-n3-2025-T07#47"
+      ],
+      "rank": 4,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 7 kỳ (8 câu); có trong PA đúng 15 kỳ; PA sai 9 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "そうだ 様態",
+      "function_group": "Phỏng đoán",
+      "meaning_vi": "có vẻ",
+      "n_exams_tested": 14,
+      "n_tested": 17,
+      "n_exams_tested_strict": 7,
+      "n_tested_strict": 8,
+      "n_distractor": 24,
+      "tested_by_subtype": "{'文法形式判断': 11, '文の組み立て': 3, '文章の文法': 3}",
+      "n_exams_reading_ctx": 23,
+      "n_exams_listening_ctx": 21,
+      "last_tested": "jlpt-n3-2026-T07",
+      "question_ids": [
+        "jlpt-n3-2010-T12#36",
+        "jlpt-n3-2017-T07#41",
+        "jlpt-n3-2019-T07#48",
+        "jlpt-n3-2022-T12#56",
+        "jlpt-n3-2023-T07#46",
+        "jlpt-n3-2023-T07#57",
+        "jlpt-n3-2023-T12#42",
+        "jlpt-n3-2026-T07#48"
+      ],
+      "rank": 5,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 7 kỳ (8 câu); có trong PA đúng 14 kỳ; PA sai 24 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "させる 使役",
+      "function_group": "Sai khiến",
+      "meaning_vi": "bắt/ cho phép",
+      "n_exams_tested": 14,
+      "n_tested": 14,
+      "n_exams_tested_strict": 7,
+      "n_tested_strict": 7,
+      "n_distractor": 22,
+      "tested_by_subtype": "{'文法形式判断': 10, '文の組み立て': 4}",
+      "n_exams_reading_ctx": 18,
+      "n_exams_listening_ctx": 21,
+      "last_tested": "jlpt-n3-2023-T12",
+      "question_ids": [
+        "jlpt-n3-2010-T12#47",
+        "jlpt-n3-2011-T12#42",
+        "jlpt-n3-2013-T07#43",
+        "jlpt-n3-2013-T12#41",
+        "jlpt-n3-2015-T07#42",
+        "jlpt-n3-2016-T07#43",
+        "jlpt-n3-2020-T12#45"
+      ],
+      "rank": 6,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 7 kỳ (7 câu); có trong PA đúng 14 kỳ; PA sai 22 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "だけ(で)",
+      "function_group": "Giới hạn",
+      "meaning_vi": "chỉ",
+      "n_exams_tested": 14,
+      "n_tested": 22,
+      "n_exams_tested_strict": 7,
+      "n_tested_strict": 8,
+      "n_distractor": 17,
+      "tested_by_subtype": "{'文法形式判断': 14, '文の組み立て': 8}",
+      "n_exams_reading_ctx": 20,
+      "n_exams_listening_ctx": 24,
+      "last_tested": "jlpt-n3-2026-T07",
+      "question_ids": [
+        "jlpt-n3-2010-T12#42",
+        "jlpt-n3-2012-T12#41",
+        "jlpt-n3-2013-T07#43",
+        "jlpt-n3-2016-T12#39",
+        "jlpt-n3-2018-T07#39",
+        "jlpt-n3-2018-T07#43",
+        "jlpt-n3-2021-T12#48",
+        "jlpt-n3-2024-T12#46"
+      ],
+      "rank": 7,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 7 kỳ (8 câu); có trong PA đúng 14 kỳ; PA sai 17 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "てみる",
+      "function_group": "Thử",
+      "meaning_vi": "thử",
+      "n_exams_tested": 13,
+      "n_tested": 17,
+      "n_exams_tested_strict": 7,
+      "n_tested_strict": 7,
+      "n_distractor": 12,
+      "tested_by_subtype": "{'文の組み立て': 6, '文法形式判断': 6, '文章の文法': 5}",
+      "n_exams_reading_ctx": 22,
+      "n_exams_listening_ctx": 20,
+      "last_tested": "jlpt-n3-2026-T07",
+      "question_ids": [
+        "jlpt-n3-2015-T12#47",
+        "jlpt-n3-2017-T12#39",
+        "jlpt-n3-2018-T12#58",
+        "jlpt-n3-2022-T12#48",
+        "jlpt-n3-2024-T07#42",
+        "jlpt-n3-2024-T12#42",
+        "jlpt-n3-2026-T07#56"
+      ],
+      "rank": 8,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 7 kỳ (7 câu); có trong PA đúng 13 kỳ; PA sai 12 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "てもらう/ていただく",
+      "function_group": "Cho nhận",
+      "meaning_vi": "được (ai) làm cho",
+      "n_exams_tested": 11,
+      "n_tested": 11,
+      "n_exams_tested_strict": 7,
+      "n_tested_strict": 7,
+      "n_distractor": 13,
+      "tested_by_subtype": "{'文法形式判断': 11}",
+      "n_exams_reading_ctx": 18,
+      "n_exams_listening_ctx": 22,
+      "last_tested": "jlpt-n3-2026-T07",
+      "question_ids": [
+        "jlpt-n3-2010-T12#42",
+        "jlpt-n3-2012-T12#46",
+        "jlpt-n3-2013-T07#43",
+        "jlpt-n3-2016-T07#43",
+        "jlpt-n3-2018-T07#43",
+        "jlpt-n3-2018-T12#47",
+        "jlpt-n3-2024-T12#46"
+      ],
+      "rank": 9,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 7 kỳ (7 câu); có trong PA đúng 11 kỳ; PA sai 13 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    },
+    {
+      "pattern": "ていく/てくる",
+      "function_group": "Hướng/Biến đổi",
+      "meaning_vi": "dần/ đi/ đến",
+      "n_exams_tested": 22,
+      "n_tested": 32,
+      "n_exams_tested_strict": 6,
+      "n_tested_strict": 6,
+      "n_distractor": 26,
+      "tested_by_subtype": "{'文法形式判断': 14, '文の組み立て': 9, '文章の文法': 9}",
+      "n_exams_reading_ctx": 23,
+      "n_exams_listening_ctx": 26,
+      "last_tested": "jlpt-n3-2026-T07",
+      "question_ids": [
+        "jlpt-n3-2011-T12#57",
+        "jlpt-n3-2014-T07#57",
+        "jlpt-n3-2014-T12#55",
+        "jlpt-n3-2016-T07#48",
+        "jlpt-n3-2019-T07#57",
+        "jlpt-n3-2024-T07#54"
+      ],
+      "rank": 10,
+      "tier": "S",
+      "reason": "là điểm phân biệt (chỉ có ở PA đúng) ở 6 kỳ (6 câu); có trong PA đúng 22 kỳ; PA sai 26 lần",
+      "data_confidence": "xấp xỉ (khớp regex mẫu)"
+    }
+  ],
+  "grammar_confusable": [
+    {
+      "tested_pattern": "尊敬動詞",
+      "distractor_pattern": "謙譲動詞",
+      "n": "6",
+      "n_exams": "6",
+      "question_ids": "jlpt-n3-2012-T12#43;jlpt-n3-2015-T07#43;jlpt-n3-2016-T07#42;jlpt-n3-2019-T12#43;jlpt-n3-2020-T12#46;jlpt-n3-2024-T07#48"
+    },
+    {
+      "tested_pattern": "なら",
+      "distractor_pattern": "ても/でも",
+      "n": "5",
+      "n_exams": "5",
+      "question_ids": "jlpt-n3-2011-T12#39;jlpt-n3-2017-T07#57;jlpt-n3-2018-T07#44;jlpt-n3-2020-T12#38;jlpt-n3-2021-T12#38"
+    },
+    {
+      "tested_pattern": "てくれる/てくださる",
+      "distractor_pattern": "てもらう/ていただく",
+      "n": "5",
+      "n_exams": "5",
+      "question_ids": "jlpt-n3-2013-T12#58;jlpt-n3-2014-T07#57;jlpt-n3-2019-T07#57;jlpt-n3-2022-T07#45;jlpt-n3-2024-T07#54"
+    },
+    {
+      "tested_pattern": "てしまう/ちゃう",
+      "distractor_pattern": "ておく/とく",
+      "n": "5",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2014-T12#47;jlpt-n3-2017-T07#48;jlpt-n3-2019-T07#42;jlpt-n3-2021-T07#44;jlpt-n3-2021-T07#46"
+    },
+    {
+      "tested_pattern": "だから/したがって",
+      "distractor_pattern": "のに 逆接",
+      "n": "4",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2010-T07#57;jlpt-n3-2017-T07#37;jlpt-n3-2022-T12#43;jlpt-n3-2023-T07#37"
+    },
+    {
+      "tested_pattern": "そうだ 様態",
+      "distractor_pattern": "ても/でも",
+      "n": "4",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2011-T07#48;jlpt-n3-2019-T07#48;jlpt-n3-2023-T07#46;jlpt-n3-2026-T07#48"
+    },
+    {
+      "tested_pattern": "ていく/てくる",
+      "distractor_pattern": "そうだ 様態",
+      "n": "4",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2011-T12#57;jlpt-n3-2013-T07#54;jlpt-n3-2019-T12#57;jlpt-n3-2024-T12#54"
+    },
+    {
+      "tested_pattern": "ても/でも",
+      "distractor_pattern": "それで/そこで/すると",
+      "n": "4",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2012-T07#39;jlpt-n3-2022-T07#54;jlpt-n3-2023-T07#54;jlpt-n3-2024-T12#55"
+    },
+    {
+      "tested_pattern": "てもらう/ていただく",
+      "distractor_pattern": "てあげる/てさしあげる",
+      "n": "4",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2012-T12#46;jlpt-n3-2018-T12#47;jlpt-n3-2023-T07#48;jlpt-n3-2026-T07#47"
+    },
+    {
+      "tested_pattern": "謙譲動詞",
+      "distractor_pattern": "尊敬動詞",
+      "n": "4",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2013-T12#43;jlpt-n3-2014-T07#43;jlpt-n3-2014-T12#42;jlpt-n3-2018-T12#43"
+    },
+    {
+      "tested_pattern": "によって/により",
+      "distractor_pattern": "において/における",
+      "n": "4",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2014-T07#36;jlpt-n3-2015-T07#38;jlpt-n3-2023-T12#38;jlpt-n3-2025-T07#37"
+    },
+    {
+      "tested_pattern": "ていく/てくる",
+      "distractor_pattern": "てもらう/ていただく",
+      "n": "4",
+      "n_exams": "4",
+      "question_ids": "jlpt-n3-2014-T07#57;jlpt-n3-2019-T07#57;jlpt-n3-2022-T07#45;jlpt-n3-2024-T07#54"
+    }
+  ],
+  "kanji_trap_rules": [
+    "Bốn phương án thường kết hợp có/không ゛ và trường âm — nhớ đúng từng mora.",
+    "Bẫy hay gặp: đổi âm một chữ trong từ ghép, giữ phần còn lại.",
+    "表記: phương án sai là từ không tồn tại hoặc ghép chữ cùng âm On."
+  ],
+  "yoho_trap_top5": [
+    {
+      "word": "引き受ける",
+      "kana": "ひきうける",
+      "meaning_vi": "nhận lấy (việc)",
+      "confusable_words_ai": [
+        "受け入れる",
+        "取り入れる",
+        "うつる"
+      ],
+      "trap_labels_ai": [
+        "nhầm nghĩa với từ khác"
+      ],
+      "wrong_examples": [
+        "友人からのアドバイスを引き受けて、考えを変えた。",
+        "この店の料理は、いろいろな国の料理の特徴を引き受けている。"
+      ],
+      "question_ids": [
+        "jlpt-n3-2017-T07#32"
+      ],
+      "n_exams_direct": 8,
+      "last_exam": "jlpt-n3-2025-T12",
+      "data_confidence": "trung bình"
+    },
+    {
+      "word": "ぐっすり",
+      "kana": "ぐっすり",
+      "meaning_vi": "say giấc",
+      "confusable_words_ai": [],
+      "trap_labels_ai": [
+        "khác/không phân loại"
+      ],
+      "wrong_examples": [
+        "遠慮しないで、ぐっすり食べてください。",
+        "優勝できたのは、毎日ぐっすり練習したからだと思う。"
+      ],
+      "question_ids": [
+        "jlpt-n3-2024-T12#34"
+      ],
+      "n_exams_direct": 8,
+      "last_exam": "jlpt-n3-2024-T12",
+      "data_confidence": "cao"
+    },
+    {
+      "word": "ふらふら",
+      "kana": "ふらふら",
+      "meaning_vi": "choáng váng",
+      "confusable_words_ai": [],
+      "trap_labels_ai": [
+        "nhầm nghĩa với từ khác"
+      ],
+      "wrong_examples": [
+        "暑い日が続いたので、畑の野菜がふらふらだ。",
+        "今日はピアノを一日中弾いていたので、指がふらふらだ。"
+      ],
+      "question_ids": [
+        "jlpt-n3-2020-T12#34"
+      ],
+      "n_exams_direct": 7,
+      "last_exam": "jlpt-n3-2026-T07",
+      "data_confidence": "cao"
+    },
+    {
+      "word": "どきどき",
+      "kana": "どきどき",
+      "meaning_vi": "hồi hộp, tim đập thình thịch",
+      "confusable_words_ai": [],
+      "trap_labels_ai": [
+        "nhầm nghĩa với từ khác"
+      ],
+      "wrong_examples": [
+        "部屋がとても静かなので、時計のどきどきする音が聞こえる。",
+        "気温の低い所にずっといると、だんだん体がどきどきしてくる。"
+      ],
+      "question_ids": [
+        "jlpt-n3-2017-T07#34"
+      ],
+      "n_exams_direct": 7,
+      "last_exam": "jlpt-n3-2025-T12",
+      "data_confidence": "trung bình"
+    },
+    {
+      "word": "活動",
+      "kana": "かつどう",
+      "meaning_vi": "hoạt động",
+      "confusable_words_ai": [
+        "動く",
+        "掃除",
+        "洗濯",
+        "家事",
+        "運転"
+      ],
+      "trap_labels_ai": [
+        "nhầm nghĩa với từ khác",
+        "khác/không phân loại"
+      ],
+      "wrong_examples": [
+        "休みの日は、息子たちが掃除や洗濯などの活動を手伝ってくれる。",
+        "修理が終わったようで、エレベーターの活動がまた始まった。"
+      ],
+      "question_ids": [
+        "jlpt-n3-2012-T12#33",
+        "jlpt-n3-2018-T07#32",
+        "jlpt-n3-2024-T12#32"
+      ],
+      "n_exams_direct": 6,
+      "last_exam": "jlpt-n3-2024-T12",
+      "data_confidence": "cao"
+    }
+  ],
+  "techniques": {
+    "dokkai": [
+      "Đáp án đúng thường diễn đạt lại, không copy từ trong bài.",
+      "Đọc 1–2 câu trước/sau chỗ gạch chân."
+    ],
+    "choukai": [
+      "Sau けど・でも・じゃあ thường có quyết định cuối.",
+      "Ôn kính ngữ cơ bản: くださる, いらっしゃる, 伺う."
+    ],
+    "chung": [
+      "Vị trí đáp án 1–4 phân bố đều — không đoán theo vị trí."
+    ]
+  },
+  "reuse_meta": [
+    {
+      "ref": "2015-T07#19",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "キャンセル",
+      "reused_from": "2010-T07#21",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2015-T07#28",
+      "reuse_type": "A_trung_nguyen_van",
+      "target": "くたびれた",
+      "reused_from": "2014-T12#28",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2016-T12#19",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "うわさ",
+      "reused_from": "2013-T07#20",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2017-T07#8",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "過去",
+      "reused_from": "2011-T12#1",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2018-T07#16",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "想像",
+      "reused_from": "2012-T12#15",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2018-T07#24",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "しっかり",
+      "reused_from": "2011-T12#25",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2019-T07#15",
+      "reuse_type": "B_cung_cau_doi_PA",
+      "target": "ノック",
+      "reused_from": "2010-T12#17",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2019-T07#17",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "冗談",
+      "reused_from": "2011-T12#19",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2019-T12#27",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "キッチン",
+      "reused_from": "2013-T12#26",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2020-T12#3",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "岩",
+      "reused_from": "2010-T07#7",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2020-T12#8",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "留守",
+      "reused_from": "2013-T12#4",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2020-T12#22",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "比較",
+      "reused_from": "2017-T07#15",
+      "answer_source": "official",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T07#6",
+      "reuse_type": "B_cung_cau_doi_PA",
+      "target": "努力",
+      "reused_from": "2010-T07#8",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T07#13",
+      "reuse_type": "B_cung_cau_doi_PA",
+      "target": "かさねて",
+      "reused_from": "2013-T07#13",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T07#18",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "セット",
+      "reused_from": "2012-T07#18",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T07#20",
+      "reuse_type": "A_trung_nguyen_van",
+      "target": "材料",
+      "reused_from": "2013-T12#22",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T07#38",
+      "reuse_type": "A_trung_nguyen_van",
+      "target": "とって",
+      "reused_from": "2012-T07#36",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T07#53",
+      "reuse_type": "A_trung_nguyen_van",
+      "target": "形",
+      "reused_from": "2015-T07#51",
+      "answer_source": "linguistic",
+      "prev_answer_source": "linguistic"
+    },
+    {
+      "ref": "2021-T12#5",
+      "reuse_type": "A_trung_nguyen_van",
+      "target": "通知",
+      "reused_from": "2013-T07#6",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T12#6",
+      "reuse_type": "A_trung_nguyen_van",
+      "target": "生えた",
+      "reused_from": "2013-T12#1",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T12#12",
+      "reuse_type": "A_trung_nguyen_van",
+      "target": "あずけ",
+      "reused_from": "2017-T07#13",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2021-T12#37",
+      "reuse_type": "A_trung_nguyen_van",
+      "target": "ついに",
+      "reused_from": "2015-T07#37",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2023-T07#6",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "夫婦",
+      "reused_from": "2010-T12#2",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2023-T07#7",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "留守",
+      "reused_from": "2013-T12#4",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2023-T07#12",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "かならず",
+      "reused_from": "2019-T12#13",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2023-T07#14",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "やっきょく",
+      "reused_from": "2021-T07#12",
+      "answer_source": "linguistic",
+      "prev_answer_source": "linguistic"
+    },
+    {
+      "ref": "2023-T07#16",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "めんどうくさい",
+      "reused_from": "2019-T12#22",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2023-T07#17",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "あくび",
+      "reused_from": "2020-T12#23",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2023-T12#2",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "選手",
+      "reused_from": "2013-T07#7",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2023-T12#11",
+      "reuse_type": "B_cung_cau_doi_PA",
+      "target": "こまかく",
+      "reused_from": "2014-T07#11",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2024-T07#3",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "横",
+      "reused_from": "2014-T12#1",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2024-T07#5",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "返しました",
+      "reused_from": "2011-T12#7",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2024-T07#17",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "我慢",
+      "reused_from": "2014-T07#21",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2025-T07#5",
+      "reuse_type": "B_cung_cau_doi_PA",
+      "target": "呼吸",
+      "reused_from": "2014-T12#8",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2025-T07#7",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "困って",
+      "reused_from": "2012-T07#5",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2025-T07#18",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "くやしかった",
+      "reused_from": "2022-T07#16",
+      "answer_source": "linguistic",
+      "prev_answer_source": "linguistic"
+    },
+    {
+      "ref": "2025-T07#24",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "列",
+      "reused_from": "2017-T12#18",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2025-T07#29",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "たちました",
+      "reused_from": "2014-T07#28",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2025-T12#18",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "冗談",
+      "reused_from": "2011-T12#19",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2026-T07#12",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "つつんで",
+      "reused_from": "2013-T12#11",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2026-T07#17",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "調子",
+      "reused_from": "2013-T12#15",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2026-T07#21",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "しっかり",
+      "reused_from": "2011-T12#25",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    },
+    {
+      "ref": "2026-T07#28",
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "target": "サイズ",
+      "reused_from": "2013-T07#26",
+      "answer_source": "linguistic",
+      "prev_answer_source": "official"
+    }
+  ],
+  "disclaimer": "Tài liệu ôn từ phân tích 32 kỳ; không phải dự đoán đề. Câu luyện tập là biên soạn."
+}

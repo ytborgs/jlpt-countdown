@@ -1,0 +1,2224 @@
+{
+  "schema_version": "1.0",
+  "document_id": "grammar-day-4",
+  "title": "Ngày 4 - Ngữ pháp trọng điểm (Top 50)",
+  "type": "grammar",
+  "level": "N3",
+  "item_count": 50,
+  "produced_at": "2026-12-03T14:37:50.344866+00:00",
+  "producer": "scripts/build-grammar-day-4.py",
+  "items": [
+    {
+      "id": "grammar-day-4-01",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ても…/ たとえ～でも…",
+      "meaning": "Cho dù … thì",
+      "structure": "～ても…/ たとえ～でも…",
+      "usage": "Là cách truyền đạt lại thông tin, trang trọng hơn 「～だそうだ」. Vế trước thường",
+      "example_jp": "市のお知らせによれば、この道路は来週から工事が始まるということだ。",
+      "example_vi": "Theo như thông báo của quận thì hình như từ tuần sau con đường này sẽ bắt đầu được thi",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.Dễ nhầm: それで/そこで/すると · そのうえ/それに/しかも",
+      "pattern_ruby": [
+        {
+          "text": "～ても…/ たとえ～でも…"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "市",
+          "reading": "し"
+        },
+        {
+          "text": "のお"
+        },
+        {
+          "text": "知らせ",
+          "reading": "しらせ"
+        },
+        {
+          "text": "によれば、この"
+        },
+        {
+          "text": "道路",
+          "reading": "どうろ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "来週",
+          "reading": "らいしゅう"
+        },
+        {
+          "text": "から"
+        },
+        {
+          "text": "工事",
+          "reading": "こうじ"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "始ま",
+          "reading": "はじま"
+        },
+        {
+          "text": "るということだ。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 19,
+        "n_exams_tested": 27,
+        "n_distractor": 56,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [
+        "それで/そこで/すると",
+        "そのうえ/それに/しかも"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-02",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "でも/けれども/だが",
+      "meaning": "nhưng",
+      "structure": "",
+      "usage": "",
+      "example_jp": "アカギのスーツはかなり安い。けれども、あまり丈夫ではない。",
+      "example_vi": "",
+      "note": "Dễ nhầm: それで/そこで/すると · そのうえ/それに/しかも · つまり/要するに",
+      "pattern_ruby": [
+        {
+          "text": "でも/けれども/だが"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "アカギ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "スーツ"
+        },
+        {
+          "text": "はかなり"
+        },
+        {
+          "text": "安い",
+          "reading": "やすい"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "けれども"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "あまり"
+        },
+        {
+          "text": "丈夫",
+          "reading": "じょうぶ"
+        },
+        {
+          "text": "ではない"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 11,
+        "n_exams_tested": 13,
+        "n_distractor": 6,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [
+        "それで/そこで/すると",
+        "そのうえ/それに/しかも",
+        "つまり/要するに"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-03",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～てくれる / ～てくださる",
+      "meaning": "(ai) làm cho mình",
+      "structure": "Vて + くれる / くださる",
+      "usage": "Người khác làm việc có lợi cho mình (くださる lịch sự hơn).",
+      "example_jp": "母が料理を作ってくれた。",
+      "example_vi": "Mẹ đã nấu cơm cho tôi.",
+      "note": "Dễ nhầm: てもらう/ていただく",
+      "pattern_ruby": [
+        {
+          "text": "～てくれる / ～てくださる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "母が料理を作ってくれた。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 8,
+        "n_exams_tested": 14,
+        "n_distractor": 14,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [
+        "てもらう/ていただく"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-04",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "Vしちゃう／しちゃった",
+      "meaning": "Làm hết / lỡ làm mất rồi",
+      "structure": "Vてしまう（thân mật: ちゃう／ちゃった）",
+      "usage": "Thân mật: hoàn thành hoặc lỡ làm.",
+      "example_jp": "さっき、買ってくれたりんごを食べちゃった。",
+      "example_vi": "Tớ ăn hết quả táo cậu vừa mua rồi.",
+      "note": "Trích từ slide/ảnh Kosei (visual_transcription).Dễ nhầm: ておく/とく",
+      "pattern_ruby": [
+        {
+          "text": "Vしちゃう／しちゃった"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "さっき、買ってくれたりんごを食べちゃった。"
+        }
+      ],
+      "content_source": "visual_transcription",
+      "exam_stats": {
+        "n_exams_tested_strict": 7,
+        "n_exams_tested": 15,
+        "n_distractor": 9,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [
+        "ておく/とく"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-05",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～そうだ（１）",
+      "meaning": "Có vẻ, sắp",
+      "structure": "A/Vそうだ（dự đoán）",
+      "usage": "Có vẻ, sắp",
+      "example_jp": "雨が降りそうだ。",
+      "example_vi": "Trông như sắp mưa.",
+      "note": "→ いまにもDễ nhầm: ても/でも · てもいい/てもかまわない",
+      "pattern_ruby": [
+        {
+          "text": "～そうだ（１）"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "雨",
+          "reading": "あめ"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "降り",
+          "reading": "おり"
+        },
+        {
+          "text": "そうだ。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 7,
+        "n_exams_tested": 14,
+        "n_distractor": 24,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [
+        "ても/でも",
+        "てもいい/てもかまわない"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-06",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～させる",
+      "meaning": "bắt/ cho phép",
+      "structure": "V未然形 + させる",
+      "usage": "Cho/bắt ai làm (使役).",
+      "example_jp": "先生は学生に本を読ませた。",
+      "example_vi": "Giáo viên cho học sinh đọc sách.",
+      "note": "Dễ nhầm: させられる 使役受身",
+      "pattern_ruby": [
+        {
+          "text": "～させる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "先生は学生に本を読ませた。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 7,
+        "n_exams_tested": 14,
+        "n_distractor": 22,
+        "last_tested": "2023-T12"
+      },
+      "confusable_with": [
+        "させられる 使役受身"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-07",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～だけ（で）",
+      "meaning": "chỉ",
+      "structure": "N / Vる + だけ（で）",
+      "usage": "Chỉ · chỉ với (đủ để…).",
+      "example_jp": "水だけで生きられる。",
+      "example_vi": "Có thể sống chỉ với nước.",
+      "note": "Dễ nhầm: ても/でも",
+      "pattern_ruby": [
+        {
+          "text": "～だけ（で）"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "水だけで生きられる。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 7,
+        "n_exams_tested": 14,
+        "n_distractor": 17,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [
+        "ても/でも"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-08",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "てみる",
+      "meaning": "thử",
+      "structure": "",
+      "usage": "",
+      "example_jp": "",
+      "example_vi": "",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "てみる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": ""
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 7,
+        "n_exams_tested": 13,
+        "n_distractor": 12,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-09",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～てもらう / ～ていただく",
+      "meaning": "được (ai) làm cho",
+      "structure": "Vて + もらう / いただく",
+      "usage": "Nhờ ai làm cho mình (いただく kính ngữ).",
+      "example_jp": "友達に手伝ってもらった。",
+      "example_vi": "Tôi nhờ bạn giúp.",
+      "note": "Dễ nhầm: てあげる/てさしあげる",
+      "pattern_ruby": [
+        {
+          "text": "～てもらう / ～ていただく"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "友達に手伝ってもらった。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 7,
+        "n_exams_tested": 11,
+        "n_distractor": 13,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [
+        "てあげる/てさしあげる"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-10",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ていく / ～てくる",
+      "meaning": "dần/ đi/ đến",
+      "structure": "Vて + いく / くる",
+      "usage": "Tiếp diễn về sau / dần đến hiện tại.",
+      "example_jp": "これから寒くなっていきます。",
+      "example_vi": "Từ giờ trời sẽ dần lạnh.",
+      "note": "Dễ nhầm: そうだ 様態 · てもらう/ていただく",
+      "pattern_ruby": [
+        {
+          "text": "～ていく / ～てくる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "これから寒くなっていきます。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 6,
+        "n_exams_tested": 22,
+        "n_distractor": 26,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [
+        "そうだ 様態",
+        "てもらう/ていただく"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-11",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "それで/そこで/すると",
+      "meaning": "vì vậy/ thế là",
+      "structure": "",
+      "usage": "",
+      "example_jp": "前の駅で人身事故がありました。それで、電車が止まっています。",
+      "example_vi": "",
+      "note": "Dễ nhầm: たとえば",
+      "pattern_ruby": [
+        {
+          "text": "それで/そこで/すると"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "前",
+          "reading": "まえ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "駅",
+          "reading": "えき"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "人身事故",
+          "reading": "じんしんじこ"
+        },
+        {
+          "text": "がありました"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それで"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "電車",
+          "reading": "でんしゃ"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "止ま",
+          "reading": "とま"
+        },
+        {
+          "text": "っています"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 6,
+        "n_exams_tested": 8,
+        "n_distractor": 15,
+        "last_tested": "2025-T07"
+      },
+      "confusable_with": [
+        "たとえば"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-12",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ことだから",
+      "meaning": "Vì là anh A vốn là người…nên chắc là sẽ..",
+      "structure": "Nのことだから",
+      "usage": "Vì là anh A vốn là người…nên chắc là sẽ..",
+      "example_jp": "彼のことだから、大丈夫だろう。",
+      "example_vi": "Vì là anh ấy nên chắc ổn.",
+      "note": "（人）のことだからDễ nhầm: のに 逆接",
+      "pattern_ruby": [
+        {
+          "text": "～ことだから"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "彼の",
+          "reading": "かの"
+        },
+        {
+          "text": "ことだから、"
+        },
+        {
+          "text": "大丈夫",
+          "reading": "だいじょうぶ"
+        },
+        {
+          "text": "だろう。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 10,
+        "n_distractor": 18,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [
+        "のに 逆接"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-13",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "なら",
+      "meaning": "nếu là",
+      "structure": "",
+      "usage": "",
+      "example_jp": "彼は肉は食べません。なぜなら、アレルギーがあるからです。",
+      "example_vi": "",
+      "note": "Dễ nhầm: ても/でも",
+      "pattern_ruby": [
+        {
+          "text": "なら"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "彼は",
+          "reading": "かれは"
+        },
+        {
+          "text": "肉",
+          "reading": "にく"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "食べ",
+          "reading": "たべ"
+        },
+        {
+          "text": "ません"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "なぜなら"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "アレルギー"
+        },
+        {
+          "text": "がある"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "からです"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 10,
+        "n_distractor": 15,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [
+        "ても/でも"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-14",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "尊敬語（動詞）",
+      "meaning": "động từ tôn kính đặc biệt",
+      "structure": "いらっしゃる・なさる・くださる 等",
+      "usage": "Nâng cao hành động của người trên.",
+      "example_jp": "先生がいらっしゃいます。",
+      "example_vi": "Thầy đang có mặt.",
+      "note": "Dễ nhầm: 謙譲動詞",
+      "pattern_ruby": [
+        {
+          "text": "尊敬語（動詞）"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "先生がいらっしゃいます。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 9,
+        "n_distractor": 19,
+        "last_tested": "2024-T07"
+      },
+      "confusable_with": [
+        "謙譲動詞"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-15",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ようになる",
+      "meaning": "Biến đổi khả năng, thói quen",
+      "structure": "Vるようになる",
+      "usage": "Biến đổi khả năng, thói quen",
+      "example_jp": "漢字が読めるようになった。",
+      "example_vi": "Đã đọc được chữ Hán.",
+      "note": "Đã có thể, đã chuyển sangDễ nhầm: ようにする",
+      "pattern_ruby": [
+        {
+          "text": "～ようになる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "漢字",
+          "reading": "かんじ"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "読め",
+          "reading": "よめ"
+        },
+        {
+          "text": "るようになった。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 9,
+        "n_distractor": 5,
+        "last_tested": "2025-T07"
+      },
+      "confusable_with": [
+        "ようにする"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-16",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ようにする",
+      "meaning": "Cố gắng duy trì làm V",
+      "structure": "Vるようにする",
+      "usage": "Cố gắng duy trì làm V",
+      "example_jp": "毎日運動するようにしている。",
+      "example_vi": "Cố gắng tập thể dục mỗi ngày.",
+      "note": "Vる・Vない",
+      "pattern_ruby": [
+        {
+          "text": "～ようにする"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "毎日",
+          "reading": "まいにち"
+        },
+        {
+          "text": "運動",
+          "reading": "うんどう"
+        },
+        {
+          "text": "するようにしている。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 7,
+        "n_distractor": 4,
+        "last_tested": "2022-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-17",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ようとしている",
+      "meaning": "Cố gắng làm",
+      "structure": "Vようとしている",
+      "usage": "Cố gắng làm",
+      "example_jp": "出かけようとしている。",
+      "example_vi": "Đang định ra ngoài.",
+      "note": "Vよう",
+      "pattern_ruby": [
+        {
+          "text": "～ようとしている"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "出か",
+          "reading": "でか"
+        },
+        {
+          "text": "けようとしている。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 7,
+        "n_distractor": 2,
+        "last_tested": "2025-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-18",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "しかし/ところが",
+      "meaning": "nhưng/ thế mà",
+      "structure": "",
+      "usage": "",
+      "example_jp": "彼女は美しくて勉強もできる。しかし、性格があまり良くない。",
+      "example_vi": "",
+      "note": "Dễ nhầm: たとえ〜ても · たとえば",
+      "pattern_ruby": [
+        {
+          "text": "しかし/ところが"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "彼女",
+          "reading": "かのじょ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "美しく",
+          "reading": "うつくしく"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "勉強",
+          "reading": "べんきょう"
+        },
+        {
+          "text": "もできる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかし"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "性格",
+          "reading": "せいかく"
+        },
+        {
+          "text": "があまり"
+        },
+        {
+          "text": "良く",
+          "reading": "よく"
+        },
+        {
+          "text": "ない"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 6,
+        "n_distractor": 9,
+        "last_tested": "2023-T12"
+      },
+      "confusable_with": [
+        "たとえ〜ても",
+        "たとえば"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-19",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～うちに",
+      "meaning": "Trong lúc",
+      "structure": "～うちに",
+      "usage": "～間… : Khi một hành động xảy ra trong một thời gian dài, một hành động khác ～間に: Khi một hành động xảy ra trong một thời gian dài, một hành động khác",
+      "example_jp": "お母さんが昼寝をしている間、子どもたちはテレビを見ていた。",
+      "example_vi": "Trong khi người mẹ đang ngủ trưa thì bọn trẻ ngồi xem tivi.",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.",
+      "pattern_ruby": [
+        {
+          "text": "～うちに"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "母さん",
+          "reading": "かあさん"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "昼寝",
+          "reading": "ひるね"
+        },
+        {
+          "text": "をしている"
+        },
+        {
+          "text": "間",
+          "reading": "かん"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "子ども",
+          "reading": "こども"
+        },
+        {
+          "text": "たちはテレビを"
+        },
+        {
+          "text": "見て",
+          "reading": "みて"
+        },
+        {
+          "text": "いた。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 6,
+        "n_distractor": 5,
+        "last_tested": "2025-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-20",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "おかげで",
+      "meaning": "Nhờ có…",
+      "structure": "普通形／Nの＋おかげで",
+      "usage": "Nguyên nhân tích cực.",
+      "example_jp": "一生懸命勉強したおかげで、N1に合格しました。",
+      "example_vi": "Nhờ chăm chỉ học mà mình đỗ được N1.",
+      "note": "Trích từ slide/ảnh Kosei (visual_transcription).Dễ nhầm: はずだ",
+      "pattern_ruby": [
+        {
+          "text": "おかげで"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "一生懸命勉強したおかげで、N1に合格しました。"
+        }
+      ],
+      "content_source": "visual_transcription",
+      "exam_stats": {
+        "n_exams_tested_strict": 5,
+        "n_exams_tested": 6,
+        "n_distractor": 4,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [
+        "はずだ"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-21",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "たがる",
+      "meaning": "Mong muốn ( của người thứ 3)",
+      "structure": "Vたい → たがる（người thứ 3）",
+      "usage": "Mong muốn ( của người thứ 3)",
+      "example_jp": "子供がケーキを食べたがる。",
+      "example_vi": "Trẻ muốn ăn bánh (người thứ 3).",
+      "note": "Bản kèm đáp án/ghi chú từ Bí kíp N3.",
+      "pattern_ruby": [
+        {
+          "text": "たがる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "子供",
+          "reading": "こども"
+        },
+        {
+          "text": "がケーキを"
+        },
+        {
+          "text": "食べた",
+          "reading": "たべた"
+        },
+        {
+          "text": "がる。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 4,
+        "n_exams_tested": 7,
+        "n_distractor": 11,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-22",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "によって（１）",
+      "meaning": "Bởi ai đó",
+      "structure": "Nによって",
+      "usage": "Bởi ai đó",
+      "example_jp": "台風によって被害が出た。",
+      "example_vi": "Thiệt hại do bão gây ra.",
+      "note": "Vế sau thường là bị động VられたDễ nhầm: において/における",
+      "pattern_ruby": [
+        {
+          "text": "によって（１）"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "台風",
+          "reading": "たいふう"
+        },
+        {
+          "text": "によって"
+        },
+        {
+          "text": "被害",
+          "reading": "ひがい"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "出た",
+          "reading": "でた"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 4,
+        "n_exams_tested": 7,
+        "n_distractor": 7,
+        "last_tested": "2025-T07"
+      },
+      "confusable_with": [
+        "において/における"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-23",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "みたい",
+      "meaning": "Kiểu như là / có vẻ như",
+      "structure": "普通形／N＋みたい",
+      "usage": "So sánh hoặc suy đoán 'như / có vẻ'.",
+      "example_jp": "あの子は10歳なのに考え方が大人みたいだね！",
+      "example_vi": "Đứa bé đó mới 10 tuổi mà suy nghĩ như người lớn ấy nhỉ.",
+      "note": "Trích từ slide/ảnh Kosei (visual_transcription).",
+      "pattern_ruby": [
+        {
+          "text": "みたい"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "あの子は10歳なのに考え方が大人みたいだね！"
+        }
+      ],
+      "content_source": "visual_transcription",
+      "exam_stats": {
+        "n_exams_tested_strict": 4,
+        "n_exams_tested": 7,
+        "n_distractor": 4,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-24",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～に比べて",
+      "meaning": "〜より",
+      "structure": "N＋に／と＋比べて／比べると",
+      "usage": "So sánh A với B.",
+      "example_jp": "私の子どものころに比べて、ここ数年、雪が降ることが少なくなった。",
+      "example_vi": "So với lúc tôi còn bé, mấy năm nay tuyết rơi ít hơn.",
+      "note": "Chunk2 visual từ trang PDF 35 (chủ đề 程度・強調・比較).Dễ nhầm: たがる/がる · だから/したがって · に従って/につれて",
+      "pattern_ruby": [
+        {
+          "text": "～に比べて"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "私の子どものころに比べて、ここ数年、雪が降ることが少なくなった。"
+        }
+      ],
+      "content_source": "visual_transcription",
+      "exam_stats": {
+        "n_exams_tested_strict": 4,
+        "n_exams_tested": 5,
+        "n_distractor": 11,
+        "last_tested": "2018-T12"
+      },
+      "confusable_with": [
+        "たがる/がる",
+        "だから/したがって",
+        "に従って/につれて"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-25",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ことにする",
+      "meaning": "Quyết định",
+      "structure": "～ことにする",
+      "usage": "Quyết định",
+      "example_jp": "（例は資料参照）",
+      "example_vi": "Xem tài liệu gốc.",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.",
+      "pattern_ruby": [
+        {
+          "text": "～ことにする"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "（"
+        },
+        {
+          "text": "例",
+          "reading": "れい"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "資料",
+          "reading": "しりょう"
+        },
+        {
+          "text": "参照",
+          "reading": "さんしょう"
+        },
+        {
+          "text": "）"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 4,
+        "n_exams_tested": 5,
+        "n_distractor": 5,
+        "last_tested": "2024-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-26",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～なければ／なくては／ないと～ならない／いけない",
+      "meaning": "PHẢI LÀM~",
+      "structure": "～なきゃ／なくちゃ／ないと。",
+      "usage": "PHẢI LÀM~",
+      "example_jp": "図書館から借りた本は２週間以内に返さなくてはなりません。",
+      "example_vi": "Sách mượn thư viện thì PHẢI trả lại trong vòng 2 tuần",
+      "note": "PHẢI LÀM~",
+      "pattern_ruby": [
+        {
+          "text": "～なければ／なくては／ないと～ならない／いけない"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "図書館から借りた本は２週間以内に返さなくてはなりません。"
+        }
+      ],
+      "content_source": "pdf_text_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 4,
+        "n_exams_tested": 5,
+        "n_distractor": 4,
+        "last_tested": "2024-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-27",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "という/って 伝聞",
+      "meaning": "nghe nói/ gọi là",
+      "structure": "",
+      "usage": "",
+      "example_jp": "私は家から出ることができません。というのは一か月前にけがをしました。",
+      "example_vi": "",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "という/って 伝聞"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "私",
+          "reading": "わたし"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "家",
+          "reading": "いえ"
+        },
+        {
+          "text": "から"
+        },
+        {
+          "text": "出る",
+          "reading": "でる"
+        },
+        {
+          "text": "ことができません"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "というのは"
+        },
+        {
+          "text": "一",
+          "reading": "いち"
+        },
+        {
+          "text": "か"
+        },
+        {
+          "text": "月前",
+          "reading": "げつまえ"
+        },
+        {
+          "text": "にけがをしました"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 14,
+        "n_distractor": 2,
+        "last_tested": "2025-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-28",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ず（に）＝～ないで",
+      "meaning": "mà KHÔNG~",
+      "structure": "～ず（に）＝～ないで",
+      "usage": "しないで➡せず（に）",
+      "example_jp": "急いでいたので、かぎをかけずに出かけてしまった。",
+      "example_vi": "Vì vội quá nên đi ra ngoài mà KHÔNG khóa cửa",
+      "note": "しないで➡せず（に）",
+      "pattern_ruby": [
+        {
+          "text": "～ず（に）＝～ないで"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "急いでいたので、かぎをかけずに出かけてしまった。"
+        }
+      ],
+      "content_source": "pdf_text_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 11,
+        "n_distractor": 5,
+        "last_tested": "2022-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-29",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～たばかり",
+      "meaning": "~ Vừa mới...",
+      "structure": "～たばかり」",
+      "usage": "~ Vừa mới...",
+      "example_jp": "（例は資料参照）",
+      "example_vi": "Xem tài liệu gốc.",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.",
+      "pattern_ruby": [
+        {
+          "text": "～たばかり"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "（"
+        },
+        {
+          "text": "例",
+          "reading": "れい"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "資料",
+          "reading": "しりょう"
+        },
+        {
+          "text": "参照",
+          "reading": "さんしょう"
+        },
+        {
+          "text": "）"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 10,
+        "n_distractor": 11,
+        "last_tested": "2025-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-30",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "ことがある/ことができる",
+      "meaning": "đã từng/ có thể",
+      "structure": "",
+      "usage": "",
+      "example_jp": "",
+      "example_vi": "",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "ことがある/ことができる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": ""
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 7,
+        "n_distractor": 9,
+        "last_tested": "2023-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-31",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ためだ/ ～ため(に)…",
+      "meaning": "Vì",
+      "structure": "～ためだ/ ～ため(に)…",
+      "usage": "Vì",
+      "example_jp": "（例は資料参照）",
+      "example_vi": "Xem tài liệu gốc.",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.Dễ nhầm: ように(目的)",
+      "pattern_ruby": [
+        {
+          "text": "～ためだ/ ～ため(に)…"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "（"
+        },
+        {
+          "text": "例",
+          "reading": "れい"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "資料",
+          "reading": "しりょう"
+        },
+        {
+          "text": "参照",
+          "reading": "さんしょう"
+        },
+        {
+          "text": "）"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 7,
+        "n_distractor": 7,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [
+        "ように(目的)"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-32",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "ために(目的)",
+      "meaning": "để",
+      "structure": "ために(目的)",
+      "usage": "Ôn theo đề N3 (đối chiếu sách giáo trình khi có).",
+      "example_jp": "（例文は教材を参照）",
+      "example_vi": "Xem thêm mẫu trong giáo trình N3.",
+      "note": "Dễ nhầm: ように(目的)",
+      "pattern_ruby": [
+        {
+          "text": "ために(目的)"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "（例文は教材を参照）"
+        }
+      ],
+      "content_source": "needs_textbook",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 6,
+        "n_distractor": 5,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [
+        "ように(目的)"
+      ],
+      "needs_verify": true
+    },
+    {
+      "id": "grammar-day-4-33",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～つもりだ",
+      "meaning": "Dự định làm V",
+      "structure": "Vるつもりだ",
+      "usage": "Dự định làm V",
+      "example_jp": "来年日本へ行くつもりだ。",
+      "example_vi": "Dự định năm sau sang Nhật.",
+      "note": "Vる・Vない",
+      "pattern_ruby": [
+        {
+          "text": "～つもりだ"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "来年",
+          "reading": "らいねん"
+        },
+        {
+          "text": "日本",
+          "reading": "にっぽん"
+        },
+        {
+          "text": "へ"
+        },
+        {
+          "text": "行く",
+          "reading": "いく"
+        },
+        {
+          "text": "つもりだ。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 5,
+        "n_distractor": 10,
+        "last_tested": "2022-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-34",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "すぎる",
+      "meaning": "quá",
+      "structure": "",
+      "usage": "",
+      "example_jp": "",
+      "example_vi": "",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "すぎる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": ""
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 5,
+        "n_distractor": 3,
+        "last_tested": "2023-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-35",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～はずだ",
+      "meaning": "~ Chắc là...",
+      "structure": "～はずだ",
+      "usage": "Không phải là phỏng đoán mà là suy luận, lý giải của người nói về một hiện tượng",
+      "example_jp": "なるほど、この薬を使えば早く治るわけですね。じゃあ使ってみましょう。",
+      "example_vi": "À ra là vậy, uống loại thuốc này sẽ nhanh khỏi hơn. Vậy thì tôi sẽ uống thử.",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.Dễ nhầm: に違いない",
+      "pattern_ruby": [
+        {
+          "text": "～はずだ"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "なるほど、この"
+        },
+        {
+          "text": "薬",
+          "reading": "くすり"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "使え",
+          "reading": "つかえ"
+        },
+        {
+          "text": "ば"
+        },
+        {
+          "text": "早く",
+          "reading": "はやく"
+        },
+        {
+          "text": "治る",
+          "reading": "なおる"
+        },
+        {
+          "text": "わけですね。じゃあ"
+        },
+        {
+          "text": "使って",
+          "reading": "つかって"
+        },
+        {
+          "text": "みましょう。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 4,
+        "n_distractor": 22,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [
+        "に違いない"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-36",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "に従って/につれて",
+      "meaning": "theo/ cùng với",
+      "structure": "に従って/につれて",
+      "usage": "Ôn theo đề N3 (đối chiếu sách giáo trình khi có).",
+      "example_jp": "（例文は教材を参照）",
+      "example_vi": "Xem thêm mẫu trong giáo trình N3.",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "に従って/につれて"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "（例文は教材を参照）"
+        }
+      ],
+      "content_source": "needs_textbook",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 3,
+        "n_distractor": 5,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": true
+    },
+    {
+      "id": "grammar-day-4-37",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～させていただく",
+      "meaning": "xin phép được",
+      "structure": "Vさせて + いただく",
+      "usage": "Xin phép làm (kính ngữ doanh nghiệp).",
+      "example_jp": "資料を拝見させていただきます。",
+      "example_vi": "Cho phép tôi được xem tài liệu.",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "～させていただく"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "資料を拝見させていただきます。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 3,
+        "n_exams_tested": 3,
+        "n_distractor": 2,
+        "last_tested": "2018-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-38",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "ように(目的)",
+      "meaning": "để (không tự ý)",
+      "structure": "ように(目的)",
+      "usage": "Ôn theo đề N3 (đối chiếu sách giáo trình khi có).",
+      "example_jp": "（例文は教材を参照）",
+      "example_vi": "Xem thêm mẫu trong giáo trình N3.",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "ように(目的)"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "（例文は教材を参照）"
+        }
+      ],
+      "content_source": "needs_textbook",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 11,
+        "n_distractor": 12,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": true
+    },
+    {
+      "id": "grammar-day-4-39",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "のに 逆接",
+      "meaning": "vậy mà",
+      "structure": "",
+      "usage": "",
+      "example_jp": "彼は必ず来ると約束した。それなのに、いくら待っても来なかった。",
+      "example_vi": "",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "のに 逆接"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "彼は",
+          "reading": "かれは"
+        },
+        {
+          "text": "必ず",
+          "reading": "かならず"
+        },
+        {
+          "text": "来る",
+          "reading": "くる"
+        },
+        {
+          "text": "と"
+        },
+        {
+          "text": "約束",
+          "reading": "やくそく"
+        },
+        {
+          "text": "した"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それなのに"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "いくら"
+        },
+        {
+          "text": "待っ",
+          "reading": "まっ"
+        },
+        {
+          "text": "ても"
+        },
+        {
+          "text": "来な",
+          "reading": "こな"
+        },
+        {
+          "text": "かった"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 8,
+        "n_distractor": 14,
+        "last_tested": "2025-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-40",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "てから",
+      "meaning": "sau khi",
+      "structure": "",
+      "usage": "",
+      "example_jp": "",
+      "example_vi": "",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "てから"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": ""
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 8,
+        "n_distractor": 2,
+        "last_tested": "2024-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-41",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～やすい",
+      "meaning": "簡単に〜できる",
+      "structure": "Vます＋やすい",
+      "usage": "Dễ thực hiện / thuận tiện.",
+      "example_jp": "私の高校は、駅の目の前にあるので通いやすい。",
+      "example_vi": "Trường cấp 3 trước ga nên dễ đi lại.",
+      "note": "Chunk2 visual từ trang PDF 32 (chủ đề 程度・強調・比較).",
+      "pattern_ruby": [
+        {
+          "text": "～やすい"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "私の高校は、駅の目の前にあるので通いやすい。"
+        }
+      ],
+      "content_source": "visual_transcription",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 7,
+        "n_distractor": 5,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-42",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "謙譲語（動詞）",
+      "meaning": "động từ khiêm nhường đặc biệt",
+      "structure": "伺う・参る・いたす 等",
+      "usage": "Hạ thấp hành động của bản thân.",
+      "example_jp": "後で伺います。",
+      "example_vi": "Sau tôi sẽ ghé (kính ngữ).",
+      "note": "Dễ nhầm: 尊敬動詞",
+      "pattern_ruby": [
+        {
+          "text": "謙譲語（動詞）"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "後で伺います。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 6,
+        "n_distractor": 17,
+        "last_tested": "2022-T12"
+      },
+      "confusable_with": [
+        "尊敬動詞"
+      ],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-43",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "もしかしたら／もしかすると＋～かもしれない／～のではないか",
+      "meaning": "Biết đâu / có lẽ",
+      "structure": "もしかしたら・もしかすると＋～かもしれない・～のではないか・～のではないだろうか",
+      "usage": "Đưa ra phỏng đoán không chắc chắn.",
+      "example_jp": "もしかしたら明日雨になるかもしれない。",
+      "example_vi": "Biết đâu ngày mai mưa.",
+      "note": "Phó từ đi kèm mẫu câu cố định (第24課).",
+      "pattern_ruby": [
+        {
+          "text": "もしかしたら／もしかすると＋～かもしれない／～のではないか"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "もしかしたら明日雨になるかもしれない。"
+        }
+      ],
+      "content_source": "pdf_text_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 5,
+        "n_distractor": 9,
+        "last_tested": "2021-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-44",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～ ・ ～ことにしている",
+      "meaning": "Quyết định",
+      "structure": "～ ・ ～ことにしている",
+      "usage": "Dùng để nói về các thói quen, quy tắc, dự định đã được định trước, nhấn mạnh việc",
+      "example_jp": "本校では、教室で日本語しか話せないことになる。",
+      "example_vi": "Ở trường này, trong lớp học sẽ chỉ được dùng tiếng Nhật.",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.",
+      "pattern_ruby": [
+        {
+          "text": "～ ・ ～ことにしている"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "本校",
+          "reading": "ほんこう"
+        },
+        {
+          "text": "では、"
+        },
+        {
+          "text": "教室",
+          "reading": "きょうしつ"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "日本語",
+          "reading": "にほんご"
+        },
+        {
+          "text": "しか"
+        },
+        {
+          "text": "話せ",
+          "reading": "はなせ"
+        },
+        {
+          "text": "ないことになる。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 4,
+        "n_distractor": 1,
+        "last_tested": "2023-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-45",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "Vてもいい・なくてもいい",
+      "meaning": "Làm V cũng được / không cần làm",
+      "structure": "Vて＋もいい／Vない＋くてもいい",
+      "usage": "Cho phép làm hoặc cho phép không làm.",
+      "example_jp": "明日来なくてもいい。",
+      "example_vi": "Ngày mai cậu không cần tới cũng được.",
+      "note": "Trích từ slide/ảnh Kosei (visual_transcription).",
+      "pattern_ruby": [
+        {
+          "text": "Vてもいい・なくてもいい"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "明日来なくてもいい。"
+        }
+      ],
+      "content_source": "visual_transcription",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 3,
+        "n_distractor": 17,
+        "last_tested": "2022-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-46",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～させられる",
+      "meaning": "bị bắt làm",
+      "structure": "V未然形 + させられる",
+      "usage": "Bị bắt / được cho phép làm.",
+      "example_jp": "上司に残業させられた。",
+      "example_vi": "Tôi bị sếp bắt làm thêm giờ.",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "～させられる"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "上司に残業させられた。"
+        }
+      ],
+      "content_source": "textbook_synthesis",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 3,
+        "n_distractor": 7,
+        "last_tested": "2026-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-47",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～において",
+      "meaning": "Tại…, về mặt…",
+      "structure": "N + において",
+      "usage": "Chỉ địa điểm, lĩnh vực hoặc phương diện; trang trọng hơn ～で.",
+      "example_jp": "スピードは増したが、安全面においてまだ問題がある。",
+      "example_vi": "Tốc độ đã tăng nhưng về mặt an toàn vẫn còn vấn đề.",
+      "note": "",
+      "pattern_ruby": [
+        {
+          "text": "～において"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "スピードは"
+        },
+        {
+          "text": "増",
+          "reading": "ま"
+        },
+        {
+          "text": "したが、"
+        },
+        {
+          "text": "安全面",
+          "reading": "あんぜんめん"
+        },
+        {
+          "text": "においてまだ"
+        },
+        {
+          "text": "問題",
+          "reading": "もんだい"
+        },
+        {
+          "text": "がある。"
+        }
+      ],
+      "content_source": "curated_json",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 3,
+        "n_distractor": 7,
+        "last_tested": "2024-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-48",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～に対して…",
+      "meaning": "Không giống như",
+      "structure": "～に対して…",
+      "usage": "Không giống như",
+      "example_jp": "（例は資料参照）",
+      "example_vi": "Xem tài liệu gốc.",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.",
+      "pattern_ruby": [
+        {
+          "text": "～に"
+        },
+        {
+          "text": "対し",
+          "reading": "たいし"
+        },
+        {
+          "text": "て…"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "（"
+        },
+        {
+          "text": "例",
+          "reading": "れい"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "資料",
+          "reading": "しりょう"
+        },
+        {
+          "text": "参照",
+          "reading": "さんしょう"
+        },
+        {
+          "text": "）"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 3,
+        "n_distractor": 6,
+        "last_tested": "2024-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-49",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～たびに…",
+      "meaning": "Mỗi lần",
+      "structure": "～たびに…",
+      "usage": "Phía sau ほど ・・・ là một vế thể hiện sự thay đổi tương ứng, tỉ lệ với vế trước",
+      "example_jp": "ものが増えれば増えるほど整理が大変になる。",
+      "example_vi": "Càng nhiều đồ thì việc sắp xếp càng khó hơn.",
+      "note": "Từ Ebook N3; có thể trùng bộ 80 mẫu.",
+      "pattern_ruby": [
+        {
+          "text": "～たびに…"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "ものが"
+        },
+        {
+          "text": "増え",
+          "reading": "ふえ"
+        },
+        {
+          "text": "れば"
+        },
+        {
+          "text": "増え",
+          "reading": "ふえ"
+        },
+        {
+          "text": "るほど"
+        },
+        {
+          "text": "整理",
+          "reading": "せいり"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "大変",
+          "reading": "たいへん"
+        },
+        {
+          "text": "になる。"
+        }
+      ],
+      "content_source": "pdf_extract",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 3,
+        "n_distractor": 5,
+        "last_tested": "2024-T12"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    },
+    {
+      "id": "grammar-day-4-50",
+      "type": "grammar",
+      "level": "N3",
+      "pattern": "～せいで",
+      "meaning": "Tại vì… (kết quả xấu)",
+      "structure": "Nの / 普通形 + せいで",
+      "usage": "Nguyên nhân dẫn đến kết quả xấu; mang sắc thái trách móc.",
+      "example_jp": "円安のせいで、ガソリンが高くなった。",
+      "example_vi": "Vì yen mất giá nên xăng tăng giá.",
+      "note": "Ngược với ～おかげで.",
+      "pattern_ruby": [
+        {
+          "text": "～せいで"
+        }
+      ],
+      "example_ruby": [
+        {
+          "text": "円安",
+          "reading": "えんやす"
+        },
+        {
+          "text": "のせいで、ガソリンが"
+        },
+        {
+          "text": "高",
+          "reading": "たか"
+        },
+        {
+          "text": "くなった。"
+        }
+      ],
+      "content_source": "curated_json",
+      "exam_stats": {
+        "n_exams_tested_strict": 2,
+        "n_exams_tested": 3,
+        "n_distractor": 5,
+        "last_tested": "2023-T07"
+      },
+      "confusable_with": [],
+      "needs_verify": false
+    }
+  ]
+}

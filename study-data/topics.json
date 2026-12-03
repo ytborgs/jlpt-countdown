@@ -548,6 +548,39 @@
     "gradable": false
   },
   {
+    "id": "grammar-day-4",
+    "title": "Ngày 4 - Ngữ pháp trọng điểm",
+    "description": "50 mẫu xếp hạng từ 32 kỳ thi; thống kê kỳ và cặp dễ nhầm.",
+    "notice": "Một số mẫu bổ sung từ giáo trình khi chưa có trong corpus JSON.",
+    "count": 50,
+    "unit": "mẫu",
+    "path": "./study-data/grammar-day-4.json",
+    "group": "grammar",
+    "gradable": false
+  },
+  {
+    "id": "grammar-day-4-quiz",
+    "title": "Ngày 4 - Luyện mẫu ngữ pháp",
+    "description": "50 câu chọn điểm ngữ pháp (biên soạn).",
+    "notice": "answer_source=ai_compiled",
+    "count": 50,
+    "unit": "câu",
+    "path": "./study-data/grammar-day-4-quiz.json",
+    "group": "practice",
+    "gradable": true
+  },
+  {
+    "id": "final-review-quiz",
+    "title": "Tổng ôn — 43 câu tái dùng (biên soạn)",
+    "description": "Câu luyện theo 43 điểm tái dùng; answer_source=ai_compiled, không phải key đề gốc.",
+    "notice": "Tham chiếu kỳ/câu gốc chỉ trong giải thích.",
+    "count": 43,
+    "unit": "câu",
+    "path": "./study-data/final-review-quiz.json",
+    "group": "practice",
+    "gradable": true
+  },
+  {
     "id": "kanji-day-1-quiz",
     "title": "Ngày 1 - Trắc nghiệm kanji",
     "description": "215 câu đọc và viết Kanji từ tài liệu ôn tủ ngày 1. Chọn đáp án, xem giải thích và ôn lại câu sai.",

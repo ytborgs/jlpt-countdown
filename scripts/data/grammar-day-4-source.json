@@ -1,0 +1,556 @@
+{
+  "patterns": [
+    {
+      "rank": 1,
+      "pattern": "ても/でも",
+      "meaning_vi": "dù",
+      "n_exams_tested_strict": 19,
+      "n_exams_tested": 27,
+      "n_distractor": 56,
+      "last_tested": "2026-T07",
+      "confusable_with": [
+        "それで/そこで/すると",
+        "そのうえ/それに/しかも"
+      ]
+    },
+    {
+      "rank": 2,
+      "pattern": "でも/けれども/だが",
+      "meaning_vi": "nhưng",
+      "n_exams_tested_strict": 11,
+      "n_exams_tested": 13,
+      "n_distractor": 6,
+      "last_tested": "2025-T12",
+      "confusable_with": [
+        "それで/そこで/すると",
+        "そのうえ/それに/しかも",
+        "つまり/要するに"
+      ]
+    },
+    {
+      "rank": 3,
+      "pattern": "てくれる/てくださる",
+      "meaning_vi": "(ai) làm cho mình",
+      "n_exams_tested_strict": 8,
+      "n_exams_tested": 14,
+      "n_distractor": 14,
+      "last_tested": "2025-T12",
+      "confusable_with": [
+        "てもらう/ていただく"
+      ]
+    },
+    {
+      "rank": 4,
+      "pattern": "てしまう/ちゃう",
+      "meaning_vi": "lỡ/ xong",
+      "n_exams_tested_strict": 7,
+      "n_exams_tested": 15,
+      "n_distractor": 9,
+      "last_tested": "2025-T12",
+      "confusable_with": [
+        "ておく/とく"
+      ]
+    },
+    {
+      "rank": 5,
+      "pattern": "そうだ 様態",
+      "meaning_vi": "có vẻ",
+      "n_exams_tested_strict": 7,
+      "n_exams_tested": 14,
+      "n_distractor": 24,
+      "last_tested": "2026-T07",
+      "confusable_with": [
+        "ても/でも",
+        "てもいい/てもかまわない"
+      ]
+    },
+    {
+      "rank": 6,
+      "pattern": "させる 使役",
+      "meaning_vi": "bắt/ cho phép",
+      "n_exams_tested_strict": 7,
+      "n_exams_tested": 14,
+      "n_distractor": 22,
+      "last_tested": "2023-T12",
+      "confusable_with": [
+        "させられる 使役受身"
+      ]
+    },
+    {
+      "rank": 7,
+      "pattern": "だけ(で)",
+      "meaning_vi": "chỉ",
+      "n_exams_tested_strict": 7,
+      "n_exams_tested": 14,
+      "n_distractor": 17,
+      "last_tested": "2026-T07",
+      "confusable_with": [
+        "ても/でも"
+      ]
+    },
+    {
+      "rank": 8,
+      "pattern": "てみる",
+      "meaning_vi": "thử",
+      "n_exams_tested_strict": 7,
+      "n_exams_tested": 13,
+      "n_distractor": 12,
+      "last_tested": "2026-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 9,
+      "pattern": "てもらう/ていただく",
+      "meaning_vi": "được (ai) làm cho",
+      "n_exams_tested_strict": 7,
+      "n_exams_tested": 11,
+      "n_distractor": 13,
+      "last_tested": "2026-T07",
+      "confusable_with": [
+        "てあげる/てさしあげる"
+      ]
+    },
+    {
+      "rank": 10,
+      "pattern": "ていく/てくる",
+      "meaning_vi": "dần/ đi/ đến",
+      "n_exams_tested_strict": 6,
+      "n_exams_tested": 22,
+      "n_distractor": 26,
+      "last_tested": "2026-T07",
+      "confusable_with": [
+        "そうだ 様態",
+        "てもらう/ていただく"
+      ]
+    },
+    {
+      "rank": 11,
+      "pattern": "それで/そこで/すると",
+      "meaning_vi": "vì vậy/ thế là",
+      "n_exams_tested_strict": 6,
+      "n_exams_tested": 8,
+      "n_distractor": 15,
+      "last_tested": "2025-T07",
+      "confusable_with": [
+        "たとえば"
+      ]
+    },
+    {
+      "rank": 12,
+      "pattern": "だから/したがって",
+      "meaning_vi": "vì thế",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 10,
+      "n_distractor": 18,
+      "last_tested": "2025-T12",
+      "confusable_with": [
+        "のに 逆接"
+      ]
+    },
+    {
+      "rank": 13,
+      "pattern": "なら",
+      "meaning_vi": "nếu là",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 10,
+      "n_distractor": 15,
+      "last_tested": "2025-T12",
+      "confusable_with": [
+        "ても/でも"
+      ]
+    },
+    {
+      "rank": 14,
+      "pattern": "尊敬動詞",
+      "meaning_vi": "động từ tôn kính đặc biệt",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 9,
+      "n_distractor": 19,
+      "last_tested": "2024-T07",
+      "confusable_with": [
+        "謙譲動詞"
+      ]
+    },
+    {
+      "rank": 15,
+      "pattern": "ようになる",
+      "meaning_vi": "trở nên",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 9,
+      "n_distractor": 5,
+      "last_tested": "2025-T07",
+      "confusable_with": [
+        "ようにする"
+      ]
+    },
+    {
+      "rank": 16,
+      "pattern": "ようにする",
+      "meaning_vi": "cố gắng để",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 7,
+      "n_distractor": 4,
+      "last_tested": "2022-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 17,
+      "pattern": "として",
+      "meaning_vi": "với tư cách",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 7,
+      "n_distractor": 2,
+      "last_tested": "2025-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 18,
+      "pattern": "しかし/ところが",
+      "meaning_vi": "nhưng/ thế mà",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 6,
+      "n_distractor": 9,
+      "last_tested": "2023-T12",
+      "confusable_with": [
+        "たとえ〜ても",
+        "たとえば"
+      ]
+    },
+    {
+      "rank": 19,
+      "pattern": "うちに",
+      "meaning_vi": "trong lúc/ trước khi",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 6,
+      "n_distractor": 5,
+      "last_tested": "2025-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 20,
+      "pattern": "おかげで",
+      "meaning_vi": "nhờ",
+      "n_exams_tested_strict": 5,
+      "n_exams_tested": 6,
+      "n_distractor": 4,
+      "last_tested": "2026-T07",
+      "confusable_with": [
+        "はずだ"
+      ]
+    },
+    {
+      "rank": 21,
+      "pattern": "たがる/がる",
+      "meaning_vi": "muốn/ tỏ ra",
+      "n_exams_tested_strict": 4,
+      "n_exams_tested": 7,
+      "n_distractor": 11,
+      "last_tested": "2025-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 22,
+      "pattern": "によって/により",
+      "meaning_vi": "do/ bởi/ tùy",
+      "n_exams_tested_strict": 4,
+      "n_exams_tested": 7,
+      "n_distractor": 7,
+      "last_tested": "2025-T07",
+      "confusable_with": [
+        "において/における"
+      ]
+    },
+    {
+      "rank": 23,
+      "pattern": "みたい",
+      "meaning_vi": "hình như/ giống",
+      "n_exams_tested_strict": 4,
+      "n_exams_tested": 7,
+      "n_distractor": 4,
+      "last_tested": "2025-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 24,
+      "pattern": "に比べて",
+      "meaning_vi": "so với",
+      "n_exams_tested_strict": 4,
+      "n_exams_tested": 5,
+      "n_distractor": 11,
+      "last_tested": "2018-T12",
+      "confusable_with": [
+        "たがる/がる",
+        "だから/したがって",
+        "に従って/につれて"
+      ]
+    },
+    {
+      "rank": 25,
+      "pattern": "ことにする",
+      "meaning_vi": "quyết định (tự)",
+      "n_exams_tested_strict": 4,
+      "n_exams_tested": 5,
+      "n_distractor": 5,
+      "last_tested": "2024-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 26,
+      "pattern": "ないと",
+      "meaning_vi": "nếu không / phải",
+      "n_exams_tested_strict": 4,
+      "n_exams_tested": 5,
+      "n_distractor": 4,
+      "last_tested": "2024-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 27,
+      "pattern": "という/って 伝聞",
+      "meaning_vi": "nghe nói/ gọi là",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 14,
+      "n_distractor": 2,
+      "last_tested": "2025-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 28,
+      "pattern": "ず(に)/ないで",
+      "meaning_vi": "không (làm) mà",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 11,
+      "n_distractor": 5,
+      "last_tested": "2022-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 29,
+      "pattern": "ばかり",
+      "meaning_vi": "toàn là/ vừa mới",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 10,
+      "n_distractor": 11,
+      "last_tested": "2025-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 30,
+      "pattern": "ことがある/ことができる",
+      "meaning_vi": "đã từng/ có thể",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 7,
+      "n_distractor": 9,
+      "last_tested": "2023-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 31,
+      "pattern": "ため(に) 原因",
+      "meaning_vi": "vì/ để",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 7,
+      "n_distractor": 7,
+      "last_tested": "2026-T07",
+      "confusable_with": [
+        "ように(目的)"
+      ]
+    },
+    {
+      "rank": 32,
+      "pattern": "ために(目的)",
+      "meaning_vi": "để",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 6,
+      "n_distractor": 5,
+      "last_tested": "2025-T12",
+      "confusable_with": [
+        "ように(目的)"
+      ]
+    },
+    {
+      "rank": 33,
+      "pattern": "つもり",
+      "meaning_vi": "định/ tưởng là",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 5,
+      "n_distractor": 10,
+      "last_tested": "2022-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 34,
+      "pattern": "すぎる",
+      "meaning_vi": "quá",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 5,
+      "n_distractor": 3,
+      "last_tested": "2023-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 35,
+      "pattern": "はずだ",
+      "meaning_vi": "chắc chắn là/ lẽ ra",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 4,
+      "n_distractor": 22,
+      "last_tested": "2025-T12",
+      "confusable_with": [
+        "に違いない"
+      ]
+    },
+    {
+      "rank": 36,
+      "pattern": "に従って/につれて",
+      "meaning_vi": "theo/ cùng với",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 3,
+      "n_distractor": 5,
+      "last_tested": "2025-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 37,
+      "pattern": "させていただく",
+      "meaning_vi": "xin phép được",
+      "n_exams_tested_strict": 3,
+      "n_exams_tested": 3,
+      "n_distractor": 2,
+      "last_tested": "2018-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 38,
+      "pattern": "ように(目的)",
+      "meaning_vi": "để (không tự ý)",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 11,
+      "n_distractor": 12,
+      "last_tested": "2026-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 39,
+      "pattern": "のに 逆接",
+      "meaning_vi": "vậy mà",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 8,
+      "n_distractor": 14,
+      "last_tested": "2025-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 40,
+      "pattern": "てから",
+      "meaning_vi": "sau khi",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 8,
+      "n_distractor": 2,
+      "last_tested": "2024-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 41,
+      "pattern": "やすい/にくい",
+      "meaning_vi": "dễ/ khó",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 7,
+      "n_distractor": 5,
+      "last_tested": "2026-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 42,
+      "pattern": "謙譲動詞",
+      "meaning_vi": "động từ khiêm nhường đặc biệt",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 6,
+      "n_distractor": 17,
+      "last_tested": "2022-T12",
+      "confusable_with": [
+        "尊敬動詞"
+      ]
+    },
+    {
+      "rank": 43,
+      "pattern": "かもしれない",
+      "meaning_vi": "có lẽ",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 5,
+      "n_distractor": 9,
+      "last_tested": "2021-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 44,
+      "pattern": "ことにしている/ようにしている",
+      "meaning_vi": "luôn cố/ có lệ",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 4,
+      "n_distractor": 1,
+      "last_tested": "2023-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 45,
+      "pattern": "てもいい/てもかまわない",
+      "meaning_vi": "được phép",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 3,
+      "n_distractor": 17,
+      "last_tested": "2022-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 46,
+      "pattern": "させられる 使役受身",
+      "meaning_vi": "bị bắt làm",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 3,
+      "n_distractor": 7,
+      "last_tested": "2026-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 47,
+      "pattern": "において/における",
+      "meaning_vi": "tại/ trong",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 3,
+      "n_distractor": 7,
+      "last_tested": "2024-T07",
+      "confusable_with": []
+    },
+    {
+      "rank": 48,
+      "pattern": "に対して",
+      "meaning_vi": "đối với/ trái với",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 3,
+      "n_distractor": 6,
+      "last_tested": "2024-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 49,
+      "pattern": "たびに",
+      "meaning_vi": "mỗi lần",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 3,
+      "n_distractor": 5,
+      "last_tested": "2024-T12",
+      "confusable_with": []
+    },
+    {
+      "rank": 50,
+      "pattern": "せいで/せいか",
+      "meaning_vi": "tại/ do (xấu)",
+      "n_exams_tested_strict": 2,
+      "n_exams_tested": 3,
+      "n_distractor": 5,
+      "last_tested": "2023-T07",
+      "confusable_with": []
+    }
+  ]
+}

@@ -1,0 +1,5736 @@
+{
+  "schema_version": "1.0",
+  "document_id": "final-review-quiz",
+  "title": "Tổng ôn — 43 câu tái dùng (biên soạn)",
+  "type": "practice",
+  "level": "N3",
+  "content_source": "compiled_practice",
+  "produced_at": "2026-12-03T14:35:59.227841+00:00",
+  "producer": "scripts/build-final-review.py",
+  "item_count": 43,
+  "notes": [
+    "Câu luyện tập biên soạn; answer_source=ai_compiled.",
+    "Nguồn đáp án gốc chỉ tham khảo trong giải thích."
+  ],
+  "items": [
+    {
+      "id": "final-review-q-2015-T07-19",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 1,
+      "stem_jp": "熱が出たので、明日の美容院の予約を（　）した。",
+      "stem_ruby": [
+        {
+          "text": "熱"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "出"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "明"
+        },
+        {
+          "text": "日"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "美"
+        },
+        {
+          "text": "容"
+        },
+        {
+          "text": "院"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "予"
+        },
+        {
+          "text": "約"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Vì bị sốt nên tôi đã hủy lịch hẹn salon ngày mai.",
+      "target": "キャンセル",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "キャンセル"
+        },
+        {
+          "key": "2",
+          "text_jp": "コピー"
+        },
+        {
+          "key": "3",
+          "text_jp": "サイン"
+        },
+        {
+          "key": "4",
+          "text_jp": "ノック"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2015-T07#19",
+        "2010-T07#21"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. キャンセル.\nTham chiếu: 2015-T07#19 ← 2010-T07#21.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "キャンセル",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "コピー",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "サイン",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "ノック",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2015-T07#19."
+      ]
+    },
+    {
+      "id": "final-review-q-2015-T07-28",
+      "type": "practice",
+      "subtype": "synonym_mcq",
+      "question_number": 2,
+      "stem_jp": "一日中歩いたので、本当にくたびれた。",
+      "stem_ruby": [
+        {
+          "text": "一"
+        },
+        {
+          "text": "日"
+        },
+        {
+          "text": "中"
+        },
+        {
+          "text": "歩"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "本"
+        },
+        {
+          "text": "当"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "び"
+        },
+        {
+          "text": "れ"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Vì đi bộ cả ngày nên tôi thật sự mệt.",
+      "target": "くたびれた",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "疲れた"
+        },
+        {
+          "key": "2",
+          "text_jp": "困った"
+        },
+        {
+          "key": "3",
+          "text_jp": "眠かった"
+        },
+        {
+          "key": "4",
+          "text_jp": "恥ずかしかった"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2015-T07#28",
+        "2014-T12#28"
+      ],
+      "reuse_type": "A_trung_nguyen_van",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. 疲れた.\nTham chiếu: 2015-T07#28 ← 2014-T12#28.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "疲れた",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "困った",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "眠かった",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "恥ずかしかった",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2015-T07#28."
+      ]
+    },
+    {
+      "id": "final-review-q-2016-T12-19",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 3,
+      "stem_jp": "山田さんが会社を辞めるという（　）を聞いた。",
+      "stem_ruby": [
+        {
+          "text": "山"
+        },
+        {
+          "text": "田"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "ん"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "会"
+        },
+        {
+          "text": "社"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "辞"
+        },
+        {
+          "text": "め"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "と"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "聞"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Tôi nghe tin đồn anh Yamada nghỉ công ty.",
+      "target": "うわさ",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "うわさ"
+        },
+        {
+          "key": "2",
+          "text_jp": "宣伝"
+        },
+        {
+          "key": "3",
+          "text_jp": "うそ"
+        },
+        {
+          "key": "4",
+          "text_jp": "冗談"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2016-T12#19",
+        "2013-T07#20"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. うわさ.\nTham chiếu: 2016-T12#19 ← 2013-T07#20.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "うわさ",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "宣伝",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "うそ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "冗談",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2016-T12#19."
+      ]
+    },
+    {
+      "id": "final-review-q-2017-T07-8",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 4,
+      "stem_jp": "夏休みに＿過去＿の写真を見返した。",
+      "stem_ruby": [
+        {
+          "text": "夏"
+        },
+        {
+          "text": "休"
+        },
+        {
+          "text": "み"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "過"
+        },
+        {
+          "text": "去"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "写"
+        },
+        {
+          "text": "真"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "見"
+        },
+        {
+          "text": "返"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Trong kỳ nghỉ hè tôi xem lại ảnh quá khứ.",
+      "target": "過去",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "かこ"
+        },
+        {
+          "key": "2",
+          "text_jp": "かきょ"
+        },
+        {
+          "key": "3",
+          "text_jp": "かこう"
+        },
+        {
+          "key": "4",
+          "text_jp": "かきょう"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2017-T07#8",
+        "2011-T12#1"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. かこ.\nTham chiếu: 2017-T07#8 ← 2011-T12#1.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "かこ",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "かきょ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "かこう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "かきょう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2017-T07#8."
+      ]
+    },
+    {
+      "id": "final-review-q-2018-T07-16",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 5,
+      "stem_jp": "将来の自分の姿を（　）してみた。",
+      "stem_ruby": [
+        {
+          "text": "将"
+        },
+        {
+          "text": "来"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "自"
+        },
+        {
+          "text": "分"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "姿"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "み"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Tôi thử hình dung bản thân trong tương lai.",
+      "target": "想像",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "想像"
+        },
+        {
+          "key": "2",
+          "text_jp": "観察"
+        },
+        {
+          "key": "3",
+          "text_jp": "期待"
+        },
+        {
+          "key": "4",
+          "text_jp": "確認"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2018-T07#16",
+        "2012-T12#15"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. 想像.\nTham chiếu: 2018-T07#16 ← 2012-T12#15.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "想像",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "観察",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "期待",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "確認",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2018-T07#16."
+      ]
+    },
+    {
+      "id": "final-review-q-2018-T07-24",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 6,
+      "stem_jp": "荷物が落ちないよう、袋の口を（　）結んだ。",
+      "stem_ruby": [
+        {
+          "text": "荷"
+        },
+        {
+          "text": "物"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "落"
+        },
+        {
+          "text": "ち"
+        },
+        {
+          "text": "な"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "よ"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "袋"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "口"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "結"
+        },
+        {
+          "text": "ん"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Để đồ không rơi, tôi buộc miệng túi chặt.",
+      "target": "しっかり",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "はっきり"
+        },
+        {
+          "key": "2",
+          "text_jp": "しっかり"
+        },
+        {
+          "key": "3",
+          "text_jp": "ぐっすり"
+        },
+        {
+          "key": "4",
+          "text_jp": "そっくり"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2018-T07#24",
+        "2011-T12#25"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. しっかり.\nTham chiếu: 2018-T07#24 ← 2011-T12#25.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "はっきり",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "しっかり",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "ぐっすり",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "そっくり",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2018-T07#24."
+      ]
+    },
+    {
+      "id": "final-review-q-2019-T07-15",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 7,
+      "stem_jp": "先生の部屋に入る前に、ドアを（　）してください。",
+      "stem_ruby": [
+        {
+          "text": "先"
+        },
+        {
+          "text": "生"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "部"
+        },
+        {
+          "text": "屋"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "入"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "前"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "ド"
+        },
+        {
+          "text": "ア"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Trước khi vào phòng giáo viên, hãy gõ cửa.",
+      "target": "ノック",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "スタート"
+        },
+        {
+          "key": "2",
+          "text_jp": "サイン"
+        },
+        {
+          "key": "3",
+          "text_jp": "ノック"
+        },
+        {
+          "key": "4",
+          "text_jp": "カット"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2019-T07#15",
+        "2010-T12#17"
+      ],
+      "reuse_type": "B_cung_cau_doi_PA",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. ノック.\nTham chiếu: 2019-T07#15 ← 2010-T12#17.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "スタート",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "サイン",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "ノック",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "カット",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2019-T07#15."
+      ]
+    },
+    {
+      "id": "final-review-q-2019-T07-17",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 8,
+      "stem_jp": "田中さんはいつも（　）を言って、みんなを笑わせる。",
+      "stem_ruby": [
+        {
+          "text": "田"
+        },
+        {
+          "text": "中"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "ん"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "つ"
+        },
+        {
+          "text": "も"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "言"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "み"
+        },
+        {
+          "text": "ん"
+        },
+        {
+          "text": "な"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "笑"
+        },
+        {
+          "text": "わ"
+        },
+        {
+          "text": "せ"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Anh Tanaka luôn nói đùa làm mọi người cười.",
+      "target": "冗談",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "冗談"
+        },
+        {
+          "key": "2",
+          "text_jp": "感想"
+        },
+        {
+          "key": "3",
+          "text_jp": "文句"
+        },
+        {
+          "key": "4",
+          "text_jp": "意見"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2019-T07#17",
+        "2011-T12#19"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. 冗談.\nTham chiếu: 2019-T07#17 ← 2011-T12#19.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "冗談",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "感想",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "文句",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "意見",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2019-T07#17."
+      ]
+    },
+    {
+      "id": "final-review-q-2019-T12-27",
+      "type": "practice",
+      "subtype": "synonym_mcq",
+      "question_number": 9,
+      "stem_jp": "母は今、＿キッチン＿で料理をしています。",
+      "stem_ruby": [
+        {
+          "text": "母"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "今"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "キ"
+        },
+        {
+          "text": "ッ"
+        },
+        {
+          "text": "チ"
+        },
+        {
+          "text": "ン"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "料"
+        },
+        {
+          "text": "理"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Mẹ đang nấu ăn trong bếp.",
+      "target": "キッチン",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "廊下"
+        },
+        {
+          "key": "2",
+          "text_jp": "居間"
+        },
+        {
+          "key": "3",
+          "text_jp": "玄関"
+        },
+        {
+          "key": "4",
+          "text_jp": "台所"
+        }
+      ],
+      "correct_answer": "4",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2019-T12#27",
+        "2013-T12#26"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 4. 台所.\nTham chiếu: 2019-T12#27 ← 2013-T12#26.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "廊下",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "居間",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "玄関",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "台所",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2019-T12#27."
+      ]
+    },
+    {
+      "id": "final-review-q-2020-T12-3",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 10,
+      "stem_jp": "この海岸には＿岩＿がたくさんある。",
+      "stem_ruby": [
+        {
+          "text": "こ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "海"
+        },
+        {
+          "text": "岸"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "岩"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "ん"
+        },
+        {
+          "text": "あ"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Bờ biển này có nhiều đá.",
+      "target": "岩",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "かい"
+        },
+        {
+          "key": "2",
+          "text_jp": "いわ"
+        },
+        {
+          "key": "3",
+          "text_jp": "すな"
+        },
+        {
+          "key": "4",
+          "text_jp": "どろ"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2020-T12#3",
+        "2010-T07#7"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. いわ.\nTham chiếu: 2020-T12#3 ← 2010-T07#7.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "かい",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "いわ",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "すな",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "どろ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2020-T12#3."
+      ]
+    },
+    {
+      "id": "final-review-q-2020-T12-8",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 11,
+      "stem_jp": "旅行中なので、しばらく＿留守＿にします。",
+      "stem_ruby": [
+        {
+          "text": "旅"
+        },
+        {
+          "text": "行"
+        },
+        {
+          "text": "中"
+        },
+        {
+          "text": "な"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "ば"
+        },
+        {
+          "text": "ら"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "留"
+        },
+        {
+          "text": "守"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Đang đi du lịch nên nhà sẽ không có người một thời gian.",
+      "target": "留守",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "るす"
+        },
+        {
+          "key": "2",
+          "text_jp": "るしゅ"
+        },
+        {
+          "key": "3",
+          "text_jp": "りゅうす"
+        },
+        {
+          "key": "4",
+          "text_jp": "りゅうしゅ"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2020-T12#8",
+        "2013-T12#4"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. るす.\nTham chiếu: 2020-T12#8 ← 2013-T12#4.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "るす",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "るしゅ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "りゅうす",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "りゅうしゅ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2020-T12#8."
+      ]
+    },
+    {
+      "id": "final-review-q-2020-T12-22",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 12,
+      "stem_jp": "二つのプランを（　）してから、安いほうを選んだ。",
+      "stem_ruby": [
+        {
+          "text": "二"
+        },
+        {
+          "text": "つ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "プ"
+        },
+        {
+          "text": "ラ"
+        },
+        {
+          "text": "ン"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "か"
+        },
+        {
+          "text": "ら"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "安"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "ほ"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "選"
+        },
+        {
+          "text": "ん"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Tôi so sánh hai kế hoạch rồi chọn bản rẻ hơn.",
+      "target": "比較",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "競争"
+        },
+        {
+          "key": "2",
+          "text_jp": "選択"
+        },
+        {
+          "key": "3",
+          "text_jp": "区別"
+        },
+        {
+          "key": "4",
+          "text_jp": "比較"
+        }
+      ],
+      "correct_answer": "4",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2020-T12#22",
+        "2017-T07#15"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 4. 比較.\nTham chiếu: 2020-T12#22 ← 2017-T07#15.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "競争",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "選択",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "区別",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "比較",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2020-T12#22."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T07-6",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 13,
+      "stem_jp": "＿努力＿することは、成功のために大切だ。",
+      "stem_ruby": [
+        {
+          "text": "＿"
+        },
+        {
+          "text": "努"
+        },
+        {
+          "text": "力"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "こ"
+        },
+        {
+          "text": "と"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "成"
+        },
+        {
+          "text": "功"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "め"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "大"
+        },
+        {
+          "text": "切"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "努力",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "どうりょく"
+        },
+        {
+          "key": "2",
+          "text_jp": "とうりょく"
+        },
+        {
+          "key": "3",
+          "text_jp": "どりょく"
+        },
+        {
+          "key": "4",
+          "text_jp": "とりょく"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T07#6",
+        "2010-T07#8"
+      ],
+      "reuse_type": "B_cung_cau_doi_PA",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. どりょく.\nTham chiếu: 2021-T07#6 ← 2010-T07#8.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "どうりょく",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "とうりょく",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "どりょく",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "とりょく",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T07#6."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T07-13",
+      "type": "practice",
+      "subtype": "kanji_writing_mcq",
+      "question_number": 14,
+      "stem_jp": "お皿は＿かさねて＿棚にしまってください。",
+      "stem_ruby": [
+        {
+          "text": "お"
+        },
+        {
+          "text": "皿"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "か"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "ね"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "棚"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "かさねて",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "整れて"
+        },
+        {
+          "key": "2",
+          "text_jp": "列れて"
+        },
+        {
+          "key": "3",
+          "text_jp": "階ねて"
+        },
+        {
+          "key": "4",
+          "text_jp": "重ねて"
+        }
+      ],
+      "correct_answer": "4",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T07#13",
+        "2013-T07#13"
+      ],
+      "reuse_type": "B_cung_cau_doi_PA",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 4. 重ねて.\nTham chiếu: 2021-T07#13 ← 2013-T07#13.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "整れて",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "列れて",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "階ねて",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "重ねて",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T07#13."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T07-18",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 15,
+      "stem_jp": "朝6時に起きるよう、アラームを（　）した。",
+      "stem_ruby": [
+        {
+          "text": "朝"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "時"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "起"
+        },
+        {
+          "text": "き"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "よ"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "ア"
+        },
+        {
+          "text": "ラ"
+        },
+        {
+          "text": "ー"
+        },
+        {
+          "text": "ム"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Tôi đặt báo thức để dậy lúc 6 giờ.",
+      "target": "セット",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "スタート"
+        },
+        {
+          "key": "2",
+          "text_jp": "セット"
+        },
+        {
+          "key": "3",
+          "text_jp": "ストップ"
+        },
+        {
+          "key": "4",
+          "text_jp": "マーク"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T07#18",
+        "2012-T07#18"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. セット.\nTham chiếu: 2021-T07#18 ← 2012-T07#18.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "スタート",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "セット",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "ストップ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "マーク",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T07#18."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T07-20",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 16,
+      "stem_jp": "このケーキを作る（　）を教えてください。",
+      "stem_ruby": [
+        {
+          "text": "こ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "ケ"
+        },
+        {
+          "text": "ー"
+        },
+        {
+          "text": "キ"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "作"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "教"
+        },
+        {
+          "text": "え"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Hãy chỉ cho tôi nguyên liệu làm bánh này.",
+      "target": "材料",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "資源"
+        },
+        {
+          "key": "2",
+          "text_jp": "材料"
+        },
+        {
+          "key": "3",
+          "text_jp": "部品"
+        },
+        {
+          "key": "4",
+          "text_jp": "原因"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T07#20",
+        "2013-T12#22"
+      ],
+      "reuse_type": "A_trung_nguyen_van",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. 材料.\nTham chiếu: 2021-T07#20 ← 2013-T12#22.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "資源",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "材料",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "部品",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "原因",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T07#20."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T07-38",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 17,
+      "stem_jp": "学生に（　）、一番大切なのは健康だと思う。",
+      "stem_ruby": [
+        {
+          "text": "学"
+        },
+        {
+          "text": "生"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "一"
+        },
+        {
+          "text": "番"
+        },
+        {
+          "text": "大"
+        },
+        {
+          "text": "切"
+        },
+        {
+          "text": "な"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "健"
+        },
+        {
+          "text": "康"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "と"
+        },
+        {
+          "text": "思"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Đối với sinh viên, tôi nghĩ quan trọng nhất là sức khỏe.",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "とって"
+        },
+        {
+          "key": "2",
+          "text_jp": "ついて"
+        },
+        {
+          "key": "3",
+          "text_jp": "よって"
+        },
+        {
+          "key": "4",
+          "text_jp": "対して"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T07#38",
+        "2012-T07#36"
+      ],
+      "reuse_type": "A_trung_nguyen_van",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. とって.\nTham chiếu: 2021-T07#38 ← 2012-T07#36.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "とって",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "ついて",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "よって",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "対して",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T07#38."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T07-53",
+      "type": "practice",
+      "subtype": "star_rearrange",
+      "question_number": 18,
+      "stem_jp": "この山は、上から＿＿＿＿＿＿＿＿★＿＿＿＿「富士山」と呼ばれています。",
+      "stem_ruby": [
+        {
+          "text": "こ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "山"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "上"
+        },
+        {
+          "text": "か"
+        },
+        {
+          "text": "ら"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "★"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "「"
+        },
+        {
+          "text": "富"
+        },
+        {
+          "text": "士"
+        },
+        {
+          "text": "山"
+        },
+        {
+          "text": "」"
+        },
+        {
+          "text": "と"
+        },
+        {
+          "text": "呼"
+        },
+        {
+          "text": "ば"
+        },
+        {
+          "text": "れ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Ngọn núi này được gọi là Fuji vì nhìn từ trên giống hình núi.",
+      "target": "形",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "形"
+        },
+        {
+          "key": "2",
+          "text_jp": "に見えることから"
+        },
+        {
+          "key": "3",
+          "text_jp": "雪のような"
+        },
+        {
+          "key": "4",
+          "text_jp": "見ると"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "linguistic",
+      "exam_refs": [
+        "2021-T07#53",
+        "2015-T07#51"
+      ],
+      "reuse_type": "A_trung_nguyen_van",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. 形.\nTham chiếu: 2021-T07#53 ← 2015-T07#51.\nNguồn đáp án câu gốc (tham khảo): linguistic.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "形",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "に見えることから",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "雪のような",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "見ると",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T07#53."
+      ],
+      "star_position": 3,
+      "correct_order": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "completed_jp": "この山は、上から見ると雪のような形に見えることから「富士山」と呼ばれています。",
+      "completed_vi": "Ngọn núi này được gọi là Fuji vì nhìn từ trên thấy giống hình núi phủ tuyết.",
+      "grammar_points": [
+        {
+          "pattern": "見える",
+          "structure": "",
+          "meaning": "",
+          "notes": null
+        },
+        {
+          "pattern": "ことから",
+          "structure": "",
+          "meaning": "",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T12-5",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 19,
+      "stem_jp": "試験の結果は、メールで通知します。",
+      "stem_ruby": [
+        {
+          "text": "試"
+        },
+        {
+          "text": "験"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "結"
+        },
+        {
+          "text": "果"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "メ"
+        },
+        {
+          "text": "ー"
+        },
+        {
+          "text": "ル"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "通"
+        },
+        {
+          "text": "知"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Kết quả thi sẽ được thông báo qua email.",
+      "target": "通知",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "つうち"
+        },
+        {
+          "key": "2",
+          "text_jp": "つうし"
+        },
+        {
+          "key": "3",
+          "text_jp": "とおち"
+        },
+        {
+          "key": "4",
+          "text_jp": "つち"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T12#5",
+        "2013-T07#6"
+      ],
+      "reuse_type": "A_trung_nguyen_van",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. つうち.\nTham chiếu: 2021-T12#5 ← 2013-T07#6.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "つうち",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "つうし",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "とおち",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "つち",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T12#5."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T12-6",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 20,
+      "stem_jp": "庭に＿生えた＿草を抜いた。",
+      "stem_ruby": [
+        {
+          "text": "庭"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "生"
+        },
+        {
+          "text": "え"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "草"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "抜"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Tôi nhổ cỏ mọc trong vườn.",
+      "target": "生えた",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "はえた"
+        },
+        {
+          "key": "2",
+          "text_jp": "せいえた"
+        },
+        {
+          "key": "3",
+          "text_jp": "しょうえた"
+        },
+        {
+          "key": "4",
+          "text_jp": "うえた"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T12#6",
+        "2013-T12#1"
+      ],
+      "reuse_type": "A_trung_nguyen_van",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. はえた.\nTham chiếu: 2021-T12#6 ← 2013-T12#1.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "はえた",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "せいえた",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "しょうえた",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "うえた",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T12#6."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T12-12",
+      "type": "practice",
+      "subtype": "kanji_writing_mcq",
+      "question_number": 21,
+      "stem_jp": "銀行にお金を＿あずけ＿に行きます。",
+      "stem_ruby": [
+        {
+          "text": "銀"
+        },
+        {
+          "text": "行"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "お"
+        },
+        {
+          "text": "金"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "あ"
+        },
+        {
+          "text": "ず"
+        },
+        {
+          "text": "け"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "行"
+        },
+        {
+          "text": "き"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "あずけ",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "預け"
+        },
+        {
+          "key": "2",
+          "text_jp": "借け"
+        },
+        {
+          "key": "3",
+          "text_jp": "替け"
+        },
+        {
+          "key": "4",
+          "text_jp": "貯け"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T12#12",
+        "2017-T07#13"
+      ],
+      "reuse_type": "A_trung_nguyen_van",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. 預け.\nTham chiếu: 2021-T12#12 ← 2017-T07#13.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "預け",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "借け",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "替け",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "貯け",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T12#12."
+      ]
+    },
+    {
+      "id": "final-review-q-2021-T12-37",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 22,
+      "stem_jp": "長い間工事していたマンションが、昨日（　）完成した。",
+      "stem_ruby": [
+        {
+          "text": "長"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "間"
+        },
+        {
+          "text": "工"
+        },
+        {
+          "text": "事"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "マ"
+        },
+        {
+          "text": "ン"
+        },
+        {
+          "text": "シ"
+        },
+        {
+          "text": "ョ"
+        },
+        {
+          "text": "ン"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "昨"
+        },
+        {
+          "text": "日"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "完"
+        },
+        {
+          "text": "成"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Chung cư thi công lâu ngày cuối cùng cũng hoàn thành hôm qua.",
+      "target": "ついに",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ずっと"
+        },
+        {
+          "key": "2",
+          "text_jp": "今にも"
+        },
+        {
+          "key": "3",
+          "text_jp": "次第に"
+        },
+        {
+          "key": "4",
+          "text_jp": "ついに"
+        }
+      ],
+      "correct_answer": "4",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2021-T12#37",
+        "2015-T07#37"
+      ],
+      "reuse_type": "A_trung_nguyen_van",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 4. ついに.\nTham chiếu: 2021-T12#37 ← 2015-T07#37.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ずっと",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "今にも",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "次第に",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "ついに",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2021-T12#37."
+      ]
+    },
+    {
+      "id": "final-review-q-2023-T07-6",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 23,
+      "stem_jp": "来月、＿夫婦＿で温泉旅行に行く予定だ。",
+      "stem_ruby": [
+        {
+          "text": "来"
+        },
+        {
+          "text": "月"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "夫"
+        },
+        {
+          "text": "婦"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "温"
+        },
+        {
+          "text": "泉"
+        },
+        {
+          "text": "旅"
+        },
+        {
+          "text": "行"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "行"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "予"
+        },
+        {
+          "text": "定"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "夫婦",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ふうふう"
+        },
+        {
+          "key": "2",
+          "text_jp": "ふうふ"
+        },
+        {
+          "key": "3",
+          "text_jp": "ふいふう"
+        },
+        {
+          "key": "4",
+          "text_jp": "ふふ"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2023-T07#6",
+        "2010-T12#2"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. ふうふ.\nTham chiếu: 2023-T07#6 ← 2010-T12#2.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ふうふう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "ふうふ",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "ふいふう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "ふふ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2023-T07#6."
+      ]
+    },
+    {
+      "id": "final-review-q-2023-T07-7",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 24,
+      "stem_jp": "留守の間、宅配便が届いたようだ。",
+      "stem_ruby": [
+        {
+          "text": "留"
+        },
+        {
+          "text": "守"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "間"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "宅"
+        },
+        {
+          "text": "配"
+        },
+        {
+          "text": "便"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "届"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "よ"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "Có vẻ gói hàng đã đến khi không có người nhà.",
+      "target": "留守",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "るしゅ"
+        },
+        {
+          "key": "2",
+          "text_jp": "るす"
+        },
+        {
+          "key": "3",
+          "text_jp": "りゅうす"
+        },
+        {
+          "key": "4",
+          "text_jp": "りゅうしゅ"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2023-T07#7",
+        "2013-T12#4"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. るす.\nTham chiếu: 2023-T07#7 ← 2013-T12#4.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "るしゅ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "るす",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "りゅうす",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "りゅうしゅ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2023-T07#7."
+      ]
+    },
+    {
+      "id": "final-review-q-2023-T07-12",
+      "type": "practice",
+      "subtype": "kanji_writing_mcq",
+      "question_number": 25,
+      "stem_jp": "会議は＿かならず＿10時に始まります。",
+      "stem_ruby": [
+        {
+          "text": "会"
+        },
+        {
+          "text": "議"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "か"
+        },
+        {
+          "text": "な"
+        },
+        {
+          "text": "ら"
+        },
+        {
+          "text": "ず"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "1"
+        },
+        {
+          "text": "0"
+        },
+        {
+          "text": "時"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "始"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "り"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "かならず",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "確ず"
+        },
+        {
+          "key": "2",
+          "text_jp": "要ず"
+        },
+        {
+          "key": "3",
+          "text_jp": "必ず"
+        },
+        {
+          "key": "4",
+          "text_jp": "直ず"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2023-T07#12",
+        "2019-T12#13"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. 必ず.\nTham chiếu: 2023-T07#12 ← 2019-T12#13.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "確ず",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "要ず",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "必ず",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "直ず",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2023-T07#12."
+      ]
+    },
+    {
+      "id": "final-review-q-2023-T07-14",
+      "type": "practice",
+      "subtype": "kanji_writing_mcq",
+      "question_number": 26,
+      "stem_jp": "＿やっきょく＿は、この角を曲がったところです。",
+      "stem_ruby": [
+        {
+          "text": "＿"
+        },
+        {
+          "text": "や"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "き"
+        },
+        {
+          "text": "ょ"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "こ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "角"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "曲"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "と"
+        },
+        {
+          "text": "こ"
+        },
+        {
+          "text": "ろ"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "やっきょく",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "薬局"
+        },
+        {
+          "key": "2",
+          "text_jp": "薬曲"
+        },
+        {
+          "key": "3",
+          "text_jp": "楽局"
+        },
+        {
+          "key": "4",
+          "text_jp": "楽曲"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "linguistic",
+      "exam_refs": [
+        "2023-T07#14",
+        "2021-T07#12"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. 薬局.\nTham chiếu: 2023-T07#14 ← 2021-T07#12.\nNguồn đáp án câu gốc (tham khảo): linguistic.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "薬局",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "薬曲",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "楽局",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "楽曲",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2023-T07#14."
+      ]
+    },
+    {
+      "id": "final-review-q-2023-T07-16",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 27,
+      "stem_jp": "疲れている日は、料理を作るのが（　）のでテイクアウトにする。",
+      "stem_ruby": [
+        {
+          "text": "疲"
+        },
+        {
+          "text": "れ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "日"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "料"
+        },
+        {
+          "text": "理"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "作"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "テ"
+        },
+        {
+          "text": "イ"
+        },
+        {
+          "text": "ク"
+        },
+        {
+          "text": "ア"
+        },
+        {
+          "text": "ウ"
+        },
+        {
+          "text": "ト"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "めんどうくさい",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "だらしない"
+        },
+        {
+          "key": "2",
+          "text_jp": "めんどうくさい"
+        },
+        {
+          "key": "3",
+          "text_jp": "くわしい"
+        },
+        {
+          "key": "4",
+          "text_jp": "にくらしい"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2023-T07#16",
+        "2019-T12#22"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. めんどうくさい.\nTham chiếu: 2023-T07#16 ← 2019-T12#22.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "だらしない",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "めんどうくさい",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "くわしい",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "にくらしい",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2023-T07#16."
+      ]
+    },
+    {
+      "id": "final-review-q-2023-T07-17",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 28,
+      "stem_jp": "昨夜寝不足なので、会議中何度も（　）が出た。",
+      "stem_ruby": [
+        {
+          "text": "昨"
+        },
+        {
+          "text": "夜"
+        },
+        {
+          "text": "寝"
+        },
+        {
+          "text": "不"
+        },
+        {
+          "text": "足"
+        },
+        {
+          "text": "な"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "会"
+        },
+        {
+          "text": "議"
+        },
+        {
+          "text": "中"
+        },
+        {
+          "text": "何"
+        },
+        {
+          "text": "度"
+        },
+        {
+          "text": "も"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "出"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "あくび",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "しゃっくり"
+        },
+        {
+          "key": "2",
+          "text_jp": "くしゃみ"
+        },
+        {
+          "key": "3",
+          "text_jp": "せき"
+        },
+        {
+          "key": "4",
+          "text_jp": "あくび"
+        }
+      ],
+      "correct_answer": "4",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2023-T07#17",
+        "2020-T12#23"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 4. あくび.\nTham chiếu: 2023-T07#17 ← 2020-T12#23.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "しゃっくり",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "くしゃみ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "せき",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "あくび",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2023-T07#17."
+      ]
+    },
+    {
+      "id": "final-review-q-2023-T12-2",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 29,
+      "stem_jp": "オリンピックに出場する＿選手＿が揃った。",
+      "stem_ruby": [
+        {
+          "text": "オ"
+        },
+        {
+          "text": "リ"
+        },
+        {
+          "text": "ン"
+        },
+        {
+          "text": "ピ"
+        },
+        {
+          "text": "ッ"
+        },
+        {
+          "text": "ク"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "出"
+        },
+        {
+          "text": "場"
+        },
+        {
+          "text": "す"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "選"
+        },
+        {
+          "text": "手"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "揃"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "選手",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ぜんしゅ"
+        },
+        {
+          "key": "2",
+          "text_jp": "せんしゅう"
+        },
+        {
+          "key": "3",
+          "text_jp": "せんしゅ"
+        },
+        {
+          "key": "4",
+          "text_jp": "ぜんしゅう"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2023-T12#2",
+        "2013-T07#7"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. せんしゅ.\nTham chiếu: 2023-T12#2 ← 2013-T07#7.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ぜんしゅ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "せんしゅう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "せんしゅ",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "ぜんしゅう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2023-T12#2."
+      ]
+    },
+    {
+      "id": "final-review-q-2023-T12-11",
+      "type": "practice",
+      "subtype": "kanji_writing_mcq",
+      "question_number": 30,
+      "stem_jp": "玉ねぎを＿こまかく＿切ってください。",
+      "stem_ruby": [
+        {
+          "text": "玉"
+        },
+        {
+          "text": "ね"
+        },
+        {
+          "text": "ぎ"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "こ"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "か"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "切"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "こまかく",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "角かく"
+        },
+        {
+          "key": "2",
+          "text_jp": "平かく"
+        },
+        {
+          "key": "3",
+          "text_jp": "丸かく"
+        },
+        {
+          "key": "4",
+          "text_jp": "細かく"
+        }
+      ],
+      "correct_answer": "4",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2023-T12#11",
+        "2014-T07#11"
+      ],
+      "reuse_type": "B_cung_cau_doi_PA",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 4. 細かく.\nTham chiếu: 2023-T12#11 ← 2014-T07#11.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "角かく",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "平かく",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "丸かく",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "細かく",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2023-T12#11."
+      ]
+    },
+    {
+      "id": "final-review-q-2024-T07-3",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 31,
+      "stem_jp": "荷物は机の＿横＿に置いてください。",
+      "stem_ruby": [
+        {
+          "text": "荷"
+        },
+        {
+          "text": "物"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "机"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "横"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "置"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "横",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "よこ"
+        },
+        {
+          "key": "2",
+          "text_jp": "そば"
+        },
+        {
+          "key": "3",
+          "text_jp": "となり"
+        },
+        {
+          "key": "4",
+          "text_jp": "ゆか"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2024-T07#3",
+        "2014-T12#1"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. よこ.\nTham chiếu: 2024-T07#3 ← 2014-T12#1.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "よこ",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "そば",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "となり",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "ゆか",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2024-T07#3."
+      ]
+    },
+    {
+      "id": "final-review-q-2024-T07-5",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 32,
+      "stem_jp": "図書館で借りた本を＿返しました＿。",
+      "stem_ruby": [
+        {
+          "text": "図"
+        },
+        {
+          "text": "書"
+        },
+        {
+          "text": "館"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "借"
+        },
+        {
+          "text": "り"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "本"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "返"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "返しました",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "わかしました"
+        },
+        {
+          "key": "2",
+          "text_jp": "もどしました"
+        },
+        {
+          "key": "3",
+          "text_jp": "かしました"
+        },
+        {
+          "key": "4",
+          "text_jp": "かえしました"
+        }
+      ],
+      "correct_answer": "4",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2024-T07#5",
+        "2011-T12#7"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 4. かえしました.\nTham chiếu: 2024-T07#5 ← 2011-T12#7.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "わかしました",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "もどしました",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "かしました",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "かえしました",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2024-T07#5."
+      ]
+    },
+    {
+      "id": "final-review-q-2024-T07-17",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 33,
+      "stem_jp": "マラソン中、足が痛くても（　）して走り続けた。",
+      "stem_ruby": [
+        {
+          "text": "マ"
+        },
+        {
+          "text": "ラ"
+        },
+        {
+          "text": "ソ"
+        },
+        {
+          "text": "ン"
+        },
+        {
+          "text": "中"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "足"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "痛"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "も"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "走"
+        },
+        {
+          "text": "り"
+        },
+        {
+          "text": "続"
+        },
+        {
+          "text": "け"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "我慢",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "我慢"
+        },
+        {
+          "key": "2",
+          "text_jp": "苦労"
+        },
+        {
+          "key": "3",
+          "text_jp": "遠慮"
+        },
+        {
+          "key": "4",
+          "text_jp": "努力"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2024-T07#17",
+        "2014-T07#21"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. 我慢.\nTham chiếu: 2024-T07#17 ← 2014-T07#21.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "我慢",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "苦労",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "遠慮",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "努力",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2024-T07#17."
+      ]
+    },
+    {
+      "id": "final-review-q-2025-T07-5",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 34,
+      "stem_jp": "ゆっくり＿呼吸＿をしてください。",
+      "stem_ruby": [
+        {
+          "text": "ゆ"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "り"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "呼"
+        },
+        {
+          "text": "吸"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "呼吸",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "こきょう"
+        },
+        {
+          "key": "2",
+          "text_jp": "こきゅう"
+        },
+        {
+          "key": "3",
+          "text_jp": "こうきゅう"
+        },
+        {
+          "key": "4",
+          "text_jp": "こうきょう"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2025-T07#5",
+        "2014-T12#8"
+      ],
+      "reuse_type": "B_cung_cau_doi_PA",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. こきゅう.\nTham chiếu: 2025-T07#5 ← 2014-T12#8.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "こきょう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "こきゅう",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "こうきゅう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "こうきょう",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2025-T07#5."
+      ]
+    },
+    {
+      "id": "final-review-q-2025-T07-7",
+      "type": "practice",
+      "subtype": "kanji_reading_mcq",
+      "question_number": 35,
+      "stem_jp": "道に迷って、少し＿困って＿いるようだ。",
+      "stem_ruby": [
+        {
+          "text": "道"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "迷"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "少"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "困"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "よ"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "困って",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "まよって"
+        },
+        {
+          "key": "2",
+          "text_jp": "おこって"
+        },
+        {
+          "key": "3",
+          "text_jp": "こまって"
+        },
+        {
+          "key": "4",
+          "text_jp": "だまって"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2025-T07#7",
+        "2012-T07#5"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. こまって.\nTham chiếu: 2025-T07#7 ← 2012-T07#5.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "まよって",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "おこって",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "こまって",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "だまって",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2025-T07#7."
+      ]
+    },
+    {
+      "id": "final-review-q-2025-T07-18",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 36,
+      "stem_jp": "最後の一点を取られて試合に負け、とても（　）。",
+      "stem_ruby": [
+        {
+          "text": "最"
+        },
+        {
+          "text": "後"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "一"
+        },
+        {
+          "text": "点"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "取"
+        },
+        {
+          "text": "ら"
+        },
+        {
+          "text": "れ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "試"
+        },
+        {
+          "text": "合"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "負"
+        },
+        {
+          "text": "け"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "と"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "も"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "くやしかった",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "くやしかった"
+        },
+        {
+          "key": "2",
+          "text_jp": "まずしかった"
+        },
+        {
+          "key": "3",
+          "text_jp": "ゆるかった"
+        },
+        {
+          "key": "4",
+          "text_jp": "ずるかった"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "linguistic",
+      "exam_refs": [
+        "2025-T07#18",
+        "2022-T07#16"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 1. くやしかった.\nTham chiếu: 2025-T07#18 ← 2022-T07#16.\nNguồn đáp án câu gốc (tham khảo): linguistic.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "くやしかった",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "2",
+          "text_jp": "まずしかった",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "ゆるかった",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "ずるかった",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2025-T07#18."
+      ]
+    },
+    {
+      "id": "final-review-q-2025-T07-24",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 37,
+      "stem_jp": "人気店の前には、開店待ちの長い（　）ができていた。",
+      "stem_ruby": [
+        {
+          "text": "人"
+        },
+        {
+          "text": "気"
+        },
+        {
+          "text": "店"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "前"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "開"
+        },
+        {
+          "text": "店"
+        },
+        {
+          "text": "待"
+        },
+        {
+          "text": "ち"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "長"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "き"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "列",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "帯"
+        },
+        {
+          "key": "2",
+          "text_jp": "線"
+        },
+        {
+          "key": "3",
+          "text_jp": "列"
+        },
+        {
+          "key": "4",
+          "text_jp": "壁"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2025-T07#24",
+        "2017-T12#18"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. 列.\nTham chiếu: 2025-T07#24 ← 2017-T12#18.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "帯",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "線",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "列",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "壁",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2025-T07#24."
+      ]
+    },
+    {
+      "id": "final-review-q-2025-T07-29",
+      "type": "practice",
+      "subtype": "synonym_mcq",
+      "question_number": 38,
+      "stem_jp": "日本に来てから、もう一週間＿たちました＿。",
+      "stem_ruby": [
+        {
+          "text": "日"
+        },
+        {
+          "text": "本"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "来"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "か"
+        },
+        {
+          "text": "ら"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "も"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "一"
+        },
+        {
+          "text": "週"
+        },
+        {
+          "text": "間"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "ち"
+        },
+        {
+          "text": "ま"
+        },
+        {
+          "text": "し"
+        },
+        {
+          "text": "た"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "たちました",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "待ちました"
+        },
+        {
+          "key": "2",
+          "text_jp": "続けました"
+        },
+        {
+          "key": "3",
+          "text_jp": "休みました"
+        },
+        {
+          "key": "4",
+          "text_jp": "過ぎました"
+        }
+      ],
+      "correct_answer": "4",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2025-T07#29",
+        "2014-T07#28"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 4. 過ぎました.\nTham chiếu: 2025-T07#29 ← 2014-T07#28.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "待ちました",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "続けました",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "休みました",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "過ぎました",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2025-T07#29."
+      ]
+    },
+    {
+      "id": "final-review-q-2025-T12-18",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 39,
+      "stem_jp": "彼は面白い（　）を言う人だ。",
+      "stem_ruby": [
+        {
+          "text": "彼"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "面"
+        },
+        {
+          "text": "白"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "言"
+        },
+        {
+          "text": "う"
+        },
+        {
+          "text": "人"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "冗談",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "感想"
+        },
+        {
+          "key": "2",
+          "text_jp": "文句"
+        },
+        {
+          "key": "3",
+          "text_jp": "冗談"
+        },
+        {
+          "key": "4",
+          "text_jp": "自慢"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2025-T12#18",
+        "2011-T12#19"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. 冗談.\nTham chiếu: 2025-T12#18 ← 2011-T12#19.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "感想",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "文句",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "冗談",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "自慢",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2025-T12#18."
+      ]
+    },
+    {
+      "id": "final-review-q-2026-T07-12",
+      "type": "practice",
+      "subtype": "kanji_writing_mcq",
+      "question_number": 40,
+      "stem_jp": "プレゼントを早く＿つつんで＿ください。",
+      "stem_ruby": [
+        {
+          "text": "プ"
+        },
+        {
+          "text": "レ"
+        },
+        {
+          "text": "ゼ"
+        },
+        {
+          "text": "ン"
+        },
+        {
+          "text": "ト"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "早"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "つ"
+        },
+        {
+          "text": "つ"
+        },
+        {
+          "text": "ん"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "つつんで",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "運んで"
+        },
+        {
+          "key": "2",
+          "text_jp": "結んで"
+        },
+        {
+          "key": "3",
+          "text_jp": "包んで"
+        },
+        {
+          "key": "4",
+          "text_jp": "選んで"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2026-T07#12",
+        "2013-T12#11"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. 包んで.\nTham chiếu: 2026-T07#12 ← 2013-T12#11.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "運んで",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "結んで",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "包んで",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "選んで",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2026-T07#12."
+      ]
+    },
+    {
+      "id": "final-review-q-2026-T07-17",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 41,
+      "stem_jp": "最近、洗濯機の（　）が悪くて困っている。",
+      "stem_ruby": [
+        {
+          "text": "最"
+        },
+        {
+          "text": "近"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "洗"
+        },
+        {
+          "text": "濯"
+        },
+        {
+          "text": "機"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "悪"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "困"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "調子",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "環境"
+        },
+        {
+          "key": "2",
+          "text_jp": "調子"
+        },
+        {
+          "key": "3",
+          "text_jp": "事情"
+        },
+        {
+          "key": "4",
+          "text_jp": "都合"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2026-T07#17",
+        "2013-T12#15"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. 調子.\nTham chiếu: 2026-T07#17 ← 2013-T12#15.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "環境",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "調子",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "事情",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "都合",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2026-T07#17."
+      ]
+    },
+    {
+      "id": "final-review-q-2026-T07-21",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 42,
+      "stem_jp": "自転車に乗るときは、ハンドルを（　）握ってください。",
+      "stem_ruby": [
+        {
+          "text": "自"
+        },
+        {
+          "text": "転"
+        },
+        {
+          "text": "車"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "乗"
+        },
+        {
+          "text": "る"
+        },
+        {
+          "text": "と"
+        },
+        {
+          "text": "き"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "ハ"
+        },
+        {
+          "text": "ン"
+        },
+        {
+          "text": "ド"
+        },
+        {
+          "text": "ル"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "（"
+        },
+        {
+          "text": "　"
+        },
+        {
+          "text": "）"
+        },
+        {
+          "text": "握"
+        },
+        {
+          "text": "っ"
+        },
+        {
+          "text": "て"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "だ"
+        },
+        {
+          "text": "さ"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "しっかり",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ぴったり"
+        },
+        {
+          "key": "2",
+          "text_jp": "しっかり"
+        },
+        {
+          "key": "3",
+          "text_jp": "はっきり"
+        },
+        {
+          "key": "4",
+          "text_jp": "うっかり"
+        }
+      ],
+      "correct_answer": "2",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2026-T07#21",
+        "2011-T12#25"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 2. しっかり.\nTham chiếu: 2026-T07#21 ← 2011-T12#25.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ぴったり",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "しっかり",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "3",
+          "text_jp": "はっきり",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "4",
+          "text_jp": "うっかり",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2026-T07#21."
+      ]
+    },
+    {
+      "id": "final-review-q-2026-T07-28",
+      "type": "practice",
+      "subtype": "synonym_mcq",
+      "question_number": 43,
+      "stem_jp": "このくつは、＿サイズ＿が合わない。",
+      "stem_ruby": [
+        {
+          "text": "こ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "つ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "サ"
+        },
+        {
+          "text": "イ"
+        },
+        {
+          "text": "ズ"
+        },
+        {
+          "text": "＿"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "合"
+        },
+        {
+          "text": "わ"
+        },
+        {
+          "text": "な"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "stem_gloss_vi": "",
+      "target": "サイズ",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "色"
+        },
+        {
+          "key": "2",
+          "text_jp": "重さ"
+        },
+        {
+          "key": "3",
+          "text_jp": "大きさ"
+        },
+        {
+          "key": "4",
+          "text_jp": "形"
+        }
+      ],
+      "correct_answer": "3",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "historical_answer_source": "official",
+      "exam_refs": [
+        "2026-T07#28",
+        "2013-T07#26"
+      ],
+      "reuse_type": "C_cung_tu_va_bo_PA_cau_moi",
+      "explanation": "Câu luyện tập biên soạn (không phải đề gốc).\nĐáp án: 3. 大きさ.\nTham chiếu: 2026-T07#28 ← 2013-T07#26.\nNguồn đáp án câu gốc (tham khảo): official.",
+      "explanation_source": "compiled",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "色",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "2",
+          "text_jp": "重さ",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        },
+        {
+          "key": "3",
+          "text_jp": "大きさ",
+          "status": "correct",
+          "reason_vi": "Đáp án biên soạn."
+        },
+        {
+          "key": "4",
+          "text_jp": "形",
+          "status": "wrong",
+          "reason_vi": "Không phải đáp án."
+        }
+      ],
+      "answer_details": [],
+      "source_notes": [
+        "Câu luyện tập biên soạn; không chấm theo key đề gốc.",
+        "Tham chiếu lịch sử: 2026-T07#28."
+      ]
+    }
+  ]
+}

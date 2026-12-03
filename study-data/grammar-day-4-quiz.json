@@ -1,0 +1,3163 @@
+{
+  "schema_version": "1.0",
+  "document_id": "grammar-day-4-quiz",
+  "title": "Ngày 4 - Luyện mẫu ngữ pháp",
+  "type": "practice",
+  "level": "N3",
+  "item_count": 50,
+  "gradable": true,
+  "produced_at": "2026-12-03T14:37:50.344866+00:00",
+  "producer": "scripts/build-grammar-day-4.py",
+  "items": [
+    {
+      "id": "grammar-day-4-q-01",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 1,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Cho dù … thì",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ても/でも",
+      "explanation": "Câu biên soạn · mẫu ても/でも · Cho dù … thì.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-02",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 2,
+      "stem_jp": "勉強した（　）、テストは合格しなかった。",
+      "stem_ruby": [
+        {
+          "text": "勉強した（　）、テストは合格しなかった。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: nhưng",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "のに"
+        },
+        {
+          "key": "2",
+          "text_jp": "ので"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ても"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "でも/けれども/だが",
+      "explanation": "Câu biên soạn · mẫu でも/けれども/だが · nhưng.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "のに",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ても",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-03",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 3,
+      "stem_jp": "妹に部屋を掃除（　）もらった。",
+      "stem_ruby": [
+        {
+          "text": "妹に部屋を掃除（　）もらった。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: (ai) làm cho mình",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "して"
+        },
+        {
+          "key": "2",
+          "text_jp": "した"
+        },
+        {
+          "key": "3",
+          "text_jp": "する"
+        },
+        {
+          "key": "4",
+          "text_jp": "させ"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "てくれる/てくださる",
+      "explanation": "Câu biên soạn · mẫu てくれる/てくださる · (ai) làm cho mình.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "して",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "した",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "する",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "させ",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-04",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 4,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Làm hết / lỡ làm mất rồi",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "てしまう/ちゃう",
+      "explanation": "Câu biên soạn · mẫu てしまう/ちゃう · Làm hết / lỡ làm mất rồi.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-05",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 5,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Có vẻ, sắp",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "そうだ 様態",
+      "explanation": "Câu biên soạn · mẫu そうだ 様態 · Có vẻ, sắp.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-06",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 6,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: bắt/ cho phép",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "させる 使役",
+      "explanation": "Câu biên soạn · mẫu させる 使役 · bắt/ cho phép.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-07",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 7,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: chỉ",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "だけ(で)",
+      "explanation": "Câu biên soạn · mẫu だけ(で) · chỉ.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-08",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 8,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: thử",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "てみる",
+      "explanation": "Câu biên soạn · mẫu てみる · thử.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-09",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 9,
+      "stem_jp": "妹に部屋を掃除（　）もらった。",
+      "stem_ruby": [
+        {
+          "text": "妹に部屋を掃除（　）もらった。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: được (ai) làm cho",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "して"
+        },
+        {
+          "key": "2",
+          "text_jp": "した"
+        },
+        {
+          "key": "3",
+          "text_jp": "する"
+        },
+        {
+          "key": "4",
+          "text_jp": "させ"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "てもらう/ていただく",
+      "explanation": "Câu biên soạn · mẫu てもらう/ていただく · được (ai) làm cho.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "して",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "した",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "する",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "させ",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-10",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 10,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: dần/ đi/ đến",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ていく/てくる",
+      "explanation": "Câu biên soạn · mẫu ていく/てくる · dần/ đi/ đến.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-11",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 11,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: vì vậy/ thế là",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "それで/そこで/すると",
+      "explanation": "Câu biên soạn · mẫu それで/そこで/すると · vì vậy/ thế là.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-12",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 12,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Vì là anh A vốn là người…nên chắc là sẽ..",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "だから/したがって",
+      "explanation": "Câu biên soạn · mẫu だから/したがって · Vì là anh A vốn là người…nên chắc là sẽ...",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-13",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 13,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: nếu là",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "なら",
+      "explanation": "Câu biên soạn · mẫu なら · nếu là.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-14",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 14,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: động từ tôn kính đặc biệt",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "尊敬動詞",
+      "explanation": "Câu biên soạn · mẫu 尊敬動詞 · động từ tôn kính đặc biệt.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-15",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 15,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Biến đổi khả năng, thói quen",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ようになる",
+      "explanation": "Câu biên soạn · mẫu ようになる · Biến đổi khả năng, thói quen.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-16",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 16,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Cố gắng duy trì làm V",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ようにする",
+      "explanation": "Câu biên soạn · mẫu ようにする · Cố gắng duy trì làm V.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-17",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 17,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Cố gắng làm",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "として",
+      "explanation": "Câu biên soạn · mẫu として · Cố gắng làm.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-18",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 18,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: nhưng/ thế mà",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "しかし/ところが",
+      "explanation": "Câu biên soạn · mẫu しかし/ところが · nhưng/ thế mà.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-19",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 19,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Trong lúc",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "うちに",
+      "explanation": "Câu biên soạn · mẫu うちに · Trong lúc.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-20",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 20,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Nhờ có…",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "おかげで",
+      "explanation": "Câu biên soạn · mẫu おかげで · Nhờ có….",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-21",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 21,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Mong muốn ( của người thứ 3)",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "たがる/がる",
+      "explanation": "Câu biên soạn · mẫu たがる/がる · Mong muốn ( của người thứ 3).",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-22",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 22,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Bởi ai đó",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "によって/により",
+      "explanation": "Câu biên soạn · mẫu によって/により · Bởi ai đó.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-23",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 23,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Kiểu như là / có vẻ như",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "みたい",
+      "explanation": "Câu biên soạn · mẫu みたい · Kiểu như là / có vẻ như.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-24",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 24,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: 〜より",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "に比べて",
+      "explanation": "Câu biên soạn · mẫu に比べて · 〜より.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-25",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 25,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Quyết định",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ことにする",
+      "explanation": "Câu biên soạn · mẫu ことにする · Quyết định.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-26",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 26,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: PHẢI LÀM~",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ないと",
+      "explanation": "Câu biên soạn · mẫu ないと · PHẢI LÀM~.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-27",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 27,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: nghe nói/ gọi là",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "という/って 伝聞",
+      "explanation": "Câu biên soạn · mẫu という/って 伝聞 · nghe nói/ gọi là.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-28",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 28,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: mà KHÔNG~",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ず(に)/ないで",
+      "explanation": "Câu biên soạn · mẫu ず(に)/ないで · mà KHÔNG~.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-29",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 29,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: ~ Vừa mới...",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ばかり",
+      "explanation": "Câu biên soạn · mẫu ばかり · ~ Vừa mới....",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-30",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 30,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: đã từng/ có thể",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ことがある/ことができる",
+      "explanation": "Câu biên soạn · mẫu ことがある/ことができる · đã từng/ có thể.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-31",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 31,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Vì",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ため(に) 原因",
+      "explanation": "Câu biên soạn · mẫu ため(に) 原因 · Vì.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-32",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 32,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: để",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ために(目的)",
+      "explanation": "Câu biên soạn · mẫu ために(目的) · để.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-33",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 33,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Dự định làm V",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "つもり",
+      "explanation": "Câu biên soạn · mẫu つもり · Dự định làm V.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-34",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 34,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: quá",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "すぎる",
+      "explanation": "Câu biên soạn · mẫu すぎる · quá.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-35",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 35,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: ~ Chắc là...",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "はずだ",
+      "explanation": "Câu biên soạn · mẫu はずだ · ~ Chắc là....",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-36",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 36,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: theo/ cùng với",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "に従って/につれて",
+      "explanation": "Câu biên soạn · mẫu に従って/につれて · theo/ cùng với.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-37",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 37,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: xin phép được",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "させていただく",
+      "explanation": "Câu biên soạn · mẫu させていただく · xin phép được.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-38",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 38,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: để (không tự ý)",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ように(目的)",
+      "explanation": "Câu biên soạn · mẫu ように(目的) · để (không tự ý).",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-39",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 39,
+      "stem_jp": "勉強した（　）、テストは合格しなかった。",
+      "stem_ruby": [
+        {
+          "text": "勉強した（　）、テストは合格しなかった。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: vậy mà",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "のに"
+        },
+        {
+          "key": "2",
+          "text_jp": "ので"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ても"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "のに 逆接",
+      "explanation": "Câu biên soạn · mẫu のに 逆接 · vậy mà.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "のに",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ても",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-40",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 40,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: sau khi",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "てから",
+      "explanation": "Câu biên soạn · mẫu てから · sau khi.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-41",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 41,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: 簡単に〜できる",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "やすい/にくい",
+      "explanation": "Câu biên soạn · mẫu やすい/にくい · 簡単に〜できる.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-42",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 42,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: động từ khiêm nhường đặc biệt",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "謙譲動詞",
+      "explanation": "Câu biên soạn · mẫu 謙譲動詞 · động từ khiêm nhường đặc biệt.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-43",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 43,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Biết đâu / có lẽ",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "かもしれない",
+      "explanation": "Câu biên soạn · mẫu かもしれない · Biết đâu / có lẽ.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-44",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 44,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Quyết định",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "ことにしている/ようにしている",
+      "explanation": "Câu biên soạn · mẫu ことにしている/ようにしている · Quyết định.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-45",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 45,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Làm V cũng được / không cần làm",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "てもいい/てもかまわない",
+      "explanation": "Câu biên soạn · mẫu てもいい/てもかまわない · Làm V cũng được / không cần làm.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-46",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 46,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: bị bắt làm",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "させられる 使役受身",
+      "explanation": "Câu biên soạn · mẫu させられる 使役受身 · bị bắt làm.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-47",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 47,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Tại…, về mặt…",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "において/における",
+      "explanation": "Câu biên soạn · mẫu において/における · Tại…, về mặt….",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-48",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 48,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Không giống như",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "に対して",
+      "explanation": "Câu biên soạn · mẫu に対して · Không giống như.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-49",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 49,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Mỗi lần",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "たびに",
+      "explanation": "Câu biên soạn · mẫu たびに · Mỗi lần.",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "grammar-day-4-q-50",
+      "type": "practice",
+      "subtype": "vocab_mcq",
+      "question_number": 50,
+      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "stem_ruby": [
+        {
+          "text": "雨が降っている（　）、サッカーをします。"
+        }
+      ],
+      "stem_gloss_vi": "Luyện mẫu: Tại vì… (kết quả xấu)",
+      "target": "（　）",
+      "choices": [
+        {
+          "key": "1",
+          "text_jp": "ても"
+        },
+        {
+          "key": "2",
+          "text_jp": "のに"
+        },
+        {
+          "key": "3",
+          "text_jp": "から"
+        },
+        {
+          "key": "4",
+          "text_jp": "ので"
+        }
+      ],
+      "correct_answer": "1",
+      "answer_source": "ai_compiled",
+      "content_origin": "compiled_practice",
+      "pattern_ref": "せいで/せいか",
+      "explanation": "Câu biên soạn · mẫu せいで/せいか · Tại vì… (kết quả xấu).",
+      "choice_analyses": [
+        {
+          "key": "1",
+          "text_jp": "ても",
+          "status": "correct",
+          "reason_vi": "Phù hợp mẫu ôn."
+        },
+        {
+          "key": "2",
+          "text_jp": "のに",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "3",
+          "text_jp": "から",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        },
+        {
+          "key": "4",
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "Không khớp mẫu trọng điểm."
+        }
+      ]
+    }
+  ]
+}
