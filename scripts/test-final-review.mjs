@@ -166,3 +166,10 @@ assert.equal((html.match(/Xem ví dụ và giải thích/g) || []).length, data.
 const presentation = read('study-render.js');
 assert.ok(presentation.includes('learningExplanation'));
 assert.ok(presentation.includes('item.content_source_label && !examPrepItem(item)'));
+
+const prepPage = read('exam-prep.html');
+assert.equal((prepPage.match(/class="row" href=/g)||[]).length,11);
+for(const m of prepBlock.matchAll(/href: '([^']+)'/g)) assert.ok(prepPage.includes(`href="${m[1]}"`));
+assert.ok(read('settings.html').includes('href="./exam-prep.html"'));
+assert.ok(read('sw.js').includes("'./exam-prep.html'"));
+assert.ok(!study.includes('filterStudy(EXAM_PREP_MATERIALS, search.value)'));

@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=73';
+} from './study-storage.js?v=74';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=73';
+} from './study-render.js?v=74';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=73';
+} from './study-session.js?v=74';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=73';
+} from './study-flash.js?v=74';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -219,6 +219,8 @@ export const EXAM_PREP_MATERIALS = [{
   section: 'Ôn tủ trước thi',
   href: './study.html#grammar-day-4-quiz',
 }];
+
+const EXAM_PREP_TOPIC_IDS = new Set(['grammar-day-4','grammar-day-4-quiz','final-review-quiz','kanji-day-1-quiz','vocab-day-2-quiz','usage-day-3-quiz','synonym-day-3-quiz']);
 
 const EXAM_PREP_QUIZ_LINKS = {
   'final-review-quiz': './exam-final-review.html',
@@ -733,42 +735,6 @@ async function startStudy() {
   };
   const renderCatalog = matches => {
     const nodes = [];
-    const materials = groupFilter === 'all' ? filterStudy(EXAM_PREP_MATERIALS, search.value) : [];
-    if (materials.length) {
-      const section = el('section', '', 'study-group');
-      section.setAttribute('aria-labelledby', 'study-exam-prep-title');
-      const heading = el('h2', 'Ôn tủ trước thi', 'study-group-heading');
-      heading.id = 'study-exam-prep-title';
-      const grid = el('div', '', 'study-group-list grammar-list');
-      for (const material of materials) {
-        const unit = material.unit || 'câu';
-        const badge = material.badge || 'Tài liệu ôn nhanh';
-        const countLabel = material.count != null ? `${material.count} ${unit} · ${badge}` : badge;
-        if (material.comingSoon) {
-          const card = el('div', '', 'grammar-card study-topic study-topic-soon');
-          card.setAttribute('aria-disabled', 'true');
-          card.append(
-            el('span', countLabel, 'grammar-number'),
-            el('h2', material.title),
-            el('p', material.description),
-            el('span', 'Chờ file đề →', 'study-open'),
-          );
-          grid.append(card);
-          continue;
-        }
-        const link = el('a', '', 'grammar-card study-topic');
-        link.href = material.href;
-        link.append(
-          el('span', countLabel, 'grammar-number'),
-          el('h2', material.title),
-          el('p', material.description),
-          el('span', 'Mở tài liệu →', 'study-open'),
-        );
-        grid.append(link);
-      }
-      section.append(heading, grid);
-      nodes.push(section);
-    }
     if (groupFilter === 'all' && !search.value.trim()) {
       if (collectionsError) {
         const box = el('div', '', 'study-collection-error');
@@ -784,7 +750,7 @@ async function startStudy() {
     }
     for (const group of STUDY_GROUPS) {
       if (groupFilter !== 'all' && groupFilter !== group.id) continue;
-      const groupTopics = matches.filter(item => topicGroupId(item) === group.id);
+      const groupTopics = matches.filter(item => !EXAM_PREP_TOPIC_IDS.has(item.id) && topicGroupId(item) === group.id);
       if (!groupTopics.length) continue;
       const section = el('section', '', 'study-group');
       section.setAttribute('aria-labelledby', 'study-group-' + group.id);
@@ -798,7 +764,7 @@ async function startStudy() {
       nodes.push(section);
     }
     list.replaceChildren(...nodes);
-    return materials.length;
+    return 0;
   };
   const renderCollectionView = () => {
     hideStudyChrome();
@@ -1114,7 +1080,7 @@ async function startStudy() {
       search.placeholder = topic ? 'Tìm tiếng Nhật hoặc nghĩa tiếng Việt…' : 'Tìm tài liệu hoặc nhóm…';
       if (topic) {
         const packBack = resolvePackReturn(topic.id, collections);
-        const reviewBack = EXAM_PREP_QUIZ_LINKS[topic.id] || '';
+        const reviewBack = EXAM_PREP_QUIZ_LINKS[topic.id] || (EXAM_PREP_TOPIC_IDS.has(topic.id) ? './exam-prep.html' : '');
         const reviewBackLabel = ({
           'final-review-quiz': 'Về Tổng ôn trước giờ thi',
           'kanji-day-1-quiz': 'Về Ngày 1 - Trắc nghiệm kanji',
@@ -1129,7 +1095,7 @@ async function startStudy() {
             ? 'Về thư mục tổng hợp'
             : reviewBackLabel || (reviewBack ? 'Về tài liệu ôn tủ' : 'Về danh mục tài liệu'),
         );
-        const crumbs = [{ label: 'Tài liệu ôn tập', href: '#' }];
+        const crumbs = [EXAM_PREP_TOPIC_IDS.has(topic.id) ? { label: 'Ôn tủ trước thi', href: './exam-prep.html' } : { label: 'Tài liệu ôn tập', href: '#' }];
         if (packBack) {
           const parsed = parseStudyHash(packBack);
           const collection = collections.find(item => item.id === parsed.collectionId);
