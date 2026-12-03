@@ -287,7 +287,7 @@ node scripts/test-public-data-hygiene.mjs
 
 Tạo lại dữ liệu: `python3 scripts/build-grammar-day-4.py` (Ngày 4) và `python3 scripts/build-final-review.py` (Tổng ôn; áp overlay `scripts/data/final-review-curation.json` theo ID lên dữ liệu đã biên dịch).
 
-Workflow [`pages.yml`](.github/workflows/pages.yml) là nguồn xác định các bước CI đang chạy; không phải mọi script có trong repo đều đã được gắn vào workflow.
+Workflow [`pages.yml`](.github/workflows/pages.yml) kiểm tra và deploy từ main; [`validate-pr.yml`](.github/workflows/validate-pr.yml) chạy cùng các bước validation trên PR vào main, không deploy. Release 71 bỏ lựa chọn/kết quả cũ của 50 câu Ngày 4 và 35 câu Tổng ôn đã đổi nội dung hoặc thứ tự phương án; giữ 8 câu Tổng ôn không đổi, các bộ đề khác và trạng thái Đã nhớ.
 
 ### Kiểm tra giao diện khi thay đổi tính năng
 

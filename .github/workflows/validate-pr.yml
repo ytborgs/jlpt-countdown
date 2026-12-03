@@ -1,0 +1,60 @@
+name: Validate pull request
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: validate-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Validate study-data
+        run: node scripts/validate-study-data.mjs
+      - name: Syntax-check study modules
+        run: |
+          node --check study.js
+          node --check study-storage.js
+          node --check study-session.js
+          node --check study-render.js
+          node --check study-flash.js
+          node --check grammar.js
+          node --check release.js
+          node --check sw.js
+          node --check register-sw.js
+          node --check exam-final-review.js
+          node --check exam-final-review-sync.js
+      - name: Check asset version consistency
+        run: node scripts/check-asset-versions.mjs
+      - name: Theme preference regression
+        run: node scripts/test-theme.mjs
+      - name: Module upgrade A→B contract
+        run: node scripts/test-module-upgrade.mjs
+      - name: Storage merge smoke test
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-storage-merge.mjs
+      - name: Star rearrange acceptance
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-star-rearrange.mjs
+      - name: Collections navigation contract
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-collections-nav.mjs
+      - name: Kanji day 1 quiz regression
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-kanji-day-1.mjs
+      - name: Vocab day 2 review sheet
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-vocab-day-2.mjs
+      - name: Synonym day 3 review sheet
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-synonym-day-3.mjs
+      - name: Day 3 usage + synonym MCQ
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-day-3-mcq.mjs
+      - name: Final review (Tổng ôn)
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-final-review.mjs
+      - name: Grammar day 4
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-grammar-day-4.mjs
+      - name: Exam stats Day 1–3 lists
+        run: node scripts/test-exam-stats-day-1-3.mjs
+      - name: Public data hygiene
+        run: node scripts/test-public-data-hygiene.mjs

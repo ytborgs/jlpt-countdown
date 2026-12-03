@@ -1146,7 +1146,7 @@
           "key": "1",
           "text_jp": "買ったら",
           "status": "wrong",
-          "reason_vi": "～たら nghĩa là sau khi mua xong; chọn cửa hàng sau khi đã mua là vô lý."
+          "reason_vi": "Ở đây lời khuyên chọn cửa hàng được đưa ra trước khi mua; 買うなら tự nhiên hơn. ～たら cũng có thể diễn tả điều kiện giả định."
         },
         {
           "key": "2",
@@ -1690,7 +1690,7 @@
       "choices": [
         {
           "key": "1",
-          "text_jp": "まえに"
+          "text_jp": "ばかり"
         },
         {
           "key": "2",
@@ -1714,9 +1714,9 @@
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "まえに",
+          "text_jp": "ばかり",
           "status": "wrong",
-          "reason_vi": "～前に chỉ gắn Vる (溶ける前に); 溶けないまえに sai ngữ pháp."
+          "reason_vi": "～ばかり không biểu thị khoảng thời gian tranh thủ trước khi đá tan."
         },
         {
           "key": "2",
@@ -1728,7 +1728,7 @@
           "key": "3",
           "text_jp": "たびに",
           "status": "wrong",
-          "reason_vi": "～たびに = mỗi lần; không gắn với Vない và không hợp nghĩa."
+          "reason_vi": "～たびに diễn tả sự việc lặp lại mỗi lần; không phù hợp với yêu cầu uống trước khi đá tan."
         },
         {
           "key": "4",
@@ -2575,7 +2575,7 @@
         },
         {
           "key": "2",
-          "text_jp": "しなくて"
+          "text_jp": "したまま"
         },
         {
           "key": "3",
@@ -2601,15 +2601,15 @@
         },
         {
           "key": "2",
-          "text_jp": "しなくて",
+          "text_jp": "したまま",
           "status": "wrong",
-          "reason_vi": "～なくて chỉ nguyên nhân (vì không…); câu cần nghĩa 'không làm A mà làm B' nên dùng ～ずに."
+          "reason_vi": "～たまま diễn tả trạng thái giữ nguyên sau hành động; không phù hợp với ý không bàn bạc với ai."
         },
         {
           "key": "3",
           "text_jp": "してから",
           "status": "wrong",
-          "reason_vi": "誰にも đi với phủ định; 'sau khi bàn với không ai' sai."
+          "reason_vi": "～てから diễn tả làm A rồi mới B; trái với ý tự quyết định mà không bàn bạc."
         },
         {
           "key": "4",
@@ -2936,7 +2936,7 @@
       "choices": [
         {
           "key": "1",
-          "text_jp": "ように"
+          "text_jp": "うちに"
         },
         {
           "key": "2",
@@ -2960,9 +2960,9 @@
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ように",
+          "text_jp": "うちに",
           "status": "wrong",
-          "reason_vi": "～ように(目的) dùng với động từ không ý chí/thể khả năng (入れるように); với 入る ý chí thì dùng ために."
+          "reason_vi": "～うちに chỉ thời gian hoặc trạng thái đang duy trì, không diễn tả mục tiêu vào đại học trong câu này."
         },
         {
           "key": "2",
@@ -2974,7 +2974,7 @@
           "key": "3",
           "text_jp": "ために",
           "status": "correct",
-          "reason_vi": "入る là động từ ý chí, cùng chủ ngữ với 勉強している → ために."
+          "reason_vi": "Việc vào đại học là mục tiêu chủ động của người học; ～ために diễn tả mục đích của việc học mỗi ngày."
         },
         {
           "key": "4",
@@ -3519,7 +3519,7 @@
           "key": "1",
           "text_jp": "ために",
           "status": "wrong",
-          "reason_vi": "～ために(目的) không gắn với thể khả năng; 読めるために sai."
+          "reason_vi": "Ở đây người thêm furigana muốn tạo điều kiện để mọi người có thể đọc; ～ように tự nhiên hơn để diễn tả trạng thái mong muốn. Không phải mọi kết hợp thể khả năng với ために đều sai."
         },
         {
           "key": "2",

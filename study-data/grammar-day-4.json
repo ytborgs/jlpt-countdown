@@ -861,8 +861,8 @@
       "usage": "Tiếp nhận chủ đề hoặc thông tin từ người kia rồi đưa lời khuyên, ý kiến. Vるなら: nếu định làm A thì B (B có thể xảy ra trước A).",
       "example_jp": "A：京都へ行きたいんです。B：京都なら、秋がいちばんきれいですよ。",
       "example_vi": "A: Tôi muốn đi Kyoto. B: Nếu là Kyoto thì mùa thu đẹp nhất đấy.",
-      "distinction_vi": "なぜなら = 'bởi vì' (giải thích lý do), không phải điều kiện. ～たら: A xong rồi mới B. Vるなら: lời khuyên áp dụng trước khi A xảy ra.",
-      "note": "Phân biệt: なぜなら = 'bởi vì' (giải thích lý do), không phải điều kiện. ～たら: A xong rồi mới B. Vるなら: lời khuyên áp dụng trước khi A xảy ra. · Cặp dễ nhầm theo thống kê đề: ても/でも",
+      "distinction_vi": "なぜなら = 'bởi vì' (giải thích lý do), không phải điều kiện. ～たら diễn tả điều kiện hoặc thời điểm sau khi A xảy ra; không nhất thiết A đã xảy ra trên thực tế. Vるなら phù hợp khi đưa lời khuyên trước khi A xảy ra.",
+      "note": "Phân biệt: なぜなら = 'bởi vì' (giải thích lý do), không phải điều kiện. ～たら diễn tả điều kiện hoặc thời điểm sau khi A xảy ra; không nhất thiết A đã xảy ra trên thực tế. Vるなら phù hợp khi đưa lời khuyên trước khi A xảy ra. · Cặp dễ nhầm theo thống kê đề: ても/でも",
       "pattern_ruby": [
         {
           "text": "～なら"
@@ -1280,8 +1280,8 @@
       "usage": "1) Làm B khi trạng thái A còn kéo dài, trước khi A thay đổi (若いうちに、冷めないうちに). 2) Trong khi đang A thì B thay đổi lúc nào không hay (話しているうちに).",
       "example_jp": "若いうちに、いろいろな国へ行っておきたい。",
       "example_vi": "Tôi muốn đi nhiều nước khi còn trẻ.",
-      "distinction_vi": "～間(あいだ): suốt khoảng thời gian; ～間に: một thời điểm trong khoảng đó (không mang ý 'tranh thủ'). ～前に: trước khi (gắn Vる, không gắn Vない).",
-      "note": "Phân biệt: ～間(あいだ): suốt khoảng thời gian; ～間に: một thời điểm trong khoảng đó (không mang ý 'tranh thủ'). ～前に: trước khi (gắn Vる, không gắn Vない).",
+      "distinction_vi": "～間(あいだ): suốt khoảng thời gian; ～間に: một thời điểm trong khoảng đó. ～前に thường dùng Vる để chỉ trước khi một việc xảy ra; ～うちに nhấn mạnh tranh thủ khi trạng thái còn duy trì.",
+      "note": "Phân biệt: ～間(あいだ): suốt khoảng thời gian; ～間に: một thời điểm trong khoảng đó. ～前に thường dùng Vる để chỉ trước khi một việc xảy ra; ～うちに nhấn mạnh tranh thủ khi trạng thái còn duy trì.",
       "pattern_ruby": [
         {
           "text": "～うちに"
@@ -1877,8 +1877,8 @@
       "usage": "Diễn tả trạng thái không làm A khi làm B. ～ずに mang sắc thái văn viết hơn ～ないで.",
       "example_jp": "今朝は朝ご飯を食べずに家を出た。",
       "example_vi": "Sáng nay tôi ra khỏi nhà mà không ăn sáng.",
-      "distinction_vi": "する → せずに (không có しずに). ～なくて: chỉ nguyên nhân (来なくて心配した). ～ないで còn dùng để nhờ 'đừng'.",
-      "note": "Phân biệt: する → せずに (không có しずに). ～なくて: chỉ nguyên nhân (来なくて心配した). ～ないで còn dùng để nhờ 'đừng'.",
+      "distinction_vi": "する → せずに (không có しずに). ～なくて có thể biểu thị nguyên nhân hoặc nối các trạng thái phủ định; ～ずに／～ないで thường dùng khi làm B mà không làm A. ～ないで còn dùng để nhờ 'đừng'.",
+      "note": "Phân biệt: する → せずに (không có しずに). ～なくて có thể biểu thị nguyên nhân hoặc nối các trạng thái phủ định; ～ずに／～ないで thường dùng khi làm B mà không làm A. ～ないで còn dùng để nhờ 'đừng'.",
       "pattern_ruby": [
         {
           "text": "～ず（に）／～ないで"
@@ -2147,8 +2147,8 @@
       "usage": "Mục đích do chủ thể chủ động hướng tới; vế trước và vế sau thường cùng chủ ngữ, động từ phía trước là động từ ý chí.",
       "example_jp": "家を買うために、毎月貯金している。",
       "example_vi": "Để mua nhà, tôi tiết kiệm tiền mỗi tháng.",
-      "distinction_vi": "～ように(目的): dùng với Vない, thể khả năng, động từ không ý chí (聞こえる・分かる) hoặc khác chủ ngữ (mẫu 38).",
-      "note": "Phân biệt: ～ように(目的): dùng với Vない, thể khả năng, động từ không ý chí (聞こえる・分かる) hoặc khác chủ ngữ (mẫu 38). · Cặp dễ nhầm theo thống kê đề: ように(目的)",
+      "distinction_vi": "～ように (mục đích) thường nhấn mạnh trạng thái hoặc khả năng cần đạt, như 入れるように; ～ために thường nhấn mạnh mục tiêu chủ động. Cần xét ngữ cảnh và chủ thể, không chỉ dựa vào loại động từ.",
+      "note": "Phân biệt: ～ように (mục đích) thường nhấn mạnh trạng thái hoặc khả năng cần đạt, như 入れるように; ～ために thường nhấn mạnh mục tiêu chủ động. Cần xét ngữ cảnh và chủ thể, không chỉ dựa vào loại động từ. · Cặp dễ nhầm theo thống kê đề: ように(目的)",
       "pattern_ruby": [
         {
           "text": "～ために（"
@@ -2551,8 +2551,8 @@
       "usage": "Mục đích hướng tới một trạng thái: thường gắn với thể khả năng, động từ không ý chí (聞こえる・見える・分かる) hoặc Vない.",
       "example_jp": "後ろの席の人にも聞こえるように、大きな声で話してください。",
       "example_vi": "Hãy nói to để người ngồi phía sau cũng nghe được.",
-      "distinction_vi": "～ために(目的): Vる ý chí, cùng chủ ngữ (mẫu 32). Thể khả năng + ために là sai.",
-      "note": "Phân biệt: ～ために(目的): Vる ý chí, cùng chủ ngữ (mẫu 32). Thể khả năng + ために là sai.",
+      "distinction_vi": "～ために thường nhấn mạnh mục tiêu chủ động; ～ように thường nhấn mạnh trạng thái hoặc khả năng cần đạt. Không nên coi thể khả năng đứng trước ために là sai trong mọi ngữ cảnh.",
+      "note": "Phân biệt: ～ために thường nhấn mạnh mục tiêu chủ động; ～ように thường nhấn mạnh trạng thái hoặc khả năng cần đạt. Không nên coi thể khả năng đứng trước ために là sai trong mọi ngữ cảnh.",
       "pattern_ruby": [
         {
           "text": "～ように（"
@@ -2898,7 +2898,7 @@
       "pattern": "～かもしれない",
       "meaning": "Có lẽ; có thể (khả năng không chắc chắn)",
       "structure": "V／イA（thể thường）＋かもしれない; ナA／N（bỏ だ）＋かもしれない",
-      "usage": "Người nói nêu một khả năng có thể xảy ra, mức chắc chắn thấp (khoảng một nửa).",
+      "usage": "Người nói nêu một khả năng có thể xảy ra nhưng chưa chắc chắn; không biểu thị một xác suất cố định.",
       "example_jp": "熱があるから、明日は学校を休むかもしれない。",
       "example_vi": "Vì bị sốt nên có lẽ mai tôi sẽ nghỉ học.",
       "distinction_vi": "～はずだ／～に違いない: mức chắc chắn cao. Với N／ナA không có だ: 雨かもしれない (không phải 雨だかもしれない).",
