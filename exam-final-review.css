@@ -104,3 +104,23 @@ body {
 .lesson-signals dd { margin:2px 0 0; }
 #sec-listening { margin-top:28px; scroll-margin-top:16px; }
 @media(min-width:900px){ .lesson-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+/* Match Day 1 typography and preserve the unannotated Japanese face for recall. */
+.entry .lemma-words { display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:4px 8px; min-width:0; max-width:100%; line-height:1.75; font-size:22px; }
+.entry .lemma-words > ruby, .entry .lemma-words > span[lang="ja"] { font-weight:700; overflow-wrap:anywhere; }
+.entry .lemma-words > ruby rt { font-size:.61em; font-weight:400; }
+.entry .lemma-words > .lemma-plain { font-weight:400; color:var(--muted); }
+.entry .body { grid-template-columns:minmax(0,1fr) auto; }
+.entry .meaning { overflow-wrap:anywhere; }
+.entry .tag { max-width:100%; overflow-wrap:anywhere; }
+.review-known-toggle input { width:18px; height:18px; margin:0; accent-color:var(--green); }
+@media screen and (max-width:899px) {
+  .entry { grid-template-columns:25px minmax(0,1fr); gap:7px; padding:10px 12px; }
+  .entry .no { font-size:14px; padding-top:12px; }
+  .entry .lemma-words { font-size:28px; }
+  .entry .meaning { font-size:17px; line-height:1.5; }
+  .review-known-toggle { font-size:13px; }
+  .reuse-card h3 { font-size:28px; }
+  .review-example, .lesson-card .lesson-jp { font-size:24px; }
+  .lesson-card p { font-size:17px; }
+}

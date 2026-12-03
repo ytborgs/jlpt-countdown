@@ -178,3 +178,9 @@ assert.equal((html.match(/class="lesson-card"/g)||[]).length,20);
 assert.ok(html.includes('id="sec-listening"'));
 assert.ok(html.includes('料理の味がいいから。'));
 assert.ok(!html.includes('7. Cách ôn'));
+
+const rubyEntries = [...html.matchAll(/<span class="lemma-words"><ruby lang="ja">([^<]+)<rt>[^<]+<\/rt><\/ruby><span class="lemma-plain" lang="ja" aria-hidden="true">([^<]+)<\/span>/g)];
+assert.ok(rubyEntries.length >= 100);
+for (const m of rubyEntries) assert.equal(m[1],m[2]);
+assert.doesNotMatch(html, /<span class="lemma-words"><ruby lang="ja">[^<]+<rt>[^<]+<\/rt><\/ruby><span class=reading>/);
+assert.match(read('exam-final-review.css'), /\.entry \.lemma-words \{ font-size:28px; \}/);
