@@ -26,14 +26,23 @@
       "stt": 1,
       "lemma_jp": "売り切れる",
       "lemma_reading": "うりきれる",
-      "synonym_jp": "全部切れる",
-      "synonym_reading": "ぜんぶきれる",
+      "synonym_jp": "全部売れる",
+      "synonym_reading": "ぜんぶうれる",
       "meaning_vi": "Bán hết",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": false,
       "han_viet": "MẠI THIẾT",
-      "synonym_han_viet": "TOÀN BỘ THIẾT"
+      "synonym_han_viet": "TOÀN BỘ MẠI",
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "全部切れる không diễn đạt bán hết.",
+        "original": {
+          "jp": "全部切れる",
+          "reading": "ぜんぶきれる",
+          "meaning": "Bán hết"
+        }
+      }
     },
     {
       "id": "synonym-day-3-002",
@@ -141,7 +150,7 @@
       "lemma_jp": "ベスト",
       "lemma_reading": "ベスト",
       "synonym_jp": "最も良い",
-      "synonym_reading": "もっとも良い",
+      "synonym_reading": "もっともよい",
       "meaning_vi": "Tốt nhất",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
@@ -149,7 +158,16 @@
       "verify_reason": "furigana_align_incomplete",
       "han_viet": "",
       "synonym_han_viet": "TỐI",
-      "synonym_han_viet_needs_verify": true
+      "synonym_han_viet_needs_verify": true,
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "最も良い",
+          "reading": "もっとも良い",
+          "meaning": "Tốt nhất"
+        }
+      }
     },
     {
       "id": "synonym-day-3-010",
@@ -215,14 +233,23 @@
       "lemma_jp": "欠点",
       "lemma_reading": "けってん",
       "synonym_jp": "良くないところ",
-      "synonym_reading": "良くないところ",
+      "synonym_reading": "よくないところ",
       "meaning_vi": "Khuyết điểm",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "han_viet": "KHIẾM ĐIỂM",
       "synonym_han_viet": "",
-      "synonym_han_viet_needs_verify": true
+      "synonym_han_viet_needs_verify": true,
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "良くないところ",
+          "reading": "良くないところ",
+          "meaning": "Khuyết điểm"
+        }
+      }
     },
     {
       "id": "synonym-day-3-015",
@@ -678,7 +705,7 @@
       "lemma_jp": "そのまま",
       "lemma_reading": "そのまま",
       "synonym_jp": "何も変えない",
-      "synonym_reading": "かも変えない",
+      "synonym_reading": "なにもかえない",
       "meaning_vi": "Giữ nguyên",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
@@ -686,7 +713,16 @@
       "verify_reason": "furigana_align_incomplete",
       "han_viet": "",
       "synonym_han_viet": "BIẾN",
-      "synonym_han_viet_needs_verify": true
+      "synonym_han_viet_needs_verify": true,
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Sửa lỗi đọc 何も.",
+        "original": {
+          "jp": "何も変えない",
+          "reading": "かも変えない",
+          "meaning": "Giữ nguyên"
+        }
+      }
     },
     {
       "id": "synonym-day-3-047",
@@ -810,14 +846,23 @@
       "lemma_reading": "かける",
       "synonym_jp": "走る",
       "synonym_reading": "はしる",
-      "meaning_vi": "Chạy, trốn thoát",
+      "meaning_vi": "Chạy, chạy nhanh",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "han_viet": "",
       "han_viet_needs_verify": true,
       "synonym_han_viet": "",
-      "synonym_han_viet_needs_verify": true
+      "synonym_han_viet_needs_verify": true,
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Không mặc định mang nghĩa chạy trốn.",
+        "original": {
+          "jp": "走る",
+          "reading": "はしる",
+          "meaning": "Chạy, trốn thoát"
+        }
+      }
     },
     {
       "id": "synonym-day-3-056",
@@ -881,14 +926,23 @@
       "lemma_jp": "信じる",
       "lemma_reading": "しんじる",
       "synonym_jp": "本当だと思う",
-      "synonym_reading": "ほんとうだと思う",
+      "synonym_reading": "ほんとうだとおもう",
       "meaning_vi": "Tin tưởng",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "verify_reason": "furigana_align_incomplete",
       "han_viet": "TÍN",
-      "synonym_han_viet": "BẢN ĐƯƠNG TƯ"
+      "synonym_han_viet": "BẢN ĐƯƠNG TƯ",
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "本当だと思う",
+          "reading": "ほんとうだと思う",
+          "meaning": "Tin tưởng"
+        }
+      }
     },
     {
       "id": "synonym-day-3-061",
@@ -939,14 +993,23 @@
       "lemma_jp": "余る",
       "lemma_reading": "あまる",
       "synonym_jp": "多すぎて残る",
-      "synonym_reading": "のこすぎて残る",
+      "synonym_reading": "おおすぎてのこる",
       "meaning_vi": "Dư, thừa",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "verify_reason": "furigana_align_incomplete",
       "han_viet": "DƯ",
-      "synonym_han_viet": "ĐA TÀN"
+      "synonym_han_viet": "ĐA TÀN",
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Sửa cách đọc 多すぎて残る.",
+        "original": {
+          "jp": "多すぎて残る",
+          "reading": "のこすぎて残る",
+          "meaning": "Dư, thừa"
+        }
+      }
     },
     {
       "id": "synonym-day-3-065",
@@ -954,14 +1017,23 @@
       "lemma_jp": "がっかり",
       "lemma_reading": "がっかり",
       "synonym_jp": "残念だと思う",
-      "synonym_reading": "ざんねんだと思う",
+      "synonym_reading": "ざんねんだとおもう",
       "meaning_vi": "Thất vọng",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "verify_reason": "furigana_align_incomplete",
       "han_viet": "",
-      "synonym_han_viet": "TÀN NIỆM TƯ"
+      "synonym_han_viet": "TÀN NIỆM TƯ",
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "残念だと思う",
+          "reading": "ざんねんだと思う",
+          "meaning": "Thất vọng"
+        }
+      }
     },
     {
       "id": "synonym-day-3-066",
@@ -997,14 +1069,23 @@
       "lemma_jp": "学ぶ",
       "lemma_reading": "まなぶ",
       "synonym_jp": "勉強する",
-      "synonym_reading": "勉強する",
+      "synonym_reading": "べんきょうする",
       "meaning_vi": "Học hành",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "han_viet": "HỌC",
       "synonym_han_viet": "",
-      "synonym_han_viet_needs_verify": true
+      "synonym_han_viet_needs_verify": true,
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "勉強する",
+          "reading": "勉強する",
+          "meaning": "Học hành"
+        }
+      }
     },
     {
       "id": "synonym-day-3-069",
@@ -1026,14 +1107,23 @@
       "lemma_jp": "延期",
       "lemma_reading": "えんき",
       "synonym_jp": "後の別の日にやることになった",
-      "synonym_reading": "あとのべつの日にやることになった",
+      "synonym_reading": "あとのべつのひにやることになった",
       "meaning_vi": "Hoãn lại",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "verify_reason": "furigana_align_incomplete",
       "han_viet": "DIÊN KÌ",
-      "synonym_han_viet": "HẬU BIỆT NHẬT"
+      "synonym_han_viet": "HẬU BIỆT NHẬT",
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "後の別の日にやることになった",
+          "reading": "あとのべつの日にやることになった",
+          "meaning": "Hoãn lại"
+        }
+      }
     },
     {
       "id": "synonym-day-3-071",
@@ -1055,14 +1145,23 @@
       "lemma_jp": "疑う",
       "lemma_reading": "うたがう",
       "synonym_jp": "本当ではないと思っている",
-      "synonym_reading": "ほんとうではないと思っている",
+      "synonym_reading": "ほんとうではないとおもっている",
       "meaning_vi": "Nghi ngờ",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "verify_reason": "furigana_align_incomplete",
       "han_viet": "NGHI",
-      "synonym_han_viet": "BẢN ĐƯƠNG TƯ"
+      "synonym_han_viet": "BẢN ĐƯƠNG TƯ",
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "本当ではないと思っている",
+          "reading": "ほんとうではないと思っている",
+          "meaning": "Nghi ngờ"
+        }
+      }
     },
     {
       "id": "synonym-day-3-073",
@@ -1070,14 +1169,23 @@
       "lemma_jp": "くたびれる",
       "lemma_reading": "くたびれる",
       "synonym_jp": "疲れる",
-      "synonym_reading": "疲れる",
+      "synonym_reading": "つかれる",
       "meaning_vi": "Mệt mỏi",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "han_viet": "",
       "synonym_han_viet": "",
-      "synonym_han_viet_needs_verify": true
+      "synonym_han_viet_needs_verify": true,
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "疲れる",
+          "reading": "疲れる",
+          "meaning": "Mệt mỏi"
+        }
+      }
     },
     {
       "id": "synonym-day-3-074",
@@ -1370,14 +1478,23 @@
       "lemma_jp": "やり直す",
       "lemma_reading": "やりなおす",
       "synonym_jp": "もう一度やる",
-      "synonym_reading": "もう一度やる",
+      "synonym_reading": "もういちどやる",
       "meaning_vi": "Làm lại",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "han_viet": "TRỰC",
       "synonym_han_viet": "NHẤT",
-      "synonym_han_viet_needs_verify": true
+      "synonym_han_viet_needs_verify": true,
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "もう一度やる",
+          "reading": "もう一度やる",
+          "meaning": "Làm lại"
+        }
+      }
     },
     {
       "id": "synonym-day-3-095",
@@ -1455,14 +1572,23 @@
       "lemma_jp": "早退",
       "lemma_reading": "そうたい",
       "synonym_jp": "早く帰る",
-      "synonym_reading": "早く帰る",
+      "synonym_reading": "はやくかえる",
       "meaning_vi": "Về sớm",
       "source_file": "100 CÂU ĐỒNG NGHĨA TRÚNG TỦ JLPT 2026.pdf",
       "content_source": "pdf_text_extract",
       "needs_verify": true,
       "han_viet": "TẢO THOÁI",
       "synonym_han_viet": "TẢO",
-      "synonym_han_viet_needs_verify": true
+      "synonym_han_viet_needs_verify": true,
+      "learning_correction": {
+        "source": "linguistic_review",
+        "reason_vi": "Bổ sung cách đọc đầy đủ.",
+        "original": {
+          "jp": "早く帰る",
+          "reading": "早く帰る",
+          "meaning": "Về sớm"
+        }
+      }
     }
   ]
 }

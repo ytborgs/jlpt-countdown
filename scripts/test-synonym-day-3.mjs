@@ -40,3 +40,7 @@ const css = read('exam-synonym-day-3.css');
 assert.match(css, /repeat\(3, minmax\(0, 1fr\)\)/);
 
 console.log(`test-synonym-day-3 PASS: ${data.item_count} pairs, verify ${data.needs_verify_count}`);
+
+assert.equal(data.items.find(x => x.stt === 1).synonym_jp, '全部売れる');
+assert.equal(data.items.find(x => x.stt === 46).synonym_reading, 'なにもかえない');
+assert.equal(data.items.find(x => x.stt === 64).synonym_reading, 'おおすぎてのこる');
