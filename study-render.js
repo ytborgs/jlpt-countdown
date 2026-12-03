@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=70';
-import { topicCatalogProgress } from './study-storage.js?v=70';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=70';
+import { createGrammarCard, createRubyText } from './grammar.js?v=71';
+import { topicCatalogProgress } from './study-storage.js?v=71';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=71';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -332,6 +332,17 @@ export const buildStarExplanationNodes = (item, selectedKey) => {
     }
     nodes.push(list);
   }
+  const reasons = (Array.isArray(item.choice_analyses) ? item.choice_analyses : []).filter(row => row?.reason_vi);
+  if (reasons.length) {
+    nodes.push(el('h4', 'Vị trí từng phương án'));
+    const list = el('ul', '', 'study-explain-list');
+    for (const row of reasons) {
+      const li = el('li', '', 'study-explain-item' + (row.status === 'correct' ? ' study-explain-correct' : ''));
+      li.append(el('strong', row.key + '. ' + row.text_jp, '', 'ja'), el('p', row.reason_vi));
+      list.append(li);
+    }
+    nodes.push(list);
+  }
   if (item.explanation) {
     nodes.push(el('h4', 'Ghi chú'));
     nodes.push(el('p', item.explanation, 'study-explain-summary'));
@@ -412,6 +423,10 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
         const anchor = card.querySelector('.grammar-structure');
         card.insertBefore(line, anchor);
       }
+    }
+    if (item.content_source_label) {
+      const pending = item.review_status === 'ai_reviewed_pending_human' ? ' · Chưa có người review' : '';
+      card.querySelector('.grammar-detail-content')?.append(el('p', 'Nguồn: ' + item.content_source_label + pending, 'grammar-source'));
     }
     return addKnownToggle(card, item, knownState);
   }

@@ -21,6 +21,7 @@ const studyFiles = [
   'exam-kanji-day-1-list.js',
   'exam-synonym-day-3.js',
   'exam-final-review.js',
+  'exam-final-review-sync.js',
   'study.js',
   'study-render.js',
   'study-flash.js',

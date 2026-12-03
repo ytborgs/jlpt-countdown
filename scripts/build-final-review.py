@@ -11,6 +11,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BUNDLE = ROOT / "scripts" / "data" / "final-review-bundle.json"
 COMPILED = ROOT / "scripts" / "data" / "final-review-compiled.json"
+CURATION = ROOT / "scripts" / "data" / "final-review-curation.json"
+RUBY = re.compile(r"\{([^{}|]+)\|([^{}|]+)\}")
+KANJI = re.compile(r"[\u4e00-\u9fff々]")
+KANJI_SUBTYPES = {"kanji_reading_mcq", "kanji_writing_mcq"}
 
 
 def release_id() -> str:
@@ -37,10 +41,14 @@ def vocab_entry(idx: int, row: dict, *, section: str) -> str:
     sync = row.get("sync_targets") or []
     sync_json = esc(json.dumps(sync, ensure_ascii=False))
     tags = []
-    if row.get("missing_from_day") or row.get("is_new_to_day"):
-        tags.append('<span class="tag tag-new">Mới</span>')
-    if row.get("in_day13"):
-        tags.append('<span class="tag tag-sync">Đã có Ngày 1–3</span>')
+    missing = bool(row.get("missing_from_day"))
+    unsynced = not sync
+    if missing:
+        tags.append('<span class="tag tag-new">Thiếu ở Ngày 1–3</span>')
+    elif unsynced:
+        tags.append('<span class="tag tag-unsynced">Chưa đồng bộ</span>')
+    else:
+        tags.append('<span class="tag tag-sync">Đồng bộ Ngày 1–3</span>')
     stats = row.get("stats") or {}
     stat_line = (
         f'<details class="entry-stats"><summary>Thống kê kỳ</summary>'
@@ -51,7 +59,7 @@ def vocab_entry(idx: int, row: dict, *, section: str) -> str:
     meaning_html = f'<span class="hv">{hv}</span><span class="sep"> · </span><span class="vi">{meaning}</span>' if hv else f'<span class="vi">{meaning}</span>'
     return (
         f'<section id="v{rank}" class="entry" data-section="{section}" data-rank="{rank}" '
-        f'data-new="{"1" if row.get("missing_from_day") or row.get("is_new_to_day") else "0"}" '
+        f'data-missing="{"1" if missing else "0"}" data-unsynced="{"1" if unsynced else "0"}" '
         f'data-sync-targets="{sync_json}">'
         f'<div class="no">{rank}.</div><div class="body">'
         f'<div class="lemma"><span class="lemma-words">{lemma}'
@@ -75,7 +83,7 @@ def reuse_card(row: dict, idx: int) -> str:
     )
 
 
-def build_html(bundle: dict) -> str:
+def build_html(bundle: dict, quiz_count: int) -> str:
     rel = release_id()
     top100 = bundle.get("top100") or []
     top300 = bundle.get("top300_verified") or []
@@ -110,7 +118,9 @@ def build_html(bundle: dict) -> str:
         if lines:
             tech_html += f"<h3>{title}</h3><ul>{''.join(f'<li>{esc(x)}</li>' for x in lines)}</ul>"
 
-    new_count = sum(1 for r in top100 if r.get("missing_from_day") or r.get("is_new_to_day"))
+    missing_count = sum(1 for r in top100 if r.get("missing_from_day"))
+    unsynced_count = sum(1 for r in top100 if not r.get("sync_targets"))
+    reuse_kinds = {k: sum(1 for r in reuse if str(r.get("reuse_type", "")).startswith(k)) for k in ("A", "B", "C")}
 
     return f"""<!doctype html>
 <html lang="vi">
@@ -135,24 +145,26 @@ def build_html(bundle: dict) -> str:
     <div class="filter-bar" role="toolbar" aria-label="Bộ lọc">
       <button type="button" class="filter-chip is-active" data-filter="all">Tất cả</button>
       <button type="button" class="filter-chip" data-filter="top100">Top 100</button>
-      <button type="button" class="filter-chip" data-filter="top300">Top 300 (đã khớp)</button>
-      <button type="button" class="filter-chip" data-filter="new">Mới ({new_count})</button>
+      <button type="button" class="filter-chip" data-filter="top300">Top 101–300 đã kiểm chứng ({len(top300)})</button>
+      <button type="button" class="filter-chip" data-filter="missing">Thiếu ở Ngày 1–3 ({missing_count})</button>
+      <button type="button" class="filter-chip" data-filter="unsynced">Chưa đồng bộ ({unsynced_count})</button>
       <button type="button" class="filter-chip" data-filter="unknown">Chưa thuộc</button>
       <button type="button" class="filter-chip" data-filter="known">Đã thuộc</button>
     </div>
+    <p class="disclaimer">Thiếu ở Ngày 1–3: không tìm thấy mặt chữ trong danh sách Ngày 1–3. Chưa đồng bộ: chưa có mapping chính xác (gồm cả mục thiếu), nên "Đã nhớ" chỉ lưu ở trang này.</p>
     <nav class="review-jumps" aria-label="Mục ôn">
       <a href="#sec-reuse">Tái dùng</a>
       <a href="#sec-top100">Top 100</a>
       <a href="#sec-grammar">Ngữ pháp</a>
       <a href="#sec-traps">Bẫy</a>
       <a href="#sec-tech">Kỹ thuật</a>
-      <a href="./study.html#final-review-quiz">43 câu luyện</a>
+      <a href="./study.html#final-review-quiz">{quiz_count} câu luyện</a>
     </nav>
   </header>
   <main>
     <section id="sec-reuse" class="block">
-      <h2>Điểm tái dùng (43)</h2>
-      <p class="lede">8 nguyên văn · 5 đổi PA · 30 cùng PA, câu mới. <a href="./study.html#final-review-quiz">Luyện 43 câu biên soạn</a>.</p>
+      <h2>Điểm tái dùng ({len(reuse)})</h2>
+      <p class="lede">Thống kê đề: {reuse_kinds["A"]} trùng nguyên văn · {reuse_kinds["B"]} cùng câu đổi PA · {reuse_kinds["C"]} cùng PA, câu mới. Bộ luyện viết lại câu mới, không đăng nguyên văn đề. <a href="./study.html#final-review-quiz">Luyện {quiz_count} câu biên soạn</a>.</p>
       <div class="reuse-grid">{reuse_html}</div>
     </section>
     <section id="sec-top100" class="block">
@@ -160,7 +172,8 @@ def build_html(bundle: dict) -> str:
       <div class="entry-list" data-list="top100">{top100_html}</div>
     </section>
   <section id="sec-top300" class="block" hidden>
-      <h2>Top 101–300 (chỉ mục đã khớp Ngày 1–3)</h2>
+      <h2>Top 101–300 · {len(top300)} mục đã kiểm chứng khớp Ngày 1–3</h2>
+      <p class="lede">Chỉ hiển thị mục đã đối chiếu chính xác; mục chưa kiểm chứng không được thêm để đủ 200.</p>
       <div class="entry-list" data-list="top300">{top300_html}</div>
     </section>
     <section id="sec-grammar" class="block">
@@ -185,9 +198,11 @@ def build_html(bundle: dict) -> str:
 """
 
 
-def build_js(new_count: int) -> str:
+def build_js() -> str:
     rel = release_id()
+    # Số lượng (Top 100, thiếu, chưa đồng bộ) đọc từ DOM — không hardcode trong JS.
     return f"""import {{ KNOWN_KEY, loadStudyKnown, patchStudyKnown }} from './study-storage.js?v={rel}';
+import {{ isEntryKnown, parseSyncTargets, setEntryKnown }} from './exam-final-review-sync.js?v={rel}';
 
 const topicId = 'exam-final-review';
 const filterChips = [...document.querySelectorAll('.filter-chip')];
@@ -195,48 +210,33 @@ const counter = document.querySelector('.review-known-count');
 const secTop300 = document.querySelector('#sec-top300');
 let activeFilter = 'all';
 
-function allEntries() {{
-  return [...document.querySelectorAll('.entry')];
-}}
-
-function parseSync(el) {{
-  try {{
-    const raw = el.dataset.syncTargets || '[]';
-    return JSON.parse(raw);
-  }} catch {{
-    return [];
-  }}
-}}
-
-function syncToDay(entry, on) {{
-  for (const t of parseSync(entry)) {{
-    if (t.topic && t.entry) patchStudyKnown(t.topic, t.entry, on);
-  }}
-}}
+const allEntries = () => [...document.querySelectorAll('.entry')];
+const targetsOf = entry => parseSyncTargets(entry.dataset.syncTargets);
+const knownOf = (all, entry) => isEntryKnown(all, topicId, entry.id, targetsOf(entry));
 
 function applyFilter() {{
-  const knownMap = loadStudyKnown()[topicId] || {{}};
+  const all = loadStudyKnown();
   for (const entry of allEntries()) {{
-    const rank = Number(entry.dataset.rank) || 0;
-    const isNew = entry.dataset.new === '1';
     const section = entry.dataset.section || 'top100';
-    const known = knownMap[entry.id] === true;
-    let show = true;
-    if (activeFilter === 'top100') show = section === 'top100';
-  else if (activeFilter === 'top300') show = section === 'top300';
-    else if (activeFilter === 'new') show = isNew;
-    else if (activeFilter === 'known') show = known;
-    else if (activeFilter === 'unknown') show = !known;
-    else if (activeFilter === 'all') show = section === 'top100';
+    const known = knownOf(all, entry);
+    let show = section === 'top100';
+    if (activeFilter === 'top300') show = section === 'top300';
+    else if (activeFilter === 'missing') show = section === 'top100' && entry.dataset.missing === '1';
+    else if (activeFilter === 'unsynced') show = section === 'top100' && entry.dataset.unsynced === '1';
+    else if (activeFilter === 'known') show = section === 'top100' && known;
+    else if (activeFilter === 'unknown') show = section === 'top100' && !known;
     entry.hidden = !show;
   }}
   if (secTop300) secTop300.hidden = activeFilter !== 'top300';
 }}
 
 function updateCount() {{
-  const knownMap = loadStudyKnown()[topicId] || {{}};
-  const n = allEntries().filter(e => e.dataset.section === 'top100' && knownMap[e.id]).length;
-  counter.textContent = `Đã nhớ Top 100: ${{n}} / 100 · Mới (chưa có Ngày 1–3): {new_count}`;
+  const all = loadStudyKnown();
+  const top = allEntries().filter(e => e.dataset.section === 'top100');
+  const known = top.filter(e => knownOf(all, e)).length;
+  const missing = top.filter(e => e.dataset.missing === '1').length;
+  const unsynced = top.filter(e => e.dataset.unsynced === '1').length;
+  counter.textContent = `Đã nhớ Top 100: ${{known}} / ${{top.length}} · Thiếu ở Ngày 1–3: ${{missing}} · Chưa đồng bộ: ${{unsynced}}`;
 }}
 
 for (const entry of allEntries()) {{
@@ -244,17 +244,16 @@ for (const entry of allEntries()) {{
   if (!input) continue;
   input.addEventListener('change', () => {{
     entry.classList.toggle('is-known', input.checked);
-    patchStudyKnown(topicId, entry.id, input.checked);
-    syncToDay(entry, input.checked);
+    setEntryKnown(patchStudyKnown, topicId, entry.id, targetsOf(entry), input.checked);
     updateCount();
     if (activeFilter === 'known' || activeFilter === 'unknown') applyFilter();
   }});
 }}
 
 function restore() {{
-  const saved = loadStudyKnown()[topicId] || {{}};
+  const all = loadStudyKnown();
   for (const entry of allEntries()) {{
-    const on = saved[entry.id] === true;
+    const on = knownOf(all, entry);
     const input = entry.querySelector('.review-known-toggle input');
     if (input) input.checked = on;
     entry.classList.toggle('is-known', on);
@@ -344,6 +343,7 @@ body {
 .review-known-toggle { grid-column: 2; font-size: 12px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; min-height: 44px; }
 .tag { font-size: 10px; padding: 2px 6px; border-radius: 6px; background: var(--green-bg); color: var(--green); }
 .tag-new { background: #3a2a10; color: #f0c060; }
+.tag-unsynced { background: var(--line); color: var(--muted); }
 .data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .data-table th, .data-table td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; }
 .data-table.compact { font-size: 12px; }
@@ -359,34 +359,122 @@ body {
 """
 
 
+def parse_ruby(markup: str, *, bare_target: str = "") -> tuple[str, list[dict]]:
+    """`{漢字|よみ}` → (text, segments). Kanji ngoài ruby chỉ được phép trong mục tiêu câu Kanji."""
+    segments: list[dict] = []
+    pos = 0
+    for m in RUBY.finditer(markup):
+        if m.start() > pos:
+            segments.append({"text": markup[pos:m.start()]})
+        segments.append({"text": m.group(1), "reading": m.group(2)})
+        pos = m.end()
+    if pos < len(markup):
+        segments.append({"text": markup[pos:]})
+    text = "".join(seg["text"] for seg in segments)
+    allowed = set(bare_target)
+    for seg in segments:
+        if "reading" not in seg and any(KANJI.match(ch) and ch not in allowed for ch in seg["text"]):
+            raise SystemExit(f"Kanji thiếu furigana: {seg['text']!r} trong {markup!r}")
+    return text, segments
+
+
+def apply_curation(items: list[dict], curation: dict) -> list[dict]:
+    """Ghép overlay biên soạn theo ID. Thiếu/thừa ID hoặc thiếu giải thích → dừng build."""
+    overlay = curation["items"]
+    ids = [item["id"] for item in items]
+    if sorted(ids) != sorted(overlay):
+        raise SystemExit(f"Overlay không khớp ID: thiếu {set(ids) - set(overlay)}, thừa {set(overlay) - set(ids)}")
+    out: list[dict] = []
+    for item in items:
+        cur = overlay[item["id"]]
+        subtype = item["subtype"]
+        texts = [c[0] for c in cur["choices"]]
+        if len(texts) != 4 or len(set(texts)) != 4 or texts.count(cur["answer"]) != 1:
+            raise SystemExit(f"{item['id']}: cần 4 phương án khác nhau và đúng một đáp án")
+        if any(len(c[1].strip()) < 15 for c in cur["choices"]):
+            raise SystemExit(f"{item['id']}: giải thích phương án quá ngắn")
+        key = str(texts.index(cur["answer"]) + 1)
+        target = cur.get("target") or ""
+        marked = re.search(r"＿([^＿\s★]+)＿", re.sub(r"\{([^{}|]+)\|[^{}|]+\}", r"\1", cur["stem"]))
+        if not target:
+            target = marked.group(1) if marked else ("（　）" if "（　）" in cur["stem"] else "")
+        bare = target if subtype in KANJI_SUBTYPES else ""
+        stem, stem_ruby = parse_ruby(cur["stem"], bare_target=bare)
+        new = dict(item)
+        new.update({
+            "stem_jp": stem,
+            "stem_ruby": stem_ruby,
+            "stem_gloss_vi": cur["vi"],
+            "target": cur["answer"] if subtype == "star_rearrange" else target,
+            "choices": [{"key": str(i + 1), "text_jp": t} for i, t in enumerate(texts)],
+            "correct_answer": key,
+            "review_status": curation["review_status"],
+            "stem_rewritten": bool(cur.get("rewritten")),
+            "choice_analyses": [
+                {"key": str(i + 1), "text_jp": t, "status": "correct" if str(i + 1) == key else "wrong", "reason_vi": r}
+                for i, (t, r) in enumerate(cur["choices"])
+            ],
+        })
+        if cur.get("duplicate_of"):
+            new["duplicate_of"] = cur["duplicate_of"]
+            new["duplicate_reason"] = cur["duplicate_reason"]
+        if subtype == "star_rearrange":
+            order = [str(texts.index(t) + 1) for t in cur["correct_order"]]
+            completed, completed_ruby = parse_ruby(cur["completed"])
+            new.update({
+                "star_position": cur["star_position"],
+                "correct_order": order,
+                "completed_jp": completed,
+                "completed_ruby": completed_ruby,
+                "completed_vi": cur["vi"],
+                "grammar_points": cur["grammar_points"],
+            })
+            if order[cur["star_position"] - 1] != key:
+                raise SystemExit(f"{item['id']}: đáp án ★ không khớp thứ tự")
+        refs = " ← ".join(item.get("exam_refs") or [])
+        note = "Câu viết mới (không dùng nguyên văn đề); " if cur.get("rewritten") else ""
+        new["explanation"] = (
+            f"Câu luyện tập biên soạn (không phải đề gốc). {note}Đáp án: {key}. {cur['answer']}.\n"
+            f"Dịch: {cur['vi']}\n"
+            f"Tham chiếu kiến thức: {refs}. Nguồn đáp án câu gốc (tham khảo): {item.get('historical_answer_source', '')}."
+        )
+        out.append(new)
+    stems = [i["stem_jp"] for i in out]
+    if len(set(stems)) != len(stems):
+        raise SystemExit("Có câu Tổng ôn trùng đề")
+    return out
+
+
 def main() -> None:
     if not BUNDLE.is_file() or not COMPILED.is_file():
         raise SystemExit("Run scripts/gen_final_review_data.py locally first (commits scripts/data/*.json).")
     bundle = json.loads(BUNDLE.read_text(encoding="utf-8"))
     compiled = json.loads(COMPILED.read_text(encoding="utf-8"))
-    items = compiled["items"]
+    curation = json.loads(CURATION.read_text(encoding="utf-8"))
+    items = apply_curation(compiled["items"], curation)
     rel = release_id()
-    new_count = sum(1 for r in bundle.get("top100") or [] if r.get("missing_from_day") or r.get("is_new_to_day"))
     quiz_doc = {
-        "schema_version": "1.0",
+        "schema_version": "1.1",
         "document_id": "final-review-quiz",
-        "title": "Tổng ôn — 43 câu tái dùng (biên soạn)",
+        "title": f"Tổng ôn — {len(items)} câu tái dùng (biên soạn)",
         "type": "practice",
         "level": "N3",
         "content_source": "compiled_practice",
+        "review_status": curation["review_status"],
         "produced_at": datetime.now(timezone.utc).isoformat(),
         "producer": "scripts/build-final-review.py",
         "item_count": len(items),
         "notes": [
             "Câu luyện tập biên soạn; answer_source=ai_compiled.",
+            "Câu trùng nguyên văn / cùng câu đề đã được viết lại; không đăng nguyên văn đề.",
             "Nguồn đáp án gốc chỉ tham khảo trong giải thích.",
         ],
         "items": items,
     }
     out_json = ROOT / "study-data" / "final-review-quiz.json"
     out_json.write_text(json.dumps(quiz_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (ROOT / "exam-final-review.html").write_text(build_html(bundle), encoding="utf-8")
-    (ROOT / "exam-final-review.js").write_text(build_js(new_count), encoding="utf-8")
+    (ROOT / "exam-final-review.html").write_text(build_html(bundle, len(items)), encoding="utf-8")
+    (ROOT / "exam-final-review.js").write_text(build_js(), encoding="utf-8")
     (ROOT / "exam-final-review.css").write_text(build_css(), encoding="utf-8")
     print(f"wrote final-review-quiz.json ({len(items)}), exam-final-review.* (release {rel})")
 

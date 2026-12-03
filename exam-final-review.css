@@ -62,6 +62,7 @@ body {
 .review-known-toggle { grid-column: 2; font-size: 12px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; min-height: 44px; }
 .tag { font-size: 10px; padding: 2px 6px; border-radius: 6px; background: var(--green-bg); color: var(--green); }
 .tag-new { background: #3a2a10; color: #f0c060; }
+.tag-unsynced { background: var(--line); color: var(--muted); }
 .data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .data-table th, .data-table td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; }
 .data-table.compact { font-size: 12px; }

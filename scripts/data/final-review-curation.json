@@ -1,0 +1,1037 @@
+{
+  "_comment": "Overlay biên soạn cho 43 câu Tổng ôn, khớp theo ID của final-review-compiled.json (không sửa file gốc). Ruby dạng {漢字|よみ}; mục tiêu câu Kanji đặt trong ＿…＿ và KHÔNG gắn reading. rewritten=true: câu viết mới để không dùng nguyên văn đề (loại A/B). Chưa có người review.",
+  "review_status": "ai_reviewed_pending_human",
+  "items": {
+    "final-review-q-2015-T07-19": {
+      "stem": "{熱|ねつ}が{出|で}たので、{明日|あした}の{美容院|びよういん}の{予約|よやく}を（　）した。",
+      "vi": "Vì bị sốt nên tôi đã hủy lịch hẹn ở tiệm làm tóc ngày mai.",
+      "answer": "キャンセル",
+      "choices": [
+        [
+          "コピー",
+          "コピー = sao chép; 'sao chép lịch hẹn' vô nghĩa trong câu."
+        ],
+        [
+          "サイン",
+          "サイン = ký tên; không đi với 予約 và không hợp lý do bị sốt."
+        ],
+        [
+          "キャンセル",
+          "キャンセル = hủy; bị sốt nên hủy lịch hẹn — hợp nghĩa."
+        ],
+        [
+          "ノック",
+          "ノック = gõ cửa; không dùng với 予約."
+        ]
+      ]
+    },
+    "final-review-q-2015-T07-28": {
+      "rewritten": true,
+      "stem": "{朝|あさ}から{晩|ばん}まで{引|ひ}っ{越|こ}しの{作業|さぎょう}をして、すっかり＿くたびれた＿。",
+      "vi": "Làm việc chuyển nhà từ sáng đến tối nên tôi mệt rã rời.",
+      "answer": "疲れた",
+      "choices": [
+        [
+          "困った",
+          "困った (こまった) = gặp khó khăn, bối rối; khác nghĩa với くたびれる."
+        ],
+        [
+          "疲れた",
+          "疲れた (つかれた) = mệt; くたびれる = mệt rã rời → đồng nghĩa."
+        ],
+        [
+          "眠かった",
+          "眠かった (ねむかった) = buồn ngủ; くたびれる không mang nghĩa buồn ngủ."
+        ],
+        [
+          "恥ずかしかった",
+          "恥ずかしかった (はずかしかった) = xấu hổ; khác nghĩa."
+        ]
+      ]
+    },
+    "final-review-q-2016-T12-19": {
+      "stem": "{山田|やまだ}さんが{会社|かいしゃ}を{辞|や}めるという（　）が{広|ひろ}まっているが、{本当|ほんとう}かどうかわからない。",
+      "vi": "Tin đồn anh Yamada sắp nghỉ việc đang lan ra, nhưng không biết có thật hay không.",
+      "answer": "うわさ",
+      "choices": [
+        [
+          "うわさ",
+          "うわさ = tin đồn, chưa rõ thật hay không → hợp với 本当かどうかわからない."
+        ],
+        [
+          "宣伝",
+          "宣伝 (せんでん) = quảng cáo, tuyên truyền; không dùng cho chuyện riêng của một người."
+        ],
+        [
+          "うそ",
+          "うそ = lời nói dối; đã biết là sai thì mâu thuẫn với 'không biết có thật không'."
+        ],
+        [
+          "冗談",
+          "冗談 (じょうだん) = câu nói đùa; không phải thứ 'lan truyền' như tin chưa kiểm chứng."
+        ]
+      ]
+    },
+    "final-review-q-2017-T07-8": {
+      "stem": "{夏休|なつやす}みに＿過去＿の{写真|しゃしん}を{見返|みかえ}した。",
+      "vi": "Trong kỳ nghỉ hè, tôi đã xem lại những bức ảnh ngày trước.",
+      "answer": "かこ",
+      "choices": [
+        [
+          "かこ",
+          "過去 = quá khứ, đọc かこ (過 か + 去 こ)."
+        ],
+        [
+          "かきょ",
+          "Nhầm 去 với âm きょ (như 去年 きょねん); trong 過去 đọc こ."
+        ],
+        [
+          "かこう",
+          "Thêm trường âm う sai; 過去 không có trường âm."
+        ],
+        [
+          "かきょう",
+          "Âm きょう không phải cách đọc của 去 trong từ này."
+        ]
+      ]
+    },
+    "final-review-q-2018-T07-16": {
+      "stem": "{将来|しょうらい}の{自分|じぶん}の{姿|すがた}を（　）してみた。",
+      "vi": "Tôi thử hình dung hình ảnh bản thân trong tương lai.",
+      "answer": "想像",
+      "choices": [
+        [
+          "想像",
+          "想像 (そうぞう) = tưởng tượng, hình dung điều chưa có trước mắt (tương lai)."
+        ],
+        [
+          "観察",
+          "観察 (かんさつ) = quan sát; cần đối tượng thực trước mắt, không quan sát được tương lai."
+        ],
+        [
+          "期待",
+          "期待 (きたい) = kỳ vọng; 姿を期待してみる không tự nhiên."
+        ],
+        [
+          "確認",
+          "確認 (かくにん) = xác nhận; tương lai chưa thể xác nhận."
+        ]
+      ]
+    },
+    "final-review-q-2018-T07-24": {
+      "stem": "{荷物|にもつ}が{落|お}ちないよう、{袋|ふくろ}の{口|くち}を（　）{結|むす}んだ。",
+      "vi": "Để đồ không rơi ra, tôi buộc miệng túi thật chặt.",
+      "answer": "しっかり",
+      "choices": [
+        [
+          "はっきり",
+          "はっきり = rõ ràng (nói, nhìn); không dùng cho việc buộc."
+        ],
+        [
+          "しっかり",
+          "しっかり = chắc chắn, chặt; buộc chặt để đồ không rơi."
+        ],
+        [
+          "ぐっすり",
+          "ぐっすり = (ngủ) say; chỉ đi với 眠る/寝る."
+        ],
+        [
+          "そっくり",
+          "そっくり = giống hệt / toàn bộ; không hợp với 結ぶ."
+        ]
+      ]
+    },
+    "final-review-q-2019-T07-15": {
+      "rewritten": true,
+      "stem": "{会議室|かいぎしつ}に{入|はい}るときは、{必|かなら}ずドアを（　）してから{入|はい}りましょう。",
+      "vi": "Khi vào phòng họp, hãy luôn gõ cửa rồi mới vào.",
+      "answer": "ノック",
+      "choices": [
+        [
+          "スタート",
+          "スタート = bắt đầu; ドアをスタートする vô nghĩa."
+        ],
+        [
+          "サイン",
+          "サイン = ký tên; không dùng với ドア."
+        ],
+        [
+          "ノック",
+          "ノック = gõ (cửa); phép lịch sự trước khi vào phòng."
+        ],
+        [
+          "カット",
+          "カット = cắt; không dùng với ドア trong ngữ cảnh này."
+        ]
+      ]
+    },
+    "final-review-q-2019-T07-17": {
+      "stem": "{田中|たなか}さんはいつも（　）を{言|い}って、みんなを{笑|わら}わせる。",
+      "vi": "Anh Tanaka lúc nào cũng nói đùa làm mọi người cười.",
+      "answer": "冗談",
+      "choices": [
+        [
+          "感想",
+          "感想 (かんそう) = cảm tưởng; không nhằm làm người khác cười."
+        ],
+        [
+          "文句",
+          "文句 (もんく) = lời phàn nàn; không làm mọi người cười."
+        ],
+        [
+          "意見",
+          "意見 (いけん) = ý kiến; không hợp với 笑わせる."
+        ],
+        [
+          "冗談",
+          "冗談 (じょうだん) = câu nói đùa → làm mọi người cười."
+        ]
+      ]
+    },
+    "final-review-q-2019-T12-27": {
+      "stem": "{母|はは}は{今|いま}、＿キッチン＿で{料理|りょうり}をしています。",
+      "vi": "Mẹ đang nấu ăn trong bếp.",
+      "answer": "台所",
+      "choices": [
+        [
+          "廊下",
+          "廊下 (ろうか) = hành lang; không phải nơi nấu ăn."
+        ],
+        [
+          "居間",
+          "居間 (いま) = phòng khách sinh hoạt chung; khác キッチン."
+        ],
+        [
+          "玄関",
+          "玄関 (げんかん) = lối vào nhà; khác nghĩa."
+        ],
+        [
+          "台所",
+          "台所 (だいどころ) = nhà bếp, đồng nghĩa với キッチン."
+        ]
+      ]
+    },
+    "final-review-q-2020-T12-3": {
+      "stem": "この{海岸|かいがん}には＿岩＿がたくさんある。",
+      "vi": "Bờ biển này có rất nhiều đá tảng.",
+      "answer": "いわ",
+      "choices": [
+        [
+          "かい",
+          "かい không phải cách đọc của 岩 (かい là cách đọc của 貝 'vỏ sò')."
+        ],
+        [
+          "いわ",
+          "岩 = đá tảng, âm Kun いわ."
+        ],
+        [
+          "すな",
+          "すな là cách đọc của 砂 (cát) — chữ khác."
+        ],
+        [
+          "どろ",
+          "どろ là cách đọc của 泥 (bùn) — chữ khác."
+        ]
+      ]
+    },
+    "final-review-q-2020-T12-8": {
+      "stem": "{旅行中|りょこうちゅう}なので、しばらく{家|いえ}を＿留守＿にします。",
+      "vi": "Vì đang đi du lịch nên nhà sẽ vắng người một thời gian.",
+      "answer": "るす",
+      "choices": [
+        [
+          "りゅうす",
+          "留 đọc りゅう ở từ khác (留学), nhưng 留守 đọc đặc biệt là るす."
+        ],
+        [
+          "るす",
+          "留守 = vắng nhà, đọc るす (留 る + 守 す)."
+        ],
+        [
+          "りゅうしゅ",
+          "Sai cả hai âm; 留守 không đọc theo âm りゅう／しゅ."
+        ],
+        [
+          "るしゅ",
+          "守 trong 留守 đọc す, không phải しゅ."
+        ]
+      ]
+    },
+    "final-review-q-2020-T12-22": {
+      "stem": "{二|ふた}つのプランを（　）してから、{安|やす}いほうを{選|えら}んだ。",
+      "vi": "Tôi so sánh hai kế hoạch rồi chọn cái rẻ hơn.",
+      "answer": "比較",
+      "choices": [
+        [
+          "競争",
+          "競争 (きょうそう) = cạnh tranh; người chọn không 'cạnh tranh' hai kế hoạch."
+        ],
+        [
+          "選択",
+          "選択 (せんたく) = lựa chọn; 'chọn rồi mới chọn' (選んだ) bị lặp nghĩa."
+        ],
+        [
+          "区別",
+          "区別 (くべつ) = phân biệt; không dẫn tới việc chọn cái rẻ hơn."
+        ],
+        [
+          "比較",
+          "比較 (ひかく) = so sánh; so sánh rồi chọn cái rẻ hơn."
+        ]
+      ]
+    },
+    "final-review-q-2021-T07-6": {
+      "rewritten": true,
+      "stem": "{毎日|まいにち}の＿努力＿が{合格|ごうかく}につながった。",
+      "vi": "Sự nỗ lực mỗi ngày đã dẫn đến việc thi đỗ.",
+      "answer": "どりょく",
+      "choices": [
+        [
+          "どうりょく",
+          "どうりょく là 動力 (động lực máy móc), không phải 努力."
+        ],
+        [
+          "とうりょく",
+          "Sai âm: 努 không đọc とう."
+        ],
+        [
+          "どりょく",
+          "努力 = nỗ lực, đọc どりょく (努 ど ngắn, có âm đục)."
+        ],
+        [
+          "とりょく",
+          "Thiếu âm đục: 努 đọc ど, không phải と."
+        ]
+      ]
+    },
+    "final-review-q-2021-T07-13": {
+      "rewritten": true,
+      "stem": "{読|よ}み{終|お}わった{本|ほん}は、{机|つくえ}の{上|うえ}に＿かさねて＿{置|お}いてください。",
+      "vi": "Sách đọc xong hãy xếp chồng lên trên bàn.",
+      "answer": "重ねて",
+      "choices": [
+        [
+          "整れて",
+          "整 đọc ととのえる; không có từ 整れる."
+        ],
+        [
+          "列れて",
+          "列 (れつ) không có cách đọc này; không tồn tại 列れる."
+        ],
+        [
+          "階ねて",
+          "階 (かい) = tầng; không đọc かさねる."
+        ],
+        [
+          "重ねて",
+          "重ねる (かさねる) = chồng lên, xếp chồng."
+        ]
+      ]
+    },
+    "final-review-q-2021-T07-18": {
+      "stem": "{朝|あさ}6{時|じ}に{起|お}きるよう、アラームを（　）した。",
+      "vi": "Tôi đặt báo thức để dậy lúc 6 giờ sáng.",
+      "answer": "セット",
+      "choices": [
+        [
+          "スタート",
+          "スタート = bắt đầu; báo thức phải 'đặt' trước chứ không 'bắt đầu'."
+        ],
+        [
+          "セット",
+          "セット = cài đặt (báo thức, giờ hẹn) → アラームをセットする."
+        ],
+        [
+          "ストップ",
+          "ストップ = dừng; trái với mục đích dậy lúc 6 giờ."
+        ],
+        [
+          "マーク",
+          "マーク = đánh dấu; không dùng với アラーム."
+        ]
+      ]
+    },
+    "final-review-q-2021-T07-20": {
+      "rewritten": true,
+      "stem": "{今夜|こんや}のカレーの（　）を{買|か}いに、スーパーへ{行|い}った。",
+      "vi": "Tôi đi siêu thị để mua nguyên liệu nấu cà ri tối nay.",
+      "answer": "材料",
+      "choices": [
+        [
+          "資源",
+          "資源 (しげん) = tài nguyên (thiên nhiên); không dùng cho món ăn."
+        ],
+        [
+          "材料",
+          "材料 (ざいりょう) = nguyên liệu (nấu ăn, chế tạo) → カレーの材料."
+        ],
+        [
+          "部品",
+          "部品 (ぶひん) = linh kiện máy móc; không dùng cho món ăn."
+        ],
+        [
+          "原因",
+          "原因 (げんいん) = nguyên nhân; không mua được ở siêu thị."
+        ]
+      ]
+    },
+    "final-review-q-2021-T07-38": {
+      "rewritten": true,
+      "stem": "{子|こ}どもたちに（　）、{夏休|なつやす}みは{一年|いちねん}で{一番|いちばん}{楽|たの}しい{時期|じき}だ。",
+      "vi": "Đối với bọn trẻ, kỳ nghỉ hè là khoảng thời gian vui nhất trong năm.",
+      "answer": "とって",
+      "target": "（　）",
+      "choices": [
+        [
+          "ついて",
+          "～について = về (nội dung); không đi với vị ngữ đánh giá 楽しい時期だ."
+        ],
+        [
+          "よって",
+          "～によって = do / tùy theo; không hợp nghĩa."
+        ],
+        [
+          "とって",
+          "～にとって = đối với (đứng trên lập trường của ai để đánh giá) + 楽しい."
+        ],
+        [
+          "対して",
+          "～に対して = đối với (đối tượng của hành động/thái độ); không dùng cho lập trường đánh giá."
+        ]
+      ]
+    },
+    "final-review-q-2021-T07-53": {
+      "rewritten": true,
+      "stem": "この{島|しま}は、＿＿ ＿＿ ★ ＿＿「ハート{島|じま}」と{呼|よ}ばれている。",
+      "vi": "Hòn đảo này được gọi là 'Đảo Trái Tim' vì nhìn từ trên không thì trông như hình trái tim.",
+      "answer": "ハートの形に",
+      "star_position": 3,
+      "correct_order": [
+        "空から",
+        "見ると",
+        "ハートの形に",
+        "見えることから"
+      ],
+      "completed": "この{島|しま}は、{空|そら}から{見|み}るとハートの{形|かたち}に{見|み}えることから「ハート{島|じま}」と{呼|よ}ばれている。",
+      "grammar_points": [
+        {
+          "pattern": "～ことから",
+          "structure": "Thể thường＋ことから",
+          "meaning": "Vì (căn cứ để đặt tên / đánh giá)"
+        },
+        {
+          "pattern": "～に見える",
+          "structure": "N／Nの形＋に見える",
+          "meaning": "Trông như, trông giống"
+        },
+        {
+          "pattern": "Vると",
+          "structure": "Vる＋と",
+          "meaning": "Khi (làm)… thì (phát hiện)"
+        }
+      ],
+      "choices": [
+        [
+          "空から",
+          "Vị trí 1: 空から (từ trên không) bổ nghĩa cho 見ると."
+        ],
+        [
+          "ハートの形に",
+          "Vị trí 3 (★): ～の形に đứng ngay trước 見える → 'trông như hình trái tim'."
+        ],
+        [
+          "見ると",
+          "Vị trí 2: 見ると = khi nhìn (điều kiện phát hiện), đi sau 空から."
+        ],
+        [
+          "見えることから",
+          "Vị trí 4: ～ことから = vì (căn cứ đặt tên), đứng ngay trước「ハート島」と呼ばれている."
+        ]
+      ]
+    },
+    "final-review-q-2021-T12-5": {
+      "rewritten": true,
+      "stem": "{合否|ごうひ}は{後日|ごじつ}、{書面|しょめん}で＿通知＿いたします。",
+      "vi": "Kết quả đỗ hay trượt sẽ được thông báo bằng văn bản vào ngày sau.",
+      "answer": "つうち",
+      "choices": [
+        [
+          "つうし",
+          "知 không đọc し; trong 通知 đọc ち."
+        ],
+        [
+          "とおち",
+          "通 trong từ Hán ghép đọc âm On つう, không đọc とお."
+        ],
+        [
+          "つち",
+          "Thiếu う; つち là 'đất' (土)."
+        ],
+        [
+          "つうち",
+          "通知 = thông báo, đọc つうち."
+        ]
+      ]
+    },
+    "final-review-q-2021-T12-6": {
+      "rewritten": true,
+      "stem": "{雨|あめ}が{続|つづ}いたので、{畑|はたけ}に{雑草|ざっそう}がたくさん＿生えた＿。",
+      "vi": "Vì mưa liên tục nên cỏ dại mọc đầy ruộng.",
+      "answer": "はえた",
+      "choices": [
+        [
+          "うえた",
+          "うえた là 植えた (trồng) — chữ 植, khác chữ 生."
+        ],
+        [
+          "はえた",
+          "生える (はえる) = mọc (cỏ, tóc, răng) → 生えた đọc はえた."
+        ],
+        [
+          "せいえた",
+          "せい là âm On của 生, không ghép với okurigana え."
+        ],
+        [
+          "しょうえた",
+          "しょう là âm On của 生, không ghép với okurigana え."
+        ]
+      ]
+    },
+    "final-review-q-2021-T12-12": {
+      "rewritten": true,
+      "stem": "{旅行|りょこう}の{間|あいだ}、{犬|いぬ}を{友人|ゆうじん}に＿あずけ＿ることにした。",
+      "vi": "Trong thời gian đi du lịch, tôi quyết định gửi con chó cho bạn trông.",
+      "answer": "預け",
+      "choices": [
+        [
+          "借け",
+          "借 đọc かりる (借りる = mượn); không có 借ける."
+        ],
+        [
+          "替け",
+          "替 đọc かえる (替える = thay); không có 替ける."
+        ],
+        [
+          "預け",
+          "預ける (あずける) = gửi nhờ giữ."
+        ],
+        [
+          "貯け",
+          "貯 đọc ためる (貯める = tích trữ); không có 貯ける."
+        ]
+      ]
+    },
+    "final-review-q-2021-T12-37": {
+      "rewritten": true,
+      "stem": "{何度|なんど}も{失敗|しっぱい}したが、{三年目|さんねんめ}に（　）{夢|ゆめ}だった{店|みせ}を{開|ひら}くことができた。",
+      "vi": "Thất bại nhiều lần, nhưng đến năm thứ ba cuối cùng tôi đã mở được cửa hàng mơ ước.",
+      "answer": "ついに",
+      "choices": [
+        [
+          "ずっと",
+          "ずっと = suốt, liên tục; không diễn tả 'cuối cùng đã đạt được'."
+        ],
+        [
+          "今にも",
+          "今にも = sắp sửa (đi với ～そうだ); không đi với kết quả đã xảy ra."
+        ],
+        [
+          "次第に",
+          "次第に (しだいに) = dần dần; dùng cho biến đổi từ từ, không cho kết quả một lần."
+        ],
+        [
+          "ついに",
+          "ついに = cuối cùng (sau thời gian dài, nhiều khó khăn) đã đạt được."
+        ]
+      ]
+    },
+    "final-review-q-2023-T07-6": {
+      "stem": "{来月|らいげつ}、＿夫婦＿で{温泉旅行|おんせんりょこう}に{行|い}く{予定|よてい}だ。",
+      "vi": "Tháng sau vợ chồng tôi dự định đi du lịch suối nước nóng.",
+      "answer": "ふうふ",
+      "choices": [
+        [
+          "ふうふ",
+          "夫婦 = vợ chồng, đọc ふうふ (夫 ふう + 婦 ふ)."
+        ],
+        [
+          "ふうふう",
+          "Thêm trường âm sai ở 婦; 婦 đọc ふ."
+        ],
+        [
+          "ふいふう",
+          "Âm ふい không phải cách đọc của 夫."
+        ],
+        [
+          "ふふ",
+          "Thiếu trường âm: 夫 trong từ này đọc ふう."
+        ]
+      ]
+    },
+    "final-review-q-2023-T07-7": {
+      "duplicate_of": "final-review-q-2020-T12-8",
+      "duplicate_reason": "Hai kỳ cùng tái dùng một câu gốc (2013-T12#4); giữ cả hai mục thống kê nhưng đặt câu khác.",
+      "stem": "＿留守＿の{間|あいだ}に、{宅配便|たくはいびん}が{届|とど}いていた。",
+      "vi": "Trong lúc tôi vắng nhà, gói hàng chuyển phát đã được giao tới.",
+      "answer": "るす",
+      "choices": [
+        [
+          "るしゅ",
+          "守 trong 留守 đọc す, không phải しゅ."
+        ],
+        [
+          "りゅうしゅ",
+          "Sai cả hai âm; 留守 không đọc theo âm りゅう／しゅ."
+        ],
+        [
+          "りゅうす",
+          "留 đọc りゅう ở từ khác (留学), nhưng 留守 đọc là るす."
+        ],
+        [
+          "るす",
+          "留守 = vắng nhà, đọc るす."
+        ]
+      ]
+    },
+    "final-review-q-2023-T07-12": {
+      "stem": "{会議|かいぎ}は＿かならず＿10{時|じ}に{始|はじ}まります。",
+      "vi": "Cuộc họp nhất định bắt đầu lúc 10 giờ.",
+      "answer": "必ず",
+      "choices": [
+        [
+          "確ず",
+          "確 đọc たしか (確か); không có 確ず."
+        ],
+        [
+          "要ず",
+          "要 đọc いる／かなめ; không có 要ず."
+        ],
+        [
+          "必ず",
+          "必ず (かならず) = nhất định, chắc chắn."
+        ],
+        [
+          "直ず",
+          "直 đọc なおす／ただちに; không có 直ず."
+        ]
+      ]
+    },
+    "final-review-q-2023-T07-14": {
+      "stem": "＿やっきょく＿は、この{角|かど}を{曲|ま}がったところです。",
+      "vi": "Hiệu thuốc ở ngay chỗ rẽ qua góc này.",
+      "answer": "薬局",
+      "choices": [
+        [
+          "楽局",
+          "楽 (がく／らく) = nhạc, vui; sai chữ 薬."
+        ],
+        [
+          "薬曲",
+          "曲 (きょく) = khúc nhạc; sai chữ 局."
+        ],
+        [
+          "楽曲",
+          "楽曲 (がっきょく) = bản nhạc — từ khác nghĩa."
+        ],
+        [
+          "薬局",
+          "薬局 (やっきょく) = hiệu thuốc (薬 やく→やっ + 局 きょく)."
+        ]
+      ]
+    },
+    "final-review-q-2023-T07-16": {
+      "stem": "{疲|つか}れている{日|ひ}は、{料理|りょうり}を{作|つく}るのが（　）ので、テイクアウトにする。",
+      "vi": "Những hôm mệt, nấu ăn thấy phiền nên tôi mua đồ mang về.",
+      "answer": "めんどうくさい",
+      "choices": [
+        [
+          "めんどうくさい",
+          "めんどうくさい = phiền phức, ngại làm → nên mua đồ mang về."
+        ],
+        [
+          "だらしない",
+          "だらしない = luộm thuộm (nói về người/tính cách); không nói về việc nấu ăn."
+        ],
+        [
+          "くわしい",
+          "くわしい = chi tiết, am hiểu; không hợp nghĩa."
+        ],
+        [
+          "にくらしい",
+          "にくらしい = đáng ghét (người); không hợp với 料理を作るのが."
+        ]
+      ]
+    },
+    "final-review-q-2023-T07-17": {
+      "stem": "{昨夜|さくや}は{寝不足|ねぶそく}だったので、{会議中|かいぎちゅう}に{何度|なんど}も（　）が{出|で}た。",
+      "vi": "Tối qua thiếu ngủ nên trong cuộc họp tôi ngáp nhiều lần.",
+      "answer": "あくび",
+      "choices": [
+        [
+          "しゃっくり",
+          "しゃっくり = nấc cụt; không phải dấu hiệu thiếu ngủ."
+        ],
+        [
+          "くしゃみ",
+          "くしゃみ = hắt hơi (do cảm, dị ứng); không liên quan thiếu ngủ."
+        ],
+        [
+          "せき",
+          "せき = ho; không liên quan thiếu ngủ."
+        ],
+        [
+          "あくび",
+          "あくび = cái ngáp; dấu hiệu buồn ngủ do thiếu ngủ."
+        ]
+      ]
+    },
+    "final-review-q-2023-T12-2": {
+      "stem": "オリンピックに{出場|しゅつじょう}する＿選手＿が{揃|そろ}った。",
+      "vi": "Các vận động viên tham dự Olympic đã có mặt đông đủ.",
+      "answer": "せんしゅ",
+      "choices": [
+        [
+          "ぜんしゅ",
+          "選 không có âm đục; đọc せん."
+        ],
+        [
+          "せんしゅう",
+          "Thêm trường âm sai; 手 đọc しゅ."
+        ],
+        [
+          "せんしゅ",
+          "選手 = vận động viên, đọc せんしゅ."
+        ],
+        [
+          "ぜんしゅう",
+          "Sai cả âm đục và trường âm."
+        ]
+      ]
+    },
+    "final-review-q-2023-T12-11": {
+      "rewritten": true,
+      "stem": "この{地図|ちず}は{道|みち}が＿こまかく＿{書|か}いてあって、わかりやすい。",
+      "vi": "Bản đồ này ghi đường đi rất chi tiết nên dễ hiểu.",
+      "answer": "細かく",
+      "choices": [
+        [
+          "細かく",
+          "細かい (こまかい) = chi tiết, nhỏ li ti → 細かく."
+        ],
+        [
+          "角かく",
+          "角 đọc かど／かく; không có từ 角かい."
+        ],
+        [
+          "平かく",
+          "平 đọc たいら／ひら; không có từ 平かい."
+        ],
+        [
+          "丸かく",
+          "丸 đọc まる; không có từ 丸かい."
+        ]
+      ]
+    },
+    "final-review-q-2024-T07-3": {
+      "stem": "{荷物|にもつ}は{机|つくえ}の＿横＿に{置|お}いてください。",
+      "vi": "Hãy đặt hành lý ở bên cạnh bàn.",
+      "answer": "よこ",
+      "choices": [
+        [
+          "そば",
+          "そば là cách đọc của 側／傍; không phải 横."
+        ],
+        [
+          "となり",
+          "となり là cách đọc của 隣; không phải 横."
+        ],
+        [
+          "よこ",
+          "横 = bên cạnh (chiều ngang), đọc よこ."
+        ],
+        [
+          "ゆか",
+          "ゆか là cách đọc của 床 (sàn nhà)."
+        ]
+      ]
+    },
+    "final-review-q-2024-T07-5": {
+      "stem": "{図書館|としょかん}で{借|か}りた{本|ほん}を＿返しました＿。",
+      "vi": "Tôi đã trả cuốn sách mượn ở thư viện.",
+      "answer": "かえしました",
+      "choices": [
+        [
+          "わかしました",
+          "わかしました là 沸かしました (đun sôi)."
+        ],
+        [
+          "もどしました",
+          "もどしました là 戻しました (để lại chỗ cũ) — chữ 戻."
+        ],
+        [
+          "かしました",
+          "かしました là 貸しました (cho mượn) — chữ 貸."
+        ],
+        [
+          "かえしました",
+          "返す (かえす) = trả lại → 返しました."
+        ]
+      ]
+    },
+    "final-review-q-2024-T07-17": {
+      "stem": "マラソンの{途中|とちゅう}、{足|あし}が{痛|いた}くても（　）して{走|はし}り{続|つづ}けた。",
+      "vi": "Giữa chừng cuộc chạy marathon, dù chân đau tôi vẫn chịu đựng và chạy tiếp.",
+      "answer": "我慢",
+      "choices_note": "Thay 苦労／努力 trong bộ phương án cũ vì cũng có thể ghép thành câu chấp nhận được; đảm bảo đúng một đáp án.",
+      "choices": [
+        [
+          "我慢",
+          "我慢 (がまん) = chịu đựng (cơn đau) → 痛くても我慢する."
+        ],
+        [
+          "遠慮",
+          "遠慮 (えんりょ) = ngại, khách sáo; không dùng cho cơn đau."
+        ],
+        [
+          "用意",
+          "用意 (ようい) = chuẩn bị; không hợp với 痛くても."
+        ],
+        [
+          "反省",
+          "反省 (はんせい) = tự kiểm điểm; không hợp nghĩa."
+        ]
+      ]
+    },
+    "final-review-q-2025-T07-5": {
+      "rewritten": true,
+      "stem": "{走|はし}った{後|あと}は、{深|ふか}く＿呼吸＿をして{体|からだ}を{休|やす}めよう。",
+      "vi": "Sau khi chạy, hãy hít thở sâu để cơ thể nghỉ ngơi.",
+      "answer": "こきゅう",
+      "choices": [
+        [
+          "こきょう",
+          "こきょう là 故郷 (quê hương)."
+        ],
+        [
+          "こきゅう",
+          "呼吸 = hô hấp, hít thở, đọc こきゅう."
+        ],
+        [
+          "こうきゅう",
+          "こうきゅう là 高級 (cao cấp)."
+        ],
+        [
+          "こうきょう",
+          "こうきょう là 公共 (công cộng)."
+        ]
+      ]
+    },
+    "final-review-q-2025-T07-7": {
+      "stem": "{道|みち}に{迷|まよ}って、{少|すこ}し＿困って＿いるようだ。",
+      "vi": "Có vẻ (người đó) bị lạc đường và đang hơi lúng túng.",
+      "answer": "こまって",
+      "choices": [
+        [
+          "まよって",
+          "まよって là 迷って (lạc); chữ 迷 đã có trong câu, không phải 困."
+        ],
+        [
+          "おこって",
+          "おこって là 怒って (giận)."
+        ],
+        [
+          "こまって",
+          "困る (こまる) = gặp khó khăn, lúng túng → 困って."
+        ],
+        [
+          "だまって",
+          "だまって là 黙って (im lặng)."
+        ]
+      ]
+    },
+    "final-review-q-2025-T07-18": {
+      "stem": "{最後|さいご}の{一点|いってん}を{取|と}られて{試合|しあい}に{負|ま}け、とても（　）。",
+      "vi": "Bị ghi điểm cuối cùng và thua trận, tôi thấy rất cay cú.",
+      "answer": "くやしかった",
+      "choices": [
+        [
+          "まずしかった",
+          "まずしい = nghèo (貧しい); không hợp nghĩa."
+        ],
+        [
+          "くやしかった",
+          "くやしい = tiếc nuối, cay cú (khi thua) → hợp ngữ cảnh."
+        ],
+        [
+          "ゆるかった",
+          "ゆるい = lỏng, lỏng lẻo; không diễn tả cảm xúc khi thua."
+        ],
+        [
+          "ずるかった",
+          "ずるい = gian xảo; nói về người khác, không phải cảm xúc của mình."
+        ]
+      ]
+    },
+    "final-review-q-2025-T07-24": {
+      "stem": "{人気店|にんきてん}の{前|まえ}には、{開店|かいてん}を{待|ま}つ{人|ひと}の{長|なが}い（　）ができていた。",
+      "vi": "Trước cửa hàng nổi tiếng có một hàng dài người chờ mở cửa.",
+      "answer": "列",
+      "choices": [
+        [
+          "帯",
+          "帯 (おび) = dải, thắt lưng obi; không dùng cho người xếp hàng."
+        ],
+        [
+          "線",
+          "線 (せん) = đường kẻ; không dùng cho người xếp hàng."
+        ],
+        [
+          "列",
+          "列 (れつ) = hàng (người xếp hàng) → 列ができる."
+        ],
+        [
+          "壁",
+          "壁 (かべ) = bức tường; không hợp nghĩa."
+        ]
+      ]
+    },
+    "final-review-q-2025-T07-29": {
+      "stem": "{日本|にほん}に{来|き}てから、もう{一週間|いっしゅうかん}＿たちました＿。",
+      "vi": "Từ khi đến Nhật, đã trôi qua một tuần rồi.",
+      "answer": "過ぎました",
+      "choices": [
+        [
+          "過ぎました",
+          "過ぎる (すぎる) = (thời gian) trôi qua, đồng nghĩa với たつ (経つ)."
+        ],
+        [
+          "待ちました",
+          "待つ (まつ) = chờ đợi; khác nghĩa."
+        ],
+        [
+          "続けました",
+          "続ける (つづける) = tiếp tục (tha động từ); không dùng cho thời gian trôi."
+        ],
+        [
+          "休みました",
+          "休む (やすむ) = nghỉ; khác nghĩa."
+        ]
+      ]
+    },
+    "final-review-q-2025-T12-18": {
+      "stem": "{彼|かれ}はよく（　）を{言|い}ってみんなを{笑|わら}わせるが、{時々|ときどき}{本気|ほんき}なのかわからない。",
+      "vi": "Anh ấy hay nói đùa làm mọi người cười, nhưng đôi khi không biết anh ấy nói thật hay đùa.",
+      "answer": "冗談",
+      "choices": [
+        [
+          "感想",
+          "感想 (かんそう) = cảm tưởng; không nhằm làm người khác cười."
+        ],
+        [
+          "文句",
+          "文句 (もんく) = lời phàn nàn; không làm mọi người cười."
+        ],
+        [
+          "冗談",
+          "冗談 (じょうだん) = câu đùa; đối lập với 本気 (nghiêm túc thật)."
+        ],
+        [
+          "自慢",
+          "自慢 (じまん) = khoe khoang; không làm mọi người cười và không đối lập với 本気."
+        ]
+      ]
+    },
+    "final-review-q-2026-T07-12": {
+      "stem": "プレゼントをきれいに＿つつんで＿ください。",
+      "vi": "Hãy gói món quà thật đẹp.",
+      "answer": "包んで",
+      "choices": [
+        [
+          "包んで",
+          "包む (つつむ) = gói → 包んで."
+        ],
+        [
+          "運んで",
+          "運ぶ (はこぶ) = chở, vận chuyển."
+        ],
+        [
+          "結んで",
+          "結ぶ (むすぶ) = buộc, thắt."
+        ],
+        [
+          "選んで",
+          "選ぶ (えらぶ) = chọn."
+        ]
+      ]
+    },
+    "final-review-q-2026-T07-17": {
+      "stem": "{最近|さいきん}、{洗濯機|せんたくき}の（　）が{悪|わる}くて{困|こま}っている。",
+      "vi": "Gần đây máy giặt bị trục trặc nên tôi rất phiền.",
+      "answer": "調子",
+      "choices": [
+        [
+          "調子",
+          "調子 (ちょうし) = tình trạng hoạt động (máy móc, sức khỏe) → 調子が悪い."
+        ],
+        [
+          "環境",
+          "環境 (かんきょう) = môi trường; không nói về máy giặt."
+        ],
+        [
+          "事情",
+          "事情 (じじょう) = hoàn cảnh, lý do; không dùng cho máy móc."
+        ],
+        [
+          "都合",
+          "都合 (つごう) が悪い = không tiện (lịch của người); không dùng cho máy móc."
+        ]
+      ]
+    },
+    "final-review-q-2026-T07-21": {
+      "stem": "{自転車|じてんしゃ}に{乗|の}るときは、ハンドルを（　）{握|にぎ}ってください。",
+      "vi": "Khi đi xe đạp, hãy nắm chắc tay lái.",
+      "answer": "しっかり",
+      "choices": [
+        [
+          "ぴったり",
+          "ぴったり = vừa khít, chính xác; không diễn tả cầm chắc."
+        ],
+        [
+          "はっきり",
+          "はっきり = rõ ràng; không dùng với 握る."
+        ],
+        [
+          "うっかり",
+          "うっかり = lơ đãng, vô ý; trái với lời dặn an toàn."
+        ],
+        [
+          "しっかり",
+          "しっかり = chắc chắn → しっかり握る (nắm chắc)."
+        ]
+      ]
+    },
+    "final-review-q-2026-T07-28": {
+      "stem": "このくつは、＿サイズ＿が{合|あ}わない。",
+      "vi": "Đôi giày này không vừa cỡ.",
+      "answer": "大きさ",
+      "choices": [
+        [
+          "色",
+          "色 (いろ) = màu sắc; khác nghĩa サイズ."
+        ],
+        [
+          "重さ",
+          "重さ (おもさ) = trọng lượng; khác nghĩa."
+        ],
+        [
+          "大きさ",
+          "大きさ (おおきさ) = kích cỡ, đồng nghĩa với サイズ."
+        ],
+        [
+          "形",
+          "形 (かたち) = hình dáng; khác nghĩa サイズ."
+        ]
+      ]
+    }
+  }
+}

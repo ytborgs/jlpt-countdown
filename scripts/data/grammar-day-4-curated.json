@@ -1,0 +1,1902 @@
+{
+  "_comment": "Nội dung Ngày 4 biên soạn thủ công theo mapping explicit rank → mẫu. Ruby viết dạng {漢字|よみ}. Câu ví dụ và câu luyện tự viết, không trích đề thi. Chưa có người review → review_status=ai_reviewed_pending_human.",
+  "content_source": "ai_compiled",
+  "content_source_label": "Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+  "review_status": "ai_reviewed_pending_human",
+  "items": [
+    {
+      "rank": 1,
+      "source_pattern": "ても/でも",
+      "pattern": "～ても／～でも（たとえ～ても）",
+      "meaning": "Dù… thì vẫn…; cho dù",
+      "structure": "Vて＋も ／ イA（bỏ い）＋くても ／ ナA・N＋でも（nhấn mạnh: たとえ・いくら～ても）",
+      "usage": "Nêu một điều kiện (giả định hoặc có thật) nhưng kết quả ở vế sau không thay đổi. たとえ／いくら đứng trước để nhấn mạnh.",
+      "example": "{明日|あした}{雨|あめ}が{降|ふ}っても、{試合|しあい}は{行|おこな}われます。",
+      "example_vi": "Dù ngày mai trời mưa thì trận đấu vẫn được tổ chức.",
+      "distinction": "～のに: chỉ dùng cho sự việc đã xảy ra và kèm bất mãn/ngạc nhiên; ～ても có thể giả định. ～たら／～ば: điều kiện dẫn tới kết quả (không mang nghĩa nghịch). でも đầu câu là liên từ 'nhưng' (mẫu 2).",
+      "match_tokens": [
+        "ても",
+        "でも"
+      ],
+      "quiz": {
+        "stem": "いくら{薬|くすり}を（　）、{熱|ねつ}が{全然|ぜんぜん}{下|さ}がらない。",
+        "vi": "Dù uống thuốc bao nhiêu thì cơn sốt cũng hoàn toàn không hạ.",
+        "answer": "飲んでも",
+        "choices": [
+          [
+            "飲んでも",
+            "いくら～ても = dù… bao nhiêu cũng; vế sau là kết quả không đổi (sốt không hạ)."
+          ],
+          [
+            "飲んだら",
+            "～たら là điều kiện dẫn đến kết quả; không đi với いくら để diễn tả 'dù bao nhiêu'."
+          ],
+          [
+            "飲むので",
+            "～ので chỉ lý do; 'vì uống thuốc nên sốt không hạ' trái logic và không kết hợp với いくら."
+          ],
+          [
+            "飲むのに",
+            "いくら đi cặp với ～ても, không đi với ～のに; ngoài ra のに dùng cho việc đã xảy ra."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "source_pattern": "でも/けれども/だが",
+      "pattern": "でも／けれども／だが（{接続詞|せつぞくし}）",
+      "meaning": "Nhưng; tuy nhiên (liên từ đầu câu)",
+      "structure": "Câu A。でも／けれども／だが、câu B。",
+      "usage": "Đứng đầu câu sau để nối hai câu có nội dung trái ngược. でも: văn nói; けれども: trung tính; だが: văn viết, giọng cứng.",
+      "example": "この{店|みせ}は{少|すこ}し{高|たか}い。でも、{料理|りょうり}はとてもおいしい。",
+      "example_vi": "Quán này hơi đắt. Nhưng đồ ăn rất ngon.",
+      "distinction": "でも đầu câu = 'nhưng'; ～ても／～でも gắn sau từ = 'dù' (mẫu 1). だから／それで chỉ kết quả, không phải đối lập. ところが nhấn kết quả ngoài dự đoán (mẫu 18).",
+      "match_tokens": [
+        "でも",
+        "けれども",
+        "だが"
+      ],
+      "quiz": {
+        "stem": "{一生懸命|いっしょうけんめい}{練習|れんしゅう}した。（　）、{試合|しあい}には{負|ま}けてしまった。",
+        "vi": "Tôi đã luyện tập hết sức. Nhưng vẫn thua trận.",
+        "answer": "だが",
+        "choices": [
+          [
+            "だが",
+            "Liên từ nghịch: đã luyện tập hết sức ↔ vẫn thua."
+          ],
+          [
+            "だから",
+            "だから chỉ kết quả thuận ('vì thế'); luyện tập chăm thì thua không phải hệ quả tự nhiên."
+          ],
+          [
+            "それに",
+            "それに = hơn nữa, bổ sung thông tin cùng chiều; ở đây hai câu đối lập."
+          ],
+          [
+            "たとえば",
+            "たとえば = ví dụ; câu sau không phải ví dụ cho câu trước."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "source_pattern": "てくれる/てくださる",
+      "pattern": "～てくれる／～てくださる",
+      "meaning": "(Người khác) làm cho tôi / phía tôi",
+      "structure": "（người làm）が＋Vて＋くれる（くださる: tôn kính）",
+      "usage": "Người khác làm việc có lợi cho người nói (hoặc người phía mình); người làm là chủ ngữ. Với người trên dùng ～てくださる.",
+      "example": "{先輩|せんぱい}が{駅|えき}まで{送|おく}ってくれました。",
+      "example_vi": "Anh/chị khóa trên đã đưa tôi ra tận ga.",
+      "distinction": "～てもらう／～ていただく: chủ ngữ là người nhận (私は＋người làm＋に). ～てあげる／～てさしあげる: mình làm cho người khác. Chọn theo trợ từ が／に và chiều hành động.",
+      "match_tokens": [
+        "くれ",
+        "くださ"
+      ],
+      "quiz": {
+        "stem": "{先生|せんせい}が{私|わたし}の{作文|さくぶん}を{直|なお}して（　）。",
+        "vi": "Thầy giáo đã sửa bài văn cho tôi.",
+        "answer": "くださいました",
+        "choices": [
+          [
+            "くださいました",
+            "Người làm là 先生 (chủ ngữ có が), hành động hướng về tôi → ～てくださる (tôn kính của ～てくれる)."
+          ],
+          [
+            "いただきました",
+            "～ていただく cần chủ ngữ là người nhận: 私は先生に～ていただいた. Ở đây 先生が là người làm nên sai."
+          ],
+          [
+            "さしあげました",
+            "～てさしあげる là mình làm cho người trên; ngược chiều với câu."
+          ],
+          [
+            "もらいました",
+            "～てもらう cũng cần cấu trúc 私は先生に～; và không đủ lịch sự với thầy."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "source_pattern": "てしまう/ちゃう",
+      "pattern": "～てしまう（～ちゃう／～じゃう）",
+      "meaning": "Lỡ… mất (hối tiếc); làm xong hết",
+      "structure": "Vて＋しまう（văn nói: ～てしまう→～ちゃう、～でしまう→～じゃう）",
+      "usage": "Diễn tả việc đã hoàn tất trọn vẹn, hoặc kết quả ngoài ý muốn khiến người nói tiếc nuối.",
+      "example": "{大事|だいじ}な{書類|しょるい}を{電車|でんしゃ}に{忘|わす}れてしまった。",
+      "example_vi": "Tôi lỡ để quên tài liệu quan trọng trên tàu mất rồi.",
+      "distinction": "～ておく: làm trước để chuẩn bị. ～てみる: làm thử. ～てある: trạng thái do ai đó đã làm (với tha động từ).",
+      "match_tokens": [
+        "しまっ",
+        "しまう",
+        "ちゃ",
+        "じゃ"
+      ],
+      "quiz": {
+        "stem": "{楽|たの}しみにしていたケーキを、{弟|おとうと}に{全部|ぜんぶ}{食|た}べられて（　）。",
+        "vi": "Cái bánh tôi mong chờ đã bị em trai ăn sạch mất rồi.",
+        "answer": "しまった",
+        "choices": [
+          [
+            "しまった",
+            "Kết quả ngoài ý muốn, tiếc nuối (bị ăn mất hết) → ～てしまった."
+          ],
+          [
+            "おいた",
+            "～ておく là chủ động làm trước để chuẩn bị; không đi với thể bị động 'bị ăn mất'."
+          ],
+          [
+            "みた",
+            "～てみる là làm thử; 'bị ăn thử' không hợp nghĩa."
+          ],
+          [
+            "あった",
+            "～てある dùng với tha động từ thể chủ động (書いてある); không gắn sau thể bị động."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "source_pattern": "そうだ 様態",
+      "pattern": "～そうだ（{様態|ようたい}）",
+      "meaning": "Trông có vẻ…; sắp… (phán đoán qua quan sát)",
+      "structure": "Vます（bỏ ます）／イA（bỏ い）／ナA＋そうだ（いい→よさそう、ない→なさそう）",
+      "usage": "Phán đoán dựa trên điều nhìn thấy trực tiếp, hoặc dấu hiệu việc gì sắp xảy ra.",
+      "example": "{空|そら}が{暗|くら}くなってきた。{今|いま}にも{雨|あめ}が{降|ふ}りそうだ。",
+      "example_vi": "Trời đã tối sầm lại. Có vẻ sắp mưa đến nơi.",
+      "distinction": "Thể thường＋そうだ (伝聞) = nghe nói (降るそうだ). ～ようだ／～みたい: suy đoán từ nhiều căn cứ, gắn vào thể thường. ～らしい: nghe nói / đúng kiểu.",
+      "match_tokens": [
+        "そう"
+      ],
+      "quiz": {
+        "stem": "あ、{危|あぶ}ない！{棚|たな}の{上|うえ}の{箱|はこ}が（　）よ。",
+        "vi": "Ối, nguy hiểm! Cái hộp trên kệ sắp rơi xuống kìa.",
+        "answer": "落ちそうだ",
+        "choices": [
+          [
+            "落ちそうだ",
+            "Vます＋そうだ: nhìn thấy dấu hiệu sắp xảy ra → hợp với lời cảnh báo 危ない."
+          ],
+          [
+            "落ちるそうだ",
+            "Vる＋そうだ là 伝聞 'nghe nói sẽ rơi'; không hợp với cảnh báo về điều đang thấy trước mắt."
+          ],
+          [
+            "落ちたそうだ",
+            "伝聞 quá khứ 'nghe nói đã rơi'; mâu thuẫn với tình huống cảnh báo tức thời."
+          ],
+          [
+            "落ちそうにない",
+            "Nghĩa 'có vẻ không rơi'; trái với 危ない."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "source_pattern": "させる 使役",
+      "pattern": "～させる（{使役|しえき}）",
+      "meaning": "Bắt / cho (ai) làm; làm cho (ai cảm thấy)",
+      "structure": "Nhóm I: V（cột a）＋せる（書く→書かせる）; Nhóm II: V＋させる; する→させる、来る→来させる",
+      "usage": "Người trên bắt hoặc cho phép người dưới làm (người làm đi với に／を). Với động từ cảm xúc: làm cho ai đó cảm thấy (心配させる、驚かせる).",
+      "example": "{母|はは}は{毎日|まいにち}{弟|おとうと}に{野菜|やさい}を{食|た}べさせる。",
+      "example_vi": "Ngày nào mẹ cũng bắt em trai ăn rau.",
+      "distinction": "～させられる (使役受身): chủ ngữ là người bị bắt làm. ～させてください／～させていただく: xin phép mình được làm.",
+      "match_tokens": [
+        "させ"
+      ],
+      "quiz": {
+        "stem": "{両親|りょうしん}を（　）ないように、{毎週|まいしゅう}{電話|でんわ}をかけている。",
+        "vi": "Để không làm bố mẹ lo lắng, tuần nào tôi cũng gọi điện.",
+        "answer": "心配させ",
+        "choices": [
+          [
+            "心配させ",
+            "Tôi (chủ ngữ) làm cho bố mẹ (を) lo → 使役 心配させる."
+          ],
+          [
+            "心配され",
+            "Bị động 心配される cần cấu trúc 両親に心配される; với 両親を thì sai."
+          ],
+          [
+            "心配させられ",
+            "使役受身 = bị bắt phải lo; không hợp với 両親を và nghĩa câu."
+          ],
+          [
+            "心配してもらわ",
+            "～てもらう cần 両親に; và 'được bố mẹ lo cho' trái với mục đích gọi điện."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "source_pattern": "だけ(で)",
+      "pattern": "～だけ／～だけで",
+      "meaning": "Chỉ; chỉ cần… là đã",
+      "structure": "N／Vる／Vた／イA／ナAな＋だけ（で）",
+      "usage": "だけ: giới hạn 'chỉ'. ～だけで: chỉ cần A (nghĩ, nghe, nhìn…) là đã đủ dẫn đến B.",
+      "example": "{彼女|かのじょ}の{声|こえ}を{聞|き}くだけで、{元気|げんき}が{出|で}る。",
+      "example_vi": "Chỉ cần nghe giọng cô ấy là tôi thấy phấn chấn.",
+      "distinction": "～しか～ない: chỉ (nhấn mạnh ít, luôn đi với phủ định). ～ばかり: toàn là (lặp lại, nhiều).",
+      "match_tokens": [
+        "だけ"
+      ],
+      "quiz": {
+        "stem": "{面接|めんせつ}のことを{考|かんが}える（　）{緊張|きんちょう}して、{手|て}が{震|ふる}えてくる。",
+        "vi": "Chỉ cần nghĩ đến buổi phỏng vấn là tôi đã căng thẳng đến run tay.",
+        "answer": "だけで",
+        "choices": [
+          [
+            "だけで",
+            "～だけで = chỉ riêng việc nghĩ đến thôi là đã run tay."
+          ],
+          [
+            "しか",
+            "～しか phải đi với phủ định (～しか～ない); vế sau ở thể khẳng định nên sai."
+          ],
+          [
+            "までに",
+            "までに chỉ hạn chót thời gian; không gắn sau 考える để chỉ điều kiện."
+          ],
+          [
+            "ばかりか",
+            "～ばかりか = không chỉ… mà còn; cần vế sau dạng 'も'; câu không có cấu trúc đó."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "source_pattern": "てみる",
+      "pattern": "～てみる",
+      "meaning": "Thử làm (xem thế nào)",
+      "structure": "Vて＋みる（～てみたい、～てみてください）",
+      "usage": "Làm thử một việc để biết kết quả, cảm giác hoặc kiểm tra.",
+      "example": "{初|はじ}めて{納豆|なっとう}を{食|た}べてみたが、{意外|いがい}とおいしかった。",
+      "example_vi": "Lần đầu tôi ăn thử natto, không ngờ lại ngon.",
+      "distinction": "～ておく: làm trước để chuẩn bị. ～ようとする: định/cố làm (chưa chắc làm được). ～てみる luôn có ý 'để xem kết quả'.",
+      "match_tokens": [
+        "み"
+      ],
+      "quiz": {
+        "stem": "このシャツ、サイズが{合|あ}うかどうか{着|き}て（　）もいいですか。",
+        "vi": "Tôi mặc thử chiếc áo này xem có vừa size không được không?",
+        "answer": "みて",
+        "choices": [
+          [
+            "みて",
+            "Mục đích 'xem có vừa không' (かどうか) → làm thử: ～てみる."
+          ],
+          [
+            "あって",
+            "～てある không gắn với tự hành động của người nói để xin phép; sai ngữ pháp ở đây."
+          ],
+          [
+            "くれて",
+            "～てくれる là người khác làm cho mình; câu đang xin phép tự mặc."
+          ],
+          [
+            "おいて",
+            "～ておく = làm trước để chuẩn bị; không diễn tả việc mặc thử để kiểm tra size."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "source_pattern": "てもらう/ていただく",
+      "pattern": "～てもらう／～ていただく",
+      "meaning": "Được (ai) làm cho; nhờ (ai) làm",
+      "structure": "（私は）người làm＋に＋Vて＋もらう（いただく: khiêm nhường）",
+      "usage": "Chủ ngữ là người nhận hành động; người làm đi với に. Với người trên dùng ～ていただく.",
+      "example": "{友達|ともだち}に{引|ひ}っ{越|こ}しを{手伝|てつだ}ってもらった。",
+      "example_vi": "Tôi được bạn giúp chuyển nhà.",
+      "distinction": "～てくれる／～てくださる: người làm là chủ ngữ (が). ～てあげる: mình làm cho người khác.",
+      "match_tokens": [
+        "もら",
+        "いただ"
+      ],
+      "quiz": {
+        "stem": "{私|わたし}は{部長|ぶちょう}に{推薦状|すいせんじょう}を{書|か}いて（　）。",
+        "vi": "Tôi đã được trưởng phòng viết thư giới thiệu cho.",
+        "answer": "いただきました",
+        "choices": [
+          [
+            "いただきました",
+            "私は＋người trên＋に＋～ていただく: tôi nhận hành động từ trưởng phòng, lịch sự."
+          ],
+          [
+            "くださいました",
+            "～てくださる cần người làm là chủ ngữ (部長が); câu có 私は…部長に nên sai."
+          ],
+          [
+            "さしあげました",
+            "～てさしあげる là tôi làm cho người trên; ngược chiều."
+          ],
+          [
+            "くれました",
+            "～てくれる cũng cần 部長が; và không đủ lịch sự với cấp trên."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "source_pattern": "ていく/てくる",
+      "pattern": "～ていく／～てくる",
+      "meaning": "～てくる: dần… (đến nay) / bắt đầu; ～ていく: dần… (từ nay về sau)",
+      "structure": "Vて＋くる／いく",
+      "usage": "Lấy hiện tại làm mốc: thay đổi từ quá khứ đến nay dùng ～てくる; thay đổi từ nay về sau dùng ～ていく. Cũng chỉ di chuyển: 買ってくる (đi mua rồi về).",
+      "example": "これから{日本|にほん}に{住|す}む{外国人|がいこくじん}はますます{増|ふ}えていくだろう。",
+      "example_vi": "Từ nay về sau, người nước ngoài sống ở Nhật chắc sẽ ngày càng tăng.",
+      "distinction": "Dấu hiệu thời gian: 最近・だんだん（đến nay）→ ～てきた; これから・今後 → ～ていく.",
+      "match_tokens": [
+        "き",
+        "いく",
+        "いき"
+      ],
+      "quiz": {
+        "stem": "{最近|さいきん}、だんだん{暖|あたた}かくなって（　）ね。",
+        "vi": "Gần đây trời dần ấm lên nhỉ.",
+        "answer": "きました",
+        "choices": [
+          [
+            "きました",
+            "最近 + だんだん: thay đổi từ quá khứ đến hiện tại → ～てきた."
+          ],
+          [
+            "いきます",
+            "～ていく là thay đổi từ nay về sau; mâu thuẫn với 最近 (gần đây)."
+          ],
+          [
+            "おきました",
+            "～ておく là chuẩn bị trước; không dùng cho biến đổi thời tiết."
+          ],
+          [
+            "みました",
+            "～てみる là làm thử; thời tiết không thể 'thử'."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 11,
+      "source_pattern": "それで/そこで/すると",
+      "pattern": "それで／そこで／すると",
+      "meaning": "それで: vì vậy; そこで: thế là (nên chủ động làm); すると: thế rồi / ngay khi đó",
+      "structure": "Câu A。それで／そこで／すると、câu B。",
+      "usage": "それで: kết quả/hệ quả của A. そこで: vì tình huống A nên chủ thể chủ động làm B (vế B là hành động có ý chí). すると: sau A thì B xảy ra (thường là điều phát hiện, ngoài kiểm soát).",
+      "example": "ボタンを{押|お}した。すると、ドアが{開|ひら}いた。",
+      "example_vi": "Tôi bấm nút. Thế rồi cửa mở ra.",
+      "distinction": "すると không đi với hành động ý chí của chính người nói ở vế sau; そこで thì ngược lại. ところが: kết quả trái dự đoán. それとも: hay là (lựa chọn).",
+      "match_tokens": [
+        "それで",
+        "そこで",
+        "すると"
+      ],
+      "quiz": {
+        "stem": "{駅|えき}までの{道|みち}がわからなかった。（　）、{近|ちか}くの{人|ひと}に{聞|き}いてみた。",
+        "vi": "Tôi không biết đường đến ga. Thế là tôi thử hỏi người gần đó.",
+        "answer": "そこで",
+        "choices": [
+          [
+            "そこで",
+            "Vì tình huống (không biết đường) nên chủ động làm một việc (hỏi người) → そこで."
+          ],
+          [
+            "すると",
+            "すると dẫn tới sự việc xảy ra tiếp theo ngoài ý chí; vế sau là hành động có ý chí của chính mình nên không hợp."
+          ],
+          [
+            "ところが",
+            "ところが nối kết quả trái với dự đoán; hỏi đường không phải điều trái ngược."
+          ],
+          [
+            "それとも",
+            "それとも = hay là, dùng trong câu hỏi lựa chọn."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 12,
+      "source_pattern": "だから/したがって",
+      "pattern": "だから／したがって",
+      "meaning": "Vì thế; do đó",
+      "structure": "Câu A（lý do）。だから／したがって、câu B（kết quả, kết luận）。",
+      "usage": "Nối kết quả hoặc kết luận hợp logic với câu trước. だから: văn nói; したがって: văn viết, trang trọng.",
+      "example": "{今年|ことし}は{雨|あめ}が{少|すく}なかった。したがって、{米|こめ}の{値段|ねだん}が{上|あ}がっている。",
+      "example_vi": "Năm nay ít mưa. Do đó giá gạo đang tăng.",
+      "distinction": "したがって (liên từ) khác ～に従って (theo, mẫu 36). それなのに／ところが: trái ngược, không phải kết quả.",
+      "match_tokens": [
+        "だから",
+        "したがって"
+      ],
+      "quiz": {
+        "stem": "この{道|みち}は{夜|よる}になるととても{暗|くら}い。（　）、{一人|ひとり}で{歩|ある}かないほうがいい。",
+        "vi": "Con đường này về đêm rất tối. Vì vậy không nên đi một mình.",
+        "answer": "だから",
+        "choices": [
+          [
+            "だから",
+            "Câu sau là lời khuyên rút ra từ lý do 'đường tối' → だから."
+          ],
+          [
+            "ところが",
+            "ところが nối điều trái với dự đoán; hai câu ở đây thuận chiều."
+          ],
+          [
+            "それとも",
+            "それとも dùng cho lựa chọn trong câu hỏi."
+          ],
+          [
+            "それなのに",
+            "それなのに = vậy mà (trái ngược); lời khuyên không trái với lý do."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 13,
+      "source_pattern": "なら",
+      "pattern": "～なら",
+      "meaning": "Nếu là…; nếu (định)… thì",
+      "structure": "N／Vる／Vた／イA／ナA＋なら",
+      "usage": "Tiếp nhận chủ đề hoặc thông tin từ người kia rồi đưa lời khuyên, ý kiến. Vるなら: nếu định làm A thì B (B có thể xảy ra trước A).",
+      "example": "A：{京都|きょうと}へ{行|い}きたいんです。B：{京都|きょうと}なら、{秋|あき}がいちばんきれいですよ。",
+      "example_vi": "A: Tôi muốn đi Kyoto. B: Nếu là Kyoto thì mùa thu đẹp nhất đấy.",
+      "distinction": "なぜなら = 'bởi vì' (giải thích lý do), không phải điều kiện. ～たら: A xong rồi mới B. Vるなら: lời khuyên áp dụng trước khi A xảy ra.",
+      "match_tokens": [
+        "なら"
+      ],
+      "quiz": {
+        "stem": "パソコンを（　）、この{店|みせ}がいちばん{安|やす}いですよ。",
+        "vi": "Nếu bạn định mua máy tính thì cửa hàng này rẻ nhất đấy.",
+        "answer": "買うなら",
+        "choices": [
+          [
+            "買うなら",
+            "Lời khuyên chọn cửa hàng đưa ra trước khi mua → Vるなら."
+          ],
+          [
+            "買ったら",
+            "～たら nghĩa là sau khi mua xong; chọn cửa hàng sau khi đã mua là vô lý."
+          ],
+          [
+            "買っても",
+            "～ても = dù mua; không tạo lời khuyên có điều kiện."
+          ],
+          [
+            "買うのに",
+            "～のに = vậy mà / để; không hợp nghĩa lời khuyên."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 14,
+      "source_pattern": "尊敬動詞",
+      "pattern": "{尊敬語|そんけいご}（{特別|とくべつ}な{動詞|どうし}）",
+      "meaning": "Động từ tôn kính đặc biệt (nâng hành động của người trên)",
+      "structure": "いる・行く・来る→いらっしゃる／おいでになる; 言う→おっしゃる; する→なさる; 食べる・飲む→召し上がる; 見る→ご覧になる; 知っている→ご存じだ; くれる→くださる",
+      "usage": "Dùng khi chủ ngữ là người trên, khách hàng… để thể hiện sự tôn kính với người đó. Không dùng cho hành động của bản thân.",
+      "example": "{社長|しゃちょう}は{何時|なんじ}ごろ{会社|かいしゃ}にいらっしゃいますか。",
+      "example_vi": "Giám đốc khoảng mấy giờ sẽ đến công ty ạ?",
+      "distinction": "謙譲語 (参る・伺う・申す・いたす・拝見する・いただく): hạ mình, chủ ngữ là bản thân hoặc người phía mình (mẫu 42).",
+      "match_tokens": [
+        "召し上が",
+        "いらっしゃ",
+        "おっしゃ",
+        "なさ",
+        "ご覧",
+        "ご存じ"
+      ],
+      "quiz": {
+        "stem": "{先生|せんせい}、どうぞ{冷|さ}めないうちに（　）ください。",
+        "vi": "Thưa thầy, xin mời thầy dùng khi còn nóng ạ.",
+        "answer": "召し上がって",
+        "choices": [
+          [
+            "召し上がって",
+            "Mời người trên ăn → tôn kính ngữ của 食べる: 召し上がる."
+          ],
+          [
+            "いただいて",
+            "いただく là khiêm nhường ngữ (hành động của mình); không dùng để mời thầy ăn."
+          ],
+          [
+            "参って",
+            "参る là khiêm nhường ngữ của 行く／来る; sai nghĩa và sai đối tượng."
+          ],
+          [
+            "拝見して",
+            "拝見する là khiêm nhường ngữ của 見る; sai nghĩa và sai đối tượng."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "source_pattern": "ようになる",
+      "pattern": "～ようになる",
+      "meaning": "Trở nên (có thể)…; bắt đầu… (thay đổi năng lực, thói quen)",
+      "structure": "Vる／V（thể khả năng）＋ようになる; Vない＋ようになる（hoặc ～なくなる）",
+      "usage": "Diễn tả sự thay đổi dần về khả năng, thói quen hay tình trạng, thường là kết quả tự nhiên.",
+      "example": "{毎日|まいにち}{練習|れんしゅう}して、{日本語|にほんご}の{新聞|しんぶん}が{読|よ}めるようになった。",
+      "example_vi": "Nhờ luyện tập mỗi ngày, tôi đã đọc được báo tiếng Nhật.",
+      "distinction": "～ようにする: nỗ lực có ý chí (mẫu 16). ～ことになる: được quyết định (khách quan). ～ことにする: tự quyết định.",
+      "match_tokens": [
+        "ようになっ",
+        "ようになる"
+      ],
+      "quiz": {
+        "stem": "{子|こ}どものころは{苦手|にがて}だったが、{最近|さいきん}は{野菜|やさい}が{食|た}べられる（　）。",
+        "vi": "Hồi nhỏ tôi rất ngại ăn rau, nhưng gần đây đã ăn được rồi.",
+        "answer": "ようになった",
+        "choices": [
+          [
+            "ようになった",
+            "Thể khả năng (食べられる) + biến đổi từ 'không ăn được' sang 'ăn được' → ようになった."
+          ],
+          [
+            "ようにした",
+            "～ようにする là cố gắng có ý chí; không đi tự nhiên với thể khả năng trong ngữ cảnh 'đã thay đổi'."
+          ],
+          [
+            "ことにした",
+            "～ことにした là quyết định; không thể 'quyết định ăn được' với thể khả năng."
+          ],
+          [
+            "ばかりだった",
+            "～ばかりだ sau Vる chỉ xu hướng xấu dần; không hợp nghĩa và thể khả năng."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "source_pattern": "ようにする",
+      "pattern": "～ようにする（～ようにしている）",
+      "meaning": "Cố gắng (để)…; tạo thói quen",
+      "structure": "Vる／Vない＋ようにする（duy trì: ～ようにしている; nhờ: ～ようにしてください）",
+      "usage": "Chủ thể nỗ lực có ý thức để thực hiện hoặc tránh một việc; ～ようにしてください là lời nhắc nhở lịch sự.",
+      "example": "{健康|けんこう}のために、エレベーターではなく{階段|かいだん}を{使|つか}うようにしている。",
+      "example_vi": "Vì sức khỏe, tôi cố gắng dùng cầu thang bộ thay vì thang máy.",
+      "distinction": "～ようになる: thay đổi tự nhiên (mẫu 15). ～ことにする: quyết định một lần. ～ことにしている: quy tắc tự đặt (mẫu 44).",
+      "match_tokens": [
+        "ように"
+      ],
+      "quiz": {
+        "stem": "{明日|あした}の{会議|かいぎ}には{絶対|ぜったい}に{遅|おく}れない（　）してください。",
+        "vi": "Cuộc họp ngày mai nhất định đừng đến muộn nhé.",
+        "answer": "ように",
+        "choices": [
+          [
+            "ように",
+            "Vない＋ようにしてください: nhắc người nghe cố gắng để không đến muộn."
+          ],
+          [
+            "ことに",
+            "～ことにする là tự quyết định; 'hãy quyết định không muộn' không tự nhiên để nhắc nhở."
+          ],
+          [
+            "ために",
+            "～ために không kết hợp thành ～ためにする／～ためにしてください; lời nhắc nhở cố gắng dùng ～ようにしてください."
+          ],
+          [
+            "そうに",
+            "そう(様態) gắn vào Vます, không gắn vào Vない; 遅れないそうに sai ngữ pháp."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 17,
+      "source_pattern": "として",
+      "pattern": "～として",
+      "meaning": "Với tư cách là; như là",
+      "structure": "N＋として（は／も）; N＋としての＋N",
+      "usage": "Nêu vai trò, tư cách, chức năng của người/vật.",
+      "example": "{彼|かれ}は{留学生|りゅうがくせい}として{日本|にほん}の{大学|だいがく}で{学|まな}んでいる。",
+      "example_vi": "Anh ấy đang học ở đại học Nhật với tư cách du học sinh.",
+      "distinction": "～にとって: đối với (đứng trên lập trường đánh giá). ～に対して: đối với (đối tượng của hành động/thái độ). ～について: về (nội dung).",
+      "match_tokens": [
+        "として"
+      ],
+      "quiz": {
+        "stem": "{彼女|かのじょ}は{通訳|つうやく}（　）{国際会議|こくさいかいぎ}に{参加|さんか}した。",
+        "vi": "Cô ấy tham gia hội nghị quốc tế với tư cách phiên dịch viên.",
+        "answer": "として",
+        "choices": [
+          [
+            "として",
+            "Nêu tư cách/vai trò khi tham gia: 通訳として."
+          ],
+          [
+            "にとって",
+            "～にとって dùng với vị ngữ đánh giá (大切だ、難しい…); không dùng cho vai trò."
+          ],
+          [
+            "に対して",
+            "～に対して chỉ đối tượng của hành động/thái độ; 'tham gia đối với phiên dịch' vô nghĩa."
+          ],
+          [
+            "について",
+            "～について = về (nội dung); không hợp với 参加した."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 18,
+      "source_pattern": "しかし/ところが",
+      "pattern": "しかし／ところが",
+      "meaning": "Tuy nhiên; thế nhưng (kết quả trái dự đoán)",
+      "structure": "Câu A。しかし／ところが、câu B。",
+      "usage": "しかし: đối lập chung, văn viết. ところが: sự việc xảy ra trái với dự đoán của người nói; vế sau là sự thật đã xảy ra, không dùng ý chí/mệnh lệnh.",
+      "example": "{天気予報|てんきよほう}では{晴|は}れだと{言|い}っていた。ところが、{午後|ごご}から{大雨|おおあめ}になった。",
+      "example_vi": "Dự báo thời tiết nói trời nắng. Thế nhưng từ chiều lại mưa to.",
+      "distinction": "たとえ～ても: dù (giả định). たとえば: ví dụ. だから: kết quả thuận.",
+      "match_tokens": [
+        "しかし",
+        "ところが"
+      ],
+      "quiz": {
+        "stem": "すぐ{終|お}わる{簡単|かんたん}な{仕事|しごと}だと{思|おも}っていた。（　）、{始|はじ}めてみると{三日|みっか}もかかった。",
+        "vi": "Tôi tưởng là việc đơn giản, xong ngay. Thế nhưng bắt tay vào làm thì mất tận ba ngày.",
+        "answer": "ところが",
+        "choices": [
+          [
+            "ところが",
+            "Kết quả (mất 3 ngày) trái với dự đoán (xong ngay) → ところが."
+          ],
+          [
+            "たとえば",
+            "たとえば = ví dụ; câu sau không phải ví dụ."
+          ],
+          [
+            "それに",
+            "それに = hơn nữa (thêm ý cùng chiều); hai câu trái ngược."
+          ],
+          [
+            "だから",
+            "だから chỉ kết quả thuận; 'việc đơn giản nên mất 3 ngày' vô lý."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 19,
+      "source_pattern": "うちに",
+      "pattern": "～うちに",
+      "meaning": "Trong lúc còn… (tranh thủ trước khi thay đổi); trong lúc… thì (không hay biết) đã",
+      "structure": "Vる／Vている／Vない／イA／ナAな／Nの＋うちに",
+      "usage": "1) Làm B khi trạng thái A còn kéo dài, trước khi A thay đổi (若いうちに、冷めないうちに). 2) Trong khi đang A thì B thay đổi lúc nào không hay (話しているうちに).",
+      "example": "{若|わか}いうちに、いろいろな{国|くに}へ{行|い}っておきたい。",
+      "example_vi": "Tôi muốn đi nhiều nước khi còn trẻ.",
+      "distinction": "～間(あいだ): suốt khoảng thời gian; ～間に: một thời điểm trong khoảng đó (không mang ý 'tranh thủ'). ～前に: trước khi (gắn Vる, không gắn Vない).",
+      "match_tokens": [
+        "うちに"
+      ],
+      "quiz": {
+        "stem": "{冷|つめ}たい{飲|の}み{物|もの}は、{氷|こおり}が{溶|と}けない（　）{飲|の}んでください。",
+        "vi": "Đồ uống lạnh xin hãy uống khi đá còn chưa tan.",
+        "answer": "うちに",
+        "choices": [
+          [
+            "うちに",
+            "Vない＋うちに: tranh thủ làm trước khi trạng thái thay đổi (đá tan)."
+          ],
+          [
+            "まえに",
+            "～前に chỉ gắn Vる (溶ける前に); 溶けないまえに sai ngữ pháp."
+          ],
+          [
+            "たびに",
+            "～たびに = mỗi lần; không gắn với Vない và không hợp nghĩa."
+          ],
+          [
+            "ところで",
+            "～ところで = dù có… (cũng vô ích) hoặc chuyển đề; không hợp nghĩa."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 20,
+      "source_pattern": "おかげで",
+      "pattern": "～おかげで",
+      "meaning": "Nhờ (có)… mà (kết quả tốt)",
+      "structure": "Vた／イA／ナAな／Nの＋おかげで",
+      "usage": "Nêu nguyên nhân dẫn đến kết quả tốt, kèm lòng biết ơn.",
+      "example": "{先生|せんせい}が{丁寧|ていねい}に{教|おし}えてくださったおかげで、{試験|しけん}に{合格|ごうかく}できました。",
+      "example_vi": "Nhờ thầy dạy tận tình nên tôi đã đỗ kỳ thi.",
+      "distinction": "～せいで: tại, do (kết quả xấu, đổ lỗi, mẫu 50). ～ため(に): vì (trung tính, văn viết, mẫu 31).",
+      "match_tokens": [
+        "おかげ"
+      ],
+      "quiz": {
+        "stem": "{友達|ともだち}が{地図|ちず}を{描|か}いてくれた（　）、{迷|まよ}わずに{会場|かいじょう}に{着|つ}けた。",
+        "vi": "Nhờ bạn vẽ bản đồ cho mà tôi đến hội trường không bị lạc.",
+        "answer": "おかげで",
+        "choices": [
+          [
+            "おかげで",
+            "Kết quả tốt (không lạc) nhờ hành động của bạn → おかげで."
+          ],
+          [
+            "せいで",
+            "～せいで dùng cho kết quả xấu; ở đây kết quả tốt."
+          ],
+          [
+            "くせに",
+            "～くせに = vậy mà (chê trách); không hợp nghĩa."
+          ],
+          [
+            "わりに",
+            "～わりに = so với… thì (khác mức kỳ vọng); không chỉ nguyên nhân."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 21,
+      "source_pattern": "たがる/がる",
+      "pattern": "～たがる／～がる",
+      "meaning": "(Người thứ ba) muốn…; tỏ ra, có vẻ (cảm giác)",
+      "structure": "Vます＋たがる; イA（bỏ い）／ナA＋がる（寒がる、怖がる、残念がる）",
+      "usage": "Diễn tả mong muốn/cảm giác của người thứ ba qua biểu hiện bên ngoài. Đối tượng của ～がる đi với を (犬を怖がる).",
+      "example": "{息子|むすこ}はいつも{新|あたら}しいゲームを{買|か}いたがる。",
+      "example_vi": "Con trai tôi lúc nào cũng muốn mua trò chơi mới.",
+      "distinction": "Ngôi 1 dùng ～たい／～い (私は犬が怖い); ngôi 3 dùng ～たがる／～がる (妹は犬を怖がる). Chú ý trợ từ が → を.",
+      "match_tokens": [
+        "がっ",
+        "がる"
+      ],
+      "quiz": {
+        "stem": "{妹|いもうと}は{犬|いぬ}を{怖|こわ}（　）、{近|ちか}くに{行|い}こうとしない。",
+        "vi": "Em gái tôi sợ chó nên không chịu lại gần.",
+        "answer": "がって",
+        "choices": [
+          [
+            "がって",
+            "Ngôi 3 + trợ từ を → 怖がる; 怖がって nối với vế sau."
+          ],
+          [
+            "そうで",
+            "怖そう (様態) không nhận tân ngữ を; 犬を怖そうで sai ngữ pháp."
+          ],
+          [
+            "くて",
+            "怖い đi với が (犬が怖い); 犬を怖くて sai trợ từ, và dùng cho ngôi 1."
+          ],
+          [
+            "たくて",
+            "～たい gắn sau Vます, không gắn sau tính từ 怖い; 怖たくて sai."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 22,
+      "source_pattern": "によって/により",
+      "pattern": "～によって／～により／～による",
+      "meaning": "Do, bởi (tác nhân, nguyên nhân); tùy theo; bằng (phương tiện)",
+      "structure": "N＋によって／により; N＋による＋N",
+      "usage": "1) Tác nhân trong câu bị động (作家によって書かれた). 2) Nguyên nhân (事故により). 3) Tùy theo (国によって違う). 4) Phương tiện.",
+      "example": "{国|くに}によって、{習慣|しゅうかん}が{違|ちが}う。",
+      "example_vi": "Tùy theo quốc gia mà phong tục khác nhau.",
+      "distinction": "～において: tại/trong (nơi chốn, lĩnh vực, mẫu 47). ～によると: theo (nguồn tin). ～にとって: đối với (lập trường).",
+      "match_tokens": [
+        "によって",
+        "により",
+        "による"
+      ],
+      "quiz": {
+        "stem": "この{寺|てら}は{今|いま}から{八百年前|はっぴゃくねんまえ}に、ある{僧|そう}（　）{建|た}てられた。",
+        "vi": "Ngôi chùa này được một nhà sư xây dựng cách đây 800 năm.",
+        "answer": "によって",
+        "choices": [
+          [
+            "によって",
+            "Tác nhân trong câu bị động chỉ sự sáng tạo/xây dựng (建てられた) → によって."
+          ],
+          [
+            "において",
+            "～において chỉ nơi chốn/lĩnh vực; không chỉ người thực hiện."
+          ],
+          [
+            "にとって",
+            "～にとって = đối với (lập trường đánh giá); không dùng trong câu bị động."
+          ],
+          [
+            "に対して",
+            "～に対して chỉ đối tượng của thái độ; không chỉ tác nhân."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 23,
+      "source_pattern": "みたい",
+      "pattern": "～みたいだ／～みたいな／～みたいに",
+      "meaning": "Hình như; giống như (văn nói của ～ようだ)",
+      "structure": "V／イA（thể thường）＋みたいだ; ナA／N＋みたいだ（N みたいな N、N みたいに V）",
+      "usage": "Suy đoán dựa trên quan sát, hoặc so sánh 'giống như'. Là dạng văn nói của ～ようだ; みたい gắn trực tiếp sau N (không cần の).",
+      "example": "{電気|でんき}が{消|き}えている。{誰|だれ}もいないみたいだ。",
+      "example_vi": "Đèn tắt rồi. Hình như không có ai ở nhà.",
+      "distinction": "～ようだ cần Nの／ナAな (兄弟のように). ～そうだ(様態) gắn Vます／語幹, không gắn N. ～らしい: đúng kiểu / nghe nói.",
+      "match_tokens": [
+        "みたい"
+      ],
+      "quiz": {
+        "stem": "あの{二人|ふたり}は{本物|ほんもの}の{兄弟|きょうだい}（　）{仲|なか}がいい。",
+        "vi": "Hai người đó thân nhau như anh em ruột.",
+        "answer": "みたいに",
+        "choices": [
+          [
+            "みたいに",
+            "N＋みたいに＋vị ngữ: so sánh 'giống như anh em ruột'."
+          ],
+          [
+            "そうに",
+            "そう(様態) không gắn trực tiếp sau danh từ; 兄弟そうに sai."
+          ],
+          [
+            "ようで",
+            "よう cần の sau danh từ (兄弟のように); 兄弟ようで sai ngữ pháp."
+          ],
+          [
+            "ばかりに",
+            "～ばかりに = chỉ vì (nguyên nhân xấu), gắn Vた; không hợp."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 24,
+      "source_pattern": "に比べて",
+      "pattern": "～に{比|くら}べて（～に{比|くら}べ／～と{比|くら}べて）",
+      "meaning": "So với",
+      "structure": "N／Vの＋に比べて",
+      "usage": "So sánh hai đối tượng; vế sau nêu mức độ khác biệt.",
+      "example": "{東京|とうきょう}に{比|くら}べて、{大阪|おおさか}は{物価|ぶっか}が{少|すこ}し{安|やす}い。",
+      "example_vi": "So với Tokyo thì vật giá ở Osaka rẻ hơn một chút.",
+      "distinction": "～につれて／～に従って: hai sự thay đổi diễn ra cùng nhau (mẫu 36). ～に対して: tương phản hai đối tượng hoặc đối tượng hướng tới (mẫu 48).",
+      "match_tokens": [
+        "比べ"
+      ],
+      "quiz": {
+        "stem": "{去年|きょねん}（　）、{今年|ことし}の{夏|なつ}はずいぶん{涼|すず}しい。",
+        "vi": "So với năm ngoái, mùa hè năm nay mát hơn nhiều.",
+        "answer": "に比べて",
+        "choices": [
+          [
+            "に比べて",
+            "So sánh mùa hè năm nay với năm ngoái → に比べて."
+          ],
+          [
+            "につれて",
+            "～につれて cần một sự thay đổi (Vる/N chỉ biến đổi); 去年 không phải biến đổi."
+          ],
+          [
+            "にとって",
+            "～にとって = đối với (lập trường); 'đối với năm ngoái' vô nghĩa."
+          ],
+          [
+            "によって",
+            "～によって = tùy theo/do; không dùng để so sánh."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 25,
+      "source_pattern": "ことにする",
+      "pattern": "～ことにする（～ことにした）",
+      "meaning": "Quyết định (tự mình) làm / không làm",
+      "structure": "Vる／Vない＋ことにする",
+      "usage": "Người nói tự quyết định một việc theo ý chí của mình; thường dùng ～ことにした.",
+      "example": "{来年|らいねん}から{毎朝|まいあさ}ジョギングをすることにした。",
+      "example_vi": "Tôi đã quyết định từ năm sau sẽ chạy bộ mỗi sáng.",
+      "distinction": "～ことになる: được quyết định (bởi người khác/tổ chức). ～ことにしている: quy tắc đã duy trì (mẫu 44). ～ようになる: thay đổi tự nhiên.",
+      "match_tokens": [
+        "ことにし"
+      ],
+      "quiz": {
+        "stem": "いろいろ{考|かんが}えた{結果|けっか}、{私|わたし}は{会社|かいしゃ}を{辞|や}めない（　）。",
+        "vi": "Sau khi suy nghĩ nhiều, tôi đã quyết định không nghỉ việc.",
+        "answer": "ことにした",
+        "choices": [
+          [
+            "ことにした",
+            "Quyết định của bản thân sau khi cân nhắc (考えた結果、私は) → ことにした."
+          ],
+          [
+            "ようになった",
+            "～ようになる chỉ thay đổi tự nhiên; không diễn tả quyết định sau khi suy nghĩ."
+          ],
+          [
+            "ところだ",
+            "Vる＋ところだ = sắp làm; Vない＋ところだ sai ngữ pháp."
+          ],
+          [
+            "そうだ",
+            "Vない＋そうだ (伝聞) = nghe nói; không dùng để kể quyết định của chính mình."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 26,
+      "source_pattern": "ないと",
+      "pattern": "～ないと（いけない／だめだ）",
+      "meaning": "Phải…; nếu không… thì (không được)",
+      "structure": "Vない＋と（いけない）; văn nói thường lược bỏ いけない",
+      "usage": "Văn nói của ～なければならない; diễn tả nghĩa vụ hoặc điều kiện cần thiết.",
+      "example": "もう{九時|くじ}だ。{急|いそ}がないと、{電車|でんしゃ}に{間|ま}に{合|あ}わない。",
+      "example_vi": "Đã 9 giờ rồi. Không nhanh lên thì không kịp tàu.",
+      "distinction": "～なければならない: văn viết/trang trọng. ～なくてもいい: không cần. ～ないで: không làm mà… / đừng.",
+      "match_tokens": [
+        "ないと"
+      ],
+      "quiz": {
+        "stem": "{明日|あした}は{試験|しけん}だから、{今夜|こんや}はしっかり{勉強|べんきょう}し（　）。",
+        "vi": "Mai thi rồi nên tối nay phải học cho kỹ.",
+        "answer": "ないと",
+        "choices": [
+          [
+            "ないと",
+            "～ないと(いけない) = phải; lý do 試験だから dẫn đến nghĩa vụ học."
+          ],
+          [
+            "なくても",
+            "～なくてもいい = không cần; ngoài ra thiếu いい nên câu không trọn."
+          ],
+          [
+            "ないで",
+            "～ないで = đừng / không làm; mâu thuẫn với しっかり và lý do sắp thi."
+          ],
+          [
+            "なくて",
+            "～なくて chỉ nguyên nhân; câu bỏ lửng không có vế sau."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 27,
+      "source_pattern": "という/って 伝聞",
+      "pattern": "～という／～ということだ／～って（{伝聞|でんぶん}）",
+      "meaning": "Nghe nói; người ta nói rằng (truyền đạt lại thông tin)",
+      "structure": "Thể thường＋という／ということだ（văn viết）; thể thường＋って（văn nói）",
+      "usage": "Truyền đạt lại thông tin nghe được. ということだ thường dùng trong văn viết, tin tức; って trong hội thoại thân mật.",
+      "example": "{天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}が{降|ふ}るって。",
+      "example_vi": "Theo dự báo thời tiết, nghe nói mai có tuyết đấy.",
+      "distinction": "～というのは: 'cái gọi là / nghĩa là' (định nghĩa, giải thích), không phải truyền tin. N という N: tên là (gọi tên). ～そうだ(伝聞) cùng nghĩa nghe nói.",
+      "match_tokens": [
+        "ということだ",
+        "って",
+        "という"
+      ],
+      "quiz": {
+        "stem": "{山田|やまだ}さんの{話|はなし}によると、{田中|たなか}さんは{来月|らいげつ}{結婚|けっこん}する（　）。",
+        "vi": "Theo lời anh Yamada thì nghe nói tháng sau anh Tanaka sẽ kết hôn.",
+        "answer": "ということだ",
+        "choices": [
+          [
+            "ということだ",
+            "Nguồn tin (～によると) + truyền đạt lại → ということだ (伝聞)."
+          ],
+          [
+            "というのは",
+            "～というのは dùng để định nghĩa/giải thích chủ đề, cần vị ngữ phía sau; không kết thúc câu truyền tin."
+          ],
+          [
+            "ようにする",
+            "～ようにする = cố gắng; không hợp với câu truyền đạt thông tin."
+          ],
+          [
+            "ことにする",
+            "～ことにする là quyết định của chính người nói; không dùng ở thể từ điển cho người thứ ba, và câu có ～によると cần kết thúc bằng dạng truyền đạt (～ということだ／～そうだ)."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 28,
+      "source_pattern": "ず(に)/ないで",
+      "pattern": "～ず（に）／～ないで",
+      "meaning": "Không (làm A) mà (làm B)",
+      "structure": "Vない（bỏ ない）＋ず（に）（する→せずに、来る→来ずに）; Vない＋で",
+      "usage": "Diễn tả trạng thái không làm A khi làm B. ～ずに mang sắc thái văn viết hơn ～ないで.",
+      "example": "{今朝|けさ}は{朝|あさ}ご{飯|はん}を{食|た}べずに{家|いえ}を{出|で}た。",
+      "example_vi": "Sáng nay tôi ra khỏi nhà mà không ăn sáng.",
+      "distinction": "する → せずに (không có しずに). ～なくて: chỉ nguyên nhân (来なくて心配した). ～ないで còn dùng để nhờ 'đừng'.",
+      "match_tokens": [
+        "ずに",
+        "ないで"
+      ],
+      "quiz": {
+        "stem": "{彼|かれ}は{誰|だれ}にも{相談|そうだん}（　）、{一人|ひとり}で{留学|りゅうがく}を{決|き}めた。",
+        "vi": "Anh ấy không bàn với ai mà tự mình quyết định đi du học.",
+        "answer": "せずに",
+        "choices": [
+          [
+            "せずに",
+            "する → せずに: không bàn bạc mà tự quyết định."
+          ],
+          [
+            "しずに",
+            "Sai biến đổi: dạng ず của する là せず, không phải しず."
+          ],
+          [
+            "しなくて",
+            "～なくて chỉ nguyên nhân (vì không…); câu cần nghĩa 'không làm A mà làm B' nên dùng ～ずに."
+          ],
+          [
+            "してから",
+            "誰にも đi với phủ định; 'sau khi bàn với không ai' sai."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 29,
+      "source_pattern": "ばかり",
+      "pattern": "～ばかり（～てばかりいる／～たばかり）",
+      "meaning": "Toàn là; chỉ toàn; vừa mới",
+      "structure": "N＋ばかり; Vて＋ばかりいる; Vた＋ばかり",
+      "usage": "N ばかり／Vてばかり: chỉ làm một việc lặp đi lặp lại (thường phê phán). Vたばかり: mới làm xong chưa lâu (cảm nhận chủ quan).",
+      "example": "{弟|おとうと}は{勉強|べんきょう}もしないで、ゲームばかりしている。",
+      "example_vi": "Em trai tôi chẳng học hành gì, toàn chơi game.",
+      "distinction": "Vたところ: ngay sau khi (khoảnh khắc, không đi với 先週). Vたばかり: có thể là tuần trước, tháng trước. だけ: giới hạn trung tính.",
+      "match_tokens": [
+        "ばかり"
+      ],
+      "quiz": {
+        "stem": "このパソコンは{先週|せんしゅう}{買|か}った（　）なのに、もう{壊|こわ}れてしまった。",
+        "vi": "Cái máy tính này mới mua tuần trước vậy mà đã hỏng rồi.",
+        "answer": "ばかり",
+        "choices": [
+          [
+            "ばかり",
+            "Vたばかり = mới mua chưa lâu (có thể là tuần trước); kết hợp なのに."
+          ],
+          [
+            "ところ",
+            "Vたところ chỉ ngay sau khoảnh khắc đó, không đi với mốc 先週."
+          ],
+          [
+            "うち",
+            "～うち(に) gắn Vる／Vている／Vない, không gắn Vた; 買ったうち sai ngữ pháp."
+          ],
+          [
+            "ほど",
+            "～ほど chỉ mức độ; 買ったほどなのに sai ngữ pháp."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 30,
+      "source_pattern": "ことがある/ことができる",
+      "pattern": "～ことがある／～ことができる",
+      "meaning": "Vたことがある: đã từng; Vることがある: thỉnh thoảng có khi; Vることができる: có thể",
+      "structure": "Vた＋ことがある; Vる／Vない＋ことがある; Vる＋ことができる",
+      "usage": "Phân biệt theo thể động từ phía trước: Vた → kinh nghiệm; Vる → thỉnh thoảng xảy ra; ことができる → năng lực/khả năng.",
+      "example": "{普段|ふだん}は{電車|でんしゃ}で{通勤|つうきん}するが、{雨|あめ}の{日|ひ}はバスに{乗|の}ることがある。",
+      "example_vi": "Bình thường tôi đi làm bằng tàu, nhưng hôm mưa thì có khi đi xe buýt.",
+      "distinction": "Vた＋ことがある (đã từng) ≠ Vる＋ことがある (thỉnh thoảng). ～ことにする: quyết định (mẫu 25).",
+      "match_tokens": [
+        "ことがある",
+        "ことができる"
+      ],
+      "quiz": {
+        "stem": "{普段|ふだん}は{自炊|じすい}しているが、{忙|いそが}しいときは{外食|がいしょく}する（　）。",
+        "vi": "Bình thường tôi tự nấu ăn, nhưng lúc bận thì cũng có khi ăn ngoài.",
+        "answer": "ことがある",
+        "choices": [
+          [
+            "ことがある",
+            "Vる＋ことがある = thỉnh thoảng có khi; đối lập với 普段 (thường ngày)."
+          ],
+          [
+            "ところだ",
+            "Vる＋ところだ = sắp làm (một lần); không hợp với 'những lúc bận' lặp lại."
+          ],
+          [
+            "ばかりだ",
+            "Vる＋ばかりだ = ngày càng (xấu đi); không hợp nghĩa."
+          ],
+          [
+            "そうだ",
+            "伝聞 về việc của chính mình là vô lý."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 31,
+      "source_pattern": "ため(に) 原因",
+      "pattern": "～ため（に）（{原因|げんいん}）",
+      "meaning": "Vì, do (nguyên nhân — văn viết, trang trọng)",
+      "structure": "Vた／Vる／イA／ナAな／Nの＋ため（に）",
+      "usage": "Nêu nguyên nhân khách quan, thường trong thông báo, văn viết; vế sau là kết quả (không phải ý chí).",
+      "example": "{大雪|おおゆき}のため、{電車|でんしゃ}が{止|と}まっています。",
+      "example_vi": "Do tuyết lớn nên tàu đang ngừng chạy.",
+      "distinction": "ために(目的): để (Vる ý chí, mẫu 32). おかげで: kết quả tốt. せいで: kết quả xấu, đổ lỗi.",
+      "match_tokens": [
+        "ため"
+      ],
+      "quiz": {
+        "stem": "{事故|じこ}があった（　）、{道路|どうろ}が{大変|たいへん}{混|こ}んでいる。",
+        "vi": "Vì có tai nạn nên đường đang rất tắc.",
+        "answer": "ため",
+        "choices": [
+          [
+            "ため",
+            "Nguyên nhân khách quan (Vた＋ため) → kết quả 'đường tắc'."
+          ],
+          [
+            "わりに",
+            "～わりに = so với… thì (trái kỳ vọng); có tai nạn thì tắc đường là đương nhiên nên không hợp."
+          ],
+          [
+            "おかげで",
+            "～おかげで dùng cho kết quả tốt; tắc đường là kết quả xấu."
+          ],
+          [
+            "つもりで",
+            "～つもりで = với ý định/coi như; không chỉ nguyên nhân."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 32,
+      "source_pattern": "ために(目的)",
+      "pattern": "～ために（{目的|もくてき}）",
+      "meaning": "Để (mục đích có ý chí)",
+      "structure": "Vる（động từ ý chí）／Nの＋ために",
+      "usage": "Mục đích do chủ thể chủ động hướng tới; vế trước và vế sau thường cùng chủ ngữ, động từ phía trước là động từ ý chí.",
+      "example": "{家|いえ}を{買|か}うために、{毎月|まいつき}{貯金|ちょきん}している。",
+      "example_vi": "Để mua nhà, tôi tiết kiệm tiền mỗi tháng.",
+      "distinction": "～ように(目的): dùng với Vない, thể khả năng, động từ không ý chí (聞こえる・分かる) hoặc khác chủ ngữ (mẫu 38).",
+      "match_tokens": [
+        "ために"
+      ],
+      "quiz": {
+        "stem": "{日本|にほん}の{大学|だいがく}に{入|はい}る（　）、{毎日|まいにち}{日本語|にほんご}を{勉強|べんきょう}している。",
+        "vi": "Để vào đại học Nhật, ngày nào tôi cũng học tiếng Nhật.",
+        "answer": "ために",
+        "choices": [
+          [
+            "ために",
+            "入る là động từ ý chí, cùng chủ ngữ với 勉強している → ために."
+          ],
+          [
+            "ように",
+            "～ように(目的) dùng với động từ không ý chí/thể khả năng (入れるように); với 入る ý chí thì dùng ために."
+          ],
+          [
+            "ばかりに",
+            "～ばかりに = chỉ vì (gắn Vた, kết quả xấu); không chỉ mục đích."
+          ],
+          [
+            "ことに",
+            "～ことに đi với tính từ cảm xúc (残念なことに); không chỉ mục đích."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 33,
+      "source_pattern": "つもり",
+      "pattern": "～つもり",
+      "meaning": "Định (dự định); cứ tưởng là / coi như là",
+      "structure": "Vる／Vない＋つもりだ（dự định）; Vた／イA／ナAな／Nの＋つもり（tưởng là, coi như）",
+      "usage": "Vるつもり: ý định của người nói. Vたつもり: tin rằng mình đã làm (thực tế có thể không phải vậy), hoặc 'coi như đã'.",
+      "example": "{夏休|なつやす}みは{国|くに}へ{帰|かえ}るつもりです。",
+      "example_vi": "Kỳ nghỉ hè tôi định về nước.",
+      "distinction": "予定: lịch trình khách quan. Vようと思う: dự định đang cân nhắc. はずだ: suy đoán có căn cứ (mẫu 35).",
+      "match_tokens": [
+        "つもり"
+      ],
+      "quiz": {
+        "stem": "{鍵|かぎ}をかけた（　）だったが、{帰|かえ}ってみるとドアが{開|あ}いていた。",
+        "vi": "Tôi cứ tưởng là đã khóa cửa, vậy mà về đến nơi thì cửa đang mở.",
+        "answer": "つもり",
+        "choices": [
+          [
+            "つもり",
+            "Vたつもり = tưởng là đã làm, nhưng thực tế không như vậy (cửa mở)."
+          ],
+          [
+            "ため",
+            "Vたため chỉ nguyên nhân; かけたためだったが không có nghĩa phù hợp."
+          ],
+          [
+            "ほど",
+            "～ほど chỉ mức độ; かけたほどだった sai nghĩa."
+          ],
+          [
+            "まま",
+            "Vたまま = để nguyên trạng thái; 'vẫn khóa' mâu thuẫn với 'cửa mở' và không diễn tả sự nhầm tưởng."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 34,
+      "source_pattern": "すぎる",
+      "pattern": "～すぎる",
+      "meaning": "Quá (vượt mức, thường tiêu cực)",
+      "structure": "Vます（bỏ ます）／イA（bỏ い）／ナA＋すぎる（いい→よすぎる、ない→なさすぎる）",
+      "usage": "Diễn tả mức độ vượt quá giới hạn thích hợp. Danh từ hóa: 食べすぎ、飲みすぎ.",
+      "example": "ゆうべ{飲|の}みすぎて、{今朝|けさ}は{頭|あたま}が{痛|いた}い。",
+      "example_vi": "Tối qua uống quá nhiều nên sáng nay đau đầu.",
+      "distinction": "とても: rất (trung tính, không có ý vượt mức). ～すぎる kết hợp với bỏ い: 難しい→難しすぎる (không phải 難しさすぎる).",
+      "match_tokens": [
+        "すぎ"
+      ],
+      "quiz": {
+        "stem": "この{問題|もんだい}は{難|むずか}し（　）、{誰|だれ}も{解|と}けなかった。",
+        "vi": "Câu hỏi này khó quá nên không ai giải được.",
+        "answer": "すぎて",
+        "choices": [
+          [
+            "すぎて",
+            "イA bỏ い＋すぎて: quá khó → không ai giải được (て chỉ nguyên nhân)."
+          ],
+          [
+            "すぎに",
+            "～すぎ là danh từ (食べすぎ); 難しすぎに không nối được với vế sau."
+          ],
+          [
+            "さすぎて",
+            "Chỉ ない／よい mới thêm さ (なさすぎる、よさすぎる); 難しさすぎて sai."
+          ],
+          [
+            "そうに",
+            "難しそうに là trạng từ 'với vẻ khó'; không nối với 誰も解けなかった."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 35,
+      "source_pattern": "はずだ",
+      "pattern": "～はずだ（～はずがない）",
+      "meaning": "Chắc chắn là (suy đoán có căn cứ); lẽ ra",
+      "structure": "Thể thường（ナAな／Nの）＋はずだ; ～はずがない: không thể nào; ～はずだった: lẽ ra đã",
+      "usage": "Người nói suy luận dựa trên căn cứ khách quan rằng điều gì đó chắc chắn đúng.",
+      "example": "{彼|かれ}は{十年|じゅうねん}も{日本|にほん}に{住|す}んでいたから、{日本語|にほんご}が{上手|じょうず}なはずだ。",
+      "example_vi": "Anh ấy sống ở Nhật tận 10 năm nên chắc chắn giỏi tiếng Nhật.",
+      "distinction": "～わけだ: thảo nào / hóa ra là thế (giải thích sự thật đã biết). ～に違いない: chắc chắn (trực giác, chủ quan hơn). ～つもり: ý định của người.",
+      "match_tokens": [
+        "はず"
+      ],
+      "quiz": {
+        "stem": "{荷物|にもつ}は{昨日|きのう}{送|おく}ったので、{今日|きょう}{届|とど}く（　）。",
+        "vi": "Hành lý đã gửi từ hôm qua nên hôm nay chắc chắn sẽ đến.",
+        "answer": "はずだ",
+        "choices": [
+          [
+            "はずだ",
+            "Suy đoán có căn cứ (đã gửi hôm qua) → chắc chắn hôm nay đến."
+          ],
+          [
+            "つもりだ",
+            "～つもり là ý định của người; 荷物 không có ý chí."
+          ],
+          [
+            "ことにする",
+            "～ことにする là quyết định của người; không dùng cho đồ vật."
+          ],
+          [
+            "ばかりだ",
+            "Vる＋ばかりだ = ngày càng (xấu đi); không hợp nghĩa."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 36,
+      "source_pattern": "に従って/につれて",
+      "pattern": "～に{従|したが}って／～につれて",
+      "meaning": "Càng… càng; cùng với (sự thay đổi); theo (chỉ dẫn)",
+      "structure": "Vる／N（chỉ biến đổi）＋に従って／につれて; N（chỉ dẫn）＋に従って",
+      "usage": "A thay đổi kéo theo B thay đổi tương ứng. に従って còn nghĩa 'tuân theo' (指示に従って). Vế sau không dùng ý chí/mệnh lệnh.",
+      "example": "{年|とし}をとるにつれて、{体力|たいりょく}が{落|お}ちてきた。",
+      "example_vi": "Càng có tuổi, thể lực càng giảm sút.",
+      "distinction": "～に比べて: so sánh hai đối tượng (mẫu 24). ～たびに: mỗi lần (mẫu 49). したがって (liên từ) = do đó.",
+      "match_tokens": [
+        "につれ",
+        "に従っ"
+      ],
+      "quiz": {
+        "stem": "{山|やま}を{高|たか}く{登|のぼ}る（　）、{気温|きおん}が{下|さ}がっていく。",
+        "vi": "Càng leo lên cao, nhiệt độ càng giảm.",
+        "answer": "につれて",
+        "choices": [
+          [
+            "につれて",
+            "Hai sự thay đổi song song: lên cao ↔ nhiệt độ giảm → につれて."
+          ],
+          [
+            "に比べて",
+            "～に比べて so sánh hai đối tượng; 登るに比べて sai cấu trúc (cần の)."
+          ],
+          [
+            "において",
+            "～において = tại/trong (nơi chốn, lĩnh vực); gắn danh từ, không gắn Vる."
+          ],
+          [
+            "によると",
+            "～によると = theo (nguồn tin); không gắn Vる."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 37,
+      "source_pattern": "させていただく",
+      "pattern": "～させていただく",
+      "meaning": "Xin phép được (làm) — khiêm nhường",
+      "structure": "V（thể sai khiến）て＋いただく（読ませていただく、帰らせていただく、説明させていただく）",
+      "usage": "Người nói khiêm tốn xin phép/thông báo việc mình sẽ làm, coi như được người nghe cho phép.",
+      "example": "{体調|たいちょう}が{悪|わる}いので、{今日|きょう}は{早|はや}めに{休|やす}ませていただきます。",
+      "example_vi": "Vì sức khỏe không tốt, hôm nay tôi xin phép nghỉ sớm.",
+      "distinction": "～ていただく: nhờ người khác làm cho mình. ～させられる: bị bắt làm (mẫu 46). ～させてあげる: cho người khác làm.",
+      "match_tokens": [
+        "せていただ"
+      ],
+      "quiz": {
+        "stem": "{部長|ぶちょう}、{体調|たいちょう}が{悪|わる}いので、{今日|きょう}は{早|はや}く{帰|かえ}（　）。",
+        "vi": "Thưa trưởng phòng, vì không được khỏe nên hôm nay tôi xin phép về sớm.",
+        "answer": "らせていただきます",
+        "choices": [
+          [
+            "らせていただきます",
+            "帰る → 帰らせる → 帰らせていただきます: khiêm nhường xin phép mình về sớm."
+          ],
+          [
+            "っていただきます",
+            "帰っていただく = nhờ người nghe (trưởng phòng) về; sai chủ thể."
+          ],
+          [
+            "らせてあげます",
+            "～させてあげる = cho người khác làm; nói với cấp trên vừa sai chiều vừa thất lễ."
+          ],
+          [
+            "らされます",
+            "使役受身 = bị bắt phải về; không phải lời xin phép."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 38,
+      "source_pattern": "ように(目的)",
+      "pattern": "～ように（{目的|もくてき}）",
+      "meaning": "Để (sao cho)… — với trạng thái, khả năng",
+      "structure": "Vる（không ý chí）／V（thể khả năng）／Vない＋ように",
+      "usage": "Mục đích hướng tới một trạng thái: thường gắn với thể khả năng, động từ không ý chí (聞こえる・見える・分かる) hoặc Vない.",
+      "example": "{後|うし}ろの{席|せき}の{人|ひと}にも{聞|き}こえるように、{大|おお}きな{声|こえ}で{話|はな}してください。",
+      "example_vi": "Hãy nói to để người ngồi phía sau cũng nghe được.",
+      "distinction": "～ために(目的): Vる ý chí, cùng chủ ngữ (mẫu 32). Thể khả năng + ために là sai.",
+      "match_tokens": [
+        "ように"
+      ],
+      "quiz": {
+        "stem": "{誰|だれ}でも{読|よ}める（　）、{漢字|かんじ}にふりがなをつけた。",
+        "vi": "Để ai cũng đọc được, tôi đã thêm furigana vào chữ Hán.",
+        "answer": "ように",
+        "choices": [
+          [
+            "ように",
+            "Thể khả năng (読める) + mục đích → ように."
+          ],
+          [
+            "ために",
+            "～ために(目的) không gắn với thể khả năng; 読めるために sai."
+          ],
+          [
+            "ばかりに",
+            "～ばかりに = chỉ vì (nguyên nhân xấu); không chỉ mục đích."
+          ],
+          [
+            "ことに",
+            "～ことに đi với tính từ cảm xúc; không chỉ mục đích."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 39,
+      "source_pattern": "のに 逆接",
+      "pattern": "～のに（{逆接|ぎゃくせつ}）",
+      "meaning": "Vậy mà; mặc dù (trái kỳ vọng, kèm bất mãn/tiếc nuối)",
+      "structure": "Thể thường（ナAな／Nな）＋のに",
+      "usage": "Vế sau là sự thật trái với điều đáng lẽ xảy ra theo vế trước; thường kèm cảm xúc bất mãn, tiếc nuối. Vế sau không dùng mệnh lệnh/ý chí.",
+      "example": "{日曜日|にちようび}なのに、{会社|かいしゃ}に{行|い}かなければならない。",
+      "example_vi": "Chủ nhật vậy mà vẫn phải đi làm.",
+      "distinction": "～ても: có thể giả định, kết quả không đổi (mẫu 1). ～のに(目的): Vる＋のに = để (dùng cho) — 料理するのに使う.",
+      "match_tokens": [
+        "のに"
+      ],
+      "quiz": {
+        "stem": "せっかく{料理|りょうり}を{作|つく}った（　）、{誰|だれ}も{食|た}べてくれなかった。",
+        "vi": "Mất công nấu ăn vậy mà chẳng ai chịu ăn cho.",
+        "answer": "のに",
+        "choices": [
+          [
+            "のに",
+            "せっかく～のに: đã mất công mà kết quả trái mong đợi, kèm tiếc nuối."
+          ],
+          [
+            "ので",
+            "～ので chỉ lý do; 'vì đã nấu nên không ai ăn' trái logic."
+          ],
+          [
+            "ために",
+            "Vた＋ために chỉ nguyên nhân; cũng trái logic như ので."
+          ],
+          [
+            "から",
+            "～から chỉ lý do; không đi với せっかく để chỉ kết quả trái mong đợi."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 40,
+      "source_pattern": "てから",
+      "pattern": "～てから",
+      "meaning": "Sau khi… (rồi mới); kể từ khi",
+      "structure": "Vて＋から; Vてから＋khoảng thời gian（来てから3年）",
+      "usage": "Nhấn mạnh thứ tự: hoàn thành A trước rồi mới làm B; hoặc mốc bắt đầu tính thời gian.",
+      "example": "{日本|にほん}に{来|き}てから、もう{三年|さんねん}になります。",
+      "example_vi": "Từ khi đến Nhật đến nay đã được 3 năm rồi.",
+      "distinction": "Vたあとで: sau khi (thứ tự thời gian đơn thuần). Thể thường＋から: vì (lý do). ～てからでないと: nếu chưa… thì không.",
+      "match_tokens": [
+        "から"
+      ],
+      "quiz": {
+        "stem": "お{風呂|ふろ}に{入|はい}って（　）、{晩|ばん}ご{飯|はん}を{食|た}べます。",
+        "vi": "Tôi tắm xong rồi mới ăn tối.",
+        "answer": "から",
+        "choices": [
+          [
+            "から",
+            "Vて＋から: làm A xong rồi mới làm B."
+          ],
+          [
+            "あと",
+            "あと phải gắn Vた＋あとで (入ったあとで); 入ってあと sai."
+          ],
+          [
+            "ので",
+            "ので gắn thể thường (入るので), không gắn thể て."
+          ],
+          [
+            "までに",
+            "までに gắn Vる／N chỉ hạn chót; 入ってまでに sai."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 41,
+      "source_pattern": "やすい/にくい",
+      "pattern": "～やすい／～にくい",
+      "meaning": "Dễ (làm) / khó (làm)",
+      "structure": "Vます（bỏ ます）＋やすい／にくい",
+      "usage": "Đánh giá mức dễ hay khó khi thực hiện hành động; ～やすい còn nghĩa 'dễ xảy ra' (壊れやすい、太りやすい).",
+      "example": "このペンは{軽|かる}くて{書|か}きやすい。",
+      "example_vi": "Cây bút này nhẹ nên dễ viết.",
+      "distinction": "～づらい: khó (do cảm giác khó chịu, chủ quan). ～すぎる: quá (mẫu 34). Biến đổi như イ形容詞: 書きやすくない.",
+      "match_tokens": [
+        "やす",
+        "にく"
+      ],
+      "quiz": {
+        "stem": "この{薬|くすり}は{苦|にが}くて{飲|の}み（　）。",
+        "vi": "Thuốc này đắng nên khó uống.",
+        "answer": "にくい",
+        "choices": [
+          [
+            "にくい",
+            "Vます＋にくい: đắng nên khó uống."
+          ],
+          [
+            "やすい",
+            "～やすい = dễ uống; mâu thuẫn với lý do 苦くて."
+          ],
+          [
+            "たい",
+            "～たい = muốn; 'đắng nên muốn uống' vô lý."
+          ],
+          [
+            "すぎる",
+            "飲みすぎる = uống quá nhiều; 'đắng nên uống quá nhiều' vô lý."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 42,
+      "source_pattern": "謙譲動詞",
+      "pattern": "{謙譲語|けんじょうご}（{特別|とくべつ}な{動詞|どうし}）",
+      "meaning": "Động từ khiêm nhường đặc biệt (hạ hành động của mình)",
+      "structure": "行く・来る→参る、（訪問）伺う; 言う→申す／申し上げる; する→いたす; 見る→拝見する; 食べる・もらう→いただく; 知っている→存じている; いる→おる; 会う→お目にかかる",
+      "usage": "Dùng cho hành động của bản thân hoặc người phía mình hướng tới người trên/khách, để tỏ sự khiêm tốn.",
+      "example": "{明日|あした}、{午後|ごご}{三時|さんじ}にそちらへ{伺|うかが}います。",
+      "example_vi": "Ngày mai 3 giờ chiều tôi xin phép đến chỗ anh/chị.",
+      "distinction": "尊敬語 (いらっしゃる・召し上がる・ご覧になる…): nâng hành động của người trên (mẫu 14). Không dùng 謙譲語 cho hành động của người trên.",
+      "match_tokens": [
+        "拝見",
+        "伺",
+        "参",
+        "申",
+        "いたし",
+        "いただ",
+        "存じ",
+        "お目にかか"
+      ],
+      "quiz": {
+        "stem": "{先生|せんせい}がお{書|か}きになった{本|ほん}を（　）。とても{勉強|べんきょう}になりました。",
+        "vi": "Em đã được đọc cuốn sách thầy viết. Em học được rất nhiều.",
+        "answer": "拝見しました",
+        "choices": [
+          [
+            "拝見しました",
+            "Hành động 'xem/đọc' của chính mình đối với sách của thầy → khiêm nhường ngữ 拝見する."
+          ],
+          [
+            "ご覧になりました",
+            "ご覧になる là tôn kính ngữ, chỉ dùng khi người trên là chủ ngữ."
+          ],
+          [
+            "召し上がりました",
+            "召し上がる là tôn kính ngữ của 食べる／飲む; sai nghĩa và sai chủ thể."
+          ],
+          [
+            "いらっしゃいました",
+            "いらっしゃる là tôn kính ngữ của いる／行く／来る; sai nghĩa và sai chủ thể."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 43,
+      "source_pattern": "かもしれない",
+      "pattern": "～かもしれない",
+      "meaning": "Có lẽ; có thể (khả năng không chắc chắn)",
+      "structure": "V／イA（thể thường）＋かもしれない; ナA／N（bỏ だ）＋かもしれない",
+      "usage": "Người nói nêu một khả năng có thể xảy ra, mức chắc chắn thấp (khoảng một nửa).",
+      "example": "{熱|ねつ}があるから、{明日|あした}は{学校|がっこう}を{休|やす}むかもしれない。",
+      "example_vi": "Vì bị sốt nên có lẽ mai tôi sẽ nghỉ học.",
+      "distinction": "～はずだ／～に違いない: mức chắc chắn cao. Với N／ナA không có だ: 雨かもしれない (không phải 雨だかもしれない).",
+      "match_tokens": [
+        "かもしれない"
+      ],
+      "quiz": {
+        "stem": "{空|そら}が{曇|くも}ってきた。{午後|ごご}は{雨|あめ}（　）。",
+        "vi": "Trời đã u ám. Chiều nay có lẽ sẽ mưa.",
+        "answer": "かもしれない",
+        "choices": [
+          [
+            "かもしれない",
+            "N＋かもしれない (không có だ): nêu khả năng trời mưa."
+          ],
+          [
+            "だかもしれない",
+            "Sai kết nối: N／ナA bỏ だ trước かもしれない."
+          ],
+          [
+            "なかもしれない",
+            "Sai kết nối: な chỉ dùng trước danh từ (ナA な N), không dùng trước かもしれない."
+          ],
+          [
+            "のかもしれない",
+            "Sai kết nối: sau danh từ phải là なのかもしれない, không phải のかもしれない."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 44,
+      "source_pattern": "ことにしている/ようにしている",
+      "pattern": "～ことにしている／～ようにしている",
+      "meaning": "Có lệ (quy tắc tự đặt) là…; luôn cố gắng…",
+      "structure": "Vる／Vない＋ことにしている／ようにしている",
+      "usage": "～ことにしている: thói quen đã thành quy tắc do bản thân quyết định và duy trì. ～ようにしている: duy trì nỗ lực (chưa chắc lúc nào cũng làm được).",
+      "example": "{夜|よる}{十時|じゅうじ}{以降|いこう}は{何|なに}も{食|た}べないことにしている。",
+      "example_vi": "Tôi có lệ là sau 10 giờ tối không ăn gì.",
+      "distinction": "～ことにする: quyết định một lần (mẫu 25). ～ことになる／～ことになっている: quy định do người khác/tổ chức đặt ra.",
+      "match_tokens": [
+        "ことにしている",
+        "ようにしている"
+      ],
+      "quiz": {
+        "stem": "{健康|けんこう}のため、{私|わたし}は{毎朝|まいあさ}{三十分|さんじゅっぷん}{歩|ある}く（　）。",
+        "vi": "Vì sức khỏe, tôi có lệ là mỗi sáng đi bộ 30 phút.",
+        "answer": "ことにしている",
+        "choices": [
+          [
+            "ことにしている",
+            "Quy tắc tự đặt và đang duy trì (毎朝) → ことにしている."
+          ],
+          [
+            "ことがある",
+            "～ことがある = thỉnh thoảng; mâu thuẫn với 毎朝."
+          ],
+          [
+            "ところだ",
+            "Vる＋ところだ = sắp làm (một lần); không hợp với 毎朝."
+          ],
+          [
+            "ばかりいる",
+            "～ばかりいる gắn Vて (歩いてばかりいる); 歩くばかりいる sai ngữ pháp."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 45,
+      "source_pattern": "てもいい/てもかまわない",
+      "pattern": "～てもいい／～てもかまわない",
+      "meaning": "Được phép…; …cũng được",
+      "structure": "Vて／イAくて／ナA・Nで＋もいい／もかまわない",
+      "usage": "Cho phép hoặc xin phép; cũng dùng để nói 'như vậy cũng không sao'. ～てもかまわない lịch sự, trang trọng hơn.",
+      "example": "{答|こた}えは{鉛筆|えんぴつ}で{書|か}いてもかまいません。",
+      "example_vi": "Câu trả lời viết bằng bút chì cũng được.",
+      "distinction": "～てはいけない: cấm. ～なくてもいい: không cần làm. ～ても (dù, mẫu 1) ≠ ～てもいい (được phép).",
+      "match_tokens": [
+        "もいい",
+        "もかまわない",
+        "もかまいません"
+      ],
+      "quiz": {
+        "stem": "{今日|きょう}の{仕事|しごと}は{全部|ぜんぶ}{終|お}わったから、もう{帰|かえ}って（　）よ。",
+        "vi": "Công việc hôm nay xong hết rồi, cậu về được rồi đấy.",
+        "answer": "もいい",
+        "choices": [
+          [
+            "もいい",
+            "Lý do 'đã xong việc' → cho phép về: ～てもいい."
+          ],
+          [
+            "はいけない",
+            "～てはいけない = cấm về; mâu thuẫn với lý do đã xong việc."
+          ],
+          [
+            "ばかり",
+            "～てばかり cần いる (帰ってばかりいる); câu bỏ lửng sai ngữ pháp."
+          ],
+          [
+            "おく",
+            "～ておく = làm trước để chuẩn bị; 'về trước để chuẩn bị' không hợp, và không phải lời cho phép."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 46,
+      "source_pattern": "させられる 使役受身",
+      "pattern": "～させられる（{使役受身|しえきうけみ}）",
+      "meaning": "Bị bắt (phải) làm",
+      "structure": "Nhóm I: V（cột a）＋される／せられる（飲む→飲まされる）; Nhóm II: V＋させられる; する→させられる、来る→来させられる",
+      "usage": "Chủ ngữ là người bị bắt làm việc mình không muốn; người bắt làm đi với に.",
+      "example": "{子|こ}どものころ、{毎日|まいにち}ピアノを{練習|れんしゅう}させられた。",
+      "example_vi": "Hồi nhỏ, ngày nào tôi cũng bị bắt tập piano.",
+      "distinction": "～させる: người bắt làm là chủ ngữ (mẫu 6). ～られる: bị động thường. ～させていただく: xin phép (mẫu 37).",
+      "match_tokens": [
+        "される",
+        "された",
+        "させられ"
+      ],
+      "quiz": {
+        "stem": "{嫌|いや}だったのに、{飲|の}み{会|かい}で{先輩|せんぱい}に{歌|うた}を（　）。",
+        "vi": "Dù không muốn, tôi vẫn bị đàn anh bắt hát ở buổi nhậu.",
+        "answer": "歌わされた",
+        "choices": [
+          [
+            "歌わされた",
+            "Người nói bị đàn anh (に) bắt hát dù không muốn → 使役受身 歌わされる."
+          ],
+          [
+            "歌ってくれた",
+            "～てくれる cần người làm với が (先輩が); 先輩に～てくれた sai trợ từ."
+          ],
+          [
+            "歌わせてくれた",
+            "～させてくれる = được cho phép; cần 先輩が, và trái với 嫌だったのに."
+          ],
+          [
+            "歌っておいた",
+            "～ておく = làm trước để chuẩn bị; không hợp với 先輩に và 嫌だったのに."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 47,
+      "source_pattern": "において/における",
+      "pattern": "～において／～における",
+      "meaning": "Tại, trong (nơi chốn, thời điểm, lĩnh vực — văn viết)",
+      "structure": "N＋において（は／も）＋V; N＋における＋N",
+      "usage": "Dạng trang trọng của で khi chỉ nơi diễn ra sự kiện, thời đại, lĩnh vực. における đứng trước danh từ.",
+      "example": "{卒業式|そつぎょうしき}は{大講堂|だいこうどう}において{行|おこな}われます。",
+      "example_vi": "Lễ tốt nghiệp được tổ chức tại giảng đường lớn.",
+      "distinction": "～によって: tác nhân/nguyên nhân/tùy theo (mẫu 22). ～に対して: đối tượng (mẫu 48). における + danh từ, において + vị ngữ.",
+      "match_tokens": [
+        "において",
+        "における"
+      ],
+      "quiz": {
+        "stem": "{会議|かいぎ}は{本社|ほんしゃ}の{会議室|かいぎしつ}（　）{行|おこな}われる。",
+        "vi": "Cuộc họp được tổ chức tại phòng họp của trụ sở chính.",
+        "answer": "において",
+        "choices": [
+          [
+            "において",
+            "Nơi diễn ra sự kiện (văn trang trọng) + động từ 行われる → において."
+          ],
+          [
+            "における",
+            "～における phải đứng trước danh từ; ở đây theo sau là động từ 行われる."
+          ],
+          [
+            "によって",
+            "～によって chỉ tác nhân; 'phòng họp tổ chức cuộc họp' vô nghĩa."
+          ],
+          [
+            "に対して",
+            "～に対して chỉ đối tượng của thái độ/hành động; không chỉ nơi chốn."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 48,
+      "source_pattern": "に対して",
+      "pattern": "～に{対|たい}して／～に{対|たい}する",
+      "meaning": "Đối với (đối tượng hướng tới); trái lại (tương phản)",
+      "structure": "N＋に対して（は／も）; N＋に対する＋N; Thể thường＋の＋に対して（tương phản）",
+      "usage": "1) Đối tượng mà hành động, thái độ, cảm xúc hướng tới. 2) Đặt hai sự việc tương phản cạnh nhau.",
+      "example": "{兄|あに}が{活発|かっぱつ}なのに{対|たい}して、{弟|おとうと}はおとなしい。",
+      "example_vi": "Trái với người anh hoạt bát, người em lại hiền lành.",
+      "distinction": "～にとって: đối với (lập trường đánh giá: 私にとって大切だ). ～について: về (nội dung). ～として: với tư cách (mẫu 17).",
+      "match_tokens": [
+        "に対し",
+        "に対する"
+      ],
+      "quiz": {
+        "stem": "{彼|かれ}は{目上|めうえ}の{人|ひと}（　）も、{平気|へいき}で{失礼|しつれい}なことを{言|い}う。",
+        "vi": "Anh ta dù đối với người bề trên cũng thản nhiên nói những điều thất lễ.",
+        "answer": "に対して",
+        "choices": [
+          [
+            "に対して",
+            "Đối tượng mà lời nói/thái độ hướng tới → に対して(も)."
+          ],
+          [
+            "にとって",
+            "～にとって dùng với vị ngữ đánh giá; không chỉ đối tượng của lời nói."
+          ],
+          [
+            "によって",
+            "～によって chỉ tác nhân/tùy theo; không hợp nghĩa."
+          ],
+          [
+            "において",
+            "～において chỉ nơi chốn/lĩnh vực; người không phải nơi chốn."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 49,
+      "source_pattern": "たびに",
+      "pattern": "～たびに",
+      "meaning": "Mỗi lần… là (lại)",
+      "structure": "Vる／Nの＋たびに",
+      "usage": "Mỗi lần sự việc A xảy ra thì B cũng xảy ra (sự việc lặp lại cụ thể).",
+      "example": "この{歌|うた}を{聞|き}くたびに、{学生時代|がくせいじだい}を{思|おも}い{出|だ}す。",
+      "example_vi": "Mỗi lần nghe bài hát này, tôi lại nhớ về thời sinh viên.",
+      "distinction": "～ば～ほど: càng… càng (mức độ tăng dần). ～と: hễ… là (quy luật tự nhiên). ～うちに: trong lúc (mẫu 19).",
+      "match_tokens": [
+        "たびに"
+      ],
+      "quiz": {
+        "stem": "{実家|じっか}に{帰|かえ}る（　）、{母|はは}は{料理|りょうり}をたくさん{作|つく}ってくれる。",
+        "vi": "Mỗi lần tôi về nhà bố mẹ, mẹ lại nấu thật nhiều món cho tôi.",
+        "answer": "たびに",
+        "choices": [
+          [
+            "たびに",
+            "Sự việc lặp lại: mỗi lần về nhà → mẹ lại nấu nhiều món."
+          ],
+          [
+            "ほど",
+            "～ほど (càng… càng) cần dạng 帰れば帰るほど; 帰るほど ở đây không diễn tả 'mỗi lần'."
+          ],
+          [
+            "うちに",
+            "帰るうちに = trong lúc đang về (biến đổi dần); không hợp nghĩa lặp lại."
+          ],
+          [
+            "ばかりに",
+            "～ばかりに = chỉ vì (kết quả xấu), gắn Vた; không hợp."
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 50,
+      "source_pattern": "せいで/せいか",
+      "pattern": "～せいで／～せいか",
+      "meaning": "せいで: tại, do (kết quả xấu); せいか: có lẽ do",
+      "structure": "Thể thường（ナAな／Nの）＋せいで／せいか",
+      "usage": "Nêu nguyên nhân dẫn đến kết quả xấu, mang ý đổ lỗi; ～せいか khi người nói không chắc chắn về nguyên nhân.",
+      "example": "{寝不足|ねぶそく}のせいか、{今日|きょう}は{頭|あたま}がぼんやりする。",
+      "example_vi": "Có lẽ do thiếu ngủ nên hôm nay đầu óc lơ mơ.",
+      "distinction": "～おかげで: nhờ (kết quả tốt, mẫu 20). ～ため(に): vì (trung tính, văn viết, mẫu 31).",
+      "match_tokens": [
+        "せいで",
+        "せいか"
+      ],
+      "quiz": {
+        "stem": "{隣|となり}の{部屋|へや}がうるさかった（　）、ゆうべはよく{眠|ねむ}れなかった。",
+        "vi": "Tại phòng bên cạnh ồn ào mà tối qua tôi không ngủ ngon được.",
+        "answer": "せいで",
+        "choices": [
+          [
+            "せいで",
+            "Nguyên nhân (ồn ào) dẫn đến kết quả xấu (mất ngủ) → せいで."
+          ],
+          [
+            "おかげで",
+            "～おかげで dùng cho kết quả tốt; mất ngủ là kết quả xấu."
+          ],
+          [
+            "くせに",
+            "～くせに = vậy mà (chê trách chủ thể); không chỉ nguyên nhân."
+          ],
+          [
+            "わりに",
+            "～わりに = so với… thì (trái kỳ vọng); ồn ào thì mất ngủ là đương nhiên nên không hợp."
+          ]
+        ]
+      }
+    }
+  ]
+}

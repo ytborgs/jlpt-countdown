@@ -87,8 +87,10 @@ Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; d
 
 | Tài liệu | Nội dung | Cách học |
 | --- | --- | --- |
-| [Tổng ôn trước giờ thi](https://ytborgs.github.io/jlpt-countdown/exam-final-review.html) | Top 100, tái dùng 43, ngữ pháp S, bẫy, kỹ thuật; lọc Top 100/300/Mới/Đã nhớ. | Đã nhớ đồng bộ Ngày 1–3 khi khớp từ+đọc+nghĩa; thống kê kỳ trong `<details>`. |
-| [Tổng ôn — 43 câu luyện](https://ytborgs.github.io/jlpt-countdown/study.html#final-review-quiz) | Câu biên soạn (`ai_compiled`), không phải đề gốc. | Chấm bình thường; giải thích có nguồn đáp án gốc tham khảo. |
+| [Tổng ôn trước giờ thi](https://ytborgs.github.io/jlpt-countdown/exam-final-review.html) | Top 100, điểm tái dùng, ngữ pháp S, bẫy, kỹ thuật. Lọc: Top 100 · Top 101–300 (chỉ mục đã kiểm chứng; hiện 144, không thêm mục chưa kiểm chứng) · **Thiếu ở Ngày 1–3** (không thấy mặt chữ) · **Chưa đồng bộ** (chưa có mapping chính xác, gồm cả mục thiếu) · Đã/Chưa thuộc. Số lượng lấy từ dữ liệu, không ghi cứng trong JS. | **Đã nhớ đồng bộ hai chiều** với Ngày 1–3 qua `sync_targets` (khớp từ+đọc): mục đã đánh dấu ở Ngày 1–3 tự hiện đã nhớ, đánh dấu/bỏ đánh dấu ở Tổng ôn ghi lại cả trang Ngày 1–3. Mục chưa đồng bộ chỉ lưu ở trang Tổng ôn. Giữ khóa localStorage và ID cũ. |
+| [Tổng ôn — câu luyện](https://ytborgs.github.io/jlpt-countdown/study.html#final-review-quiz) | 43 câu biên soạn (`ai_compiled`), không phải đề gốc; câu thuộc loại trùng nguyên văn / cùng câu đề đã được viết câu mới. Furigana cho từ Kanji trong đề, trừ phần được hỏi ở câu Kanji. | Chấm bình thường; giải thích từng phương án; câu ★ có thứ tự đầy đủ, câu hoàn chỉnh có furigana. Nội dung do AI biên soạn, **chưa có người review** (`review_status`). Hạn chế: đề câu ★ hiển thị không furigana (chỉ câu hoàn chỉnh trong giải thích có). |
+| [Ngày 4 - Ngữ pháp trọng điểm](https://ytborgs.github.io/jlpt-countdown/study.html#grammar-day-4) | 50 mẫu xếp hạng từ thống kê 32 kỳ. Mỗi mẫu: nghĩa, cấu trúc, cách dùng, ví dụ (furigana + dịch), phân biệt mẫu dễ nhầm, nguồn nội dung; thống kê kỳ giữ nguyên số liệu phân tích đề. | Nội dung biên soạn theo mapping rank → mẫu explicit trong `scripts/data/grammar-day-4-curated.json`, ví dụ tự viết; AI biên soạn, **chưa có người review**. |
+| [Ngày 4 - Luyện mẫu ngữ pháp](https://ytborgs.github.io/jlpt-countdown/study.html#grammar-day-4-quiz) | 50 câu, mỗi câu kiểm tra đúng một mẫu tương ứng; 4 phương án, một đáp án, giải thích từng phương án, dịch tiếng Việt. | `answer_source=ai_compiled`; vị trí đáp án phân bố đều; không có câu fallback/placeholder. |
 | [Ngày 1 - Danh sách Kanji](https://ytborgs.github.io/jlpt-countdown/exam-kanji-day-1-list.html) | 282 mục: cách đọc, Hán–Việt, nghĩa Việt, XH. | Đã nhớ từng mục, bộ đếm và lưu trên thiết bị; desktop 3 cột, mobile một cột với Kanji lớn. Bên cạnh chữ đậm có furigana là bản chữ nét thường, màu nhạt, không furigana để luyện nhận diện như đề thi. Chip trọng điểm (khi khớp chính xác với phân tích đề) + lọc **Trọng điểm**; thống kê 32 kỳ trong `<details>`. Nút **Trắc nghiệm →** mở tài liệu 215 câu ngày 1; tiếp tục bằng **Ôn nhanh** để làm bài. |
 | [Ngày 1 - Trắc nghiệm kanji: tài liệu đọc](https://ytborgs.github.io/jlpt-countdown/exam-kanji-day-1.html) | 215 câu với đáp án/chú giải hiển thị sẵn. | Đọc ôn, chuyển mốc câu và bấm Ôn nhanh để làm bài. |
 | [Ngày 1 - Trắc nghiệm kanji: làm bài](https://ytborgs.github.io/jlpt-countdown/study.html#kanji-day-1-quiz) | 215 câu, dùng hệ thống practice chung. | Lọc câu sai, Phiên, giải thích; sau chọn hiện Kanji, cách đọc, Hán–Việt và nghĩa của đáp án đúng. |
@@ -269,10 +271,21 @@ node scripts/test-module-upgrade.mjs
 Các test có import module kèm `?v=` dùng hook có sẵn:
 
 ```bash
-for test in test-storage-merge test-star-rearrange test-collections-nav test-kanji-day-1 test-kanji-day-1-list test-vocab-day-2 test-synonym-day-3 test-day-3-mcq; do
+for test in test-storage-merge test-star-rearrange test-collections-nav test-kanji-day-1 test-kanji-day-1-list test-vocab-day-2 test-synonym-day-3 test-day-3-mcq test-final-review test-grammar-day-4; do
   node --import ./scripts/strip-asset-query-hook.mjs "scripts/$test.mjs" || exit 1
 done
 ```
+
+Kiểm tra dữ liệu ôn tủ và vệ sinh dữ liệu công khai:
+
+```bash
+node scripts/test-exam-stats-day-1-3.mjs
+node scripts/test-public-data-hygiene.mjs
+```
+
+`test-grammar-day-4` và `test-final-review` kiểm tra câu trùng, placeholder/fallback, phân bố vị trí đáp án, đáp án khớp đúng mẫu, trường bắt buộc, ruby có reading và ghép đúng chuỗi, đồng bộ Đã nhớ hai chiều và số lượng bộ lọc. Các test này không thay thế việc người review nội dung tiếng Nhật.
+
+Tạo lại dữ liệu: `python3 scripts/build-grammar-day-4.py` (Ngày 4) và `python3 scripts/build-final-review.py` (Tổng ôn; áp overlay `scripts/data/final-review-curation.json` theo ID lên dữ liệu đã biên dịch).
 
 Workflow [`pages.yml`](.github/workflows/pages.yml) là nguồn xác định các bước CI đang chạy; không phải mọi script có trong repo đều đã được gắn vào workflow.
 

@@ -1,2492 +1,3698 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "document_id": "grammar-day-4-quiz",
   "title": "Ngày 4 - Luyện mẫu ngữ pháp",
   "type": "practice",
   "level": "N3",
   "item_count": 50,
   "gradable": true,
-  "produced_at": "2026-12-03T14:37:50.344866+00:00",
+  "review_status": "ai_reviewed_pending_human",
+  "produced_at": "2026-12-03T15:03:06.769949+00:00",
   "producer": "scripts/build-grammar-day-4.py",
   "items": [
     {
       "id": "grammar-day-4-q-01",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 1,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-01",
+      "pattern_ref": "ても/でも",
+      "stem_jp": "いくら薬を（　）、熱が全然下がらない。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "いくら"
+        },
+        {
+          "text": "薬",
+          "reading": "くすり"
+        },
+        {
+          "text": "を（　）、"
+        },
+        {
+          "text": "熱",
+          "reading": "ねつ"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "全然",
+          "reading": "ぜんぜん"
+        },
+        {
+          "text": "下",
+          "reading": "さ"
+        },
+        {
+          "text": "がらない。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Cho dù … thì",
+      "stem_gloss_vi": "Dù uống thuốc bao nhiêu thì cơn sốt cũng hoàn toàn không hạ.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "飲んだら"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "飲むので"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "飲んでも"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "飲むのに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ても/でも",
-      "explanation": "Câu biên soạn · mẫu ても/でも · Cho dù … thì.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 1: ～ても／～でも（たとえ～ても） — Dù… thì vẫn…; cho dù.\nCâu hoàn chỉnh: いくら薬を飲んでも、熱が全然下がらない。\nDịch: Dù uống thuốc bao nhiêu thì cơn sốt cũng hoàn toàn không hạ.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "飲んだら",
+          "status": "wrong",
+          "reason_vi": "～たら là điều kiện dẫn đến kết quả; không đi với いくら để diễn tả 'dù bao nhiêu'."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "飲むので",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ので chỉ lý do; 'vì uống thuốc nên sốt không hạ' trái logic và không kết hợp với いくら."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "飲んでも",
+          "status": "correct",
+          "reason_vi": "いくら～ても = dù… bao nhiêu cũng; vế sau là kết quả không đổi (sốt không hạ)."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "飲むのに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "いくら đi cặp với ～ても, không đi với ～のに; ngoài ra のに dùng cho việc đã xảy ra."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-02",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 2,
-      "stem_jp": "勉強した（　）、テストは合格しなかった。",
+      "grammar_id": "grammar-day-4-02",
+      "pattern_ref": "でも/けれども/だが",
+      "stem_jp": "一生懸命練習した。（　）、試合には負けてしまった。",
       "stem_ruby": [
         {
-          "text": "勉強した（　）、テストは合格しなかった。"
+          "text": "一生懸命",
+          "reading": "いっしょうけんめい"
+        },
+        {
+          "text": "練習",
+          "reading": "れんしゅう"
+        },
+        {
+          "text": "した。（　）、"
+        },
+        {
+          "text": "試合",
+          "reading": "しあい"
+        },
+        {
+          "text": "には"
+        },
+        {
+          "text": "負",
+          "reading": "ま"
+        },
+        {
+          "text": "けてしまった。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: nhưng",
+      "stem_gloss_vi": "Tôi đã luyện tập hết sức. Nhưng vẫn thua trận.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "のに"
+          "text_jp": "だが"
         },
         {
           "key": "2",
-          "text_jp": "ので"
+          "text_jp": "だから"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "それに"
         },
         {
           "key": "4",
-          "text_jp": "ても"
+          "text_jp": "たとえば"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "でも/けれども/だが",
-      "explanation": "Câu biên soạn · mẫu でも/けれども/だが · nhưng.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 2: でも／けれども／だが（接続詞） — Nhưng; tuy nhiên (liên từ đầu câu).\nCâu hoàn chỉnh: 一生懸命練習した。だが、試合には負けてしまった。\nDịch: Tôi đã luyện tập hết sức. Nhưng vẫn thua trận.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "のに",
+          "text_jp": "だが",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Liên từ nghịch: đã luyện tập hết sức ↔ vẫn thua."
         },
         {
           "key": "2",
-          "text_jp": "ので",
+          "text_jp": "だから",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "だから chỉ kết quả thuận ('vì thế'); luyện tập chăm thì thua không phải hệ quả tự nhiên."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "それに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "それに = hơn nữa, bổ sung thông tin cùng chiều; ở đây hai câu đối lập."
         },
         {
           "key": "4",
-          "text_jp": "ても",
+          "text_jp": "たとえば",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "たとえば = ví dụ; câu sau không phải ví dụ cho câu trước."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-03",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 3,
-      "stem_jp": "妹に部屋を掃除（　）もらった。",
+      "grammar_id": "grammar-day-4-03",
+      "pattern_ref": "てくれる/てくださる",
+      "stem_jp": "先生が私の作文を直して（　）。",
       "stem_ruby": [
         {
-          "text": "妹に部屋を掃除（　）もらった。"
+          "text": "先生",
+          "reading": "せんせい"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "私",
+          "reading": "わたし"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "作文",
+          "reading": "さくぶん"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "直",
+          "reading": "なお"
+        },
+        {
+          "text": "して（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: (ai) làm cho mình",
+      "stem_gloss_vi": "Thầy giáo đã sửa bài văn cho tôi.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "して"
+          "text_jp": "いただきました"
         },
         {
           "key": "2",
-          "text_jp": "した"
+          "text_jp": "さしあげました"
         },
         {
           "key": "3",
-          "text_jp": "する"
+          "text_jp": "もらいました"
         },
         {
           "key": "4",
-          "text_jp": "させ"
+          "text_jp": "くださいました"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "てくれる/てくださる",
-      "explanation": "Câu biên soạn · mẫu てくれる/てくださる · (ai) làm cho mình.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 3: ～てくれる／～てくださる — (Người khác) làm cho tôi / phía tôi.\nCâu hoàn chỉnh: 先生が私の作文を直してくださいました。\nDịch: Thầy giáo đã sửa bài văn cho tôi.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "して",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "いただきました",
+          "status": "wrong",
+          "reason_vi": "～ていただく cần chủ ngữ là người nhận: 私は先生に～ていただいた. Ở đây 先生が là người làm nên sai."
         },
         {
           "key": "2",
-          "text_jp": "した",
+          "text_jp": "さしあげました",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てさしあげる là mình làm cho người trên; ngược chiều với câu."
         },
         {
           "key": "3",
-          "text_jp": "する",
+          "text_jp": "もらいました",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てもらう cũng cần cấu trúc 私は先生に～; và không đủ lịch sự với thầy."
         },
         {
           "key": "4",
-          "text_jp": "させ",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "くださいました",
+          "status": "correct",
+          "reason_vi": "Người làm là 先生 (chủ ngữ có が), hành động hướng về tôi → ～てくださる (tôn kính của ～てくれる)."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-04",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 4,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-04",
+      "pattern_ref": "てしまう/ちゃう",
+      "stem_jp": "楽しみにしていたケーキを、弟に全部食べられて（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "楽",
+          "reading": "たの"
+        },
+        {
+          "text": "しみにしていたケーキを、"
+        },
+        {
+          "text": "弟",
+          "reading": "おとうと"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "全部",
+          "reading": "ぜんぶ"
+        },
+        {
+          "text": "食",
+          "reading": "た"
+        },
+        {
+          "text": "べられて（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Làm hết / lỡ làm mất rồi",
+      "stem_gloss_vi": "Cái bánh tôi mong chờ đã bị em trai ăn sạch mất rồi.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "おいた"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "しまった"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "みた"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "あった"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "てしまう/ちゃう",
-      "explanation": "Câu biên soạn · mẫu てしまう/ちゃう · Làm hết / lỡ làm mất rồi.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 4: ～てしまう（～ちゃう／～じゃう） — Lỡ… mất (hối tiếc); làm xong hết.\nCâu hoàn chỉnh: 楽しみにしていたケーキを、弟に全部食べられてしまった。\nDịch: Cái bánh tôi mong chờ đã bị em trai ăn sạch mất rồi.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "おいた",
+          "status": "wrong",
+          "reason_vi": "～ておく là chủ động làm trước để chuẩn bị; không đi với thể bị động 'bị ăn mất'."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "しまった",
+          "status": "correct",
+          "reason_vi": "Kết quả ngoài ý muốn, tiếc nuối (bị ăn mất hết) → ～てしまった."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "みた",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てみる là làm thử; 'bị ăn thử' không hợp nghĩa."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "あった",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てある dùng với tha động từ thể chủ động (書いてある); không gắn sau thể bị động."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-05",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 5,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-05",
+      "pattern_ref": "そうだ 様態",
+      "stem_jp": "あ、危ない！棚の上の箱が（　）よ。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "あ、"
+        },
+        {
+          "text": "危",
+          "reading": "あぶ"
+        },
+        {
+          "text": "ない！"
+        },
+        {
+          "text": "棚",
+          "reading": "たな"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "上",
+          "reading": "うえ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "箱",
+          "reading": "はこ"
+        },
+        {
+          "text": "が（　）よ。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Có vẻ, sắp",
+      "stem_gloss_vi": "Ối, nguy hiểm! Cái hộp trên kệ sắp rơi xuống kìa.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "落ちるそうだ"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "落ちたそうだ"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "落ちそうにない"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "落ちそうだ"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "そうだ 様態",
-      "explanation": "Câu biên soạn · mẫu そうだ 様態 · Có vẻ, sắp.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 5: ～そうだ（様態） — Trông có vẻ…; sắp… (phán đoán qua quan sát).\nCâu hoàn chỉnh: あ、危ない！棚の上の箱が落ちそうだよ。\nDịch: Ối, nguy hiểm! Cái hộp trên kệ sắp rơi xuống kìa.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "落ちるそうだ",
+          "status": "wrong",
+          "reason_vi": "Vる＋そうだ là 伝聞 'nghe nói sẽ rơi'; không hợp với cảnh báo về điều đang thấy trước mắt."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "落ちたそうだ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "伝聞 quá khứ 'nghe nói đã rơi'; mâu thuẫn với tình huống cảnh báo tức thời."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "落ちそうにない",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Nghĩa 'có vẻ không rơi'; trái với 危ない."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "落ちそうだ",
+          "status": "correct",
+          "reason_vi": "Vます＋そうだ: nhìn thấy dấu hiệu sắp xảy ra → hợp với lời cảnh báo 危ない."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-06",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 6,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-06",
+      "pattern_ref": "させる 使役",
+      "stem_jp": "両親を（　）ないように、毎週電話をかけている。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "両親",
+          "reading": "りょうしん"
+        },
+        {
+          "text": "を（　）ないように、"
+        },
+        {
+          "text": "毎週",
+          "reading": "まいしゅう"
+        },
+        {
+          "text": "電話",
+          "reading": "でんわ"
+        },
+        {
+          "text": "をかけている。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: bắt/ cho phép",
+      "stem_gloss_vi": "Để không làm bố mẹ lo lắng, tuần nào tôi cũng gọi điện.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "心配され"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "心配させられ"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "心配してもらわ"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "心配させ"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "させる 使役",
-      "explanation": "Câu biên soạn · mẫu させる 使役 · bắt/ cho phép.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 6: ～させる（使役） — Bắt / cho (ai) làm; làm cho (ai cảm thấy).\nCâu hoàn chỉnh: 両親を心配させないように、毎週電話をかけている。\nDịch: Để không làm bố mẹ lo lắng, tuần nào tôi cũng gọi điện.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "心配され",
+          "status": "wrong",
+          "reason_vi": "Bị động 心配される cần cấu trúc 両親に心配される; với 両親を thì sai."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "心配させられ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "使役受身 = bị bắt phải lo; không hợp với 両親を và nghĩa câu."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "心配してもらわ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てもらう cần 両親に; và 'được bố mẹ lo cho' trái với mục đích gọi điện."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "心配させ",
+          "status": "correct",
+          "reason_vi": "Tôi (chủ ngữ) làm cho bố mẹ (を) lo → 使役 心配させる."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-07",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 7,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-07",
+      "pattern_ref": "だけ(で)",
+      "stem_jp": "面接のことを考える（　）緊張して、手が震えてくる。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "面接",
+          "reading": "めんせつ"
+        },
+        {
+          "text": "のことを"
+        },
+        {
+          "text": "考",
+          "reading": "かんが"
+        },
+        {
+          "text": "える（　）"
+        },
+        {
+          "text": "緊張",
+          "reading": "きんちょう"
+        },
+        {
+          "text": "して、"
+        },
+        {
+          "text": "手",
+          "reading": "て"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "震",
+          "reading": "ふる"
+        },
+        {
+          "text": "えてくる。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: chỉ",
+      "stem_gloss_vi": "Chỉ cần nghĩ đến buổi phỏng vấn là tôi đã căng thẳng đến run tay.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "しか"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "までに"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ばかりか"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "だけで"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "だけ(で)",
-      "explanation": "Câu biên soạn · mẫu だけ(で) · chỉ.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 7: ～だけ／～だけで — Chỉ; chỉ cần… là đã.\nCâu hoàn chỉnh: 面接のことを考えるだけで緊張して、手が震えてくる。\nDịch: Chỉ cần nghĩ đến buổi phỏng vấn là tôi đã căng thẳng đến run tay.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "しか",
+          "status": "wrong",
+          "reason_vi": "～しか phải đi với phủ định (～しか～ない); vế sau ở thể khẳng định nên sai."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "までに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "までに chỉ hạn chót thời gian; không gắn sau 考える để chỉ điều kiện."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ばかりか",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ばかりか = không chỉ… mà còn; cần vế sau dạng 'も'; câu không có cấu trúc đó."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "だけで",
+          "status": "correct",
+          "reason_vi": "～だけで = chỉ riêng việc nghĩ đến thôi là đã run tay."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-08",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 8,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-08",
+      "pattern_ref": "てみる",
+      "stem_jp": "このシャツ、サイズが合うかどうか着て（　）もいいですか。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "このシャツ、サイズが"
+        },
+        {
+          "text": "合",
+          "reading": "あ"
+        },
+        {
+          "text": "うかどうか"
+        },
+        {
+          "text": "着",
+          "reading": "き"
+        },
+        {
+          "text": "て（　）もいいですか。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: thử",
+      "stem_gloss_vi": "Tôi mặc thử chiếc áo này xem có vừa size không được không?",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "あって"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "くれて"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "みて"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "おいて"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "てみる",
-      "explanation": "Câu biên soạn · mẫu てみる · thử.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 8: ～てみる — Thử làm (xem thế nào).\nCâu hoàn chỉnh: このシャツ、サイズが合うかどうか着てみてもいいですか。\nDịch: Tôi mặc thử chiếc áo này xem có vừa size không được không?\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "あって",
+          "status": "wrong",
+          "reason_vi": "～てある không gắn với tự hành động của người nói để xin phép; sai ngữ pháp ở đây."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "くれて",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てくれる là người khác làm cho mình; câu đang xin phép tự mặc."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "みて",
+          "status": "correct",
+          "reason_vi": "Mục đích 'xem có vừa không' (かどうか) → làm thử: ～てみる."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "おいて",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ておく = làm trước để chuẩn bị; không diễn tả việc mặc thử để kiểm tra size."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-09",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 9,
-      "stem_jp": "妹に部屋を掃除（　）もらった。",
+      "grammar_id": "grammar-day-4-09",
+      "pattern_ref": "てもらう/ていただく",
+      "stem_jp": "私は部長に推薦状を書いて（　）。",
       "stem_ruby": [
         {
-          "text": "妹に部屋を掃除（　）もらった。"
+          "text": "私",
+          "reading": "わたし"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "部長",
+          "reading": "ぶちょう"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "推薦状",
+          "reading": "すいせんじょう"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "書",
+          "reading": "か"
+        },
+        {
+          "text": "いて（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: được (ai) làm cho",
+      "stem_gloss_vi": "Tôi đã được trưởng phòng viết thư giới thiệu cho.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "して"
+          "text_jp": "くださいました"
         },
         {
           "key": "2",
-          "text_jp": "した"
+          "text_jp": "さしあげました"
         },
         {
           "key": "3",
-          "text_jp": "する"
+          "text_jp": "くれました"
         },
         {
           "key": "4",
-          "text_jp": "させ"
+          "text_jp": "いただきました"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "てもらう/ていただく",
-      "explanation": "Câu biên soạn · mẫu てもらう/ていただく · được (ai) làm cho.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 9: ～てもらう／～ていただく — Được (ai) làm cho; nhờ (ai) làm.\nCâu hoàn chỉnh: 私は部長に推薦状を書いていただきました。\nDịch: Tôi đã được trưởng phòng viết thư giới thiệu cho.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "して",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "くださいました",
+          "status": "wrong",
+          "reason_vi": "～てくださる cần người làm là chủ ngữ (部長が); câu có 私は…部長に nên sai."
         },
         {
           "key": "2",
-          "text_jp": "した",
+          "text_jp": "さしあげました",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てさしあげる là tôi làm cho người trên; ngược chiều."
         },
         {
           "key": "3",
-          "text_jp": "する",
+          "text_jp": "くれました",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てくれる cũng cần 部長が; và không đủ lịch sự với cấp trên."
         },
         {
           "key": "4",
-          "text_jp": "させ",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "いただきました",
+          "status": "correct",
+          "reason_vi": "私は＋người trên＋に＋～ていただく: tôi nhận hành động từ trưởng phòng, lịch sự."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-10",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 10,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-10",
+      "pattern_ref": "ていく/てくる",
+      "stem_jp": "最近、だんだん暖かくなって（　）ね。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "最近",
+          "reading": "さいきん"
+        },
+        {
+          "text": "、だんだん"
+        },
+        {
+          "text": "暖",
+          "reading": "あたた"
+        },
+        {
+          "text": "かくなって（　）ね。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: dần/ đi/ đến",
+      "stem_gloss_vi": "Gần đây trời dần ấm lên nhỉ.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "いきます"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "きました"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "おきました"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "みました"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ていく/てくる",
-      "explanation": "Câu biên soạn · mẫu ていく/てくる · dần/ đi/ đến.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 10: ～ていく／～てくる — ～てくる: dần… (đến nay) / bắt đầu; ～ていく: dần… (từ nay về sau).\nCâu hoàn chỉnh: 最近、だんだん暖かくなってきましたね。\nDịch: Gần đây trời dần ấm lên nhỉ.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "いきます",
+          "status": "wrong",
+          "reason_vi": "～ていく là thay đổi từ nay về sau; mâu thuẫn với 最近 (gần đây)."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "きました",
+          "status": "correct",
+          "reason_vi": "最近 + だんだん: thay đổi từ quá khứ đến hiện tại → ～てきた."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "おきました",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ておく là chuẩn bị trước; không dùng cho biến đổi thời tiết."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "みました",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てみる là làm thử; thời tiết không thể 'thử'."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-11",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 11,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-11",
+      "pattern_ref": "それで/そこで/すると",
+      "stem_jp": "駅までの道がわからなかった。（　）、近くの人に聞いてみた。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "駅",
+          "reading": "えき"
+        },
+        {
+          "text": "までの"
+        },
+        {
+          "text": "道",
+          "reading": "みち"
+        },
+        {
+          "text": "がわからなかった。（　）、"
+        },
+        {
+          "text": "近",
+          "reading": "ちか"
+        },
+        {
+          "text": "くの"
+        },
+        {
+          "text": "人",
+          "reading": "ひと"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "聞",
+          "reading": "き"
+        },
+        {
+          "text": "いてみた。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: vì vậy/ thế là",
+      "stem_gloss_vi": "Tôi không biết đường đến ga. Thế là tôi thử hỏi người gần đó.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "すると"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "そこで"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ところが"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "それとも"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "それで/そこで/すると",
-      "explanation": "Câu biên soạn · mẫu それで/そこで/すると · vì vậy/ thế là.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 11: それで／そこで／すると — それで: vì vậy; そこで: thế là (nên chủ động làm); すると: thế rồi / ngay khi đó.\nCâu hoàn chỉnh: 駅までの道がわからなかった。そこで、近くの人に聞いてみた。\nDịch: Tôi không biết đường đến ga. Thế là tôi thử hỏi người gần đó.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "すると",
+          "status": "wrong",
+          "reason_vi": "すると dẫn tới sự việc xảy ra tiếp theo ngoài ý chí; vế sau là hành động có ý chí của chính mình nên không hợp."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "そこで",
+          "status": "correct",
+          "reason_vi": "Vì tình huống (không biết đường) nên chủ động làm một việc (hỏi người) → そこで."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ところが",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "ところが nối kết quả trái với dự đoán; hỏi đường không phải điều trái ngược."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "それとも",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "それとも = hay là, dùng trong câu hỏi lựa chọn."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-12",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 12,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-12",
+      "pattern_ref": "だから/したがって",
+      "stem_jp": "この道は夜になるととても暗い。（　）、一人で歩かないほうがいい。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "この"
+        },
+        {
+          "text": "道",
+          "reading": "みち"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "夜",
+          "reading": "よる"
+        },
+        {
+          "text": "になるととても"
+        },
+        {
+          "text": "暗",
+          "reading": "くら"
+        },
+        {
+          "text": "い。（　）、"
+        },
+        {
+          "text": "一人",
+          "reading": "ひとり"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "歩",
+          "reading": "ある"
+        },
+        {
+          "text": "かないほうがいい。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Vì là anh A vốn là người…nên chắc là sẽ..",
+      "stem_gloss_vi": "Con đường này về đêm rất tối. Vì vậy không nên đi một mình.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "だから"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ところが"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "それとも"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "それなのに"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "だから/したがって",
-      "explanation": "Câu biên soạn · mẫu だから/したがって · Vì là anh A vốn là người…nên chắc là sẽ...",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 12: だから／したがって — Vì thế; do đó.\nCâu hoàn chỉnh: この道は夜になるととても暗い。だから、一人で歩かないほうがいい。\nDịch: Con đường này về đêm rất tối. Vì vậy không nên đi một mình.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "だから",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Câu sau là lời khuyên rút ra từ lý do 'đường tối' → だから."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ところが",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "ところが nối điều trái với dự đoán; hai câu ở đây thuận chiều."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "それとも",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "それとも dùng cho lựa chọn trong câu hỏi."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "それなのに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "それなのに = vậy mà (trái ngược); lời khuyên không trái với lý do."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-13",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 13,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-13",
+      "pattern_ref": "なら",
+      "stem_jp": "パソコンを（　）、この店がいちばん安いですよ。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "パソコンを（　）、この"
+        },
+        {
+          "text": "店",
+          "reading": "みせ"
+        },
+        {
+          "text": "がいちばん"
+        },
+        {
+          "text": "安",
+          "reading": "やす"
+        },
+        {
+          "text": "いですよ。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: nếu là",
+      "stem_gloss_vi": "Nếu bạn định mua máy tính thì cửa hàng này rẻ nhất đấy.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "買ったら"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "買っても"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "買うなら"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "買うのに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "なら",
-      "explanation": "Câu biên soạn · mẫu なら · nếu là.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 13: ～なら — Nếu là…; nếu (định)… thì.\nCâu hoàn chỉnh: パソコンを買うなら、この店がいちばん安いですよ。\nDịch: Nếu bạn định mua máy tính thì cửa hàng này rẻ nhất đấy.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "買ったら",
+          "status": "wrong",
+          "reason_vi": "～たら nghĩa là sau khi mua xong; chọn cửa hàng sau khi đã mua là vô lý."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "買っても",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ても = dù mua; không tạo lời khuyên có điều kiện."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "買うなら",
+          "status": "correct",
+          "reason_vi": "Lời khuyên chọn cửa hàng đưa ra trước khi mua → Vるなら."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "買うのに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～のに = vậy mà / để; không hợp nghĩa lời khuyên."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-14",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 14,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-14",
+      "pattern_ref": "尊敬動詞",
+      "stem_jp": "先生、どうぞ冷めないうちに（　）ください。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "先生",
+          "reading": "せんせい"
+        },
+        {
+          "text": "、どうぞ"
+        },
+        {
+          "text": "冷",
+          "reading": "さ"
+        },
+        {
+          "text": "めないうちに（　）ください。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: động từ tôn kính đặc biệt",
+      "stem_gloss_vi": "Thưa thầy, xin mời thầy dùng khi còn nóng ạ.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "いただいて"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "参って"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "召し上がって"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "拝見して"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "尊敬動詞",
-      "explanation": "Câu biên soạn · mẫu 尊敬動詞 · động từ tôn kính đặc biệt.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 14: 尊敬語（特別な動詞） — Động từ tôn kính đặc biệt (nâng hành động của người trên).\nCâu hoàn chỉnh: 先生、どうぞ冷めないうちに召し上がってください。\nDịch: Thưa thầy, xin mời thầy dùng khi còn nóng ạ.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "いただいて",
+          "status": "wrong",
+          "reason_vi": "いただく là khiêm nhường ngữ (hành động của mình); không dùng để mời thầy ăn."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "参って",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "参る là khiêm nhường ngữ của 行く／来る; sai nghĩa và sai đối tượng."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "召し上がって",
+          "status": "correct",
+          "reason_vi": "Mời người trên ăn → tôn kính ngữ của 食べる: 召し上がる."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "拝見して",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "拝見する là khiêm nhường ngữ của 見る; sai nghĩa và sai đối tượng."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-15",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 15,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-15",
+      "pattern_ref": "ようになる",
+      "stem_jp": "子どものころは苦手だったが、最近は野菜が食べられる（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "子",
+          "reading": "こ"
+        },
+        {
+          "text": "どものころは"
+        },
+        {
+          "text": "苦手",
+          "reading": "にがて"
+        },
+        {
+          "text": "だったが、"
+        },
+        {
+          "text": "最近",
+          "reading": "さいきん"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "野菜",
+          "reading": "やさい"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "食",
+          "reading": "た"
+        },
+        {
+          "text": "べられる（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Biến đổi khả năng, thói quen",
+      "stem_gloss_vi": "Hồi nhỏ tôi rất ngại ăn rau, nhưng gần đây đã ăn được rồi.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ようになった"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ようにした"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ことにした"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ばかりだった"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ようになる",
-      "explanation": "Câu biên soạn · mẫu ようになる · Biến đổi khả năng, thói quen.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 15: ～ようになる — Trở nên (có thể)…; bắt đầu… (thay đổi năng lực, thói quen).\nCâu hoàn chỉnh: 子どものころは苦手だったが、最近は野菜が食べられるようになった。\nDịch: Hồi nhỏ tôi rất ngại ăn rau, nhưng gần đây đã ăn được rồi.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "ようになった",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Thể khả năng (食べられる) + biến đổi từ 'không ăn được' sang 'ăn được' → ようになった."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ようにした",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ようにする là cố gắng có ý chí; không đi tự nhiên với thể khả năng trong ngữ cảnh 'đã thay đổi'."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ことにした",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ことにした là quyết định; không thể 'quyết định ăn được' với thể khả năng."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "ばかりだった",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ばかりだ sau Vる chỉ xu hướng xấu dần; không hợp nghĩa và thể khả năng."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-16",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 16,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-16",
+      "pattern_ref": "ようにする",
+      "stem_jp": "明日の会議には絶対に遅れない（　）してください。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "明日",
+          "reading": "あした"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "会議",
+          "reading": "かいぎ"
+        },
+        {
+          "text": "には"
+        },
+        {
+          "text": "絶対",
+          "reading": "ぜったい"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "遅",
+          "reading": "おく"
+        },
+        {
+          "text": "れない（　）してください。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Cố gắng duy trì làm V",
+      "stem_gloss_vi": "Cuộc họp ngày mai nhất định đừng đến muộn nhé.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ことに"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ように"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ために"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "そうに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ようにする",
-      "explanation": "Câu biên soạn · mẫu ようにする · Cố gắng duy trì làm V.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 16: ～ようにする（～ようにしている） — Cố gắng (để)…; tạo thói quen.\nCâu hoàn chỉnh: 明日の会議には絶対に遅れないようにしてください。\nDịch: Cuộc họp ngày mai nhất định đừng đến muộn nhé.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "ことに",
+          "status": "wrong",
+          "reason_vi": "～ことにする là tự quyết định; 'hãy quyết định không muộn' không tự nhiên để nhắc nhở."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ように",
+          "status": "correct",
+          "reason_vi": "Vない＋ようにしてください: nhắc người nghe cố gắng để không đến muộn."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ために",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ために không kết hợp thành ～ためにする／～ためにしてください; lời nhắc nhở cố gắng dùng ～ようにしてください."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "そうに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "そう(様態) gắn vào Vます, không gắn vào Vない; 遅れないそうに sai ngữ pháp."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-17",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 17,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-17",
+      "pattern_ref": "として",
+      "stem_jp": "彼女は通訳（　）国際会議に参加した。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "彼女",
+          "reading": "かのじょ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "通訳",
+          "reading": "つうやく"
+        },
+        {
+          "text": "（　）"
+        },
+        {
+          "text": "国際会議",
+          "reading": "こくさいかいぎ"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "参加",
+          "reading": "さんか"
+        },
+        {
+          "text": "した。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Cố gắng làm",
+      "stem_gloss_vi": "Cô ấy tham gia hội nghị quốc tế với tư cách phiên dịch viên.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "として"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "にとって"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "に対して"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "について"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "として",
-      "explanation": "Câu biên soạn · mẫu として · Cố gắng làm.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 17: ～として — Với tư cách là; như là.\nCâu hoàn chỉnh: 彼女は通訳として国際会議に参加した。\nDịch: Cô ấy tham gia hội nghị quốc tế với tư cách phiên dịch viên.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "として",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Nêu tư cách/vai trò khi tham gia: 通訳として."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "にとって",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～にとって dùng với vị ngữ đánh giá (大切だ、難しい…); không dùng cho vai trò."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "に対して",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～に対して chỉ đối tượng của hành động/thái độ; 'tham gia đối với phiên dịch' vô nghĩa."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "について",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～について = về (nội dung); không hợp với 参加した."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-18",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 18,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-18",
+      "pattern_ref": "しかし/ところが",
+      "stem_jp": "すぐ終わる簡単な仕事だと思っていた。（　）、始めてみると三日もかかった。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "すぐ"
+        },
+        {
+          "text": "終",
+          "reading": "お"
+        },
+        {
+          "text": "わる"
+        },
+        {
+          "text": "簡単",
+          "reading": "かんたん"
+        },
+        {
+          "text": "な"
+        },
+        {
+          "text": "仕事",
+          "reading": "しごと"
+        },
+        {
+          "text": "だと"
+        },
+        {
+          "text": "思",
+          "reading": "おも"
+        },
+        {
+          "text": "っていた。（　）、"
+        },
+        {
+          "text": "始",
+          "reading": "はじ"
+        },
+        {
+          "text": "めてみると"
+        },
+        {
+          "text": "三日",
+          "reading": "みっか"
+        },
+        {
+          "text": "もかかった。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: nhưng/ thế mà",
+      "stem_gloss_vi": "Tôi tưởng là việc đơn giản, xong ngay. Thế nhưng bắt tay vào làm thì mất tận ba ngày.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "たとえば"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "それに"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ところが"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "だから"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "しかし/ところが",
-      "explanation": "Câu biên soạn · mẫu しかし/ところが · nhưng/ thế mà.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 18: しかし／ところが — Tuy nhiên; thế nhưng (kết quả trái dự đoán).\nCâu hoàn chỉnh: すぐ終わる簡単な仕事だと思っていた。ところが、始めてみると三日もかかった。\nDịch: Tôi tưởng là việc đơn giản, xong ngay. Thế nhưng bắt tay vào làm thì mất tận ba ngày.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "たとえば",
+          "status": "wrong",
+          "reason_vi": "たとえば = ví dụ; câu sau không phải ví dụ."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "それに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "それに = hơn nữa (thêm ý cùng chiều); hai câu trái ngược."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ところが",
+          "status": "correct",
+          "reason_vi": "Kết quả (mất 3 ngày) trái với dự đoán (xong ngay) → ところが."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "だから",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "だから chỉ kết quả thuận; 'việc đơn giản nên mất 3 ngày' vô lý."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-19",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 19,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-19",
+      "pattern_ref": "うちに",
+      "stem_jp": "冷たい飲み物は、氷が溶けない（　）飲んでください。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "冷",
+          "reading": "つめ"
+        },
+        {
+          "text": "たい"
+        },
+        {
+          "text": "飲",
+          "reading": "の"
+        },
+        {
+          "text": "み"
+        },
+        {
+          "text": "物",
+          "reading": "もの"
+        },
+        {
+          "text": "は、"
+        },
+        {
+          "text": "氷",
+          "reading": "こおり"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "溶",
+          "reading": "と"
+        },
+        {
+          "text": "けない（　）"
+        },
+        {
+          "text": "飲",
+          "reading": "の"
+        },
+        {
+          "text": "んでください。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Trong lúc",
+      "stem_gloss_vi": "Đồ uống lạnh xin hãy uống khi đá còn chưa tan.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "まえに"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "うちに"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "たびに"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ところで"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "うちに",
-      "explanation": "Câu biên soạn · mẫu うちに · Trong lúc.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 19: ～うちに — Trong lúc còn… (tranh thủ trước khi thay đổi); trong lúc… thì (không hay biết) đã.\nCâu hoàn chỉnh: 冷たい飲み物は、氷が溶けないうちに飲んでください。\nDịch: Đồ uống lạnh xin hãy uống khi đá còn chưa tan.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "まえに",
+          "status": "wrong",
+          "reason_vi": "～前に chỉ gắn Vる (溶ける前に); 溶けないまえに sai ngữ pháp."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "うちに",
+          "status": "correct",
+          "reason_vi": "Vない＋うちに: tranh thủ làm trước khi trạng thái thay đổi (đá tan)."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "たびに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～たびに = mỗi lần; không gắn với Vない và không hợp nghĩa."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "ところで",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ところで = dù có… (cũng vô ích) hoặc chuyển đề; không hợp nghĩa."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-20",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 20,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-20",
+      "pattern_ref": "おかげで",
+      "stem_jp": "友達が地図を描いてくれた（　）、迷わずに会場に着けた。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "友達",
+          "reading": "ともだち"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "地図",
+          "reading": "ちず"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "描",
+          "reading": "か"
+        },
+        {
+          "text": "いてくれた（　）、"
+        },
+        {
+          "text": "迷",
+          "reading": "まよ"
+        },
+        {
+          "text": "わずに"
+        },
+        {
+          "text": "会場",
+          "reading": "かいじょう"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "着",
+          "reading": "つ"
+        },
+        {
+          "text": "けた。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Nhờ có…",
+      "stem_gloss_vi": "Nhờ bạn vẽ bản đồ cho mà tôi đến hội trường không bị lạc.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "せいで"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "くせに"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "おかげで"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "わりに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "おかげで",
-      "explanation": "Câu biên soạn · mẫu おかげで · Nhờ có….",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 20: ～おかげで — Nhờ (có)… mà (kết quả tốt).\nCâu hoàn chỉnh: 友達が地図を描いてくれたおかげで、迷わずに会場に着けた。\nDịch: Nhờ bạn vẽ bản đồ cho mà tôi đến hội trường không bị lạc.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "せいで",
+          "status": "wrong",
+          "reason_vi": "～せいで dùng cho kết quả xấu; ở đây kết quả tốt."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "くせに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～くせに = vậy mà (chê trách); không hợp nghĩa."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "おかげで",
+          "status": "correct",
+          "reason_vi": "Kết quả tốt (không lạc) nhờ hành động của bạn → おかげで."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "わりに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～わりに = so với… thì (khác mức kỳ vọng); không chỉ nguyên nhân."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-21",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 21,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-21",
+      "pattern_ref": "たがる/がる",
+      "stem_jp": "妹は犬を怖（　）、近くに行こうとしない。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "妹",
+          "reading": "いもうと"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "犬",
+          "reading": "いぬ"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "怖",
+          "reading": "こわ"
+        },
+        {
+          "text": "（　）、"
+        },
+        {
+          "text": "近",
+          "reading": "ちか"
+        },
+        {
+          "text": "くに"
+        },
+        {
+          "text": "行",
+          "reading": "い"
+        },
+        {
+          "text": "こうとしない。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Mong muốn ( của người thứ 3)",
+      "stem_gloss_vi": "Em gái tôi sợ chó nên không chịu lại gần.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "がって"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "そうで"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "くて"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "たくて"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "たがる/がる",
-      "explanation": "Câu biên soạn · mẫu たがる/がる · Mong muốn ( của người thứ 3).",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 21: ～たがる／～がる — (Người thứ ba) muốn…; tỏ ra, có vẻ (cảm giác).\nCâu hoàn chỉnh: 妹は犬を怖がって、近くに行こうとしない。\nDịch: Em gái tôi sợ chó nên không chịu lại gần.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "がって",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Ngôi 3 + trợ từ を → 怖がる; 怖がって nối với vế sau."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "そうで",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "怖そう (様態) không nhận tân ngữ を; 犬を怖そうで sai ngữ pháp."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "くて",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "怖い đi với が (犬が怖い); 犬を怖くて sai trợ từ, và dùng cho ngôi 1."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "たくて",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～たい gắn sau Vます, không gắn sau tính từ 怖い; 怖たくて sai."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-22",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 22,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-22",
+      "pattern_ref": "によって/により",
+      "stem_jp": "この寺は今から八百年前に、ある僧（　）建てられた。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "この"
+        },
+        {
+          "text": "寺",
+          "reading": "てら"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "今",
+          "reading": "いま"
+        },
+        {
+          "text": "から"
+        },
+        {
+          "text": "八百年前",
+          "reading": "はっぴゃくねんまえ"
+        },
+        {
+          "text": "に、ある"
+        },
+        {
+          "text": "僧",
+          "reading": "そう"
+        },
+        {
+          "text": "（　）"
+        },
+        {
+          "text": "建",
+          "reading": "た"
+        },
+        {
+          "text": "てられた。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Bởi ai đó",
+      "stem_gloss_vi": "Ngôi chùa này được một nhà sư xây dựng cách đây 800 năm.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "において"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "にとって"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "によって"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "に対して"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "によって/により",
-      "explanation": "Câu biên soạn · mẫu によって/により · Bởi ai đó.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 22: ～によって／～により／～による — Do, bởi (tác nhân, nguyên nhân); tùy theo; bằng (phương tiện).\nCâu hoàn chỉnh: この寺は今から八百年前に、ある僧によって建てられた。\nDịch: Ngôi chùa này được một nhà sư xây dựng cách đây 800 năm.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "において",
+          "status": "wrong",
+          "reason_vi": "～において chỉ nơi chốn/lĩnh vực; không chỉ người thực hiện."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "にとって",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～にとって = đối với (lập trường đánh giá); không dùng trong câu bị động."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "によって",
+          "status": "correct",
+          "reason_vi": "Tác nhân trong câu bị động chỉ sự sáng tạo/xây dựng (建てられた) → によって."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "に対して",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～に対して chỉ đối tượng của thái độ; không chỉ tác nhân."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-23",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 23,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-23",
+      "pattern_ref": "みたい",
+      "stem_jp": "あの二人は本物の兄弟（　）仲がいい。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "あの"
+        },
+        {
+          "text": "二人",
+          "reading": "ふたり"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "本物",
+          "reading": "ほんもの"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "兄弟",
+          "reading": "きょうだい"
+        },
+        {
+          "text": "（　）"
+        },
+        {
+          "text": "仲",
+          "reading": "なか"
+        },
+        {
+          "text": "がいい。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Kiểu như là / có vẻ như",
+      "stem_gloss_vi": "Hai người đó thân nhau như anh em ruột.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "そうに"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ようで"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "みたいに"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ばかりに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "みたい",
-      "explanation": "Câu biên soạn · mẫu みたい · Kiểu như là / có vẻ như.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 23: ～みたいだ／～みたいな／～みたいに — Hình như; giống như (văn nói của ～ようだ).\nCâu hoàn chỉnh: あの二人は本物の兄弟みたいに仲がいい。\nDịch: Hai người đó thân nhau như anh em ruột.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "そうに",
+          "status": "wrong",
+          "reason_vi": "そう(様態) không gắn trực tiếp sau danh từ; 兄弟そうに sai."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ようで",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "よう cần の sau danh từ (兄弟のように); 兄弟ようで sai ngữ pháp."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "みたいに",
+          "status": "correct",
+          "reason_vi": "N＋みたいに＋vị ngữ: so sánh 'giống như anh em ruột'."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "ばかりに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ばかりに = chỉ vì (nguyên nhân xấu), gắn Vた; không hợp."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-24",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 24,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-24",
+      "pattern_ref": "に比べて",
+      "stem_jp": "去年（　）、今年の夏はずいぶん涼しい。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "去年",
+          "reading": "きょねん"
+        },
+        {
+          "text": "（　）、"
+        },
+        {
+          "text": "今年",
+          "reading": "ことし"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "夏",
+          "reading": "なつ"
+        },
+        {
+          "text": "はずいぶん"
+        },
+        {
+          "text": "涼",
+          "reading": "すず"
+        },
+        {
+          "text": "しい。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: 〜より",
+      "stem_gloss_vi": "So với năm ngoái, mùa hè năm nay mát hơn nhiều.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "につれて"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "にとって"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "に比べて"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "によって"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "に比べて",
-      "explanation": "Câu biên soạn · mẫu に比べて · 〜より.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 24: ～に比べて（～に比べ／～と比べて） — So với.\nCâu hoàn chỉnh: 去年に比べて、今年の夏はずいぶん涼しい。\nDịch: So với năm ngoái, mùa hè năm nay mát hơn nhiều.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "につれて",
+          "status": "wrong",
+          "reason_vi": "～につれて cần một sự thay đổi (Vる/N chỉ biến đổi); 去年 không phải biến đổi."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "にとって",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～にとって = đối với (lập trường); 'đối với năm ngoái' vô nghĩa."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "に比べて",
+          "status": "correct",
+          "reason_vi": "So sánh mùa hè năm nay với năm ngoái → に比べて."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "によって",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～によって = tùy theo/do; không dùng để so sánh."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-25",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 25,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-25",
+      "pattern_ref": "ことにする",
+      "stem_jp": "いろいろ考えた結果、私は会社を辞めない（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "いろいろ"
+        },
+        {
+          "text": "考",
+          "reading": "かんが"
+        },
+        {
+          "text": "えた"
+        },
+        {
+          "text": "結果",
+          "reading": "けっか"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "私",
+          "reading": "わたし"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "会社",
+          "reading": "かいしゃ"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "辞",
+          "reading": "や"
+        },
+        {
+          "text": "めない（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Quyết định",
+      "stem_gloss_vi": "Sau khi suy nghĩ nhiều, tôi đã quyết định không nghỉ việc.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ようになった"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ことにした"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ところだ"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "そうだ"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ことにする",
-      "explanation": "Câu biên soạn · mẫu ことにする · Quyết định.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 25: ～ことにする（～ことにした） — Quyết định (tự mình) làm / không làm.\nCâu hoàn chỉnh: いろいろ考えた結果、私は会社を辞めないことにした。\nDịch: Sau khi suy nghĩ nhiều, tôi đã quyết định không nghỉ việc.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "ようになった",
+          "status": "wrong",
+          "reason_vi": "～ようになる chỉ thay đổi tự nhiên; không diễn tả quyết định sau khi suy nghĩ."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ことにした",
+          "status": "correct",
+          "reason_vi": "Quyết định của bản thân sau khi cân nhắc (考えた結果、私は) → ことにした."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ところだ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vる＋ところだ = sắp làm; Vない＋ところだ sai ngữ pháp."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "そうだ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vない＋そうだ (伝聞) = nghe nói; không dùng để kể quyết định của chính mình."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-26",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 26,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-26",
+      "pattern_ref": "ないと",
+      "stem_jp": "明日は試験だから、今夜はしっかり勉強し（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "明日",
+          "reading": "あした"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "試験",
+          "reading": "しけん"
+        },
+        {
+          "text": "だから、"
+        },
+        {
+          "text": "今夜",
+          "reading": "こんや"
+        },
+        {
+          "text": "はしっかり"
+        },
+        {
+          "text": "勉強",
+          "reading": "べんきょう"
+        },
+        {
+          "text": "し（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: PHẢI LÀM~",
+      "stem_gloss_vi": "Mai thi rồi nên tối nay phải học cho kỹ.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ないと"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "なくても"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ないで"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "なくて"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ないと",
-      "explanation": "Câu biên soạn · mẫu ないと · PHẢI LÀM~.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 26: ～ないと（いけない／だめだ） — Phải…; nếu không… thì (không được).\nCâu hoàn chỉnh: 明日は試験だから、今夜はしっかり勉強しないと。\nDịch: Mai thi rồi nên tối nay phải học cho kỹ.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "ないと",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "～ないと(いけない) = phải; lý do 試験だから dẫn đến nghĩa vụ học."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "なくても",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～なくてもいい = không cần; ngoài ra thiếu いい nên câu không trọn."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ないで",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ないで = đừng / không làm; mâu thuẫn với しっかり và lý do sắp thi."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "なくて",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～なくて chỉ nguyên nhân; câu bỏ lửng không có vế sau."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-27",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 27,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-27",
+      "pattern_ref": "という/って 伝聞",
+      "stem_jp": "山田さんの話によると、田中さんは来月結婚する（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "山田",
+          "reading": "やまだ"
+        },
+        {
+          "text": "さんの"
+        },
+        {
+          "text": "話",
+          "reading": "はなし"
+        },
+        {
+          "text": "によると、"
+        },
+        {
+          "text": "田中",
+          "reading": "たなか"
+        },
+        {
+          "text": "さんは"
+        },
+        {
+          "text": "来月",
+          "reading": "らいげつ"
+        },
+        {
+          "text": "結婚",
+          "reading": "けっこん"
+        },
+        {
+          "text": "する（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: nghe nói/ gọi là",
+      "stem_gloss_vi": "Theo lời anh Yamada thì nghe nói tháng sau anh Tanaka sẽ kết hôn.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "というのは"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ようにする"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ことにする"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ということだ"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "という/って 伝聞",
-      "explanation": "Câu biên soạn · mẫu という/って 伝聞 · nghe nói/ gọi là.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 27: ～という／～ということだ／～って（伝聞） — Nghe nói; người ta nói rằng (truyền đạt lại thông tin).\nCâu hoàn chỉnh: 山田さんの話によると、田中さんは来月結婚するということだ。\nDịch: Theo lời anh Yamada thì nghe nói tháng sau anh Tanaka sẽ kết hôn.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "というのは",
+          "status": "wrong",
+          "reason_vi": "～というのは dùng để định nghĩa/giải thích chủ đề, cần vị ngữ phía sau; không kết thúc câu truyền tin."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ようにする",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ようにする = cố gắng; không hợp với câu truyền đạt thông tin."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ことにする",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ことにする là quyết định của chính người nói; không dùng ở thể từ điển cho người thứ ba, và câu có ～によると cần kết thúc bằng dạng truyền đạt (～ということだ／～そうだ)."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ということだ",
+          "status": "correct",
+          "reason_vi": "Nguồn tin (～によると) + truyền đạt lại → ということだ (伝聞)."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-28",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 28,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-28",
+      "pattern_ref": "ず(に)/ないで",
+      "stem_jp": "彼は誰にも相談（　）、一人で留学を決めた。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "彼",
+          "reading": "かれ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "誰",
+          "reading": "だれ"
+        },
+        {
+          "text": "にも"
+        },
+        {
+          "text": "相談",
+          "reading": "そうだん"
+        },
+        {
+          "text": "（　）、"
+        },
+        {
+          "text": "一人",
+          "reading": "ひとり"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "留学",
+          "reading": "りゅうがく"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "決",
+          "reading": "き"
+        },
+        {
+          "text": "めた。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: mà KHÔNG~",
+      "stem_gloss_vi": "Anh ấy không bàn với ai mà tự mình quyết định đi du học.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "しずに"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "しなくて"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "してから"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "せずに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ず(に)/ないで",
-      "explanation": "Câu biên soạn · mẫu ず(に)/ないで · mà KHÔNG~.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 28: ～ず（に）／～ないで — Không (làm A) mà (làm B).\nCâu hoàn chỉnh: 彼は誰にも相談せずに、一人で留学を決めた。\nDịch: Anh ấy không bàn với ai mà tự mình quyết định đi du học.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "しずに",
+          "status": "wrong",
+          "reason_vi": "Sai biến đổi: dạng ず của する là せず, không phải しず."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "しなくて",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～なくて chỉ nguyên nhân (vì không…); câu cần nghĩa 'không làm A mà làm B' nên dùng ～ずに."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "してから",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "誰にも đi với phủ định; 'sau khi bàn với không ai' sai."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "せずに",
+          "status": "correct",
+          "reason_vi": "する → せずに: không bàn bạc mà tự quyết định."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-29",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 29,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-29",
+      "pattern_ref": "ばかり",
+      "stem_jp": "このパソコンは先週買った（　）なのに、もう壊れてしまった。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "このパソコンは"
+        },
+        {
+          "text": "先週",
+          "reading": "せんしゅう"
+        },
+        {
+          "text": "買",
+          "reading": "か"
+        },
+        {
+          "text": "った（　）なのに、もう"
+        },
+        {
+          "text": "壊",
+          "reading": "こわ"
+        },
+        {
+          "text": "れてしまった。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: ~ Vừa mới...",
+      "stem_gloss_vi": "Cái máy tính này mới mua tuần trước vậy mà đã hỏng rồi.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ばかり"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ところ"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "うち"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ほど"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ばかり",
-      "explanation": "Câu biên soạn · mẫu ばかり · ~ Vừa mới....",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 29: ～ばかり（～てばかりいる／～たばかり） — Toàn là; chỉ toàn; vừa mới.\nCâu hoàn chỉnh: このパソコンは先週買ったばかりなのに、もう壊れてしまった。\nDịch: Cái máy tính này mới mua tuần trước vậy mà đã hỏng rồi.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "ばかり",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Vたばかり = mới mua chưa lâu (có thể là tuần trước); kết hợp なのに."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ところ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vたところ chỉ ngay sau khoảnh khắc đó, không đi với mốc 先週."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "うち",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～うち(に) gắn Vる／Vている／Vない, không gắn Vた; 買ったうち sai ngữ pháp."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "ほど",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ほど chỉ mức độ; 買ったほどなのに sai ngữ pháp."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-30",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 30,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-30",
+      "pattern_ref": "ことがある/ことができる",
+      "stem_jp": "普段は自炊しているが、忙しいときは外食する（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "普段",
+          "reading": "ふだん"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "自炊",
+          "reading": "じすい"
+        },
+        {
+          "text": "しているが、"
+        },
+        {
+          "text": "忙",
+          "reading": "いそが"
+        },
+        {
+          "text": "しいときは"
+        },
+        {
+          "text": "外食",
+          "reading": "がいしょく"
+        },
+        {
+          "text": "する（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: đã từng/ có thể",
+      "stem_gloss_vi": "Bình thường tôi tự nấu ăn, nhưng lúc bận thì cũng có khi ăn ngoài.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ところだ"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ばかりだ"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "そうだ"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ことがある"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ことがある/ことができる",
-      "explanation": "Câu biên soạn · mẫu ことがある/ことができる · đã từng/ có thể.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 30: ～ことがある／～ことができる — Vたことがある: đã từng; Vることがある: thỉnh thoảng có khi; Vることができる: có thể.\nCâu hoàn chỉnh: 普段は自炊しているが、忙しいときは外食することがある。\nDịch: Bình thường tôi tự nấu ăn, nhưng lúc bận thì cũng có khi ăn ngoài.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "ところだ",
+          "status": "wrong",
+          "reason_vi": "Vる＋ところだ = sắp làm (một lần); không hợp với 'những lúc bận' lặp lại."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ばかりだ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vる＋ばかりだ = ngày càng (xấu đi); không hợp nghĩa."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "そうだ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "伝聞 về việc của chính mình là vô lý."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ことがある",
+          "status": "correct",
+          "reason_vi": "Vる＋ことがある = thỉnh thoảng có khi; đối lập với 普段 (thường ngày)."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-31",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 31,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-31",
+      "pattern_ref": "ため(に) 原因",
+      "stem_jp": "事故があった（　）、道路が大変混んでいる。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "事故",
+          "reading": "じこ"
+        },
+        {
+          "text": "があった（　）、"
+        },
+        {
+          "text": "道路",
+          "reading": "どうろ"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "大変",
+          "reading": "たいへん"
+        },
+        {
+          "text": "混",
+          "reading": "こ"
+        },
+        {
+          "text": "んでいる。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Vì",
+      "stem_gloss_vi": "Vì có tai nạn nên đường đang rất tắc.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "わりに"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "おかげで"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "つもりで"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ため"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ため(に) 原因",
-      "explanation": "Câu biên soạn · mẫu ため(に) 原因 · Vì.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 31: ～ため（に）（原因） — Vì, do (nguyên nhân — văn viết, trang trọng).\nCâu hoàn chỉnh: 事故があったため、道路が大変混んでいる。\nDịch: Vì có tai nạn nên đường đang rất tắc.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "わりに",
+          "status": "wrong",
+          "reason_vi": "～わりに = so với… thì (trái kỳ vọng); có tai nạn thì tắc đường là đương nhiên nên không hợp."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "おかげで",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～おかげで dùng cho kết quả tốt; tắc đường là kết quả xấu."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "つもりで",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～つもりで = với ý định/coi như; không chỉ nguyên nhân."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ため",
+          "status": "correct",
+          "reason_vi": "Nguyên nhân khách quan (Vた＋ため) → kết quả 'đường tắc'."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-32",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 32,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-32",
+      "pattern_ref": "ために(目的)",
+      "stem_jp": "日本の大学に入る（　）、毎日日本語を勉強している。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "日本",
+          "reading": "にほん"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "大学",
+          "reading": "だいがく"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "入",
+          "reading": "はい"
+        },
+        {
+          "text": "る（　）、"
+        },
+        {
+          "text": "毎日",
+          "reading": "まいにち"
+        },
+        {
+          "text": "日本語",
+          "reading": "にほんご"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "勉強",
+          "reading": "べんきょう"
+        },
+        {
+          "text": "している。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: để",
+      "stem_gloss_vi": "Để vào đại học Nhật, ngày nào tôi cũng học tiếng Nhật.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ように"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ばかりに"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ために"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ことに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ために(目的)",
-      "explanation": "Câu biên soạn · mẫu ために(目的) · để.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 32: ～ために（目的） — Để (mục đích có ý chí).\nCâu hoàn chỉnh: 日本の大学に入るために、毎日日本語を勉強している。\nDịch: Để vào đại học Nhật, ngày nào tôi cũng học tiếng Nhật.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "ように",
+          "status": "wrong",
+          "reason_vi": "～ように(目的) dùng với động từ không ý chí/thể khả năng (入れるように); với 入る ý chí thì dùng ために."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ばかりに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ばかりに = chỉ vì (gắn Vた, kết quả xấu); không chỉ mục đích."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ために",
+          "status": "correct",
+          "reason_vi": "入る là động từ ý chí, cùng chủ ngữ với 勉強している → ために."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "ことに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ことに đi với tính từ cảm xúc (残念なことに); không chỉ mục đích."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-33",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 33,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-33",
+      "pattern_ref": "つもり",
+      "stem_jp": "鍵をかけた（　）だったが、帰ってみるとドアが開いていた。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "鍵",
+          "reading": "かぎ"
+        },
+        {
+          "text": "をかけた（　）だったが、"
+        },
+        {
+          "text": "帰",
+          "reading": "かえ"
+        },
+        {
+          "text": "ってみるとドアが"
+        },
+        {
+          "text": "開",
+          "reading": "あ"
+        },
+        {
+          "text": "いていた。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Dự định làm V",
+      "stem_gloss_vi": "Tôi cứ tưởng là đã khóa cửa, vậy mà về đến nơi thì cửa đang mở.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "つもり"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ため"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ほど"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "まま"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "つもり",
-      "explanation": "Câu biên soạn · mẫu つもり · Dự định làm V.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 33: ～つもり — Định (dự định); cứ tưởng là / coi như là.\nCâu hoàn chỉnh: 鍵をかけたつもりだったが、帰ってみるとドアが開いていた。\nDịch: Tôi cứ tưởng là đã khóa cửa, vậy mà về đến nơi thì cửa đang mở.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "つもり",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Vたつもり = tưởng là đã làm, nhưng thực tế không như vậy (cửa mở)."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ため",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vたため chỉ nguyên nhân; かけたためだったが không có nghĩa phù hợp."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ほど",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ほど chỉ mức độ; かけたほどだった sai nghĩa."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "まま",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vたまま = để nguyên trạng thái; 'vẫn khóa' mâu thuẫn với 'cửa mở' và không diễn tả sự nhầm tưởng."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-34",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 34,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-34",
+      "pattern_ref": "すぎる",
+      "stem_jp": "この問題は難し（　）、誰も解けなかった。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "この"
+        },
+        {
+          "text": "問題",
+          "reading": "もんだい"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "難",
+          "reading": "むずか"
+        },
+        {
+          "text": "し（　）、"
+        },
+        {
+          "text": "誰",
+          "reading": "だれ"
+        },
+        {
+          "text": "も"
+        },
+        {
+          "text": "解",
+          "reading": "と"
+        },
+        {
+          "text": "けなかった。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: quá",
+      "stem_gloss_vi": "Câu hỏi này khó quá nên không ai giải được.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "すぎに"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "すぎて"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "さすぎて"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "そうに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "すぎる",
-      "explanation": "Câu biên soạn · mẫu すぎる · quá.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 34: ～すぎる — Quá (vượt mức, thường tiêu cực).\nCâu hoàn chỉnh: この問題は難しすぎて、誰も解けなかった。\nDịch: Câu hỏi này khó quá nên không ai giải được.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "すぎに",
+          "status": "wrong",
+          "reason_vi": "～すぎ là danh từ (食べすぎ); 難しすぎに không nối được với vế sau."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "すぎて",
+          "status": "correct",
+          "reason_vi": "イA bỏ い＋すぎて: quá khó → không ai giải được (て chỉ nguyên nhân)."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "さすぎて",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Chỉ ない／よい mới thêm さ (なさすぎる、よさすぎる); 難しさすぎて sai."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "そうに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "難しそうに là trạng từ 'với vẻ khó'; không nối với 誰も解けなかった."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-35",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 35,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-35",
+      "pattern_ref": "はずだ",
+      "stem_jp": "荷物は昨日送ったので、今日届く（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "荷物",
+          "reading": "にもつ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "昨日",
+          "reading": "きのう"
+        },
+        {
+          "text": "送",
+          "reading": "おく"
+        },
+        {
+          "text": "ったので、"
+        },
+        {
+          "text": "今日",
+          "reading": "きょう"
+        },
+        {
+          "text": "届",
+          "reading": "とど"
+        },
+        {
+          "text": "く（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: ~ Chắc là...",
+      "stem_gloss_vi": "Hành lý đã gửi từ hôm qua nên hôm nay chắc chắn sẽ đến.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "つもりだ"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ことにする"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ばかりだ"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "はずだ"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "はずだ",
-      "explanation": "Câu biên soạn · mẫu はずだ · ~ Chắc là....",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 35: ～はずだ（～はずがない） — Chắc chắn là (suy đoán có căn cứ); lẽ ra.\nCâu hoàn chỉnh: 荷物は昨日送ったので、今日届くはずだ。\nDịch: Hành lý đã gửi từ hôm qua nên hôm nay chắc chắn sẽ đến.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "つもりだ",
+          "status": "wrong",
+          "reason_vi": "～つもり là ý định của người; 荷物 không có ý chí."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ことにする",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ことにする là quyết định của người; không dùng cho đồ vật."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ばかりだ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vる＋ばかりだ = ngày càng (xấu đi); không hợp nghĩa."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "はずだ",
+          "status": "correct",
+          "reason_vi": "Suy đoán có căn cứ (đã gửi hôm qua) → chắc chắn hôm nay đến."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-36",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 36,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-36",
+      "pattern_ref": "に従って/につれて",
+      "stem_jp": "山を高く登る（　）、気温が下がっていく。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "山",
+          "reading": "やま"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "高",
+          "reading": "たか"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "登",
+          "reading": "のぼ"
+        },
+        {
+          "text": "る（　）、"
+        },
+        {
+          "text": "気温",
+          "reading": "きおん"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "下",
+          "reading": "さ"
+        },
+        {
+          "text": "がっていく。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: theo/ cùng với",
+      "stem_gloss_vi": "Càng leo lên cao, nhiệt độ càng giảm.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "に比べて"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "につれて"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "において"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "によると"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "に従って/につれて",
-      "explanation": "Câu biên soạn · mẫu に従って/につれて · theo/ cùng với.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 36: ～に従って／～につれて — Càng… càng; cùng với (sự thay đổi); theo (chỉ dẫn).\nCâu hoàn chỉnh: 山を高く登るにつれて、気温が下がっていく。\nDịch: Càng leo lên cao, nhiệt độ càng giảm.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "に比べて",
+          "status": "wrong",
+          "reason_vi": "～に比べて so sánh hai đối tượng; 登るに比べて sai cấu trúc (cần の)."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "につれて",
+          "status": "correct",
+          "reason_vi": "Hai sự thay đổi song song: lên cao ↔ nhiệt độ giảm → につれて."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "において",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～において = tại/trong (nơi chốn, lĩnh vực); gắn danh từ, không gắn Vる."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "によると",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～によると = theo (nguồn tin); không gắn Vる."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-37",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 37,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-37",
+      "pattern_ref": "させていただく",
+      "stem_jp": "部長、体調が悪いので、今日は早く帰（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "部長",
+          "reading": "ぶちょう"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "体調",
+          "reading": "たいちょう"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "悪",
+          "reading": "わる"
+        },
+        {
+          "text": "いので、"
+        },
+        {
+          "text": "今日",
+          "reading": "きょう"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "早",
+          "reading": "はや"
+        },
+        {
+          "text": "く"
+        },
+        {
+          "text": "帰",
+          "reading": "かえ"
+        },
+        {
+          "text": "（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: xin phép được",
+      "stem_gloss_vi": "Thưa trưởng phòng, vì không được khỏe nên hôm nay tôi xin phép về sớm.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "っていただきます"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "らせていただきます"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "らせてあげます"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "らされます"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "させていただく",
-      "explanation": "Câu biên soạn · mẫu させていただく · xin phép được.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 37: ～させていただく — Xin phép được (làm) — khiêm nhường.\nCâu hoàn chỉnh: 部長、体調が悪いので、今日は早く帰らせていただきます。\nDịch: Thưa trưởng phòng, vì không được khỏe nên hôm nay tôi xin phép về sớm.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "っていただきます",
+          "status": "wrong",
+          "reason_vi": "帰っていただく = nhờ người nghe (trưởng phòng) về; sai chủ thể."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "らせていただきます",
+          "status": "correct",
+          "reason_vi": "帰る → 帰らせる → 帰らせていただきます: khiêm nhường xin phép mình về sớm."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "らせてあげます",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～させてあげる = cho người khác làm; nói với cấp trên vừa sai chiều vừa thất lễ."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "らされます",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "使役受身 = bị bắt phải về; không phải lời xin phép."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-38",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 38,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-38",
+      "pattern_ref": "ように(目的)",
+      "stem_jp": "誰でも読める（　）、漢字にふりがなをつけた。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "誰",
+          "reading": "だれ"
+        },
+        {
+          "text": "でも"
+        },
+        {
+          "text": "読",
+          "reading": "よ"
+        },
+        {
+          "text": "める（　）、"
+        },
+        {
+          "text": "漢字",
+          "reading": "かんじ"
+        },
+        {
+          "text": "にふりがなをつけた。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: để (không tự ý)",
+      "stem_gloss_vi": "Để ai cũng đọc được, tôi đã thêm furigana vào chữ Hán.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ために"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ように"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ばかりに"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ことに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ように(目的)",
-      "explanation": "Câu biên soạn · mẫu ように(目的) · để (không tự ý).",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 38: ～ように（目的） — Để (sao cho)… — với trạng thái, khả năng.\nCâu hoàn chỉnh: 誰でも読めるように、漢字にふりがなをつけた。\nDịch: Để ai cũng đọc được, tôi đã thêm furigana vào chữ Hán.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "ために",
+          "status": "wrong",
+          "reason_vi": "～ために(目的) không gắn với thể khả năng; 読めるために sai."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ように",
+          "status": "correct",
+          "reason_vi": "Thể khả năng (読める) + mục đích → ように."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ばかりに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ばかりに = chỉ vì (nguyên nhân xấu); không chỉ mục đích."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "ことに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ことに đi với tính từ cảm xúc; không chỉ mục đích."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-39",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 39,
-      "stem_jp": "勉強した（　）、テストは合格しなかった。",
+      "grammar_id": "grammar-day-4-39",
+      "pattern_ref": "のに 逆接",
+      "stem_jp": "せっかく料理を作った（　）、誰も食べてくれなかった。",
       "stem_ruby": [
         {
-          "text": "勉強した（　）、テストは合格しなかった。"
+          "text": "せっかく"
+        },
+        {
+          "text": "料理",
+          "reading": "りょうり"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "作",
+          "reading": "つく"
+        },
+        {
+          "text": "った（　）、"
+        },
+        {
+          "text": "誰",
+          "reading": "だれ"
+        },
+        {
+          "text": "も"
+        },
+        {
+          "text": "食",
+          "reading": "た"
+        },
+        {
+          "text": "べてくれなかった。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: vậy mà",
+      "stem_gloss_vi": "Mất công nấu ăn vậy mà chẳng ai chịu ăn cho.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "のに"
-        },
-        {
-          "key": "2",
           "text_jp": "ので"
         },
         {
+          "key": "2",
+          "text_jp": "ために"
+        },
+        {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "のに"
         },
         {
           "key": "4",
-          "text_jp": "ても"
+          "text_jp": "から"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "のに 逆接",
-      "explanation": "Câu biên soạn · mẫu のに 逆接 · vậy mà.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 39: ～のに（逆接） — Vậy mà; mặc dù (trái kỳ vọng, kèm bất mãn/tiếc nuối).\nCâu hoàn chỉnh: せっかく料理を作ったのに、誰も食べてくれなかった。\nDịch: Mất công nấu ăn vậy mà chẳng ai chịu ăn cho.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "のに",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "ので",
+          "status": "wrong",
+          "reason_vi": "～ので chỉ lý do; 'vì đã nấu nên không ai ăn' trái logic."
         },
         {
           "key": "2",
-          "text_jp": "ので",
+          "text_jp": "ために",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vた＋ために chỉ nguyên nhân; cũng trái logic như ので."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "のに",
+          "status": "correct",
+          "reason_vi": "せっかく～のに: đã mất công mà kết quả trái mong đợi, kèm tiếc nuối."
         },
         {
           "key": "4",
-          "text_jp": "ても",
+          "text_jp": "から",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～から chỉ lý do; không đi với せっかく để chỉ kết quả trái mong đợi."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-40",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 40,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-40",
+      "pattern_ref": "てから",
+      "stem_jp": "お風呂に入って（　）、晩ご飯を食べます。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "お"
+        },
+        {
+          "text": "風呂",
+          "reading": "ふろ"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "入",
+          "reading": "はい"
+        },
+        {
+          "text": "って（　）、"
+        },
+        {
+          "text": "晩",
+          "reading": "ばん"
+        },
+        {
+          "text": "ご"
+        },
+        {
+          "text": "飯",
+          "reading": "はん"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "食",
+          "reading": "た"
+        },
+        {
+          "text": "べます。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: sau khi",
+      "stem_gloss_vi": "Tôi tắm xong rồi mới ăn tối.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "あと"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ので"
         },
         {
           "key": "3",
@@ -2494,668 +3700,971 @@
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "までに"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "てから",
-      "explanation": "Câu biên soạn · mẫu てから · sau khi.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 40: ～てから — Sau khi… (rồi mới); kể từ khi.\nCâu hoàn chỉnh: お風呂に入ってから、晩ご飯を食べます。\nDịch: Tôi tắm xong rồi mới ăn tối.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "あと",
+          "status": "wrong",
+          "reason_vi": "あと phải gắn Vた＋あとで (入ったあとで); 入ってあと sai."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ので",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "ので gắn thể thường (入るので), không gắn thể て."
         },
         {
           "key": "3",
           "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "status": "correct",
+          "reason_vi": "Vて＋から: làm A xong rồi mới làm B."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "までに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "までに gắn Vる／N chỉ hạn chót; 入ってまでに sai."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-41",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 41,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-41",
+      "pattern_ref": "やすい/にくい",
+      "stem_jp": "この薬は苦くて飲み（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "この"
+        },
+        {
+          "text": "薬",
+          "reading": "くすり"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "苦",
+          "reading": "にが"
+        },
+        {
+          "text": "くて"
+        },
+        {
+          "text": "飲",
+          "reading": "の"
+        },
+        {
+          "text": "み（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: 簡単に〜できる",
+      "stem_gloss_vi": "Thuốc này đắng nên khó uống.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "やすい"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "たい"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "すぎる"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "にくい"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "やすい/にくい",
-      "explanation": "Câu biên soạn · mẫu やすい/にくい · 簡単に〜できる.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 41: ～やすい／～にくい — Dễ (làm) / khó (làm).\nCâu hoàn chỉnh: この薬は苦くて飲みにくい。\nDịch: Thuốc này đắng nên khó uống.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "やすい",
+          "status": "wrong",
+          "reason_vi": "～やすい = dễ uống; mâu thuẫn với lý do 苦くて."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "たい",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～たい = muốn; 'đắng nên muốn uống' vô lý."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "すぎる",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "飲みすぎる = uống quá nhiều; 'đắng nên uống quá nhiều' vô lý."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "にくい",
+          "status": "correct",
+          "reason_vi": "Vます＋にくい: đắng nên khó uống."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-42",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 42,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-42",
+      "pattern_ref": "謙譲動詞",
+      "stem_jp": "先生がお書きになった本を（　）。とても勉強になりました。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "先生",
+          "reading": "せんせい"
+        },
+        {
+          "text": "がお"
+        },
+        {
+          "text": "書",
+          "reading": "か"
+        },
+        {
+          "text": "きになった"
+        },
+        {
+          "text": "本",
+          "reading": "ほん"
+        },
+        {
+          "text": "を（　）。とても"
+        },
+        {
+          "text": "勉強",
+          "reading": "べんきょう"
+        },
+        {
+          "text": "になりました。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: động từ khiêm nhường đặc biệt",
+      "stem_gloss_vi": "Em đã được đọc cuốn sách thầy viết. Em học được rất nhiều.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ご覧になりました"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "召し上がりました"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "拝見しました"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "いらっしゃいました"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "3",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "謙譲動詞",
-      "explanation": "Câu biên soạn · mẫu 謙譲動詞 · động từ khiêm nhường đặc biệt.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 42: 謙譲語（特別な動詞） — Động từ khiêm nhường đặc biệt (hạ hành động của mình).\nCâu hoàn chỉnh: 先生がお書きになった本を拝見しました。とても勉強になりました。\nDịch: Em đã được đọc cuốn sách thầy viết. Em học được rất nhiều.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "ご覧になりました",
+          "status": "wrong",
+          "reason_vi": "ご覧になる là tôn kính ngữ, chỉ dùng khi người trên là chủ ngữ."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "召し上がりました",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "召し上がる là tôn kính ngữ của 食べる／飲む; sai nghĩa và sai chủ thể."
         },
         {
           "key": "3",
-          "text_jp": "から",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "拝見しました",
+          "status": "correct",
+          "reason_vi": "Hành động 'xem/đọc' của chính mình đối với sách của thầy → khiêm nhường ngữ 拝見する."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "いらっしゃいました",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "いらっしゃる là tôn kính ngữ của いる／行く／来る; sai nghĩa và sai chủ thể."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-43",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 43,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-43",
+      "pattern_ref": "かもしれない",
+      "stem_jp": "空が曇ってきた。午後は雨（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "空",
+          "reading": "そら"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "曇",
+          "reading": "くも"
+        },
+        {
+          "text": "ってきた。"
+        },
+        {
+          "text": "午後",
+          "reading": "ごご"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "雨",
+          "reading": "あめ"
+        },
+        {
+          "text": "（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Biết đâu / có lẽ",
+      "stem_gloss_vi": "Trời đã u ám. Chiều nay có lẽ sẽ mưa.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "だかもしれない"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "かもしれない"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "なかもしれない"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "のかもしれない"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "かもしれない",
-      "explanation": "Câu biên soạn · mẫu かもしれない · Biết đâu / có lẽ.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 43: ～かもしれない — Có lẽ; có thể (khả năng không chắc chắn).\nCâu hoàn chỉnh: 空が曇ってきた。午後は雨かもしれない。\nDịch: Trời đã u ám. Chiều nay có lẽ sẽ mưa.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "だかもしれない",
+          "status": "wrong",
+          "reason_vi": "Sai kết nối: N／ナA bỏ だ trước かもしれない."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "かもしれない",
+          "status": "correct",
+          "reason_vi": "N＋かもしれない (không có だ): nêu khả năng trời mưa."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "なかもしれない",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Sai kết nối: な chỉ dùng trước danh từ (ナA な N), không dùng trước かもしれない."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "のかもしれない",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Sai kết nối: sau danh từ phải là なのかもしれない, không phải のかもしれない."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-44",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 44,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-44",
+      "pattern_ref": "ことにしている/ようにしている",
+      "stem_jp": "健康のため、私は毎朝三十分歩く（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "健康",
+          "reading": "けんこう"
+        },
+        {
+          "text": "のため、"
+        },
+        {
+          "text": "私",
+          "reading": "わたし"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "毎朝",
+          "reading": "まいあさ"
+        },
+        {
+          "text": "三十分",
+          "reading": "さんじゅっぷん"
+        },
+        {
+          "text": "歩",
+          "reading": "ある"
+        },
+        {
+          "text": "く（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Quyết định",
+      "stem_gloss_vi": "Vì sức khỏe, tôi có lệ là mỗi sáng đi bộ 30 phút.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "ことがある"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ことにしている"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "ところだ"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ばかりいる"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "ことにしている/ようにしている",
-      "explanation": "Câu biên soạn · mẫu ことにしている/ようにしている · Quyết định.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 44: ～ことにしている／～ようにしている — Có lệ (quy tắc tự đặt) là…; luôn cố gắng….\nCâu hoàn chỉnh: 健康のため、私は毎朝三十分歩くことにしている。\nDịch: Vì sức khỏe, tôi có lệ là mỗi sáng đi bộ 30 phút.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "ことがある",
+          "status": "wrong",
+          "reason_vi": "～ことがある = thỉnh thoảng; mâu thuẫn với 毎朝."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "ことにしている",
+          "status": "correct",
+          "reason_vi": "Quy tắc tự đặt và đang duy trì (毎朝) → ことにしている."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "ところだ",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "Vる＋ところだ = sắp làm (một lần); không hợp với 毎朝."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "ばかりいる",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ばかりいる gắn Vて (歩いてばかりいる); 歩くばかりいる sai ngữ pháp."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-45",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 45,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-45",
+      "pattern_ref": "てもいい/てもかまわない",
+      "stem_jp": "今日の仕事は全部終わったから、もう帰って（　）よ。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "今日",
+          "reading": "きょう"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "仕事",
+          "reading": "しごと"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "全部",
+          "reading": "ぜんぶ"
+        },
+        {
+          "text": "終",
+          "reading": "お"
+        },
+        {
+          "text": "わったから、もう"
+        },
+        {
+          "text": "帰",
+          "reading": "かえ"
+        },
+        {
+          "text": "って（　）よ。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Làm V cũng được / không cần làm",
+      "stem_gloss_vi": "Công việc hôm nay xong hết rồi, cậu về được rồi đấy.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "はいけない"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ばかり"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "おく"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "もいい"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "てもいい/てもかまわない",
-      "explanation": "Câu biên soạn · mẫu てもいい/てもかまわない · Làm V cũng được / không cần làm.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 45: ～てもいい／～てもかまわない — Được phép…; …cũng được.\nCâu hoàn chỉnh: 今日の仕事は全部終わったから、もう帰ってもいいよ。\nDịch: Công việc hôm nay xong hết rồi, cậu về được rồi đấy.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "はいけない",
+          "status": "wrong",
+          "reason_vi": "～てはいけない = cấm về; mâu thuẫn với lý do đã xong việc."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ばかり",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てばかり cần いる (帰ってばかりいる); câu bỏ lửng sai ngữ pháp."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "おく",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ておく = làm trước để chuẩn bị; 'về trước để chuẩn bị' không hợp, và không phải lời cho phép."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "もいい",
+          "status": "correct",
+          "reason_vi": "Lý do 'đã xong việc' → cho phép về: ～てもいい."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-46",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 46,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-46",
+      "pattern_ref": "させられる 使役受身",
+      "stem_jp": "嫌だったのに、飲み会で先輩に歌を（　）。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "嫌",
+          "reading": "いや"
+        },
+        {
+          "text": "だったのに、"
+        },
+        {
+          "text": "飲",
+          "reading": "の"
+        },
+        {
+          "text": "み"
+        },
+        {
+          "text": "会",
+          "reading": "かい"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "先輩",
+          "reading": "せんぱい"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "歌",
+          "reading": "うた"
+        },
+        {
+          "text": "を（　）。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: bị bắt làm",
+      "stem_gloss_vi": "Dù không muốn, tôi vẫn bị đàn anh bắt hát ở buổi nhậu.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "歌わされた"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "歌ってくれた"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "歌わせてくれた"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "歌っておいた"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "させられる 使役受身",
-      "explanation": "Câu biên soạn · mẫu させられる 使役受身 · bị bắt làm.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 46: ～させられる（使役受身） — Bị bắt (phải) làm.\nCâu hoàn chỉnh: 嫌だったのに、飲み会で先輩に歌を歌わされた。\nDịch: Dù không muốn, tôi vẫn bị đàn anh bắt hát ở buổi nhậu.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "歌わされた",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Người nói bị đàn anh (に) bắt hát dù không muốn → 使役受身 歌わされる."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "歌ってくれた",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～てくれる cần người làm với が (先輩が); 先輩に～てくれた sai trợ từ."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "歌わせてくれた",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～させてくれる = được cho phép; cần 先輩が, và trái với 嫌だったのに."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "歌っておいた",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ておく = làm trước để chuẩn bị; không hợp với 先輩に và 嫌だったのに."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-47",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 47,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-47",
+      "pattern_ref": "において/における",
+      "stem_jp": "会議は本社の会議室（　）行われる。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "会議",
+          "reading": "かいぎ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "本社",
+          "reading": "ほんしゃ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "会議室",
+          "reading": "かいぎしつ"
+        },
+        {
+          "text": "（　）"
+        },
+        {
+          "text": "行",
+          "reading": "おこな"
+        },
+        {
+          "text": "われる。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Tại…, về mặt…",
+      "stem_gloss_vi": "Cuộc họp được tổ chức tại phòng họp của trụ sở chính.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "における"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "において"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "によって"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "に対して"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "2",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "において/における",
-      "explanation": "Câu biên soạn · mẫu において/における · Tại…, về mặt….",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 47: ～において／～における — Tại, trong (nơi chốn, thời điểm, lĩnh vực — văn viết).\nCâu hoàn chỉnh: 会議は本社の会議室において行われる。\nDịch: Cuộc họp được tổ chức tại phòng họp của trụ sở chính.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "における",
+          "status": "wrong",
+          "reason_vi": "～における phải đứng trước danh từ; ở đây theo sau là động từ 行われる."
         },
         {
           "key": "2",
-          "text_jp": "のに",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "において",
+          "status": "correct",
+          "reason_vi": "Nơi diễn ra sự kiện (văn trang trọng) + động từ 行われる → において."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "によって",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～によって chỉ tác nhân; 'phòng họp tổ chức cuộc họp' vô nghĩa."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "に対して",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～に対して chỉ đối tượng của thái độ/hành động; không chỉ nơi chốn."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-48",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 48,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-48",
+      "pattern_ref": "に対して",
+      "stem_jp": "彼は目上の人（　）も、平気で失礼なことを言う。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "彼",
+          "reading": "かれ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "目上",
+          "reading": "めうえ"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "人",
+          "reading": "ひと"
+        },
+        {
+          "text": "（　）も、"
+        },
+        {
+          "text": "平気",
+          "reading": "へいき"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "失礼",
+          "reading": "しつれい"
+        },
+        {
+          "text": "なことを"
+        },
+        {
+          "text": "言",
+          "reading": "い"
+        },
+        {
+          "text": "う。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Không giống như",
+      "stem_gloss_vi": "Anh ta dù đối với người bề trên cũng thản nhiên nói những điều thất lễ.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "に対して"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "にとって"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "によって"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "において"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "に対して",
-      "explanation": "Câu biên soạn · mẫu に対して · Không giống như.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 48: ～に対して／～に対する — Đối với (đối tượng hướng tới); trái lại (tương phản).\nCâu hoàn chỉnh: 彼は目上の人に対しても、平気で失礼なことを言う。\nDịch: Anh ta dù đối với người bề trên cũng thản nhiên nói những điều thất lễ.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "に対して",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Đối tượng mà lời nói/thái độ hướng tới → に対して(も)."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "にとって",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～にとって dùng với vị ngữ đánh giá; không chỉ đối tượng của lời nói."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "によって",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～によって chỉ tác nhân/tùy theo; không hợp nghĩa."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "において",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～において chỉ nơi chốn/lĩnh vực; người không phải nơi chốn."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-49",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 49,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-49",
+      "pattern_ref": "たびに",
+      "stem_jp": "実家に帰る（　）、母は料理をたくさん作ってくれる。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "実家",
+          "reading": "じっか"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "帰",
+          "reading": "かえ"
+        },
+        {
+          "text": "る（　）、"
+        },
+        {
+          "text": "母",
+          "reading": "はは"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "料理",
+          "reading": "りょうり"
+        },
+        {
+          "text": "をたくさん"
+        },
+        {
+          "text": "作",
+          "reading": "つく"
+        },
+        {
+          "text": "ってくれる。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Mỗi lần",
+      "stem_gloss_vi": "Mỗi lần tôi về nhà bố mẹ, mẹ lại nấu thật nhiều món cho tôi.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "たびに"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "ほど"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "うちに"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "ばかりに"
         }
       ],
       "correct_answer": "1",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "たびに",
-      "explanation": "Câu biên soạn · mẫu たびに · Mỗi lần.",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 49: ～たびに — Mỗi lần… là (lại).\nCâu hoàn chỉnh: 実家に帰るたびに、母は料理をたくさん作ってくれる。\nDịch: Mỗi lần tôi về nhà bố mẹ, mẹ lại nấu thật nhiều món cho tôi.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
+          "text_jp": "たびに",
           "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "reason_vi": "Sự việc lặp lại: mỗi lần về nhà → mẹ lại nấu nhiều món."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "ほど",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ほど (càng… càng) cần dạng 帰れば帰るほど; 帰るほど ở đây không diễn tả 'mỗi lần'."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "うちに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "帰るうちに = trong lúc đang về (biến đổi dần); không hợp nghĩa lặp lại."
         },
         {
           "key": "4",
-          "text_jp": "ので",
+          "text_jp": "ばかりに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～ばかりに = chỉ vì (kết quả xấu), gắn Vた; không hợp."
         }
       ]
     },
     {
       "id": "grammar-day-4-q-50",
       "type": "practice",
-      "subtype": "vocab_mcq",
+      "subtype": "grammar_mcq",
       "question_number": 50,
-      "stem_jp": "雨が降っている（　）、サッカーをします。",
+      "grammar_id": "grammar-day-4-50",
+      "pattern_ref": "せいで/せいか",
+      "stem_jp": "隣の部屋がうるさかった（　）、ゆうべはよく眠れなかった。",
       "stem_ruby": [
         {
-          "text": "雨が降っている（　）、サッカーをします。"
+          "text": "隣",
+          "reading": "となり"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "部屋",
+          "reading": "へや"
+        },
+        {
+          "text": "がうるさかった（　）、ゆうべはよく"
+        },
+        {
+          "text": "眠",
+          "reading": "ねむ"
+        },
+        {
+          "text": "れなかった。"
         }
       ],
-      "stem_gloss_vi": "Luyện mẫu: Tại vì… (kết quả xấu)",
+      "stem_gloss_vi": "Tại phòng bên cạnh ồn ào mà tối qua tôi không ngủ ngon được.",
       "target": "（　）",
       "choices": [
         {
           "key": "1",
-          "text_jp": "ても"
+          "text_jp": "おかげで"
         },
         {
           "key": "2",
-          "text_jp": "のに"
+          "text_jp": "くせに"
         },
         {
           "key": "3",
-          "text_jp": "から"
+          "text_jp": "わりに"
         },
         {
           "key": "4",
-          "text_jp": "ので"
+          "text_jp": "せいで"
         }
       ],
-      "correct_answer": "1",
+      "correct_answer": "4",
       "answer_source": "ai_compiled",
       "content_origin": "compiled_practice",
-      "pattern_ref": "せいで/せいか",
-      "explanation": "Câu biên soạn · mẫu せいで/せいか · Tại vì… (kết quả xấu).",
+      "review_status": "ai_reviewed_pending_human",
+      "explanation": "Câu luyện biên soạn (không phải đề gốc) · Mẫu 50: ～せいで／～せいか — せいで: tại, do (kết quả xấu); せいか: có lẽ do.\nCâu hoàn chỉnh: 隣の部屋がうるさかったせいで、ゆうべはよく眠れなかった。\nDịch: Tại phòng bên cạnh ồn ào mà tối qua tôi không ngủ ngon được.\nNguồn: Biên soạn (AI) theo kiến thức ngữ pháp N3 phổ thông; ví dụ tự viết, không trích đề thi.",
+      "explanation_source": "compiled",
       "choice_analyses": [
         {
           "key": "1",
-          "text_jp": "ても",
-          "status": "correct",
-          "reason_vi": "Phù hợp mẫu ôn."
+          "text_jp": "おかげで",
+          "status": "wrong",
+          "reason_vi": "～おかげで dùng cho kết quả tốt; mất ngủ là kết quả xấu."
         },
         {
           "key": "2",
-          "text_jp": "のに",
+          "text_jp": "くせに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～くせに = vậy mà (chê trách chủ thể); không chỉ nguyên nhân."
         },
         {
           "key": "3",
-          "text_jp": "から",
+          "text_jp": "わりに",
           "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "reason_vi": "～わりに = so với… thì (trái kỳ vọng); ồn ào thì mất ngủ là đương nhiên nên không hợp."
         },
         {
           "key": "4",
-          "text_jp": "ので",
-          "status": "wrong",
-          "reason_vi": "Không khớp mẫu trọng điểm."
+          "text_jp": "せいで",
+          "status": "correct",
+          "reason_vi": "Nguyên nhân (ồn ào) dẫn đến kết quả xấu (mất ngủ) → せいで."
         }
       ]
     }

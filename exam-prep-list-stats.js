@@ -1,7 +1,7 @@
 /** Trọng điểm chips + filter from exam-stats-day-1-3.json (exact-match ids only). */
 
 const releaseMatch = import.meta.url.match(/[?&]v=(\d+)/);
-const DATA_V = releaseMatch?.[1] || '70';
+const DATA_V = releaseMatch?.[1] || '71';
 
 export async function attachExamPrepStats() {
   let byId = {};
