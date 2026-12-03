@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v77-exam-mobile-notice';
+const CACHE = 'jlpt-n3-v78-exam-notice-all-screens';
 const RELEASE = '67';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
