@@ -152,3 +152,8 @@ assert.match(study, /id: 'final-review'/);
 assert.match(study, /final-review-quiz/);
 assert.equal(bundle.top100.length, 100);
 console.log(`test-final-review PASS (${data.items.length} câu, thiếu ${missing}, chưa đồng bộ ${unsynced}, top300 ${bundle.top300_verified.length})`);
+
+// Catalog ordering: final review first, then Day 1–4; no link or ID changes.
+const prepBlock = study.split('export const EXAM_PREP_MATERIALS = [')[1].split('const EXAM_PREP_QUIZ_LINKS')[0];
+assert.deepEqual([...prepBlock.matchAll(/id: '([^']+)'/g)].map(m => m[1]), ["final-review","final-review-quiz","kanji-day-1-list","kanji-day-1","vocab-day-2","vocab-day-2-quiz","synonym-day-3","synonym-day-3-quiz","usage-day-3","grammar-day-4","grammar-day-4-quiz"]);
+console.log('test-exam-prep-order PASS');
