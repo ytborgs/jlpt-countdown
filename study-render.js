@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=72';
-import { topicCatalogProgress } from './study-storage.js?v=72';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=72';
+import { createGrammarCard, createRubyText } from './grammar.js?v=73';
+import { topicCatalogProgress } from './study-storage.js?v=73';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=73';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -424,6 +424,24 @@ export const highlightTargetInExample = (value, segments, target, type) => {
   return markRubyTarget(example, value, matched, 'study-target');
 };
 
+/** Keep counts in their original units; do not infer probabilities. */
+export function grammarExamStatsText(stats) {
+  const count = key => Number.isInteger(stats[key]) && stats[key] >= 0 ? stats[key] : null;
+  const strict = count('n_exams_tested_strict');
+  const tested = count('n_exams_tested');
+  const distractor = count('n_distractor');
+  const last = String(stats.last_tested || '').match(/^(\d{4})-T(07|12)$/);
+  const lines = [];
+  if (strict !== null) lines.push('Số kỳ được nhận diện là hỏi trực tiếp: ' + strict + '/32');
+  if (tested !== null) lines.push('Số kỳ có mẫu trong đáp án đúng (tiêu chí rộng hơn): ' + tested + '/32');
+  if (distractor !== null) lines.push('Số lần xuất hiện trong phương án sai: ' + distractor);
+  if (last) lines.push('Kỳ gần nhất theo thống kê: tháng ' + Number(last[2]) + '/' + last[1]);
+  return {
+    summary: strict !== null ? 'Trọng điểm · Được hỏi trực tiếp trong ' + strict + ' kỳ' : lines.length ? 'Thống kê các kỳ thi' : '',
+    lines
+  };
+}
+
 export function createStudyCard(item, index, selections = new Map(), onSelect = () => {}, knownState) {
   // The answer edition retains type=tips but supplies the complete grammar schema.
   const grammarTip = item.type === 'tips' && item.subtype === 'exam_tip_grammar' &&
@@ -433,19 +451,14 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
     card.querySelector('.grammar-number').textContent = 'MẪU ' + (index + 1);
     const stats = item.exam_stats;
     if (stats && typeof stats === 'object') {
-      const strict = Number(stats.n_exams_tested_strict);
-      const tested = Number(stats.n_exams_tested);
-      const dist = Number(stats.n_distractor);
-      const last = stats.last_tested ? String(stats.last_tested) : '';
-      const bits = [];
-      if (Number.isFinite(strict)) bits.push(`Kỳ hỏi trực tiếp: ${strict}`);
-      if (Number.isFinite(tested) && tested !== strict) bits.push(`Có trong phương án đúng: ${tested}`);
-      if (Number.isFinite(dist)) bits.push(`Lần xuất hiện trong phương án sai: ${dist}`);
-      if (last) bits.push(`gần nhất ${last}`);
-      if (bits.length) {
-        const line = el('p', bits.join(' · '), 'grammar-exam-stats');
-        const anchor = card.querySelector('.grammar-structure');
-        card.insertBefore(line, anchor);
+      const info = grammarExamStatsText(stats);
+      if (info.summary) {
+        const details = el('details', '', 'grammar-exam-stats');
+        details.append(el('summary', info.summary));
+        const list = el('ul', '', 'grammar-exam-stats-list');
+        for (const line of info.lines) list.append(el('li', line));
+        details.append(list, el('p', 'Thống kê từ dữ liệu phân tích 32 kỳ, mang tính tham khảo; các nhóm có thể chồng lặp.', 'grammar-exam-stats-note'));
+        card.insertBefore(details, card.querySelector('.grammar-structure'));
       }
     }
     if (item.content_source_label && !examPrepItem(item)) {

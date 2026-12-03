@@ -364,3 +364,5 @@ Khi đổi JS/CSS/data/HTML được cache, tăng `CACHE` trong `sw.js`; thêm t
 Các thẻ học và phần giải thích chỉ hiển thị kiến thức cần học; thông báo nguồn lặp lại được ẩn ở nhóm Ôn tủ. Metadata nguồn, trạng thái kiểm chứng và cảnh báo câu không chấm vẫn được giữ. Một số cách đọc, nghĩa từ và cấu trúc ngữ pháp được hiệu chỉnh theo review ngôn ngữ; không gán trạng thái người review.
 
 Bộ lọc danh sách Ngày 1–3 dùng hạng ≤300 trong dữ liệu 32 kỳ, không dùng XH. XH cũ chỉ được giữ trong dữ liệu, không hiển thị; bộ lọc hiển thị số mục và hỗ trợ Đã thuộc/Chưa thuộc. Khi thống kê không tải được, Trọng điểm bị vô hiệu hóa thay vì lọc sai.
+
+Release 73: thống nhất thống kê Ngày 1–4, chỉ hiện một chỉ số chính; chi tiết mở rộng phân biệt số kỳ và số lần, không thay đổi dữ liệu gốc.

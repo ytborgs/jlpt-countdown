@@ -108,3 +108,12 @@ console.log(`test-grammar-day-4 PASS (${g.items.length} mẫu, ${q.items.length}
 
 assert.ok(g.items[45].structure.includes('話させられる'));
 assert.ok(g.items[5].structure.includes('買わせる'));
+
+const { grammarExamStatsText } = await import('../study-render.js');
+const info = grammarExamStatsText(g.items[0].exam_stats);
+assert.equal(info.summary, 'Trọng điểm · Được hỏi trực tiếp trong 19 kỳ');
+assert.ok(info.lines.some(x => x.includes('27/32')));
+assert.ok(info.lines.some(x => x === 'Số lần xuất hiện trong phương án sai: 56'));
+assert.ok(info.lines.some(x => x.includes('tháng 7/2026')));
+assert.equal(grammarExamStatsText({}).summary, '');
+assert.match(read('study-render.js'), /el\('details', '', 'grammar-exam-stats'\)/);

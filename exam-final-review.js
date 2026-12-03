@@ -1,5 +1,5 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=72';
-import { isEntryKnown, parseSyncTargets, setEntryKnown } from './exam-final-review-sync.js?v=72';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=73';
+import { isEntryKnown, parseSyncTargets, setEntryKnown } from './exam-final-review-sync.js?v=73';
 
 const topicId = 'exam-final-review';
 const filterChips = [...document.querySelectorAll('.filter-chip')];
