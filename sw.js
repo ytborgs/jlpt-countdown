@@ -1,10 +1,10 @@
 const CACHE_PREFIX = 'jlpt-n3-';
 const CACHE = 'jlpt-n3-v78-exam-notice-all-screens';
-const RELEASE = '69';
+const RELEASE = '70';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',
-  './settings.html', './profile.html', './exam-kanji-day-1.html', './exam-kanji-day-1-list.html', './exam-kanji-day-1-list.css', './exam-kanji-day-1-list.js', `./exam-kanji-day-1-list.css?v=${RELEASE}`, `./exam-kanji-day-1-list.js?v=${RELEASE}`, './exam-vocab-day-2.html', `./exam-vocab-day-2.css?v=${RELEASE}-plain-2`, './exam-vocab-day-2.js', './exam-vocab-day-2-quiz.html', './exam-final-review.html', './exam-final-review.css', './exam-final-review.js', `./exam-final-review.css?v=${RELEASE}`, `./exam-final-review.js?v=${RELEASE}`, './exam-synonym-day-3.html', `./exam-synonym-day-3.css?v=${RELEASE}-plain-2`, './exam-synonym-day-3.js', './exam-usage-day-3.html', './exam-synonym-day-3-quiz.html', `./settings.css?v=${RELEASE}`, './settings.js',
+  './settings.html', './profile.html', './exam-kanji-day-1.html', './exam-kanji-day-1-list.html', './exam-kanji-day-1-list.css', './exam-kanji-day-1-list.js', `./exam-kanji-day-1-list.css?v=${RELEASE}`, `./exam-kanji-day-1-list.js?v=${RELEASE}`, './exam-vocab-day-2.html', `./exam-vocab-day-2.css?v=${RELEASE}-plain-2`, './exam-vocab-day-2.js', './exam-vocab-day-2-quiz.html', './exam-final-review.html', './exam-final-review.css', './exam-final-review.js', `./exam-final-review.css?v=${RELEASE}`, `./exam-final-review.js?v=${RELEASE}`, './exam-prep-list-stats.css', './exam-prep-list-stats.js', `./exam-prep-list-stats.css?v=${RELEASE}`, `./exam-prep-list-stats.js?v=${RELEASE}`, './exam-synonym-day-3.html', `./exam-synonym-day-3.css?v=${RELEASE}-plain-2`, './exam-synonym-day-3.js', './exam-usage-day-3.html', './exam-synonym-day-3-quiz.html', `./settings.css?v=${RELEASE}`, './settings.js',
   './study.html', `./study.css?v=${RELEASE}`, `./study.js?v=${RELEASE}`,
   `./study-storage.js?v=${RELEASE}`, `./study-session.js?v=${RELEASE}`,
   `./study-render.js?v=${RELEASE}`, `./study-flash.js?v=${RELEASE}`,
@@ -14,7 +14,7 @@ const ASSETS = [
   `./study-data/collections.json?v=${RELEASE}`, `./study-data/grammar.json?v=${RELEASE}`, `./study-data/kanji.json?v=${RELEASE}`,
   `./study-data/verbs.json?v=${RELEASE}`, `./study-data/kanji-quiz.json?v=${RELEASE}`, `./study-data/synonyms.json?v=${RELEASE}`,
   `./study-data/usage-quiz.json?v=${RELEASE}`, `./study-data/hard-quiz.json?v=${RELEASE}`, `./study-data/near-synonyms.json?v=${RELEASE}`,
-  `./study-data/star-rearrange.json?v=${RELEASE}`, `./study-data/kanji-day-1-quiz.json?v=${RELEASE}`, `./study-data/kanji-day-1-list.json?v=${RELEASE}`, `./study-data/vocab-day-2.json?v=${RELEASE}`, `./study-data/vocab-day-2-quiz.json?v=${RELEASE}`, `./study-data/synonym-day-3.json?v=${RELEASE}`, `./study-data/usage-day-3-quiz.json?v=${RELEASE}`, `./study-data/synonym-day-3-quiz.json?v=${RELEASE}`, `./study-data/final-review-quiz.json?v=${RELEASE}`, `./study-data/grammar-day-4.json?v=${RELEASE}`, `./study-data/grammar-day-4-quiz.json?v=${RELEASE}`,
+  `./study-data/star-rearrange.json?v=${RELEASE}`, `./study-data/kanji-day-1-quiz.json?v=${RELEASE}`, `./study-data/kanji-day-1-list.json?v=${RELEASE}`, `./study-data/vocab-day-2.json?v=${RELEASE}`, `./study-data/vocab-day-2-quiz.json?v=${RELEASE}`, `./study-data/synonym-day-3.json?v=${RELEASE}`, `./study-data/usage-day-3-quiz.json?v=${RELEASE}`, `./study-data/synonym-day-3-quiz.json?v=${RELEASE}`, `./study-data/final-review-quiz.json?v=${RELEASE}`, `./study-data/grammar-day-4.json?v=${RELEASE}`,   `./study-data/grammar-day-4-quiz.json?v=${RELEASE}`, `./study-data/exam-stats-day-1-3.json?v=${RELEASE}`,
   `./study-data/adverbs.json?v=${RELEASE}`, `./study-data/adverb-patterns.json?v=${RELEASE}`, `./study-data/bi-kip-answers.json?v=${RELEASE}`,
   `./study-data/bi-kip.json?v=${RELEASE}`, `./study-data/connectors.json?v=${RELEASE}`, `./study-data/exam-tips.json?v=${RELEASE}`,
   `./study-data/grammar-set.json?v=${RELEASE}`, `./study-data/jido-tado.json?v=${RELEASE}`, `./study-data/ebook-grammar.json?v=${RELEASE}`,

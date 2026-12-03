@@ -421,7 +421,7 @@ def build_html(items: list[dict]) -> str:
             else ""
         )
         sections.append(
-            f'<section id="c{stt}" class="entry">'
+            f'<section id="c{stt}" class="entry" data-item-id="{item["id"]}">'
             f'<div class="no">{stt}.</div>'
             f'<div class="body">'
             f'<div class="lemma">{left}'
@@ -478,6 +478,7 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 @page{{size:A4;margin:8mm}}
   </style>
   <link rel="stylesheet" href="./exam-synonym-day-3.css?v={release}-plain-2">
+  <link rel="stylesheet" href="./exam-prep-list-stats.css?v={release}">
   <script type="module" src="./exam-synonym-day-3.js"></script>
   <script src="./register-sw.js" defer></script>
 </head>
@@ -486,6 +487,10 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
     <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
     <div class="review-title-row" style="display:flex;align-items:center;justify-content:space-between;gap:12px"><h1 style="margin:2px 0 8px">Ngày 3 - 100 câu đồng nghĩa</h1><a class="review-quick" href="./exam-synonym-day-3-quiz.html" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:999px;background:var(--accent);color:var(--bg);font-size:14px;font-weight:750;text-decoration:none;white-space:nowrap;flex-shrink:0">Trắc nghiệm →</a></div>
     <p>Ôn tủ trước thi · 100 cặp đồng nghĩa N3 trúng tủ<br>Từ · đồng nghĩa · cách đọc · Hán Việt · nghĩa tiếng Việt.</p>
+    <div class="filter-bar" role="toolbar" aria-label="Lọc danh sách">
+      <button type="button" class="filter-chip is-active" data-filter="all">Tất cả</button>
+      <button type="button" class="filter-chip" data-filter="trong-diem">Trọng điểm</button>
+    </div>
     <nav class="review-jumps" aria-label="Tới nhóm câu">{jump_html}</nav>
   </header>
   <main aria-label="100 câu đồng nghĩa Ngày 3">

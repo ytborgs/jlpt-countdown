@@ -1,4 +1,4 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=68';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=70';
 
 const topicId = 'exam-final-review';
 const filterChips = [...document.querySelectorAll('.filter-chip')];

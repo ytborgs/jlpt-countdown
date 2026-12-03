@@ -1,4 +1,5 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=68';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=70';
+import { attachExamPrepStats } from './exam-prep-list-stats.js?v=70';
 
 const topicId = 'exam-vocab-day-2';
 const entries = [...document.querySelectorAll('main .entry')];
@@ -50,3 +51,4 @@ const header = document.querySelector('.review-header');
 const syncHeader = () => document.documentElement.style.setProperty('--review-header-height', header.offsetHeight + 'px');
 syncHeader();
 if ('ResizeObserver' in window) new ResizeObserver(syncHeader).observe(header);
+attachExamPrepStats();

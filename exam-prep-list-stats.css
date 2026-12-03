@@ -1,0 +1,48 @@
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 6px;
+}
+.filter-chip {
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+}
+.filter-chip.is-active {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.tag-tier {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--green-bg);
+  color: var(--green);
+  margin-left: auto;
+}
+.entry-exam-stats {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.entry-exam-stats summary {
+  cursor: pointer;
+  list-style: none;
+}
+.entry-exam-stats summary::-webkit-details-marker {
+  display: none;
+}
+@media print {
+  .filter-bar,
+  .entry-exam-stats {
+    display: none;
+  }
+}

@@ -59,6 +59,8 @@ jobs:
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-final-review.mjs
       - name: Grammar day 4
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-grammar-day-4.mjs
+      - name: Exam stats Day 1–3 lists
+        run: node scripts/test-exam-stats-day-1-3.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
