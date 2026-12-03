@@ -362,3 +362,5 @@ Khi đổi JS/CSS/data/HTML được cache, tăng `CACHE` trong `sw.js`; thêm t
 ### Chuẩn hóa giao diện ôn tủ
 
 Các thẻ học và phần giải thích chỉ hiển thị kiến thức cần học; thông báo nguồn lặp lại được ẩn ở nhóm Ôn tủ. Metadata nguồn, trạng thái kiểm chứng và cảnh báo câu không chấm vẫn được giữ. Một số cách đọc, nghĩa từ và cấu trúc ngữ pháp được hiệu chỉnh theo review ngôn ngữ; không gán trạng thái người review.
+
+Bộ lọc danh sách Ngày 1–3 dùng hạng ≤300 trong dữ liệu 32 kỳ, không dùng XH. XH cũ được giữ trong chi tiết; bộ lọc hiển thị số mục và hỗ trợ Đã thuộc/Chưa thuộc. Khi thống kê không tải được, Trọng điểm bị vô hiệu hóa thay vì lọc sai.
