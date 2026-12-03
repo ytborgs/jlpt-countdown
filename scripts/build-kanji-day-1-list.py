@@ -145,6 +145,7 @@ def build_html(items: list[dict], release: str) -> str:
     for item in items:
         stt = item["stt"]
         lemma_html = ruby_word(item["lemma_jp"], item["reading"])
+        lemma_plain = html.escape(item["lemma_jp"])
         reading_plain = html.escape(item["reading"])
         hv = html.escape(item["han_viet"])
         meaning = html.escape(item["meaning_vi"])
@@ -154,6 +155,7 @@ def build_html(items: list[dict], release: str) -> str:
             f'<div class="no">{stt}.</div>'
             f'<div class="body">'
             f'<div class="lemma">{lemma_html}'
+            f'<span class="lemma-plain" lang="ja" aria-hidden="true">{lemma_plain}</span>'
             f'<span class="reading">{reading_plain}</span>'
             f'<span class="xh" title="Độ xuất hiện / trọng số trong list">XH {xh}</span>'
             f"</div>"
