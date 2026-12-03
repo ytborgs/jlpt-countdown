@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=68';
+} from './study-storage.js?v=69';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=68';
+} from './study-render.js?v=69';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=68';
+} from './study-session.js?v=69';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=68';
+} from './study-flash.js?v=69';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -138,6 +138,24 @@ export const EXAM_PREP_MATERIALS = [{
   section: 'Ôn tủ trước thi',
   href: './study.html#final-review-quiz',
 }, {
+  id: 'grammar-day-4',
+  title: 'Ngày 4 - Ngữ pháp trọng điểm',
+  count: 50,
+  unit: 'mẫu',
+  badge: 'Danh sách',
+  description: 'Top 50 mẫu từ phân tích 32 kỳ · cấu trúc, ví dụ, cặp dễ nhầm, thống kê kỳ.',
+  section: 'Ôn tủ trước thi',
+  href: './study.html#grammar-day-4',
+}, {
+  id: 'grammar-day-4-quiz',
+  title: 'Ngày 4 - Luyện mẫu ngữ pháp',
+  count: 50,
+  unit: 'câu',
+  badge: 'Trắc nghiệm',
+  description: '50 câu chọn điểm ngữ pháp (biên soạn).',
+  section: 'Ôn tủ trước thi',
+  href: './study.html#grammar-day-4-quiz',
+}, {
   id: 'kanji-day-1-list',
   title: 'Ngày 1 - Danh sách Kanji',
   count: 282,
@@ -204,6 +222,7 @@ export const EXAM_PREP_MATERIALS = [{
 
 const EXAM_PREP_QUIZ_LINKS = {
   'final-review-quiz': './exam-final-review.html',
+  'grammar-day-4-quiz': './study.html#grammar-day-4',
   'kanji-day-1-quiz': './exam-kanji-day-1.html',
   'vocab-day-2-quiz': './exam-vocab-day-2-quiz.html',
   'usage-day-3-quiz': './exam-usage-day-3.html',

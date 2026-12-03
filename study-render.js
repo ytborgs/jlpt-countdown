@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=68';
-import { topicCatalogProgress } from './study-storage.js?v=68';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=68';
+import { createGrammarCard, createRubyText } from './grammar.js?v=69';
+import { topicCatalogProgress } from './study-storage.js?v=69';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=69';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -396,6 +396,23 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
   if (item.type === 'grammar' || grammarTip) {
     const card = createGrammarCard(item);
     card.querySelector('.grammar-number').textContent = 'MẪU ' + (index + 1);
+    const stats = item.exam_stats;
+    if (stats && typeof stats === 'object') {
+      const strict = Number(stats.n_exams_tested_strict);
+      const tested = Number(stats.n_exams_tested);
+      const dist = Number(stats.n_distractor);
+      const last = stats.last_tested ? String(stats.last_tested) : '';
+      const bits = [];
+      if (Number.isFinite(strict)) bits.push(`Kỳ hỏi trực tiếp: ${strict}`);
+      if (Number.isFinite(tested) && tested !== strict) bits.push(`có trong PA đúng: ${tested}`);
+      if (Number.isFinite(dist)) bits.push(`PA nhiễu: ${dist}`);
+      if (last) bits.push(`gần nhất ${last}`);
+      if (bits.length) {
+        const line = el('p', bits.join(' · '), 'grammar-exam-stats');
+        const anchor = card.querySelector('.grammar-structure');
+        card.insertBefore(line, anchor);
+      }
+    }
     return addKnownToggle(card, item, knownState);
   }
   const card = el('article', '', 'grammar-card study-card');

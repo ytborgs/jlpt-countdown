@@ -57,6 +57,8 @@ jobs:
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-day-3-mcq.mjs
       - name: Final review (Tổng ôn)
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-final-review.mjs
+      - name: Grammar day 4
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-grammar-day-4.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
