@@ -173,3 +173,8 @@ for(const m of prepBlock.matchAll(/href: '([^']+)'/g)) assert.ok(prepPage.includ
 assert.ok(read('settings.html').includes('href="./exam-prep.html"'));
 assert.ok(read('sw.js').includes("'./exam-prep.html'"));
 assert.ok(!study.includes('filterStudy(EXAM_PREP_MATERIALS, search.value)'));
+
+assert.equal((html.match(/class="lesson-card"/g)||[]).length,20);
+assert.ok(html.includes('id="sec-listening"'));
+assert.ok(html.includes('料理の味がいいから。'));
+assert.ok(!html.includes('7. Cách ôn'));

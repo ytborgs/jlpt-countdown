@@ -147,7 +147,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
 </head>
 <body>
   <header class="review-header">
-    <a class="review-back" href="./study.html">← Tài liệu ôn tập N3</a>
+    <a class="review-back" href="./exam-prep.html">← Ôn tủ trước thi</a>
     <h1>Tổng ôn trước giờ thi</h1>
     <p class="disclaimer">{esc(disclaimer)}</p>
     <nav class="review-jumps" aria-label="Mục ôn">
@@ -155,7 +155,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
       <a href="#sec-reuse">Kiến thức lặp lại</a>
       <a href="#sec-grammar">Ngữ pháp</a>
       <a href="#sec-traps">Bẫy</a>
-      <a href="#sec-tech">Kỹ thuật</a>
+      <a href="#sec-tech">Đọc hiểu</a>\n      <a href="#sec-listening">Nghe hiểu</a>
       <a href="./study.html#final-review-quiz">{quiz_count} câu luyện</a>
     </nav>
   </header>
@@ -194,20 +194,36 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
     </section>
     <section id="sec-grammar" class="block">
       <h2>3. 10 nhóm ngữ pháp ưu tiên</h2>
-      <p class="lede">Học cấu trúc và ví dụ tại <a href="./study.html#grammar-day-4">Ngày 4 – Ngữ pháp</a>, rồi <a href="./study.html#grammar-day-4-quiz">luyện 50 câu</a>.</p>
-      <table class="data-table"><thead><tr><th>Mẫu</th><th>Nghĩa</th><th>Số kỳ*</th><th>Gần nhất</th></tr></thead>
-      <tbody>{grammar_rows}</tbody></table>
-      <p class="lede">*Số kỳ mẫu được nhận diện chỉ ở phương án đúng (xấp xỉ).</p><details class="review-help"><summary>Mẫu từng xuất hiện cùng nhau trong đáp án và phương án sai</summary>
-      <table class="data-table compact"><thead><tr><th>Mẫu ở đáp án đúng</th><th>Mẫu ở phương án sai</th><th>Số kỳ</th></tr></thead>
-      <tbody>{conf_rows}</tbody></table></details>
+      <p>Đọc câu, xác định quan hệ giữa hai vế và chủ thể thực hiện; kiểm tra cấu trúc trước khi chọn đáp án.</p>
+      <div class="lesson-grid"><article class="lesson-card"><h3 lang="ja">～ても／～でも</h3><p><strong>Dù… vẫn…</strong></p><p><strong>Cấu trúc:</strong> Vて＋も／Aい bỏ い＋くても／Aな・N＋でも</p><p class="lesson-jp" lang="ja">雨が降っても、行きます。</p><p>Dù trời mưa, tôi vẫn đi.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>～たら nêu điều kiện dẫn đến kết quả; ～ても nhấn mạnh kết quả không đổi.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">でも・けれども・だが</h3><p><strong>Nhưng, tuy nhiên</strong></p><p><strong>Cấu trúc:</strong> でも・だが nối hai câu; けれども có thể nối hai vế.</p><p class="lesson-jp" lang="ja">この店は高い。でも、おいしい。</p><p>Quán này đắt. Nhưng đồ ăn ngon.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>だから chỉ kết quả, không phải đối lập. だが thường gặp trong văn viết.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">～てくれる／～てくださる</h3><p><strong>Ai đó làm giúp mình</strong></p><p><strong>Cấu trúc:</strong> Người giúp が + người nhận に + Vて＋くれる／くださる</p><p class="lesson-jp" lang="ja">友達が宿題を手伝ってくれた。</p><p>Bạn đã giúp tôi làm bài tập.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>Chủ ngữ là người giúp; くださる là cách nói kính trọng.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">～てしまう／～ちゃう</h3><p><strong>Làm xong; lỡ làm</strong></p><p><strong>Cấu trúc:</strong> Vて＋しまう; khẩu ngữ て→ちゃう、で→じゃう</p><p class="lesson-jp" lang="ja">財布を忘れてしまった。</p><p>Tôi lỡ quên ví.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>～ておく là chuẩn bị trước; ～てみる là thử làm.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">～そうだ（様態）</h3><p><strong>Trông có vẻ; có dấu hiệu sắp…</strong></p><p><strong>Cấu trúc:</strong> Vます bỏ ます／Aい bỏ い／Aな bỏ な＋そうだ; いい→よさそう、ない→なさそう</p><p class="lesson-jp" lang="ja">雨が降りそうだ。</p><p>Trời có vẻ sắp mưa.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>雨が降るそうだ là nghe nói trời sẽ mưa; dạng truyền đạt dùng thể thông thường.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">～させる</h3><p><strong>Bắt hoặc cho phép làm</strong></p><p><strong>Cấu trúc:</strong> Nhóm I: hàng a＋せる (う→わせる); nhóm II: bỏ る＋させる; する→させる、来る→来させる</p><p class="lesson-jp" lang="ja">母は弟に野菜を食べさせる。</p><p>Mẹ bắt em trai ăn rau.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>～させられる: bị bắt làm. Chú ý chủ thể và người thực hiện.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">～だけ／～だけで</h3><p><strong>Chỉ; chỉ cần</strong></p><p><strong>Cấu trúc:</strong> N／V thể thông thường＋だけ（で）</p><p class="lesson-jp" lang="ja">見るだけで分かる。</p><p>Chỉ cần nhìn là hiểu.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>～しか đi với phủ định: 100円しかない = chỉ có 100 yên.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">～てみる</h3><p><strong>Thử làm</strong></p><p><strong>Cấu trúc:</strong> Vて＋みる</p><p class="lesson-jp" lang="ja">この料理を食べてみます。</p><p>Tôi sẽ ăn thử món này.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>～ておく: làm trước; ～てしまう: hoàn thành hoặc lỡ làm.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">～てもらう／～ていただく</h3><p><strong>Được ai đó làm giúp</strong></p><p><strong>Cấu trúc:</strong> Người nhận は／が + người giúp に＋Vて＋もらう／いただく</p><p class="lesson-jp" lang="ja">私は友達に宿題を手伝ってもらった。</p><p>Tôi được bạn giúp làm bài tập.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>～てくれる lấy người giúp làm chủ ngữ; いただく khiêm nhường.</p></details></article>
+<article class="lesson-card"><h3 lang="ja">～ていく／～てくる</h3><p><strong>Đi xa/đến gần; thay đổi theo thời gian</strong></p><p><strong>Cấu trúc:</strong> Vて＋いく／くる</p><p class="lesson-jp" lang="ja">これから寒くなっていく。今まで少しずつ寒くなってきた。</p><p>Từ nay sẽ lạnh dần. Cho đến nay trời đã lạnh dần.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>Chú ý mốc thời gian: これから hướng tới tương lai; 今まで hướng tới hiện tại.</p></details></article></div>
+      <article class="lesson-card"><h3>Phân biệt kính ngữ và khiêm nhường</h3><p class="lesson-jp" lang="ja">先生がいらっしゃる。／私が伺う。</p><p>Thầy/cô đến. / Tôi đến thăm. 尊敬語 nâng người thực hiện hành động; 謙譲語 hạ mình hoặc người thuộc phía mình khi nói với đối tượng được tôn trọng.</p><p><strong>Bẫy:</strong> Xác định ai thực hiện hành động trước khi chọn.</p></article>
+      <p><a href="./study.html#grammar-day-4">Ôn 50 mẫu ngữ pháp</a> · <a href="./study.html#grammar-day-4-quiz">Luyện 50 câu</a></p>
     </section>
     <section id="sec-traps" class="block">
-      <h2>4. Bẫy đọc và viết Kanji</h2>
-      <ul class="trap-list">{trap_html}</ul>
+      <h2>4. Bẫy Kanji và từ vựng</h2>
+      <div class="lesson-grid"><article class="lesson-card"><h3>1. Trường âm và âm đục</h3><p class="lesson-jp" lang="ja">努力 → どりょく (không phải どりょうく); 準備 → じゅんび (không phải じゅんひ).</p><p>Nhớ cả cách đọc của từ ghép; không tự thêm âm kéo dài hoặc dấu đục.</p></article>
+<article class="lesson-card"><h3>2. Cùng âm, khác chữ</h3><p class="lesson-jp" lang="ja">以外 = ngoài, ngoại trừ; 意外 = bất ngờ. 日曜日以外は働く。</p><p>Tôi làm việc trừ Chủ nhật. Chọn chữ theo nghĩa cả câu.</p></article>
+<article class="lesson-card"><h3>3. Từ gần nghĩa</h3><p class="lesson-jp" lang="ja">楽な仕事 = việc nhẹ nhàng, ít vất vả; 簡単な問題 = bài dễ.</p><p>Hai từ gần nghĩa trong một số ngữ cảnh, không thay thế được mọi lúc.</p></article>
+<article class="lesson-card"><h3>4. Tự động từ và tha động từ</h3><p class="lesson-jp" lang="ja">ドアが開く。／ドアを開ける。</p><p>Cửa mở. / Mở cửa. Xem chủ thể và tân ngữ, không chỉ dựa vào trợ từ.</p></article>
+<article class="lesson-card"><h3>5. Cụm từ thường đi cùng nhau</h3><p class="lesson-jp" lang="ja">約束を守る／電車に乗る／薬を飲む</p><p>Giữ lời hứa / lên tàu / uống thuốc. Học cả cụm để chọn cách dùng đúng.</p></article></div>
+      <p><a href="./exam-kanji-day-1.html">Luyện Kanji</a> · <a href="./exam-usage-day-3.html">Luyện cách dùng từ</a></p>
     </section>
     <section id="sec-tech" class="block">
-      <h2>5. Mẹo đọc hiểu và nghe hiểu</h2>
-      {tech_html}
+      <h2>5. Mẹo đọc hiểu</h2>
+      <article class="lesson-card"><h3>Tìm ý tương đương, không chỉ tìm từ giống nhau</h3><p class="lesson-jp" lang="ja">この店は少し高いが、料理がおいしいので、よく行きます。</p><p>Quán này hơi đắt, nhưng vì đồ ăn ngon nên tôi thường đến.</p><p><strong>Câu hỏi:</strong> Vì sao người viết thường đến quán?</p><ol lang="ja"><li>値段が安いから。</li><li>料理の味がいいから。</li><li>店が近いから。</li><li>店が有名だから。</li></ol><details><summary>Xem đáp án và cách loại bẫy</summary><p><strong>Đáp án 2.</strong> 料理の味がいい diễn đạt lại 料理がおいしい. Đáp án 1 trái với 少し高い; 3 và 4 không có căn cứ.</p></details></article>
+      <article class="lesson-card"><h3>Từ nối và dấu hiệu cần chú ý</h3><dl class="lesson-signals"><dt lang="ja">しかし・ところが</dt><dd>Ý đối lập; đọc cả hai vế.</dd><dt lang="ja">つまり・要するに</dt><dd>Tóm tắt hoặc diễn đạt lại ý chính.</dd><dt lang="ja">たとえば</dt><dd>Ví dụ minh họa, không nhất thiết là kết luận.</dd><dt lang="ja">なぜなら</dt><dd>Giải thích nguyên nhân.</dd><dt lang="ja">したがって</dt><dd>Kết quả, kết luận.</dd><dt lang="ja">ただし</dt><dd>Điều kiện bổ sung hoặc ngoại lệ.</dd></dl><p><strong>Cách làm:</strong> Đọc câu hỏi, tìm đoạn chứa căn cứ, đọc thêm câu trước/sau, kiểm tra từng lựa chọn. Không chọn chỉ vì trùng từ.</p></article>
+      <h2 id="sec-listening">6. Mẹo nghe hiểu</h2>
+      <article class="lesson-card"><h3>Bẫy thay đổi quyết định</h3><p class="lesson-jp" lang="ja">A：明日は10時に会いましょうか。<br>B：10時はちょっと…。11時なら大丈夫です。<br>A：じゃあ、11時にしましょう。</p><p>A đề xuất 10 giờ, B không tiện và đề nghị 11 giờ. A đồng ý.</p><details><summary>Hai người quyết định gặp lúc mấy giờ?</summary><p><strong>11 giờ.</strong> Không chọn ngay thông tin đầu tiên; chú ý lời từ chối và quyết định cuối cùng.</p></details></article>
+      <article class="lesson-card"><h3>Nhận diện yêu cầu và thứ tự hành động</h3><dl class="lesson-signals"><dt lang="ja">～なくてもいい</dt><dd>Không cần làm.</dd><dt lang="ja">～なければならない</dt><dd>Phải làm.</dd><dt lang="ja">まだ／もう</dt><dd>Chưa, vẫn còn / đã, rồi (tùy ngữ cảnh).</dd><dt lang="ja">先に／～てから</dt><dd>Làm trước / làm sau khi hoàn thành việc khác.</dd><dt lang="ja">けど・でも・じゃあ</dt><dd>Có thể chuyển ý hoặc đưa ra quyết định; nghe tiếp.</dd></dl><p><strong>Cách làm:</strong> Xác định câu hỏi hỏi ai, làm gì, khi nào; ghi nhớ thay đổi và điều kiện. Không đoán theo vị trí đáp án.</p></article>
     </section>
   </main>
 </body>
@@ -390,6 +406,18 @@ body {
 .entry[hidden], .block[hidden] { display: none !important; }
 .block { scroll-margin-top: 16px; }
 .data-table { overflow-wrap: anywhere; }
+.lesson-grid { display:grid; gap:12px; }
+.lesson-card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin:10px 0; min-width:0; overflow-wrap:anywhere; }
+.lesson-grid .lesson-card { margin:0; }
+.lesson-card h3 { font-size:18px; margin:0 0 8px; }
+.lesson-card p { margin:6px 0; font-size:16px; line-height:1.65; }
+.lesson-card .lesson-jp { font-size:20px; font-weight:600; line-height:1.8; }
+.lesson-card summary { cursor:pointer; color:var(--accent); padding:8px 0; }
+.lesson-signals dt { font-size:18px; font-weight:650; margin-top:10px; }
+.lesson-signals dd { margin:2px 0 0; }
+#sec-listening { margin-top:28px; scroll-margin-top:16px; }
+@media(min-width:900px){ .lesson-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
 """
 
 
