@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=71';
-import { topicCatalogProgress } from './study-storage.js?v=71';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=71';
+import { createGrammarCard, createRubyText } from './grammar.js?v=72';
+import { topicCatalogProgress } from './study-storage.js?v=72';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=72';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -22,8 +22,28 @@ const searchable = value => Array.isArray(value)
 export const filterStudy = (items, query) =>
   items.filter(item => normalize(searchable(item)).includes(normalize(query.trim())));
 
+// Scope presentation cleanup to pre-exam materials; preserve source metadata.
+const examPrepId = id => /^(?:grammar-day-4|final-review|kanji-day-1|vocab-day-2|usage-day-3|synonym-day-3)(?:-|$)/.test(String(id || ''));
+const examPrepItem = item => examPrepId(item.id);
+
+export const learningExplanation = item => {
+  const value = String(item.explanation || '');
+  if (!examPrepItem(item)) return value;
+  return value.split('\n').map(line => line
+    .replace(/^Câu luyện biên soạn \(không phải đề gốc\) · /, '')
+    .replace(/^Câu luyện tập biên soạn \(không phải đề gốc\)\.\s*(?:Câu viết mới \(không dùng nguyên văn đề\);\s*)?/, '')
+    .replace(/^Đáp án theo tài liệu:/, 'Đáp án:'))
+    .filter(line => !/^(?:Nguồn:|Tham chiếu kiến thức:|Nguồn đáp án câu gốc)/.test(line.trim()))
+    .join('\n').trim();
+};
+export const learningReason = (item, row) => {
+  const reason = String(row.reason_vi || '');
+  if (!examPrepItem(item)) return reason;
+  return reason.replace(/^(?:Được đánh dấu (?:✓|đúng) trong tài liệu\.|Không được đánh dấu là đáp án trong tài liệu\.|Không phải đáp án trong tài liệu\.)\s*/, '').trim();
+};
+
 export const topicNotice = topic =>
-  (topic.notice || '').replace(/(?:Cần )?UI type=reading(?: \(xem PROMPT\))?\.\s*/g, '');
+  (examPrepId(topic.id) ? '' : (topic.notice || '')).replace(/(?:Cần )?UI type=reading(?: \(xem PROMPT\))?\.\s*/g, '');
 
 /** Pull sentence gloss from structured field or explanation text. */
 export function sentenceGloss(item) {
@@ -39,11 +59,15 @@ export function quickExplanation(item) {
     ? item.source_notes.map(note => String(note || '').trim()).filter(Boolean)
     : [];
   if (notes.length) return notes[0];
-  const lines = String(item.explanation || '')
+  const lines = learningExplanation(item)
     .split('\n')
     .map(line => line.trim())
     .filter(Boolean)
-    .filter(line => !/^(Đáp án theo tài liệu|Câu:|Dịch:)/.test(line));
+    .filter(line => !/^(Đáp án theo tài liệu|Đáp án:|Câu:|Dịch:|Câu hoàn chỉnh:)/.test(line));
+  if (examPrepItem(item)) {
+    const correct = (item.choice_analyses || []).find(row => row.status === 'correct');
+    if (correct) return learningReason(item, correct) || lines[0] || '';
+  }
   return lines[0] || '';
 }
 
@@ -122,7 +146,7 @@ export function createAnswerSummary(item) {
     }
     const origin = String(item.answer_source || '').trim();
     const hist = String(item.historical_answer_source || '').trim();
-    if (origin === 'ai_compiled' || hist) {
+    if (!examPrepItem(item) && (origin === 'ai_compiled' || hist)) {
       const bits = [];
       if (origin === 'ai_compiled') bits.push('Câu luyện biên soạn (ai_compiled)');
       if (hist) bits.push(`Đáp án gốc tham khảo: ${hist}`);
@@ -338,14 +362,14 @@ export const buildStarExplanationNodes = (item, selectedKey) => {
     const list = el('ul', '', 'study-explain-list');
     for (const row of reasons) {
       const li = el('li', '', 'study-explain-item' + (row.status === 'correct' ? ' study-explain-correct' : ''));
-      li.append(el('strong', row.key + '. ' + row.text_jp, '', 'ja'), el('p', row.reason_vi));
+      li.append(el('strong', row.key + '. ' + row.text_jp, '', 'ja'), el('p', learningReason(item, row)));
       list.append(li);
     }
     nodes.push(list);
   }
   if (item.explanation) {
     nodes.push(el('h4', 'Ghi chú'));
-    nodes.push(el('p', item.explanation, 'study-explain-summary'));
+    nodes.push(el('p', learningExplanation(item), 'study-explain-summary'));
   }
   return nodes;
 };
@@ -415,8 +439,8 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
       const last = stats.last_tested ? String(stats.last_tested) : '';
       const bits = [];
       if (Number.isFinite(strict)) bits.push(`Kỳ hỏi trực tiếp: ${strict}`);
-      if (Number.isFinite(tested) && tested !== strict) bits.push(`có trong PA đúng: ${tested}`);
-      if (Number.isFinite(dist)) bits.push(`PA nhiễu: ${dist}`);
+      if (Number.isFinite(tested) && tested !== strict) bits.push(`Có trong phương án đúng: ${tested}`);
+      if (Number.isFinite(dist)) bits.push(`Lần xuất hiện trong phương án sai: ${dist}`);
       if (last) bits.push(`gần nhất ${last}`);
       if (bits.length) {
         const line = el('p', bits.join(' · '), 'grammar-exam-stats');
@@ -424,7 +448,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
         card.insertBefore(line, anchor);
       }
     }
-    if (item.content_source_label) {
+    if (item.content_source_label && !examPrepItem(item)) {
       const pending = item.review_status === 'ai_reviewed_pending_human' ? ' · Chưa có người review' : '';
       card.querySelector('.grammar-detail-content')?.append(el('p', 'Nguồn: ' + item.content_source_label + pending, 'grammar-source'));
     }
@@ -513,7 +537,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
         return;
       }
       const content = [el('h4', 'Chi tiết')];
-      if (item.explanation) content.push(el('p', item.explanation, 'study-explain-summary'));
+      if (learningExplanation(item)) content.push(el('p', learningExplanation(item), 'study-explain-summary'));
       const rows = Array.isArray(item.choice_analyses) ? [...item.choice_analyses] : [];
       rows.sort((a, b) => String(a.key).localeCompare(String(b.key), 'en', { numeric: true }));
       if (rows.length) {
@@ -527,7 +551,7 @@ export function createStudyCard(item, index, selections = new Map(), onSelect = 
           if (row.meaning_vi) heading.append(el('span', ' — ' + row.meaning_vi));
           li.append(heading);
           if (selected) li.append(el('small', 'Bạn chọn', 'study-explain-choice'));
-          if (row.reason_vi) li.append(el('p', row.reason_vi));
+          if (learningReason(item, row)) li.append(el('p', learningReason(item, row)));
           list.append(li);
         }
         content.push(list);

@@ -15,10 +15,10 @@ assert.equal(data.items.length, 100);
 assert.equal(data.items[0].stt, 1);
 assert.equal(data.items[99].stt, 100);
 assert.equal(data.items[0].lemma_jp, '売り切れる');
-assert.equal(data.items[0].synonym_jp, '全部切れる');
+assert.equal(data.items[0].synonym_jp, '全部売れる');
 assert.equal(data.items[0].meaning_vi, 'Bán hết');
 assert.equal(data.items[0].lemma_reading, 'うりきれる');
-assert.equal(data.items[0].synonym_reading, 'ぜんぶきれる');
+assert.equal(data.items[0].synonym_reading, 'ぜんぶうれる');
 assert.match(data.items[0].han_viet || '', /MẠI/i);
 
 assert.equal((html.match(/class="entry"/g) || []).length, 100);
@@ -40,3 +40,7 @@ const css = read('exam-synonym-day-3.css');
 assert.match(css, /repeat\(3, minmax\(0, 1fr\)\)/);
 
 console.log(`test-synonym-day-3 PASS: ${data.item_count} pairs, verify ${data.needs_verify_count}`);
+
+assert.equal(data.items.find(x => x.stt === 1).synonym_jp, '全部売れる');
+assert.equal(data.items.find(x => x.stt === 46).synonym_reading, 'なにもかえない');
+assert.equal(data.items.find(x => x.stt === 64).synonym_reading, 'おおすぎてのこる');

@@ -1931,7 +1931,7 @@
           "key": "3",
           "text_jp": "くて",
           "status": "wrong",
-          "reason_vi": "怖い đi với が (犬が怖い); 犬を怖くて sai trợ từ, và dùng cho ngôi 1."
+          "reason_vi": "怖い thường đi với が khi chỉ đối tượng gây sợ (犬が怖い). Trong câu này 犬を phù hợp với động từ 怖がる, không phù hợp với 怖くて."
         },
         {
           "key": "4",

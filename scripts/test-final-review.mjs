@@ -162,3 +162,7 @@ assert.ok(html.indexOf('id="sec-top100"') < html.indexOf('id="sec-reuse"'));
 assert.ok(html.includes('Học theo 3 bước'));
 assert.ok(!/A_trung_nguyen_van|B_cung_cau_doi_PA|C_cung_tu_va_bo_PA_cau_moi/.test(html));
 assert.equal((html.match(/Xem ví dụ và giải thích/g) || []).length, data.items.length);
+
+const presentation = read('study-render.js');
+assert.ok(presentation.includes('learningExplanation'));
+assert.ok(presentation.includes('item.content_source_label && !examPrepItem(item)'));

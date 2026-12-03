@@ -510,9 +510,96 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 """
 
 
+
+# Curated linguistic corrections: keep source IDs and provenance.
+LEARNING_CORRECTIONS = json.loads(r'''[
+  {
+    "stt": 1,
+    "jp": "全部売れる",
+    "reading": "ぜんぶうれる",
+    "reason": "全部切れる không diễn đạt bán hết."
+  },
+  {
+    "stt": 9,
+    "reading": "もっともよい",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 14,
+    "reading": "よくないところ",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 46,
+    "reading": "なにもかえない",
+    "reason": "Sửa lỗi đọc 何も."
+  },
+  {
+    "stt": 60,
+    "reading": "ほんとうだとおもう",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 64,
+    "reading": "おおすぎてのこる",
+    "reason": "Sửa cách đọc 多すぎて残る."
+  },
+  {
+    "stt": 65,
+    "reading": "ざんねんだとおもう",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 68,
+    "reading": "べんきょうする",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 70,
+    "reading": "あとのべつのひにやることになった",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 72,
+    "reading": "ほんとうではないとおもっている",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 73,
+    "reading": "つかれる",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 94,
+    "reading": "もういちどやる",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 100,
+    "reading": "はやくかえる",
+    "reason": "Bổ sung cách đọc đầy đủ."
+  },
+  {
+    "stt": 55,
+    "meaning": "Chạy, chạy nhanh",
+    "reason": "Không mặc định mang nghĩa chạy trốn."
+  }
+]''')
+
+def apply_learning_corrections(items: list[dict]) -> None:
+    by_number = {row["stt"]: row for row in items}
+    for fix in LEARNING_CORRECTIONS:
+        row = by_number[fix["stt"]]
+        row["learning_correction"] = {"source": "linguistic_review", "reason_vi": fix["reason"], "original": {"jp": row["synonym_jp"], "reading": row["synonym_reading"], "meaning": row["meaning_vi"]}}
+        for source, target in (("jp", "synonym_jp"), ("reading", "synonym_reading"), ("meaning", "meaning_vi")):
+            if source in fix:
+                row[target] = fix[source]
+
+
 def main() -> None:
     pdf = find_pdf()
     items = parse_items(pdf)
+    apply_learning_corrections(items)
     enrich_han_viet(items)
     hv_ok = sum(1 for i in items if i.get("han_viet"))
     hv_miss = sum(1 for i in items if i.get("han_viet_needs_verify"))

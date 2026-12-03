@@ -105,3 +105,6 @@ for (const rel of ['study-data/grammar-day-4.json', 'study-data/grammar-day-4-qu
 
 assert.match(study, /grammar-day-4/);
 console.log(`test-grammar-day-4 PASS (${g.items.length} mẫu, ${q.items.length} câu, vị trí đáp án ${counts.join('/')})`);
+
+assert.ok(g.items[45].structure.includes('話させられる'));
+assert.ok(g.items[5].structure.includes('買わせる'));

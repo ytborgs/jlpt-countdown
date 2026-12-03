@@ -42,3 +42,17 @@ for (const [jp, readings] of readingsBySurface) {
   assert.equal(readings.size, 1, `${jp}: gộp thống kê cho nhiều cách đọc (${[...readings].join('/')})`);
 }
 console.log(`test-exam-stats-day-1-3 PASS (${stats.item_count} ids)`);
+const { matchesExamFilter } = await import('../exam-prep-list-stats.js');
+for (const mode of ['all','trong-diem','known','unknown']) {
+  for (const priority of [true,false]) for (const known of [true,false]) {
+    assert.equal(matchesExamFilter(mode, priority, known), mode === 'all' || (mode === 'trong-diem' && priority) || (mode === 'known' && known) || (mode === 'unknown' && !known));
+  }
+}
+const sharedCss = fs.readFileSync(path.join(ROOT,'exam-prep-list-stats.css'),'utf8');
+assert.match(sharedCss, /\.entry\[hidden\][^{]*\{\s*display:\s*none\s*!important/);
+for (const [prefix,count] of [['kanji-day-1-list-',89],['vocab-day-2-',170],['synonym-day-3-',38]]) {
+  assert.equal(Object.entries(stats.by_id).filter(([id,m])=>id.startsWith(prefix)&&matchesExamFilter('trong-diem',m.trong_diem,false)).length,count);
+}
+
+assert.match(sharedCss, /main \.entry \.xh\s*\{\s*display:\s*none\s*!important/);
+assert.doesNotMatch(fs.readFileSync(path.join(ROOT,'exam-prep-list-stats.js'),'utf8'), /Chỉ số tài liệu ban đầu/);

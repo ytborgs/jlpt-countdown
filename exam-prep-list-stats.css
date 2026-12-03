@@ -46,3 +46,15 @@
     display: none;
   }
 }
+/* Explicit hidden rules override the grid/flex layout of review cards. */
+main .entry[hidden], .review-jumps[hidden], .xh[hidden] { display: none !important; }
+.filter-chip:disabled { opacity: .5; cursor: not-allowed; }
+.review-header .exam-filter-status { margin: 4px 0; font-size: 13px; }
+.exam-filter-help { font-size: 12px; color: var(--muted); margin: 4px 0; }
+.exam-filter-help summary, .entry-exam-stats summary { cursor: pointer; }
+.entry-exam-stats summary::before { content: '▸ '; }
+.entry-exam-stats[open] summary::before { content: '▾ '; }
+.entry-exam-stats:not([open]) > p { display: none; }
+
+/* Legacy source weights are retained in data, not shown in study cards. */
+main .entry .xh { display: none !important; }
