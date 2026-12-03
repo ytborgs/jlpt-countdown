@@ -178,3 +178,17 @@ assert.equal((html.match(/class="lesson-card"/g)||[]).length,20);
 assert.ok(html.includes('id="sec-listening"'));
 assert.ok(html.includes('料理の味がいいから。'));
 assert.ok(!html.includes('7. Cách ôn'));
+
+const rubyEntries = [...html.matchAll(/<span class="lemma-words"><ruby lang="ja">([^<]+)<rt>[^<]+<\/rt><\/ruby><span class="lemma-plain" lang="ja" aria-hidden="true">([^<]+)<\/span>/g)];
+assert.ok(rubyEntries.length >= 100);
+for (const m of rubyEntries) assert.equal(m[1],m[2]);
+assert.doesNotMatch(html, /<span class="lemma-words"><ruby lang="ja">[^<]+<rt>[^<]+<\/rt><\/ruby><span class=reading>/);
+assert.match(read('exam-final-review.css'), /\.entry \.lemma-words \{ font-size:28px; \}/);
+
+const { quickExplanation } = await import('../study-render.js');
+assert.equal(quickExplanation(data.items[0]), data.items[0].choice_analyses.find(r=>r.status==='correct').reason_vi);
+for(const name of ['final-review-quiz','grammar-day-4-quiz','kanji-day-1-quiz','vocab-day-2-quiz','synonym-day-3-quiz','usage-day-3-quiz']) {
+  for(const item of JSON.parse(read('study-data/'+name+'.json')).items) {
+    assert.doesNotMatch(quickExplanation(item), /^(?:Câu luyện(?: tập)? biên soạn|Tham chiếu lịch sử|Nguồn đáp án)/i, item.id);
+  }
+}

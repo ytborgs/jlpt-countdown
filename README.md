@@ -368,3 +368,7 @@ Bộ lọc danh sách Ngày 1–3 dùng hạng ≤300 trong dữ liệu 32 kỳ,
 Release 73: thống nhất thống kê Ngày 1–4, chỉ hiện một chỉ số chính; chi tiết mở rộng phân biệt số kỳ và số lần, không thay đổi dữ liệu gốc.
 
 Release 74: Ôn tủ trước thi có màn hình riêng `exam-prep.html`, mở từ Cài đặt; giữ nguyên URL các tài liệu và tiến độ.
+
+Release 75: Tổng ôn dùng chữ Nhật 28px trên mobile và lặp lại nguyên mặt chữ không furigana màu nhạt cho mục có furigana; giữ nguyên tiến độ học.
+
+Release 75: giải thích nhanh ưu tiên lý do ngôn ngữ, bỏ ghi chú nguồn khỏi nội dung học; giữ metadata gốc.
