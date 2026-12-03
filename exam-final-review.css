@@ -92,3 +92,15 @@ body {
 .entry[hidden], .block[hidden] { display: none !important; }
 .block { scroll-margin-top: 16px; }
 .data-table { overflow-wrap: anywhere; }
+
+.lesson-grid { display:grid; gap:12px; }
+.lesson-card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin:10px 0; min-width:0; overflow-wrap:anywhere; }
+.lesson-grid .lesson-card { margin:0; }
+.lesson-card h3 { font-size:18px; margin:0 0 8px; }
+.lesson-card p { margin:6px 0; font-size:16px; line-height:1.65; }
+.lesson-card .lesson-jp { font-size:20px; font-weight:600; line-height:1.8; }
+.lesson-card summary { cursor:pointer; color:var(--accent); padding:8px 0; }
+.lesson-signals dt { font-size:18px; font-weight:650; margin-top:10px; }
+.lesson-signals dd { margin:2px 0 0; }
+#sec-listening { margin-top:28px; scroll-margin-top:16px; }
+@media(min-width:900px){ .lesson-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }

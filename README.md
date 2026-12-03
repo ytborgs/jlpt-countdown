@@ -366,3 +366,5 @@ Các thẻ học và phần giải thích chỉ hiển thị kiến thức cần
 Bộ lọc danh sách Ngày 1–3 dùng hạng ≤300 trong dữ liệu 32 kỳ, không dùng XH. XH cũ chỉ được giữ trong dữ liệu, không hiển thị; bộ lọc hiển thị số mục và hỗ trợ Đã thuộc/Chưa thuộc. Khi thống kê không tải được, Trọng điểm bị vô hiệu hóa thay vì lọc sai.
 
 Release 73: thống nhất thống kê Ngày 1–4, chỉ hiện một chỉ số chính; chi tiết mở rộng phân biệt số kỳ và số lần, không thay đổi dữ liệu gốc.
+
+Release 74: Ôn tủ trước thi có màn hình riêng `exam-prep.html`, mở từ Cài đặt; giữ nguyên URL các tài liệu và tiến độ.
