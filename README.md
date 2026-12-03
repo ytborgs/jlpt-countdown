@@ -370,3 +370,5 @@ Release 73: thống nhất thống kê Ngày 1–4, chỉ hiện một chỉ s�
 Release 74: Ôn tủ trước thi có màn hình riêng `exam-prep.html`, mở từ Cài đặt; giữ nguyên URL các tài liệu và tiến độ.
 
 Release 75: Tổng ôn dùng chữ Nhật 28px trên mobile và lặp lại nguyên mặt chữ không furigana màu nhạt cho mục có furigana; giữ nguyên tiến độ học.
+
+Release 75: giải thích nhanh ưu tiên lý do ngôn ngữ, bỏ ghi chú nguồn khỏi nội dung học; giữ metadata gốc.

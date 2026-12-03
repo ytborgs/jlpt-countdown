@@ -26,6 +26,9 @@ export const filterStudy = (items, query) =>
 const examPrepId = id => /^(?:grammar-day-4|final-review|kanji-day-1|vocab-day-2|usage-day-3|synonym-day-3)(?:-|$)/.test(String(id || ''));
 const examPrepItem = item => examPrepId(item.id);
 
+// Source annotations are not pedagogical explanations.
+const isSourceAnnotation = line => /^(?:Câu luyện(?: tập)? biên soạn|Câu viết mới \(không dùng nguyên văn đề\)|Tham chiếu (?:lịch sử|kiến thức)|Nguồn(?: đáp án)?[: ]|Không chấm theo key|Đáp án (?:dự kiến|theo HTML)|Chưa có người review|Đề (?:in|thiếu)|Phương án \d+ in sai|Cụm .+ có vẻ thiếu chữ|.+ có vẻ in sai)/i.test(line.trim());
+
 export const learningExplanation = item => {
   const value = String(item.explanation || '');
   if (!examPrepItem(item)) return value;
@@ -33,7 +36,7 @@ export const learningExplanation = item => {
     .replace(/^Câu luyện biên soạn \(không phải đề gốc\) · /, '')
     .replace(/^Câu luyện tập biên soạn \(không phải đề gốc\)\.\s*(?:Câu viết mới \(không dùng nguyên văn đề\);\s*)?/, '')
     .replace(/^Đáp án theo tài liệu:/, 'Đáp án:'))
-    .filter(line => !/^(?:Nguồn:|Tham chiếu kiến thức:|Nguồn đáp án câu gốc)/.test(line.trim()))
+    .filter(line => !isSourceAnnotation(line))
     .join('\n').trim();
 };
 export const learningReason = (item, row) => {
@@ -58,15 +61,20 @@ export function quickExplanation(item) {
   const notes = Array.isArray(item.source_notes)
     ? item.source_notes.map(note => String(note || '').trim()).filter(Boolean)
     : [];
-  if (notes.length) return notes[0];
+  if (!examPrepItem(item) && notes.length) return notes[0];
   const lines = learningExplanation(item)
     .split('\n')
     .map(line => line.trim())
     .filter(Boolean)
-    .filter(line => !/^(Đáp án theo tài liệu|Đáp án:|Câu:|Dịch:|Câu hoàn chỉnh:)/.test(line));
+    .filter(line => !/^(Đáp án theo tài liệu|Đáp án:|Câu:|Dịch:|Câu hoàn chỉnh:|Từ:|Nghĩa:)/.test(line));
   if (examPrepItem(item)) {
     const correct = (item.choice_analyses || []).find(row => row.status === 'correct');
-    if (correct) return learningReason(item, correct) || lines[0] || '';
+    const reason = correct ? learningReason(item, correct) : '';
+    const usefulNotes = notes.filter(note => !isSourceAnnotation(note));
+    const candidates = /^(?:final-review|grammar-day-4)-/.test(item.id)
+      ? [reason, ...usefulNotes, ...lines]
+      : [...usefulNotes, ...lines, reason];
+    return candidates.find(line => line && !isSourceAnnotation(line)) || '';
   }
   return lines[0] || '';
 }
@@ -367,7 +375,7 @@ export const buildStarExplanationNodes = (item, selectedKey) => {
     }
     nodes.push(list);
   }
-  if (item.explanation) {
+  if (learningExplanation(item)) {
     nodes.push(el('h4', 'Ghi chú'));
     nodes.push(el('p', learningExplanation(item), 'study-explain-summary'));
   }
