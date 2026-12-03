@@ -62,3 +62,9 @@
   .entry .body { display: block; }
   .entry.is-known { border-color: #ccc; }
 }
+
+/* Plain exam-style copy next to the bold word with furigana. */
+.entry .lemma > .lemma-plain {
+  font-weight: 400;
+  color: var(--muted);
+}
