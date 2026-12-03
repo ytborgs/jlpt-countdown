@@ -1,6 +1,6 @@
 /** Local study progress / known / catalog UI state. No DOM. */
 
-import { hasAnswer, isCorrectAnswer } from './study-session.js?v=70';
+import { hasAnswer, isCorrectAnswer } from './study-session.js?v=71';
 
 export const STORAGE_KEY = 'jlpt-study-progress-v1';
 export const KNOWN_KEY = 'jlpt-study-known-v1';
@@ -74,8 +74,63 @@ export function saveCatalogState(state) {
   } catch { /* Session storage may be unavailable. */ }
 }
 
+/** Release 70 → 71: discard saved answers only for questions whose content changed. */
+const QUIZ_REVISION = 71;
+const CHANGED_QUIZ_IDS = {
+  'grammar-day-4-quiz': new Set(Array.from({ length: 50 }, (_, i) => `grammar-day-4-q-${String(i + 1).padStart(2, '0')}`)),
+  'final-review-quiz': new Set([
+    "final-review-q-2015-T07-19",
+    "final-review-q-2015-T07-28",
+    "final-review-q-2016-T12-19",
+    "final-review-q-2018-T07-16",
+    "final-review-q-2018-T07-24",
+    "final-review-q-2019-T07-15",
+    "final-review-q-2019-T07-17",
+    "final-review-q-2020-T12-8",
+    "final-review-q-2020-T12-22",
+    "final-review-q-2021-T07-6",
+    "final-review-q-2021-T07-13",
+    "final-review-q-2021-T07-18",
+    "final-review-q-2021-T07-20",
+    "final-review-q-2021-T07-38",
+    "final-review-q-2021-T07-53",
+    "final-review-q-2021-T12-5",
+    "final-review-q-2021-T12-6",
+    "final-review-q-2021-T12-12",
+    "final-review-q-2021-T12-37",
+    "final-review-q-2023-T07-6",
+    "final-review-q-2023-T07-7",
+    "final-review-q-2023-T07-14",
+    "final-review-q-2023-T07-16",
+    "final-review-q-2023-T07-17",
+    "final-review-q-2023-T12-11",
+    "final-review-q-2024-T07-3",
+    "final-review-q-2024-T07-17",
+    "final-review-q-2025-T07-5",
+    "final-review-q-2025-T07-18",
+    "final-review-q-2025-T07-24",
+    "final-review-q-2025-T07-29",
+    "final-review-q-2025-T12-18",
+    "final-review-q-2026-T07-12",
+    "final-review-q-2026-T07-17",
+    "final-review-q-2026-T07-21"
+  ]),
+};
+
+function migrateQuizProgress(all) {
+  for (const [topicId, ids] of Object.entries(CHANGED_QUIZ_IDS)) {
+    const saved = record(all[topicId]);
+    if (!Object.hasOwn(all, topicId) || saved.contentRevision >= QUIZ_REVISION) continue;
+    const selections = { ...record(saved.selections) };
+    const results = { ...record(saved.results) };
+    for (const id of ids) { delete selections[id]; delete results[id]; }
+    all[topicId] = { ...saved, selections, results, contentRevision: QUIZ_REVISION };
+  }
+  return all;
+}
+
 export function loadStudyProgress() {
-  try { return record(JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')); }
+  try { return migrateQuizProgress(record(JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'))); }
   catch { return {}; }
 }
 
@@ -92,6 +147,7 @@ export function saveStudyProgress(topicId, selections, results, { replace = fals
     all[topicId] = {
       selections: nextSelections,
       results: nextResults,
+      ...(Object.hasOwn(CHANGED_QUIZ_IDS, topicId) ? { contentRevision: QUIZ_REVISION } : {}),
       updatedAt: new Date().toISOString(),
       ...(replace ? { resetAt: new Date().toISOString() } : {}),
     };

@@ -1,373 +1,208 @@
 #!/usr/bin/env python3
-"""Build Ngày 4 — 50 ngữ pháp trọng điểm + quiz biên soạn."""
+"""Build Ngày 4 — 50 ngữ pháp trọng điểm + 50 câu luyện.
+
+Nội dung lấy từ mapping explicit `scripts/data/grammar-day-4-curated.json`
+(rank → mẫu, đối chiếu chặt với `source_pattern` trong file thống kê).
+Không tìm kiếm mờ trong corpus, không sinh câu fallback/placeholder:
+thiếu trường bắt buộc thì dừng build.
+"""
 from __future__ import annotations
 
 import json
+import random
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "scripts" / "data" / "grammar-day-4-source.json"
+CURATED = ROOT / "scripts" / "data" / "grammar-day-4-curated.json"
 DATA = ROOT / "study-data"
 
-SEARCH: dict[str, list[str]] = {
-    "ても/でも": ["ても", "でも"],
-    "でも/けれども/だが": ["けれども", "だが", "しかし"],
-    "てしまう/ちゃう": ["てしま", "ちゃう"],
-    "そうだ 様態": ["そうだ", "様態"],
-    "なら": ["～なら", "なら"],
-    "ようになる": ["ようになる"],
-    "ようにする": ["ようにする"],
-    "として": ["として"],
-    "うちに": ["うちに"],
-    "おかげで": ["おかげで"],
-    "によって/により": ["によって", "により"],
-    "みたい": ["みたい"],
-    "に比べて": ["に比べ"],
-    "ことにする": ["ことにする"],
-    "かもしれない": ["かもしれ"],
-    "ず(に)/ないで": ["ずに", "ないで"],
-    "ばかり": ["ばかり"],
-    "ため": ["ために", "ため"],
-    "つもり": ["つもり"],
-    "はずだ": ["はず"],
-    "につれて": ["につれ"],
-    "てもいい": ["てもいい"],
-    "において": ["において"],
-    "に対して": ["に対して"],
-    "たびに": ["たびに"],
-    "せいで": ["せいで"],
-}
-
-GAP: dict[str, dict] = {
-    "てくれる/てくださる": {
-        "pattern": "～てくれる / ～てくださる",
-        "structure": "Vて + くれる / くださる",
-        "usage": "Người khác làm việc có lợi cho mình (くださる lịch sự hơn).",
-        "example_jp": "母が料理を作ってくれた。",
-        "example_vi": "Mẹ đã nấu cơm cho tôi.",
-        "content_source": "textbook_synthesis",
-    },
-    "させる 使役": {
-        "pattern": "～させる",
-        "structure": "V未然形 + させる",
-        "usage": "Cho/bắt ai làm (使役).",
-        "example_jp": "先生は学生に本を読ませた。",
-        "example_vi": "Giáo viên cho học sinh đọc sách.",
-        "content_source": "textbook_synthesis",
-    },
-    "だけ(で)": {
-        "pattern": "～だけ（で）",
-        "structure": "N / Vる + だけ（で）",
-        "usage": "Chỉ · chỉ với (đủ để…).",
-        "example_jp": "水だけで生きられる。",
-        "example_vi": "Có thể sống chỉ với nước.",
-        "content_source": "textbook_synthesis",
-    },
-    "てみる": {
-        "pattern": "～てみる",
-        "structure": "Vて + みる",
-        "usage": "Thử làm xem.",
-        "example_jp": "この服、試着してみてもいいですか。",
-        "example_vi": "Tôi thử mặc bộ này được không?",
-        "content_source": "textbook_synthesis",
-    },
-    "てもらう/ていただく": {
-        "pattern": "～てもらう / ～ていただく",
-        "structure": "Vて + もらう / いただく",
-        "usage": "Nhờ ai làm cho mình (いただく kính ngữ).",
-        "example_jp": "友達に手伝ってもらった。",
-        "example_vi": "Tôi nhờ bạn giúp.",
-        "content_source": "textbook_synthesis",
-    },
-    "ていく/てくる": {
-        "pattern": "～ていく / ～てくる",
-        "structure": "Vて + いく / くる",
-        "usage": "Tiếp diễn về sau / dần đến hiện tại.",
-        "example_jp": "これから寒くなっていきます。",
-        "example_vi": "Từ giờ trời sẽ dần lạnh.",
-        "content_source": "textbook_synthesis",
-    },
-    "尊敬動詞": {
-        "pattern": "尊敬語（動詞）",
-        "structure": "いらっしゃる・なさる・くださる 等",
-        "usage": "Nâng cao hành động của người trên.",
-        "example_jp": "先生がいらっしゃいます。",
-        "example_vi": "Thầy đang có mặt.",
-        "content_source": "textbook_synthesis",
-    },
-    "謙譲動詞": {
-        "pattern": "謙譲語（動詞）",
-        "structure": "伺う・参る・いたす 等",
-        "usage": "Hạ thấp hành động của bản thân.",
-        "example_jp": "後で伺います。",
-        "example_vi": "Sau tôi sẽ ghé (kính ngữ).",
-        "content_source": "textbook_synthesis",
-    },
-    "させられる 使役受身": {
-        "pattern": "～させられる",
-        "structure": "V未然形 + させられる",
-        "usage": "Bị bắt / được cho phép làm.",
-        "example_jp": "上司に残業させられた。",
-        "example_vi": "Tôi bị sếp bắt làm thêm giờ.",
-        "content_source": "textbook_synthesis",
-    },
-    "ことがある/ことができる": {
-        "pattern": "～ことがある / ～ことができる",
-        "structure": "Vる + ことがある／できる",
-        "usage": "Thỉnh thoảng · có thể làm.",
-        "example_jp": "たまに夜更かしすることがある。",
-        "example_vi": "Thỉnh thoảng tôi thức khuya.",
-        "content_source": "textbook_synthesis",
-    },
-    "すぎる": {
-        "pattern": "～すぎる",
-        "structure": "語幹 + すぎる",
-        "usage": "Quá mức.",
-        "example_jp": "食べすぎないようにしている。",
-        "example_vi": "Tôi cố không ăn quá nhiều.",
-        "content_source": "textbook_synthesis",
-    },
-    "てから": {
-        "pattern": "～てから",
-        "structure": "Vて + から",
-        "usage": "Sau khi làm xong A thì B.",
-        "example_jp": "手を洗ってから食べましょう。",
-        "example_vi": "Rửa tay rồi hãy ăn.",
-        "content_source": "textbook_synthesis",
-    },
-    "ないと": {
-        "pattern": "～ないと",
-        "structure": "Vない + と",
-        "usage": "Phải · nếu không thì (colloquial).",
-        "example_jp": "もうすぐ出ないと遅刻する。",
-        "example_vi": "Không đi ngay sẽ trễ.",
-        "content_source": "textbook_synthesis",
-    },
-    "という/って": {
-        "pattern": "～という / ～って",
-        "structure": "N + という／って",
-        "usage": "Được gọi là · mang tên.",
-        "example_jp": "彼は「天才」という少年だ。",
-        "example_vi": "Cậu ấy là cậu bé được gọi là thiên tài.",
-        "content_source": "textbook_synthesis",
-    },
-    "やすい/にくい": {
-        "pattern": "～やすい / ～にくい",
-        "structure": "語幹 + やすい／にくい",
-        "usage": "Dễ / khó làm.",
-        "example_jp": "この字は覚えにくい。",
-        "example_vi": "Chữ này khó nhớ.",
-        "content_source": "textbook_synthesis",
-    },
-    "ように 目的": {
-        "pattern": "～ように（目的）",
-        "structure": "Vる／ない + ように",
-        "usage": "Để · nhằm (mục đích).",
-        "example_jp": "風邪をひかないように気をつけています。",
-        "example_vi": "Tôi cẩn thận để không bị cảm.",
-        "content_source": "textbook_synthesis",
-    },
-    "のに 逆接": {
-        "pattern": "～のに",
-        "structure": "Vる／い／な + のに",
-        "usage": "Mặc dù (trái ngược kỳ vọng).",
-        "example_jp": "約束したのに来なかった。",
-        "example_vi": "Đã hứa mà không đến.",
-        "content_source": "textbook_synthesis",
-    },
-    "ことにしている/ようにしている": {
-        "pattern": "～ことにしている",
-        "structure": "Vる + ことにしている",
-        "usage": "Quy ước thói quen cho bản thân.",
-        "example_jp": "毎朝走ることにしている。",
-        "example_vi": "Tôi quy ước chạy buổi sáng.",
-        "content_source": "textbook_synthesis",
-    },
-    "てもかまわない": {
-        "pattern": "～てもかまわない",
-        "structure": "Vて + もかまわない",
-        "usage": "…cũng được (xin phép).",
-        "example_jp": "ここで写真を撮ってもかまわないですか。",
-        "example_vi": "Chụp ảnh ở đây được không?",
-        "content_source": "textbook_synthesis",
-    },
-    "させていただく": {
-        "pattern": "～させていただく",
-        "structure": "Vさせて + いただく",
-        "usage": "Xin phép làm (kính ngữ doanh nghiệp).",
-        "example_jp": "資料を拝見させていただきます。",
-        "example_vi": "Cho phép tôi được xem tài liệu.",
-        "content_source": "textbook_synthesis",
-    },
-}
+CARD_FIELDS = ("pattern", "meaning", "structure", "usage", "example", "example_vi", "distinction")
+RUBY = re.compile(r"\{([^{}|]+)\|([^{}|]+)\}")
+KANJI = re.compile(r"[一-鿿々]")
+# Seed cố định: vị trí đáp án đa dạng nhưng tái lập được giữa các lần build.
+ANSWER_SEED = 71
 
 
-def load_corpus() -> list[dict]:
-    rows: list[dict] = []
-    for path in sorted(DATA.glob("*.json")):
-        if path.name in {"topics.json", "collections.json"}:
-            continue
-        try:
-            doc = json.loads(path.read_text(encoding="utf-8"))
-        except (json.JSONDecodeError, OSError):
-            continue
-        items = doc.get("items") if isinstance(doc, dict) else None
-        if not isinstance(items, list):
-            continue
-        for item in items:
-            if not isinstance(item, dict):
-                continue
-            pat = str(item.get("pattern") or "")
-            kid = str(item.get("knowledge_id") or "")
-            if pat or kid.startswith("grammar:"):
-                rows.append({**item, "_file": path.name})
-    return rows
+def parse_ruby(markup: str) -> tuple[str, list[dict]]:
+    """`{漢字|よみ}` → (plain text, segments). Mọi kanji phải nằm trong ruby."""
+    segments: list[dict] = []
+    pos = 0
+    for m in RUBY.finditer(markup):
+        if m.start() > pos:
+            segments.append({"text": markup[pos:m.start()]})
+        segments.append({"text": m.group(1), "reading": m.group(2)})
+        pos = m.end()
+    if pos < len(markup):
+        segments.append({"text": markup[pos:]})
+    for seg in segments:
+        if "reading" not in seg and KANJI.search(seg["text"]):
+            raise SystemExit(f"Kanji thiếu furigana: {seg['text']!r} trong {markup!r}")
+        if "{" in seg["text"] or "}" in seg["text"]:
+            raise SystemExit(f"Markup ruby lỗi: {markup!r}")
+    return "".join(s["text"] for s in segments), segments
 
 
-def pick_textbook(label: str, corpus: list[dict]) -> dict | None:
-    keys = SEARCH.get(label) or [label.split("/")[0].split()[0]]
+def answer_positions(n: int) -> list[int]:
+    slots = [1, 2, 3, 4] * ((n + 3) // 4)
+    random.Random(ANSWER_SEED).shuffle(slots)
+    return slots[:n]
+
+
+def require(row: dict, keys, where: str) -> None:
     for key in keys:
-        key = key.replace("～", "").strip()
-        if not key:
-            continue
-        for row in corpus:
-            pat = row.get("pattern") or ""
-            kid = row.get("knowledge_id") or ""
-            if key in pat or key in kid:
-                return row
-    for row in corpus:
-        if label.split("/")[0] in str(row.get("pattern", "")):
-            return row
-    return None
+        value = row.get(key)
+        if not isinstance(value, str) or not value.strip():
+            raise SystemExit(f"{where}: thiếu trường {key}")
 
 
-def simple_ruby(jp: str) -> list[dict]:
-    return [{"text": jp}]
-
-
-def make_quiz(rank: int, label: str, meaning: str) -> dict:
-    stem = "雨が降っている（　）、サッカーをします。"
-    choices = ["ても", "のに", "から", "ので"]
-    correct = "1"
-    if "逆接" in label or "けれど" in label or "だが" in label:
-        stem = "勉強した（　）、テストは合格しなかった。"
-        choices = ["のに", "ので", "から", "ても"]
-        correct = "1"
-    elif "てくれ" in label or "てもら" in label:
-        stem = "妹に部屋を掃除（　）もらった。"
-        choices = ["して", "した", "する", "させ"]
-        correct = "1"
-    qid = f"grammar-day-4-q-{rank:02d}"
+def build_quiz(rank: int, card: dict, q: dict, position: int, source_label: str) -> dict:
+    where = f"rank {rank} quiz"
+    require(q, ("stem", "vi", "answer"), where)
+    choices = q.get("choices")
+    if not isinstance(choices, list) or len(choices) != 4:
+        raise SystemExit(f"{where}: cần đúng 4 phương án")
+    texts = [c[0] for c in choices]
+    if len(set(texts)) != 4 or texts.count(q["answer"]) != 1:
+        raise SystemExit(f"{where}: phương án trùng hoặc đáp án không duy nhất")
+    for text, reason in choices:
+        if not text.strip() or not reason.strip():
+            raise SystemExit(f"{where}: thiếu giải thích phương án")
+    correct = next(c for c in choices if c[0] == q["answer"])
+    wrong = [c for c in choices if c[0] != q["answer"]]
+    ordered = wrong[: position - 1] + [correct] + wrong[position - 1 :]
+    stem, stem_ruby = parse_ruby(q["stem"])
+    if stem.count("（　）") != 1:
+        raise SystemExit(f"{where}: đề phải có đúng một chỗ trống （　）")
+    key = str(position)
     return {
-        "id": qid,
+        "id": f"grammar-day-4-q-{rank:02d}",
         "type": "practice",
-        "subtype": "vocab_mcq",
+        "subtype": "grammar_mcq",
         "question_number": rank,
+        "grammar_id": card["id"],
+        "pattern_ref": card["source_pattern"],
         "stem_jp": stem,
-        "stem_ruby": simple_ruby(stem),
-        "stem_gloss_vi": f"Luyện mẫu: {meaning}",
+        "stem_ruby": stem_ruby,
+        "stem_gloss_vi": q["vi"],
         "target": "（　）",
-        "choices": [{"key": str(i + 1), "text_jp": c} for i, c in enumerate(choices)],
-        "correct_answer": correct,
+        "choices": [{"key": str(i + 1), "text_jp": c[0]} for i, c in enumerate(ordered)],
+        "correct_answer": key,
         "answer_source": "ai_compiled",
         "content_origin": "compiled_practice",
-        "pattern_ref": label,
-        "explanation": f"Câu biên soạn · mẫu {label} · {meaning}.",
+        "review_status": card["review_status"],
+        "explanation": (
+            f"Câu luyện biên soạn (không phải đề gốc) · Mẫu {rank}: {card['pattern']} — {card['meaning']}.\n"
+            f"Câu hoàn chỉnh: {stem.replace('（　）', q['answer'])}\n"
+            f"Dịch: {q['vi']}\n{source_label}"
+        ),
+        "explanation_source": "compiled",
         "choice_analyses": [
             {
                 "key": str(i + 1),
-                "text_jp": c,
-                "status": "correct" if str(i + 1) == correct else "wrong",
-                "reason_vi": "Phù hợp mẫu ôn." if str(i + 1) == correct else "Không khớp mẫu trọng điểm.",
+                "text_jp": c[0],
+                "status": "correct" if str(i + 1) == key else "wrong",
+                "reason_vi": c[1],
             }
-            for i, c in enumerate(choices)
+            for i, c in enumerate(ordered)
         ],
     }
 
 
 def main() -> None:
-    if not SOURCE.is_file():
-        raise SystemExit("Missing grammar-day-4-source.json")
     meta = json.loads(SOURCE.read_text(encoding="utf-8"))["patterns"]
-    corpus = load_corpus()
+    curated_doc = json.loads(CURATED.read_text(encoding="utf-8"))
+    curated = {int(row["rank"]): row for row in curated_doc["items"]}
+    source_label = "Nguồn: " + curated_doc["content_source_label"]
+    review_status = curated_doc["review_status"]
+    if len(meta) != 50 or sorted(curated) != sorted(int(r["rank"]) for r in meta):
+        raise SystemExit("Mapping rank giữa thống kê và nội dung biên soạn không khớp")
+    positions = answer_positions(len(meta))
     items: list[dict] = []
     quiz: list[dict] = []
-    for row in meta:
+    for idx, row in enumerate(sorted(meta, key=lambda r: int(r["rank"]))):
         rank = int(row["rank"])
-        label = row["pattern"]
-        hit = pick_textbook(label, corpus) or GAP.get(label)
-        if not hit:
-            hit = {
-                "pattern": label,
-                "meaning": row.get("meaning_vi") or "",
-                "structure": label,
-                "usage": "Ôn theo đề N3 (đối chiếu sách giáo trình khi có).",
-                "example_jp": "（例文は教材を参照）",
-                "example_vi": "Xem thêm mẫu trong giáo trình N3.",
-                "content_source": "needs_textbook",
-            }
-        gid = f"grammar-day-4-{rank:02d}"
-        pat = hit.get("pattern") or label
-        item = {
-            "id": gid,
+        cur = curated[rank]
+        if cur.get("source_pattern") != row["pattern"]:
+            raise SystemExit(f"rank {rank}: mapping sai {cur.get('source_pattern')!r} ≠ {row['pattern']!r}")
+        require(cur, CARD_FIELDS, f"rank {rank}")
+        pattern, pattern_ruby = parse_ruby(cur["pattern"])
+        example, example_ruby = parse_ruby(cur["example"])
+        tokens = cur.get("match_tokens") or []
+        if not tokens or not any(t in example for t in tokens):
+            raise SystemExit(f"rank {rank}: ví dụ không chứa mẫu ngữ pháp")
+        stats_pairs = row.get("confusable_with") or []
+        note = "Phân biệt: " + cur["distinction"]
+        if stats_pairs:
+            note += " · Cặp dễ nhầm theo thống kê đề: " + " · ".join(stats_pairs)
+        card = {
+            "id": f"grammar-day-4-{rank:02d}",
             "type": "grammar",
             "level": "N3",
-            "pattern": pat,
-            "meaning": hit.get("meaning") or row.get("meaning_vi") or "",
-            "structure": hit.get("structure") or "",
-            "usage": hit.get("usage") or "",
-            "example_jp": hit.get("example_jp") or "",
-            "example_vi": hit.get("example_vi") or "",
-            "note": hit.get("note") or "",
-            "pattern_ruby": hit.get("pattern_ruby") or simple_ruby(pat),
-            "example_ruby": hit.get("example_ruby") or simple_ruby(hit.get("example_jp") or ""),
-            "content_source": hit.get("content_source") or hit.get("_file") or "study-data",
+            "source_pattern": row["pattern"],
+            "pattern": pattern,
+            "meaning": cur["meaning"],
+            "structure": cur["structure"],
+            "usage": cur["usage"],
+            "example_jp": example,
+            "example_vi": cur["example_vi"],
+            "distinction_vi": cur["distinction"],
+            "note": note,
+            "pattern_ruby": pattern_ruby,
+            "example_ruby": example_ruby,
+            "match_tokens": tokens,
+            "content_source": curated_doc["content_source"],
+            "content_source_label": curated_doc["content_source_label"],
+            "review_status": review_status,
+            # Giữ nguyên số liệu thống kê đề (Claude) — không tính lại ở đây.
             "exam_stats": {
                 "n_exams_tested_strict": row.get("n_exams_tested_strict"),
                 "n_exams_tested": row.get("n_exams_tested"),
                 "n_distractor": row.get("n_distractor"),
                 "last_tested": row.get("last_tested"),
             },
-            "confusable_with": row.get("confusable_with") or [],
-            "needs_verify": hit.get("content_source") == "needs_textbook",
+            "confusable_with": stats_pairs,
+            "needs_verify": False,
         }
-        if row.get("confusable_with"):
-            item["note"] = (item.get("note") or "") + (
-                " Dễ nhầm: " + " · ".join(row["confusable_with"][:3])
-            ).strip()
-        items.append(item)
-        quiz.append(make_quiz(rank, label, item["meaning"]))
-    if len(items) != 50:
-        raise SystemExit(f"expected 50, got {len(items)}")
+        q = build_quiz(rank, card, cur["quiz"], positions[idx], source_label)
+        if not any(t in q["choices"][int(q["correct_answer"]) - 1]["text_jp"] for t in tokens):
+            raise SystemExit(f"rank {rank}: đáp án đúng không thuộc mẫu ngữ pháp tương ứng")
+        items.append(card)
+        quiz.append(q)
+    stems = [q["stem_jp"] for q in quiz]
+    if len(set(stems)) != len(stems):
+        raise SystemExit("Có đề trắc nghiệm trùng lặp")
     ts = datetime.now(timezone.utc).isoformat()
     card_doc = {
-        "schema_version": "1.0",
+        "schema_version": "1.1",
         "document_id": "grammar-day-4",
         "title": "Ngày 4 - Ngữ pháp trọng điểm (Top 50)",
         "type": "grammar",
         "level": "N3",
-        "item_count": 50,
+        "item_count": len(items),
+        "review_status": review_status,
         "produced_at": ts,
         "producer": "scripts/build-grammar-day-4.py",
         "items": items,
     }
     quiz_doc = {
-        "schema_version": "1.0",
+        "schema_version": "1.1",
         "document_id": "grammar-day-4-quiz",
         "title": "Ngày 4 - Luyện mẫu ngữ pháp",
         "type": "practice",
         "level": "N3",
-        "item_count": 50,
+        "item_count": len(quiz),
         "gradable": True,
+        "review_status": review_status,
         "produced_at": ts,
         "producer": "scripts/build-grammar-day-4.py",
         "items": quiz,
     }
     (DATA / "grammar-day-4.json").write_text(json.dumps(card_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (DATA / "grammar-day-4-quiz.json").write_text(json.dumps(quiz_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"wrote 50 grammar + 50 quiz")
+    print(f"wrote {len(items)} grammar + {len(quiz)} quiz")
 
 
 if __name__ == "__main__":
