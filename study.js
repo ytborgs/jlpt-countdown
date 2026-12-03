@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=66';
+} from './study-storage.js?v=67';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=66';
+} from './study-render.js?v=67';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=66';
+} from './study-session.js?v=67';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=66';
+} from './study-flash.js?v=67';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -183,6 +183,13 @@ export const EXAM_PREP_MATERIALS = [{
   section: 'Ôn tủ trước thi',
   href: './exam-synonym-day-3-quiz.html',
 }];
+
+const EXAM_PREP_QUIZ_LINKS = {
+  'kanji-day-1-quiz': './exam-kanji-day-1.html',
+  'vocab-day-2-quiz': './exam-vocab-day-2-quiz.html',
+  'usage-day-3-quiz': './exam-usage-day-3.html',
+  'synonym-day-3-quiz': './exam-synonym-day-3-quiz.html',
+};
 
 export const STUDY_GROUPS = [
   { id: 'grammar', label: 'Ngữ pháp' },
@@ -956,6 +963,9 @@ async function startStudy() {
     list.setAttribute('aria-busy', 'true');
     status.textContent = 'Đang tải tài liệu…';
     route = parseStudyHash();
+    document.body.classList.toggle(
+      'study-exam-prep-quiz', route.kind === 'topic' && Object.hasOwn(EXAM_PREP_QUIZ_LINKS, route.id)
+    );
     const wantFlash = route.flash;
     title.textContent = 'Tài liệu ôn tập N3 tổng hợp';
     try {
@@ -1066,12 +1076,7 @@ async function startStudy() {
       search.placeholder = topic ? 'Tìm tiếng Nhật hoặc nghĩa tiếng Việt…' : 'Tìm tài liệu hoặc nhóm…';
       if (topic) {
         const packBack = resolvePackReturn(topic.id, collections);
-        const reviewBack = ({
-          'kanji-day-1-quiz': './exam-kanji-day-1.html',
-          'vocab-day-2-quiz': './exam-vocab-day-2-quiz.html',
-          'usage-day-3-quiz': './exam-usage-day-3.html',
-          'synonym-day-3-quiz': './exam-synonym-day-3-quiz.html',
-        })[topic.id] || '';
+        const reviewBack = EXAM_PREP_QUIZ_LINKS[topic.id] || '';
         const reviewBackLabel = ({
           'kanji-day-1-quiz': 'Về Ngày 1 - Trắc nghiệm kanji',
           'vocab-day-2-quiz': 'Về Ngày 2 - Trắc nghiệm từ vựng',

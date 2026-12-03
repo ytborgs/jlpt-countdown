@@ -81,6 +81,8 @@ Furigana và phần tô từ đích trong ví dụ được giữ khi có dữ l
 <a id="on-tu"></a>
 ## Ôn tủ trước thi
 
+Trên mobile, nội dung ôn tủ Ngày 1–3 dùng cỡ chữ lớn hơn; bố cục desktop giữ nguyên.
+
 Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; danh sách tĩnh không cộng vào count topic practice (các bộ MCQ ngày 1–3 vẫn nằm trong `topics.json`).
 
 | Tài liệu | Nội dung | Cách học |

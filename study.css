@@ -334,3 +334,21 @@ body.study-flash-active #study-flash-fab{display:none !important}
   }
 
 }
+
+/* Slightly larger reading text only in mobile exam-prep practice. */
+@media screen and (max-width: 767px) {
+  body.study-exam-prep-quiz .study-card .study-stem,
+  body.study-exam-prep-quiz.study-session-active .study-session-card .study-stem {
+    font-size: 21px;
+    line-height: 2;
+    overflow-wrap: anywhere;
+  }
+  .study-exam-prep-quiz .study-card .study-option {
+    font-size: 18px;
+    overflow-wrap: anywhere;
+  }
+  .study-exam-prep-quiz :is(.study-notice, .study-feedback, .study-explain, .study-card .study-answer-facts) {
+    font-size: 16px;
+  }
+  .study-exam-prep-quiz .study-card .study-answer-label { font-size: 14px; }
+}

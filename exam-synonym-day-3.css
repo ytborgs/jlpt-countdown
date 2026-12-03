@@ -48,10 +48,10 @@
   .entry { grid-template-columns: 25px minmax(0, 1fr); gap: 7px; padding: 10px 12px; border-radius: 12px; margin-bottom: 8px; }
   .no { font-size: 14px; padding-top: 12px; }
   .lemma { gap: 4px 8px; line-height: 1.75; }
-  .lemma [lang=ja], .lemma ruby { font-size: 24px; }
+  .lemma [lang=ja], .lemma ruby { font-size: 26px; }
   .lemma:has(ruby rt) > .reading { display: none; }
   .reading { font-size: 15px; }
-  .meaning { font-size: 16px; line-height: 1.5; margin-top: 0; overflow-wrap: anywhere; }
+  .meaning { font-size: 17px; line-height: 1.5; margin-top: 0; overflow-wrap: anywhere; }
 }
 @media print {
   .review-known-toggle, .review-known-count { display: none; }
@@ -71,5 +71,5 @@
   overflow-wrap: anywhere;
 }
 @media screen and (max-width: 899px) {
-  .entry .lemma-plain-pair { font-size: 24px; }
+  .entry .lemma-plain-pair { font-size: 26px; }
 }

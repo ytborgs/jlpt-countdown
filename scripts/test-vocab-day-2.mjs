@@ -39,7 +39,7 @@ assert.match(html, /<link rel="stylesheet" href="[.]\/exam-vocab-day-2[.]css[?]v
 assert.match(html, /<script type="module" src="[.]\/exam-vocab-day-2[.]js"><\/script>/);
 const css = fs.readFileSync(path.join(ROOT, 'exam-vocab-day-2.css'), 'utf8');
 assert.match(css, /repeat\(3, minmax\(0, 1fr\)\)/);
-assert.match(css, /font-size: 26px/);
+assert.match(css, /font-size: 28px/);
 const pageScript = fs.readFileSync(path.join(ROOT, 'exam-vocab-day-2.js'), 'utf8');
 assert.match(pageScript, /const topicId = 'exam-vocab-day-2'/);
 assert.match(pageScript, /patchStudyKnown\(topicId, entry.id, input.checked\)/);
