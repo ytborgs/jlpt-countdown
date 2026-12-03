@@ -10,6 +10,12 @@
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="stylesheet" href="./grammar.css">
   <link rel="stylesheet" href="./study.css?v=67">
+  <style>
+    /* Hide only the set-level notice; per-question feedback stays visible. */
+    @media screen and (max-width: 767px) {
+      body.study-exam-prep-quiz #study-notice { display: none; }
+    }
+  </style>
   <script>
     window.__STUDY_BOOT__ = {
       release: '67',
