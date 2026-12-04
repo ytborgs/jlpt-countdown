@@ -92,7 +92,6 @@ body {
 .entry[hidden], .block[hidden] { display: none !important; }
 .block { scroll-margin-top: 16px; }
 .data-table { overflow-wrap: anywhere; }
-
 .lesson-grid { display:grid; gap:12px; }
 .lesson-card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin:10px 0; min-width:0; overflow-wrap:anywhere; }
 .lesson-grid .lesson-card { margin:0; }
@@ -123,4 +122,23 @@ body {
   .reuse-card h3 { font-size:28px; }
   .review-example, .lesson-card .lesson-jp { font-size:24px; }
   .lesson-card p { font-size:17px; }
+}
+
+
+/* Supplemental study notes: collapsed summaries keep the page easy to scan. */
+.review-tip-group { margin-top: 22px; }
+.review-tip-group > h3 { margin: 0 0 10px; font-size: 18px; }
+.lesson-grid > .review-tip-card { align-self: start; }
+.review-tip-card > summary { line-height: 1.6; }
+.review-tip-summary { display: block; margin-top: 5px; font-size: 15px; font-weight: 400; color: var(--text); }
+.review-tip-content { margin-top: 10px; }
+.review-tip-content li { margin: 6px 0; line-height: 1.7; }
+.review-tip-content ol { padding-left: 1.3em; }
+.review-tip-note { border-left: 2px solid var(--accent); padding-left: 10px; }
+.review-tip-choices { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; }
+.review-tip-solution { margin-top: 10px; }
+@media (max-width: 600px) {
+  .review-tip-summary { font-size: 16px; }
+  .review-tip-content .lesson-signals { grid-template-columns: minmax(0, 1fr); }
+  .review-tip-content .lesson-signals dd { margin: 0 0 8px; }
 }

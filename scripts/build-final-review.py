@@ -91,7 +91,72 @@ def reuse_card(row: dict, idx: int, question: dict) -> str:
     )
 
 
+def render_review_tips() -> dict[str, str]:
+    """Render curated notes without changing the graded practice data or progress IDs."""
+    document = json.loads((ROOT / "scripts/data/final-review-tips.json").read_text(encoding="utf-8"))
+    rendered = {}
+    for group in document["groups"]:
+        cards = []
+        for card in group["cards"]:
+            parts = []
+            if card.get("steps"):
+                parts.append("<ol>" + "".join(f"<li>{esc(s)}</li>" for s in card["steps"]) + "</ol>")
+            if card.get("signals"):
+                parts.append('<dl class="lesson-signals">' + "".join(
+                    f'<dt lang="ja">{esc(jp)}</dt><dd>{esc(vi)}</dd>' for jp, vi in card["signals"]
+                ) + "</dl>")
+            example = card.get("example")
+            if example:
+                parts.append(f'<p class="lesson-jp" lang="ja">{esc(example["jp"])}</p><p>{esc(example["vi"])}</p>')
+                parts.append(f'<p><strong>Cách suy luận:</strong> {esc(example["explanation"])}</p>')
+            star = card.get("star")
+            if star:
+                choices = "".join(f'<li lang="ja">{esc(c["key"])}. {esc(c["text_jp"])}</li>' for c in star["choices"])
+                parts.append(f'<p class="lesson-jp" lang="ja">{esc(star["stem_jp"])}</p><ul class="review-tip-choices">{choices}</ul>')
+                parts.append('<details class="review-tip-solution"><summary>Xem thứ tự và đáp án ★</summary>'
+                             + f'<p><strong>Thứ tự:</strong> {esc(" → ".join(star["correct_order"]))}</p>'
+                             + f'<p class="lesson-jp" lang="ja">{esc(star["completed_jp"])}</p>'
+                             + f'<p>{esc(star["completed_vi"])}</p><p>{esc(star["explanation"])}</p></details>')
+            if card.get("note"):
+                parts.append(f'<p class="review-tip-note"><strong>Lưu ý:</strong> {esc(card["note"])}</p>')
+            cards.append(
+                f'<details class="lesson-card review-tip-card" id="{esc(card["id"])}">'
+                + f'<summary><strong>{esc(card["title"])}</strong><span class="review-tip-summary">{esc(card["summary"])}</span></summary>'
+                + '<div class="review-tip-content">' + "".join(parts) + '</div></details>'
+            )
+        if group["id"] == "star":
+            rendered[group["id"]] = ('<section id="sec-star-tips" class="block review-tip-group">'
+                + f'<h2>{esc(group["title"])}</h2><p class="lede">Mở từng thẻ để xem cách làm và ví dụ tự luyện.</p>'
+                + '<div class="lesson-grid">' + "".join(cards) + '</div></section>')
+        else:
+            rendered[group["id"]] = (f'<div id="tips-{esc(group["id"])}" class="review-tip-group">'
+                + f'<h3>{esc(group["title"])}</h3><div class="lesson-grid">' + "".join(cards) + '</div></div>')
+    return rendered
+
+
+TIP_CARD_CSS = """
+/* Supplemental study notes: collapsed summaries keep the page easy to scan. */
+.review-tip-group { margin-top: 22px; }
+.review-tip-group > h3 { margin: 0 0 10px; font-size: 18px; }
+.lesson-grid > .review-tip-card { align-self: start; }
+.review-tip-card > summary { line-height: 1.6; }
+.review-tip-summary { display: block; margin-top: 5px; font-size: 15px; font-weight: 400; color: var(--text); }
+.review-tip-content { margin-top: 10px; }
+.review-tip-content li { margin: 6px 0; line-height: 1.7; }
+.review-tip-content ol { padding-left: 1.3em; }
+.review-tip-note { border-left: 2px solid var(--accent); padding-left: 10px; }
+.review-tip-choices { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; }
+.review-tip-solution { margin-top: 10px; }
+@media (max-width: 600px) {
+  .review-tip-summary { font-size: 16px; }
+  .review-tip-content .lesson-signals { grid-template-columns: minmax(0, 1fr); }
+  .review-tip-content .lesson-signals dd { margin: 0 0 8px; }
+}
+"""
+
+
 def build_html(bundle: dict, questions: list[dict]) -> str:
+    tip_groups = render_review_tips()
     quiz_count = len(questions)
     rel = release_id()
     top100 = bundle.get("top100") or []
@@ -142,7 +207,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}">
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-1">
   <script type="module" src="./exam-final-review.js?v={rel}"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">
@@ -159,6 +224,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
       <a href="#sec-grammar">Ngữ pháp</a>
       <a href="#sec-traps">Bẫy</a>
       <a href="#sec-tech">Đọc hiểu</a>\n      <a href="#sec-listening">Nghe hiểu</a>
+      <a href="#sec-star-tips">Bài ★</a>
       <a href="./study.html#final-review-quiz">{quiz_count} câu luyện</a>
     </nav>
   </header>
@@ -218,16 +284,21 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
 <article class="lesson-card"><h3>3. Từ gần nghĩa</h3><p class="lesson-jp" lang="ja">楽な仕事 = việc nhẹ nhàng, ít vất vả; 簡単な問題 = bài dễ.</p><p>Hai từ gần nghĩa trong một số ngữ cảnh, không thay thế được mọi lúc.</p></article>
 <article class="lesson-card"><h3>4. Tự động từ và tha động từ</h3><p class="lesson-jp" lang="ja">ドアが開く。／ドアを開ける。</p><p>Cửa mở. / Mở cửa. Xem chủ thể và tân ngữ, không chỉ dựa vào trợ từ.</p></article>
 <article class="lesson-card"><h3>5. Cụm từ thường đi cùng nhau</h3><p class="lesson-jp" lang="ja">約束を守る／電車に乗る／薬を飲む</p><p>Giữ lời hứa / lên tàu / uống thuốc. Học cả cụm để chọn cách dùng đúng.</p></article></div>
+      {tip_groups["collocations"]}
       <p><a href="./exam-kanji-day-1.html">Luyện Kanji</a> · <a href="./exam-usage-day-3.html">Luyện cách dùng từ</a></p>
     </section>
     <section id="sec-tech" class="block">
       <h2>5. Mẹo đọc hiểu</h2>
       <article class="lesson-card"><h3>Tìm ý tương đương, không chỉ tìm từ giống nhau</h3><p class="lesson-jp" lang="ja">この店は少し高いが、料理がおいしいので、よく行きます。</p><p>Quán này hơi đắt, nhưng vì đồ ăn ngon nên tôi thường đến.</p><p><strong>Câu hỏi:</strong> Vì sao người viết thường đến quán?</p><ol lang="ja"><li>値段が安いから。</li><li>料理の味がいいから。</li><li>店が近いから。</li><li>店が有名だから。</li></ol><details><summary>Xem đáp án và cách loại bẫy</summary><p><strong>Đáp án 2.</strong> 料理の味がいい diễn đạt lại 料理がおいしい. Đáp án 1 trái với 少し高い; 3 và 4 không có căn cứ.</p></details></article>
       <article class="lesson-card"><h3>Từ nối và dấu hiệu cần chú ý</h3><dl class="lesson-signals"><dt lang="ja">しかし・ところが</dt><dd>Ý đối lập; đọc cả hai vế.</dd><dt lang="ja">つまり・要するに</dt><dd>Tóm tắt hoặc diễn đạt lại ý chính.</dd><dt lang="ja">たとえば</dt><dd>Ví dụ minh họa, không nhất thiết là kết luận.</dd><dt lang="ja">なぜなら</dt><dd>Giải thích nguyên nhân.</dd><dt lang="ja">したがって</dt><dd>Kết quả, kết luận.</dd><dt lang="ja">ただし</dt><dd>Điều kiện bổ sung hoặc ngoại lệ.</dd></dl><p><strong>Cách làm:</strong> Đọc câu hỏi, tìm đoạn chứa căn cứ, đọc thêm câu trước/sau, kiểm tra từng lựa chọn. Không chọn chỉ vì trùng từ.</p></article>
+      {tip_groups["reading-questions"]}
+      {tip_groups["reading-evidence"]}
       <h2 id="sec-listening">6. Mẹo nghe hiểu</h2>
       <article class="lesson-card"><h3>Bẫy thay đổi quyết định</h3><p class="lesson-jp" lang="ja">A：明日は10時に会いましょうか。<br>B：10時はちょっと…。11時なら大丈夫です。<br>A：じゃあ、11時にしましょう。</p><p>A đề xuất 10 giờ, B không tiện và đề nghị 11 giờ. A đồng ý.</p><details><summary>Hai người quyết định gặp lúc mấy giờ?</summary><p><strong>11 giờ.</strong> Không chọn ngay thông tin đầu tiên; chú ý lời từ chối và quyết định cuối cùng.</p></details></article>
       <article class="lesson-card"><h3>Nhận diện yêu cầu và thứ tự hành động</h3><dl class="lesson-signals"><dt lang="ja">～なくてもいい</dt><dd>Không cần làm.</dd><dt lang="ja">～なければならない</dt><dd>Phải làm.</dd><dt lang="ja">まだ／もう</dt><dd>Chưa, vẫn còn / đã, rồi (tùy ngữ cảnh).</dd><dt lang="ja">先に／～てから</dt><dd>Làm trước / làm sau khi hoàn thành việc khác.</dd><dt lang="ja">けど・でも・じゃあ</dt><dd>Có thể chuyển ý hoặc đưa ra quyết định; nghe tiếp.</dd></dl><p><strong>Cách làm:</strong> Xác định câu hỏi hỏi ai, làm gì, khi nào; ghi nhớ thay đổi và điều kiện. Không đoán theo vị trí đáp án.</p></article>
+      {tip_groups["listening-functions"]}
     </section>
+    {tip_groups["star"]}
   </main>
 </body>
 </html>
@@ -441,7 +512,7 @@ body {
   .lesson-card p { font-size:17px; }
 }
 
-"""
+""" + TIP_CARD_CSS
 
 
 def parse_ruby(markup: str, *, bare_target: str = "") -> tuple[str, list[dict]]:

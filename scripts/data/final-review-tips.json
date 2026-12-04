@@ -1,0 +1,529 @@
+{
+  "schema_version": 1,
+  "content_origin": "curated_study_supplement",
+  "review_status": "linguistic_review",
+  "answer_source": "linguistic",
+  "source_document": {
+    "label": "Tài liệu mẹo ôn N3 do người dùng cung cấp",
+    "pages": 56,
+    "transcription": "visual_review",
+    "file_published": false
+  },
+  "references": [
+    {
+      "id": "jlpt-format",
+      "url": "https://www.jlpt.jp/guideline/pdf/n3.pdf",
+      "scope": "Mục tiêu dạng bài N3; không phải nguồn đáp án cho ví dụ tự luyện."
+    },
+    {
+      "id": "jlpt-quick-response",
+      "url": "https://jlpt.jp/cn/reference/pdf/guidebook1.pdf",
+      "scope": "Ứng đáp tức thời có ba lựa chọn."
+    },
+    {
+      "id": "jpf-language-functions",
+      "url": "https://marugoto.jpf.go.jp/assets/docs/teacher/resource/elementary1_c/elementary1_competences_teachers_notes.pdf",
+      "scope": "Phân biệt yêu cầu giúp đỡ, đề nghị giúp và việc học theo cụm/ngữ cảnh."
+    }
+  ],
+  "editorial_policy": {
+    "examples": "Ví dụ được biên soạn để giải thích; không phải câu hỏi JLPT gốc.",
+    "excluded": [
+      "Mẹo đoán âm dài theo thanh Hán–Việt",
+      "Đoán đồng ý/từ chối chỉ theo cao độ giọng",
+      "Giờ có mặt tại từng điểm thi",
+      "Nhãn Mondai 2 và bốn lựa chọn cho 即時応答",
+      "Bảng nối ngữ pháp khái quát sai"
+    ]
+  },
+  "groups": [
+    {
+      "id": "collocations",
+      "title": "Học cụm từ để chọn cách dùng đúng",
+      "cards": [
+        {
+          "id": "tip-collocations-particles",
+          "title": "Nhớ cả từ và trợ từ",
+          "summary": "Đọc trợ từ rồi kiểm tra cả cụm có hợp nghĩa với câu hay không.",
+          "source_pages": [
+            10,
+            11,
+            15
+          ],
+          "signals": [
+            [
+              "約束を守る",
+              "Giữ lời hứa."
+            ],
+            [
+              "予定を立てる／予定を変更する",
+              "Lập kế hoạch / thay đổi kế hoạch."
+            ],
+            [
+              "責任を取る",
+              "Chịu trách nhiệm."
+            ],
+            [
+              "仕事に慣れる",
+              "Quen với công việc."
+            ],
+            [
+              "試験に合格する",
+              "Đỗ kỳ thi."
+            ],
+            [
+              "友達と付き合う",
+              "Giao du với bạn bè."
+            ]
+          ],
+          "note": "Trợ từ chỉ là một căn cứ. Hai lựa chọn có thể cùng đi với を hoặc に; vẫn phải kiểm tra nghĩa, đối tượng và ngữ cảnh."
+        },
+        {
+          "id": "tip-collocations-scope",
+          "title": "Phân biệt phạm vi sử dụng",
+          "summary": "Từ gần nghĩa không thay được cho nhau trong mọi tình huống.",
+          "source_pages": [
+            12,
+            15,
+            16
+          ],
+          "signals": [
+            [
+              "故障",
+              "Hỏng hóc, thường nói về máy móc hoặc thiết bị."
+            ],
+            [
+              "破損",
+              "Hư hại, vỡ hoặc tổn hại một vật."
+            ],
+            [
+              "解決する",
+              "Giải quyết vấn đề, khó khăn."
+            ],
+            [
+              "上達する",
+              "Tiến bộ về kỹ năng."
+            ]
+          ],
+          "example": {
+            "jp": "機械が故障したので、修理を頼みました。",
+            "vi": "Vì máy bị hỏng nên tôi đã nhờ sửa.",
+            "explanation": "故障 mô tả tình trạng máy không hoạt động bình thường. Không chọn từ chỉ vì bản dịch tiếng Việt có vẻ gần nhau."
+          },
+          "note": "Các cặp như 中止する／やめる hay 許可する／許す cần đối chiếu từng câu; không coi là hai cách nói luôn tương đương."
+        }
+      ]
+    },
+    {
+      "id": "reading-questions",
+      "title": "Đọc câu hỏi trước: xác định điều cần tìm",
+      "cards": [
+        {
+          "id": "tip-reading-action",
+          "title": "1. Cần làm gì, làm gì trước?",
+          "summary": "Tìm đúng người thực hiện, việc bắt buộc và thứ tự đã được chốt.",
+          "source_pages": [
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "signals": [
+            [
+              "まず何をしなければならないか",
+              "Trước hết phải làm gì?"
+            ],
+            [
+              "何をする必要があるか",
+              "Cần làm gì?"
+            ],
+            [
+              "何をすることになっているか",
+              "Được sắp xếp hoặc quy định làm gì?"
+            ]
+          ],
+          "example": {
+            "jp": "書類を出してください。その前に、名前を確認してください。",
+            "vi": "Hãy nộp giấy tờ. Trước đó, hãy kiểm tra tên.",
+            "explanation": "Nếu hỏi việc đầu tiên: kiểm tra tên. Việc nộp giấy tờ xuất hiện trước trong lời nói nhưng diễn ra sau."
+          },
+          "note": "まず／先に／その前に là dấu hiệu về thứ tự. Không loại một phương án chỉ vì thấy それから: cần kiểm tra hành động nào thật sự diễn ra trước trong ngữ cảnh."
+        },
+        {
+          "id": "tip-reading-reason",
+          "title": "2. Vì sao?",
+          "summary": "Tìm nguyên nhân của đúng sự việc được hỏi, không lấy một lý do chỉ đúng với việc khác.",
+          "source_pages": [
+            36,
+            37
+          ],
+          "signals": [
+            [
+              "なぜ／どうして",
+              "Vì sao, tại sao?"
+            ],
+            [
+              "理由は何か",
+              "Lý do là gì?"
+            ],
+            [
+              "～から／～ので／なぜなら",
+              "Có thể dẫn đến phần nêu lý do."
+            ]
+          ],
+          "example": {
+            "jp": "雨が強かったので、試合は中止になった。",
+            "vi": "Vì mưa lớn nên trận đấu đã bị hủy.",
+            "explanation": "Lý do trận đấu bị hủy là mưa lớn; không đổi nguyên nhân và kết quả cho nhau."
+          },
+          "note": "Lý do có thể được diễn đạt lại bằng từ khác hoặc không có từ nối rõ ràng. Chọn theo quan hệ nghĩa của cả câu."
+        },
+        {
+          "id": "tip-reading-purpose",
+          "title": "3. Để làm gì?",
+          "summary": "Phân biệt mục tiêu muốn đạt được với nguyên nhân dẫn tới sự việc.",
+          "source_pages": [
+            38,
+            39
+          ],
+          "signals": [
+            [
+              "何のために／どんな目的で",
+              "Để làm gì, với mục đích gì?"
+            ],
+            [
+              "～ために／～ように",
+              "Có thể biểu thị mục đích."
+            ]
+          ],
+          "example": {
+            "jp": "日本語の本が読めるように、毎日漢字を勉強しています。",
+            "vi": "Tôi học Kanji hằng ngày để có thể đọc sách tiếng Nhật.",
+            "explanation": "Học Kanji là hành động; đọc được sách tiếng Nhật là mục tiêu muốn đạt tới."
+          },
+          "note": "ために cũng có cách dùng chỉ nguyên nhân. Không gán nghĩa “mục đích” cho mọi câu chỉ vì thấy ために."
+        },
+        {
+          "id": "tip-reading-advice",
+          "title": "4. Tác giả khuyên nên làm gì?",
+          "summary": "Tìm lời đề nghị hoặc đánh giá của tác giả; phân biệt với sự việc chỉ được kể lại.",
+          "source_pages": [
+            40,
+            41
+          ],
+          "signals": [
+            [
+              "どうしたらいいと言っているか",
+              "Theo bài, nên làm thế nào?"
+            ],
+            [
+              "～たほうがいい／～べきだ",
+              "Nên làm…"
+            ],
+            [
+              "～ことが大切だ",
+              "Điều quan trọng là…"
+            ]
+          ],
+          "example": {
+            "jp": "毎日少しずつ練習することが大切です。",
+            "vi": "Điều quan trọng là luyện tập từng chút một mỗi ngày.",
+            "explanation": "Lời khuyên là luyện tập đều đặn; không tự thêm yêu cầu “luyện nhiều giờ” nếu bài không nói."
+          },
+          "note": "Chú ý chủ thể của lời nói: ý của một nhân vật được trích dẫn chưa chắc là lời khuyên của tác giả."
+        },
+        {
+          "id": "tip-reading-change",
+          "title": "5. Bây giờ tác giả nghĩ thế nào?",
+          "summary": "Đặt suy nghĩ trước đây cạnh suy nghĩ hiện tại rồi xác định điều đã thay đổi.",
+          "source_pages": [
+            42,
+            43
+          ],
+          "signals": [
+            [
+              "以前は／最初は",
+              "Trước đây / lúc đầu."
+            ],
+            [
+              "今は／～と思うようになった",
+              "Bây giờ / đã bắt đầu nghĩ rằng…"
+            ]
+          ],
+          "example": {
+            "jp": "以前は一人で勉強するほうがいいと思っていたが、今は友達と学ぶことも大切だと思う。",
+            "vi": "Trước đây tôi nghĩ học một mình tốt hơn, nhưng bây giờ tôi nghĩ học với bạn bè cũng quan trọng.",
+            "explanation": "Nếu hỏi suy nghĩ hiện tại, đáp án phải thể hiện giá trị của việc học cùng bạn; không chọn lại quan điểm ban đầu."
+          },
+          "note": "Không mặc định câu cuối luôn là đáp án. Cần nối mốc thời gian và người đang bày tỏ ý kiến."
+        },
+        {
+          "id": "tip-reading-main-point",
+          "title": "6. Điều tác giả muốn nói nhất",
+          "summary": "Tìm ý bao quát được các ý chính, không chọn một ví dụ nhỏ chỉ vì có cùng từ với bài.",
+          "source_pages": [
+            44,
+            45
+          ],
+          "steps": [
+            "Xác định vấn đề chung của đoạn hoặc bài.",
+            "Phân biệt ý chính với ví dụ, dẫn chứng và ý kiến được trích dẫn.",
+            "Loại lựa chọn thêm điều không được nêu hoặc khẳng định mạnh hơn bài gốc."
+          ],
+          "signals": [
+            [
+              "筆者が最も言いたいことは何か",
+              "Điều tác giả muốn nói nhất là gì?"
+            ],
+            [
+              "筆者の考えに合っているものはどれか",
+              "Lựa chọn nào phù hợp với suy nghĩ của tác giả?"
+            ],
+            [
+              "つまり／要するに",
+              "Có thể báo hiệu phần tóm tắt hoặc diễn đạt lại."
+            ]
+          ],
+          "note": "Các từ すべて／必ず／だけ không tự động là bẫy; chỉ loại khi mức độ hoặc phạm vi của chúng không phù hợp với bài."
+        }
+      ]
+    },
+    {
+      "id": "reading-evidence",
+      "title": "Tìm căn cứ, đối tượng và điều kiện",
+      "cards": [
+        {
+          "id": "tip-reading-reference",
+          "title": "Từ chỉ định đang nói tới điều gì?",
+          "summary": "Thử thay それ／これ bằng nội dung được nhắc tới rồi đọc lại cả câu.",
+          "source_pages": [
+            46,
+            47
+          ],
+          "steps": [
+            "Đọc câu chứa từ chỉ định và câu trước/sau.",
+            "Tìm danh từ, hành động hoặc cả một nhận xét phù hợp.",
+            "Thay nội dung đó vào câu để kiểm tra quan hệ nghĩa."
+          ],
+          "signals": [
+            [
+              "それ／その／そうした",
+              "Thường quay lại nội dung đã nhắc tới."
+            ],
+            [
+              "これ／この／こうした",
+              "Có thể chỉ nội dung phía trước hoặc được giải thích tiếp phía sau."
+            ],
+            [
+              "次の／以下の",
+              "Hướng sự chú ý tới phần sắp được nêu."
+            ]
+          ],
+          "note": "Đây là hướng tìm kiếm, không phải quy tắc rằng đáp án luôn nằm ở một phía. Nếu chưa đủ căn cứ, đọc rộng hơn."
+        },
+        {
+          "id": "tip-reading-underlined",
+          "title": "Phần gạch chân: đọc đủ ngữ cảnh",
+          "summary": "Bắt đầu quanh phần gạch chân rồi mở rộng nếu chưa giải thích được câu hỏi.",
+          "source_pages": [
+            46,
+            47
+          ],
+          "steps": [
+            "Xác định câu hỏi yêu cầu nghĩa, nguyên nhân hay nội dung được chỉ tới.",
+            "Đọc phần gạch chân và những câu liên quan.",
+            "So từng phương án với căn cứ tìm được."
+          ],
+          "note": "Xuống đoạn không có nghĩa là hết liên quan. Với câu hỏi ý chính hoặc suy nghĩ toàn bài, không chỉ đọc một câu quanh phần gạch chân."
+        },
+        {
+          "id": "tip-reading-conditions",
+          "title": "Bảng thông báo: phải khớp mọi điều kiện",
+          "summary": "Tách đối tượng, thời gian, địa điểm, phí và ngoại lệ trước khi chọn.",
+          "source_pages": [
+            34,
+            35,
+            48,
+            49
+          ],
+          "signals": [
+            [
+              "ただし／～場合は",
+              "Điều kiện bổ sung / trong trường hợp…"
+            ],
+            [
+              "～に限り",
+              "Chỉ giới hạn ở…"
+            ],
+            [
+              "～なくてもいい／～必要はない",
+              "Không cần…"
+            ]
+          ],
+          "example": {
+            "jp": "学生は500円です。ただし、土曜日は800円です。",
+            "vi": "Sinh viên trả 500 yên. Tuy nhiên, thứ Bảy là 800 yên.",
+            "explanation": "Nếu người được hỏi là sinh viên đi vào thứ Bảy: chọn 800 yên. Điều kiện ngoại lệ làm thay đổi mức phí thông thường."
+          },
+          "note": "Đáp án phải thỏa đồng thời các điều kiện trong câu hỏi. Đừng dừng lại ở dòng đầu tiên có từ khóa giống nhau."
+        }
+      ]
+    },
+    {
+      "id": "listening-functions",
+      "title": "Nghe ý định và nhận diện cách nói rút gọn",
+      "cards": [
+        {
+          "id": "tip-listening-functions",
+          "title": "Ai đề nghị ai làm gì?",
+          "summary": "Phân biệt lời mời, yêu cầu và đề nghị giúp đỡ trước khi chọn phản hồi.",
+          "source_pages": [
+            51,
+            52,
+            54
+          ],
+          "signals": [
+            [
+              "一緒に行きませんか。",
+              "Lời mời: cùng đi nhé?"
+            ],
+            [
+              "手伝ってもらえますか。",
+              "Yêu cầu: bạn có thể giúp tôi không?"
+            ],
+            [
+              "手伝いましょうか。",
+              "Đề nghị giúp: để tôi giúp nhé?"
+            ]
+          ],
+          "note": "Chủ thể thực hiện khác nhau dù cùng nói về “giúp”. Với ứng đáp tức thời, chọn phản hồi hợp tình huống; không chọn theo giọng lên/xuống đơn lẻ."
+        },
+        {
+          "id": "tip-listening-short-forms",
+          "title": "Cách nói ngắn vẫn mang chức năng riêng",
+          "summary": "Khôi phục ý của câu trong hội thoại, không chỉ nhận diện từ cuối câu.",
+          "source_pages": [
+            54
+          ],
+          "signals": [
+            [
+              "先生に聞いてみたら？",
+              "Gợi ý: thử hỏi thầy/cô xem sao? Có thể hiểu như 聞いてみたらどうですか trong ngữ cảnh này."
+            ],
+            [
+              "一緒にやってみない？",
+              "Lời rủ: cùng thử làm nhé?"
+            ],
+            [
+              "荷物、持とうか？",
+              "Đề nghị giúp: để tôi mang hành lý nhé?"
+            ]
+          ],
+          "note": "～たら cũng có thể là điều kiện; ～ない cũng có thể là phủ định. Chức năng gợi ý/lời mời phải được xác định từ cả câu và tình huống. 即時応答 của N3 là 問題5 với 3 lựa chọn trả lời."
+        }
+      ]
+    },
+    {
+      "id": "star",
+      "title": "7. Cách làm bài ★: ghép cả câu rồi chọn đúng ô",
+      "cards": [
+        {
+          "id": "tip-star-process",
+          "title": "Làm theo 4 bước",
+          "summary": "Đọc hai đầu câu → ghép các cụm → kiểm tra cả câu → lấy mã đáp án ở ô ★.",
+          "source_pages": [
+            22,
+            23,
+            24,
+            28
+          ],
+          "steps": [
+            "Đọc phần có sẵn trước và sau bốn ô trống để xác định chủ thể và ý chính.",
+            "Ghép các mảnh theo trợ từ, cách nối và cụm ngữ pháp; một cặp nối được chưa đủ để chốt cả câu.",
+            "Dùng đủ bốn phương án, đọc lại để kiểm tra ngữ pháp và nghĩa tự nhiên.",
+            "Xác định ô ★ đứng thứ mấy, rồi chọn mã phương án nằm đúng ô đó."
+          ],
+          "note": "★ không mặc định là ô thứ ba. Luôn xác định vị trí từ đề đang làm."
+        },
+        {
+          "id": "tip-star-example",
+          "title": "Ví dụ tự luyện: đừng nhầm vị trí ★ với số đáp án",
+          "summary": "Ghép xong toàn bộ bốn mảnh trước khi xem lời giải.",
+          "source_pages": [
+            22,
+            23
+          ],
+          "star": {
+            "stem_jp": "私は日本語が＿＿ ＿＿ ★ ＿＿、毎日練習しています。",
+            "choices": [
+              {
+                "key": "1",
+                "text_jp": "話せる"
+              },
+              {
+                "key": "2",
+                "text_jp": "なる"
+              },
+              {
+                "key": "3",
+                "text_jp": "ために"
+              },
+              {
+                "key": "4",
+                "text_jp": "ように"
+              }
+            ],
+            "correct_order": [
+              "1",
+              "4",
+              "2",
+              "3"
+            ],
+            "star_position": 3,
+            "correct_answer": "2",
+            "completed_jp": "私は日本語が話せるようになるために、毎日練習しています。",
+            "completed_vi": "Tôi luyện tập hằng ngày để có thể nói được tiếng Nhật.",
+            "explanation": "話せる＋ようになる tạo cụm “trở nên có thể nói”; なる＋ために nối mục đích với việc luyện tập. Thứ tự là 1 → 4 → 2 → 3. Ô ★ thứ ba chứa なる, vì vậy mã đáp án là 2."
+          }
+        },
+        {
+          "id": "tip-star-connections",
+          "title": "Nối từ theo cấu trúc cụ thể",
+          "summary": "Kiểm tra danh từ, tính từ な và thể động từ; không áp dụng chung quy tắc “thêm の”.",
+          "source_pages": [
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "signals": [
+            [
+              "Nのために／Aなために",
+              "Danh từ + のために; tính từ な + なために. Ví dụ: 病気のために／危険なために."
+            ],
+            [
+              "Nなので／Aなので",
+              "Ví dụ: 学生なので／静かなので."
+            ],
+            [
+              "Vる前に／Vたあとで",
+              "Trước khi làm / sau khi đã làm."
+            ],
+            [
+              "Vます bỏ ます＋ながら",
+              "Hai hành động đồng thời, thường có cùng chủ thể."
+            ],
+            [
+              "Vない bỏ ない＋ずに",
+              "Không làm… mà làm việc khác; する → せずに."
+            ]
+          ],
+          "note": "Dạng nối phải phù hợp với ý câu, thời gian và chủ thể. Việc nhận ra một mẫu quen thuộc không thay thế bước đọc lại toàn bộ câu."
+        }
+      ]
+    }
+  ],
+  "human_reviewed": false
+}

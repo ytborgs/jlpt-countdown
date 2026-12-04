@@ -87,6 +87,8 @@ Thứ tự danh mục: **Tổng ôn trước giờ thi → Ngày 1 Kanji → Ng�
 
 Các trang tài liệu tĩnh dùng header gọn: tiêu đề và nút luyện tập ở hàng trên; bộ lọc cùng menu **Đi tới** ở dưới. Mô tả và cách xác định trọng điểm nằm trong **Thông tin** (nhấn để mở, nhấn ngoài hoặc Escape để đóng). Tiến độ/Đã nhớ và cỡ chữ thẻ học giữ nguyên.
 
+Trang **Tổng ôn trước giờ thi** bổ sung 16 thẻ mẹo trong 5 nhóm: cụm từ, 6 dạng câu hỏi đọc hiểu, tìm căn cứ/điều kiện, chức năng lời nói khi nghe và bài ★. Nhấn từng thẻ để mở ví dụ; bài ★ có phần xem thứ tự riêng. Đây là nội dung ôn tập đã biên tập, ví dụ tự luyện không phải câu hỏi JLPT gốc. Nguồn và trang đối chiếu lưu tại `scripts/data/final-review-tips.json`; không tải ảnh/PDF nguồn lên website. Không đổi 43 câu luyện hay khóa tiến độ.
+
 Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; danh sách tĩnh không cộng vào count topic practice (các bộ MCQ ngày 1–3 vẫn nằm trong `topics.json`).
 
 | Tài liệu | Nội dung | Cách học |
@@ -309,7 +311,7 @@ node --import ./scripts/strip-asset-query-hook.mjs scripts/test-mock-n3.mjs
 
 `test-grammar-day-4` và `test-final-review` kiểm tra câu trùng, placeholder/fallback, phân bố vị trí đáp án, đáp án khớp đúng mẫu, trường bắt buộc, ruby có reading và ghép đúng chuỗi, đồng bộ Đã nhớ hai chiều và số lượng bộ lọc. Các test này không thay thế việc người review nội dung tiếng Nhật.
 
-Tạo lại dữ liệu: `python3 scripts/build-grammar-day-4.py` (Ngày 4) và `python3 scripts/build-final-review.py` (Tổng ôn; áp overlay `scripts/data/final-review-curation.json` theo ID lên dữ liệu đã biên dịch).
+Tạo lại dữ liệu: `python3 scripts/build-grammar-day-4.py` (Ngày 4) và `python3 scripts/build-final-review.py` (Tổng ôn; đọc thêm `scripts/data/final-review-tips.json`, áp overlay `scripts/data/final-review-curation.json` theo ID lên dữ liệu đã biên dịch).
 
 Workflow [`pages.yml`](.github/workflows/pages.yml) kiểm tra và deploy từ main; [`validate-pr.yml`](.github/workflows/validate-pr.yml) chạy cùng các bước validation trên PR vào main, không deploy. Release 71 bỏ lựa chọn/kết quả cũ của 50 câu Ngày 4 và 35 câu Tổng ôn đã đổi nội dung hoặc thứ tự phương án; giữ 8 câu Tổng ôn không đổi, các bộ đề khác và trạng thái Đã nhớ.
 

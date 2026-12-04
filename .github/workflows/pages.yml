@@ -64,6 +64,8 @@ jobs:
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-day-3-mcq.mjs
       - name: Final review (Tổng ôn)
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-final-review.mjs
+      - name: Curated final review tips
+        run: node scripts/test-final-review-tips.mjs
       - name: Grammar day 4
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-grammar-day-4.mjs
       - name: Test mock N3 (schema, audio, timer, restore)
