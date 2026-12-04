@@ -92,6 +92,44 @@ def reuse_card(row: dict, idx: int, question: dict) -> str:
     )
 
 
+def render_condensed_grammar() -> str:
+    """Build source-only N3 summary; position statistics never identify exact patterns."""
+    doc = json.loads((ROOT / "scripts/data/final-review-condensed-grammar.json").read_text(encoding="utf-8"))
+    positions = []
+    for index in range(13):
+        counts = sorted(((g["group"], g["counts"][index]) for g in doc["position_map"]["groups"]), key=lambda pair: -pair[1])
+        positive = [(name, count) for name, count in counts if count]
+        entries = []
+        for name, count in positive:
+            value = esc(f"{name}: {count}/22")
+            entries.append(f"<strong>{value}</strong>" if count == positive[0][1] else value)
+        positions.append(f'<tr><th scope="row">Câu {index + 1}</th><td>{" · ".join(entries)}</td></tr>')
+    groups = []
+    jumps = []
+    for group in doc["groups"]:
+        gid = esc(group["id"])
+        title = esc(f'{group["number"]}. {group["title"]}')
+        jumps.append(f'<a href="#{gid}">{title}</a>')
+        rows = []
+        for index, row in enumerate(group["rows"], 1):
+            rows.append(f'<tr class="ctnp-family"><th colspan="2" scope="rowgroup">{index}. {esc(row["pattern"])} <small>· {row["occurrences"]} lượt trong tài liệu</small></th></tr>')
+            for variant in row["variants"]:
+                rows.append(f'<tr class="ctnp-variant"><td data-label="Mẫu" lang="ja">{esc(variant["pattern"])}</td><td data-label="Nghĩa mẫu">{esc(variant["meaning_vi"])}</td></tr>')
+        groups.append(f'<details class="ctnp-group" id="{gid}"><summary>{title} <small>({len(group["rows"])} cụm mẫu)</small></summary><p class="meta">{esc(group["question_hint"])} · Trang {group["source_page"]} bản đính kèm.</p><table class="ctnp-table"><caption>{esc(group["title"])} — mẫu và nghĩa</caption><thead><tr><th scope="col">Mẫu</th><th scope="col">Nghĩa</th></tr></thead><tbody>{"".join(rows)}</tbody></table></details>')
+    total = sum(len(g["rows"]) for g in doc["groups"])
+    return f'''<details id="grammar-condensed-n3" class="ctnp-summary">
+      <summary>Bảng tổng hợp CTNP N3 · {total} cụm mẫu / 12 nhóm</summary>
+      <p>Tra theo thứ tự câu 1–13, rồi mở nhóm để ôn các mẫu và nghĩa trong tài liệu cô đọng.</p>
+      <p class="meta">Nguồn: Bản cô đọng — Thống kê &amp; luyện thi CTNP trọng điểm JLPT N3 &amp; N2, phần N3, trang 5–17 bản đính kèm. Số lượt là thống kê của tài liệu trên 22 đề, chưa đối chiếu độc lập; không phải xác suất hoặc thứ tự cố định của đề thi sắp tới.</p>
+      <details class="ctnp-position" open><summary>Tra theo câu 1–13 · 問題1</summary>
+      <p>Nhóm có nhiều lượt nhất ở mỗi vị trí được in đậm. Bảng chỉ xác định nhóm, không xác định chính xác mẫu ngữ pháp cho từng câu.</p>
+      <table class="ctnp-table ctnp-position-table"><caption>Vị trí câu hỏi theo thống kê trong tài liệu (trang 5)</caption><thead><tr><th scope="col">Câu</th><th scope="col">Nhóm — số lượt / 22 đề</th></tr></thead><tbody>{"".join(positions)}</tbody></table></details>
+      <nav class="ctnp-jumps" aria-label="12 nhóm ngữ pháp trong tài liệu">{"".join(jumps)}</nav>
+      <p class="meta">Các bảng dưới giữ thứ tự 12 nhóm và thứ tự cụm mẫu của nguồn. Một cụm có thể gồm nhiều dạng; số lượt tính cho cả cụm, không cộng lại theo từng dạng.</p>
+      {"".join(groups)}
+    </details>'''
+
+
 def render_review_tips() -> dict[str, str]:
     """Render curated notes without changing the graded practice data or progress IDs."""
     document = json.loads((ROOT / "scripts/data/final-review-tips.json").read_text(encoding="utf-8"))
@@ -133,6 +171,41 @@ def render_review_tips() -> dict[str, str]:
             rendered[group["id"]] = (f'<div id="tips-{esc(group["id"])}" class="review-tip-group">'
                 + f'<h3>{esc(group["title"])}</h3><div class="lesson-grid">' + "".join(cards) + '</div></div>')
     return rendered
+
+
+CONDENSED_GRAMMAR_CSS = """
+/* Source grammar summary: semantic desktop tables, stacked rows on mobile. */
+.ctnp-summary { margin:20px 0; padding:12px 16px; border:1px solid var(--line); border-radius:12px; min-width:0; }
+.ctnp-summary > summary { cursor:pointer; font-weight:700; color:var(--accent); padding:8px 0; }
+.ctnp-group, .ctnp-position { margin:14px 0; min-width:0; }
+.ctnp-group > summary, .ctnp-position > summary { cursor:pointer; font-weight:600; padding:10px 0; min-height:44px; box-sizing:border-box; }
+.ctnp-group summary small { font-weight:400; color:var(--muted); }
+.ctnp-summary summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.ctnp-jumps { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
+.ctnp-jumps a { padding:6px 10px; border:1px solid var(--line); border-radius:8px; font-size:14px; }
+.ctnp-table { width:100%; table-layout:fixed; border-collapse:collapse; font-size:16px; line-height:1.65; }
+.ctnp-table caption { text-align:left; font-weight:600; padding:8px 0; word-break:normal; }
+.ctnp-table th, .ctnp-table td { border-bottom:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+.ctnp-table thead { color:var(--muted); }
+.ctnp-family th { background:var(--surface,transparent); border-top:1px solid var(--line); }
+.ctnp-family small { color:var(--muted); font-weight:400; }
+.ctnp-variant td[lang="ja"] { font-size:19px; }
+.ctnp-position-table th:first-child { width:64px; }
+.exam-compact-review .ctnp-group[id], .exam-compact-review .ctnp-summary[id] { scroll-margin-top:calc(var(--review-header-height,120px) + 12px); }
+@media screen and (max-width:600px) {
+  .ctnp-summary { padding:10px; }
+  .ctnp-table, .ctnp-table caption, .ctnp-table tbody, .ctnp-table tr, .ctnp-table td, .ctnp-table th { display:block; width:100%; box-sizing:border-box; min-width:0; }
+  .ctnp-table caption { word-break:normal; overflow-wrap:normal; }
+  .ctnp-table thead { display:none; }
+  .ctnp-table th, .ctnp-table td { padding:8px; }
+  .ctnp-variant { border-bottom:1px solid var(--line); padding:6px 0; }
+  .ctnp-variant td { border:0; padding:4px 8px; }
+  .ctnp-variant td[data-label="Nghĩa mẫu"]::before { content:"Nghĩa · "; color:var(--muted); font-size:14px; }
+  .ctnp-position-table th:first-child { width:100%; border:0; padding-bottom:0; }
+  .ctnp-position-table td { padding-top:4px; }
+  .ctnp-jumps { display:grid; grid-template-columns:minmax(0,1fr); }
+}
+"""
 
 
 TIP_CARD_CSS = """
@@ -332,7 +405,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-7">
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-8">
   <script type="module" src="./exam-final-review.js?v={rel}-sections-2"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">
@@ -404,6 +477,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
 <article class="lesson-card"><h3 lang="ja">～てもらう／～ていただく</h3><p><strong>Được ai đó làm giúp</strong></p><p><strong>Cấu trúc:</strong> Người nhận は／が + người giúp に＋Vて＋もらう／いただく</p><p class="lesson-jp" lang="ja">私は友達に宿題を手伝ってもらった。</p><p>Tôi được bạn giúp làm bài tập.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>～てくれる lấy người giúp làm chủ ngữ; いただく khiêm nhường.</p></details></article>
 <article class="lesson-card"><h3 lang="ja">～ていく／～てくる</h3><p><strong>Đi xa/đến gần; thay đổi theo thời gian</strong></p><p><strong>Cấu trúc:</strong> Vて＋いく／くる</p><p class="lesson-jp" lang="ja">これから寒くなっていく。今まで少しずつ寒くなってきた。</p><p>Từ nay sẽ lạnh dần. Cho đến nay trời đã lạnh dần.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>Chú ý mốc thời gian: これから hướng tới tương lai; 今まで hướng tới hiện tại.</p></details></article></div>
       <article class="lesson-card"><h3>Phân biệt kính ngữ và khiêm nhường</h3><p class="lesson-jp" lang="ja">先生がいらっしゃる。／私が伺う。</p><p>Thầy/cô đến. / Tôi đến thăm. 尊敬語 nâng người thực hiện hành động; 謙譲語 hạ mình hoặc người thuộc phía mình khi nói với đối tượng được tôn trọng.</p><p><strong>Bẫy:</strong> Xác định ai thực hiện hành động trước khi chọn.</p></article>
+      {render_condensed_grammar()}
       {tip_groups["grammar-checks"]}
       <p><a href="./study.html#grammar-day-4">Ôn 50 mẫu ngữ pháp</a> · <a href="./study.html#grammar-day-4-quiz">Luyện 50 câu</a></p>
     </section>
@@ -687,7 +761,7 @@ body {
   .lesson-card p { font-size:17px; }
 }
 
-""" + TIP_CARD_CSS
+""" + TIP_CARD_CSS + CONDENSED_GRAMMAR_CSS
 
 
 def parse_ruby(markup: str, *, bare_target: str = "") -> tuple[str, list[dict]]:

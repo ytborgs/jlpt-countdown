@@ -1,0 +1,1259 @@
+{
+  "schema_version": 1,
+  "title": "Bảng tổng hợp CTNP N3",
+  "source": {
+    "id": "condensed-ctnp-n3",
+    "title": "Bản cô đọng — Thống kê & luyện thi CTNP trọng điểm JLPT N3 & N2",
+    "attachment_pages": 18,
+    "used_pages": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "sha256": "f1fcd7556a1506c5dfbe234f279437b8e6db0b3373c9e661d32d08645df0f2fd",
+    "file_published": false,
+    "scope": "N3 · 問題1",
+    "source_type": "provided_document",
+    "statistics_status": "source_claim_not_independently_verified",
+    "note": "Bản đính kèm gồm 18 trang; số trang in ở chân PDF vẫn là /31. Chỉ dùng phần N3. Tần suất và vị trí là thống kê của tài liệu, không phải cam kết đề thi hoặc xác nhận của JLPT."
+  },
+  "position_map": {
+    "source_page": 5,
+    "groups": [
+      {
+        "group": "Trợ từ",
+        "counts": [
+          21,
+          12,
+          10,
+          6,
+          1,
+          0,
+          1,
+          0,
+          9,
+          2,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "group": "Phó từ",
+        "counts": [
+          0,
+          4,
+          8,
+          11,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "group": "Kính ngữ · Cho nhận",
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          7,
+          10,
+          3,
+          1,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "group": "Thể động từ",
+        "counts": [
+          0,
+          0,
+          1,
+          0,
+          5,
+          4,
+          5,
+          4,
+          5,
+          2,
+          6,
+          8,
+          7
+        ]
+      },
+      {
+        "group": "Đuôi câu",
+        "counts": [
+          0,
+          3,
+          1,
+          1,
+          4,
+          2,
+          5,
+          5,
+          0,
+          7,
+          2,
+          3,
+          9
+        ]
+      },
+      {
+        "group": "Nối câu",
+        "counts": [
+          1,
+          3,
+          2,
+          4,
+          9,
+          10,
+          4,
+          3,
+          4,
+          10,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "ctnp-n3-group-1",
+      "number": 1,
+      "title": "Trợ từ",
+      "source_page": 6,
+      "rows": [
+        {
+          "pattern": "〜しか〜ない(trợ từ＋しか)",
+          "occurrences": 7,
+          "variants": [
+            {
+              "pattern": "〜しか〜ない",
+              "meaning_vi": "chỉ… (mà thôi)"
+            },
+            {
+              "pattern": "〜からしか／までしか／にしか／としか",
+              "meaning_vi": "chỉ từ… / chỉ đến… / chỉ với… / chỉ cùng…"
+            },
+            {
+              "pattern": "〜ずつしか／ぐらいしか",
+              "meaning_vi": "mỗi (người, lần) chỉ… / chỉ khoảng…"
+            }
+          ]
+        },
+        {
+          "pattern": "Từ để hỏi＋も／でも",
+          "occurrences": 6,
+          "variants": [
+            {
+              "pattern": "誰も／何も／どこへも〜ない",
+              "meaning_vi": "không ai / không gì / không đi đâu…"
+            },
+            {
+              "pattern": "誰でも／何でも／どこでも",
+              "meaning_vi": "bất cứ ai / bất cứ gì / bất cứ đâu"
+            },
+            {
+              "pattern": "誰からも／誰にも／誰にでも／どちらへも",
+              "meaning_vi": "được mọi người… / không… với ai cả / với bất kỳ ai / đi bên nào cũng"
+            },
+            {
+              "pattern": "いつ〜ても",
+              "meaning_vi": "bất kể lúc nào / ở đâu… cũng"
+            }
+          ]
+        },
+        {
+          "pattern": "Nを過ごす(を＋thời gian)",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "Nを過ごす",
+              "meaning_vi": "trải qua, có (một ngày, khoảng thời gian…)"
+            }
+          ]
+        },
+        {
+          "pattern": "Nに〜てほしい",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "Nに〜てほしい",
+              "meaning_vi": "muốn N làm…"
+            }
+          ]
+        },
+        {
+          "pattern": "Nには／Nになら",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "Nには",
+              "meaning_vi": "đối với N thì…"
+            },
+            {
+              "pattern": "Nになら",
+              "meaning_vi": "nếu là với N thì (được)…"
+            }
+          ]
+        },
+        {
+          "pattern": "だけでも／だけなら／だけだ",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "Nだけでも",
+              "meaning_vi": "chỉ riêng N thôi cũng (đã)…"
+            },
+            {
+              "pattern": "〜だけなら",
+              "meaning_vi": "nếu chỉ… thì (được)"
+            },
+            {
+              "pattern": "Vるだけだ",
+              "meaning_vi": "chỉ cần… là xong; chỉ (việc)…"
+            }
+          ]
+        },
+        {
+          "pattern": "ぐらいで／ぐらいの／ぐらいまで",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜ぐらいで／ぐらいの／ぐらいまで",
+              "meaning_vi": "khoảng… (là xong) / (N) chừng… / đến khoảng…"
+            },
+            {
+              "pattern": "〜ごろ (phân biệt)",
+              "meaning_vi": "vào khoảng (thời điểm), không dùng cho lượng"
+            }
+          ]
+        },
+        {
+          "pattern": "から／からの／にまで",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "Nから",
+              "meaning_vi": "từ…"
+            },
+            {
+              "pattern": "NからのN",
+              "meaning_vi": "(N) đến từ…"
+            },
+            {
+              "pattern": "số lượng ＋ にまで",
+              "meaning_vi": "tăng, đạt tới tận…"
+            }
+          ]
+        },
+        {
+          "pattern": "までなら／からなら",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "Nまでなら／Nからなら",
+              "meaning_vi": "nếu (chỉ) đến… / nếu từ… thì (được)"
+            }
+          ]
+        },
+        {
+          "pattern": "で(phương tiện・phạm vi)",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "Nで",
+              "meaning_vi": "bằng…, mặc…; (thế này) là được"
+            }
+          ]
+        },
+        {
+          "pattern": "も(nhấn mạnh)",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "số lượng ＋ も",
+              "meaning_vi": "tới tận… (nhấn mạnh nhiều)"
+            },
+            {
+              "pattern": "N ＋ も ＋ Vない",
+              "meaning_vi": "ngay cả… cũng không"
+            }
+          ]
+        },
+        {
+          "pattern": "Nをしている（色・顔）",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "Nをしている",
+              "meaning_vi": "có (màu…, vẻ mặt…, hình dáng…)"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 1 · câu 9 · câu 3"
+    },
+    {
+      "id": "ctnp-n3-group-2",
+      "number": 2,
+      "title": "Trợ từ phức hợp",
+      "source_page": 7,
+      "rows": [
+        {
+          "pattern": "〜によって／〜により",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "Nによって (tuỳ theo)",
+              "meaning_vi": "tuỳ theo N"
+            },
+            {
+              "pattern": "Nにより (nguyên nhân)",
+              "meaning_vi": "do N, vì N"
+            },
+            {
+              "pattern": "Nによって ＋ bị động",
+              "meaning_vi": "bởi N"
+            }
+          ]
+        },
+        {
+          "pattern": "〜のほかに",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "Nのほかに",
+              "meaning_vi": "ngoài N ra (còn…)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜を中心に",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "Nを中心に",
+              "meaning_vi": "lấy N làm trung tâm; chủ yếu là N"
+            }
+          ]
+        },
+        {
+          "pattern": "〜に対して",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "Nに対して",
+              "meaning_vi": "đối với N (hành động, thái độ hướng vào N)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜に比べて",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "Nに比べて",
+              "meaning_vi": "so với N"
+            }
+          ]
+        },
+        {
+          "pattern": "〜として",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "Nとして",
+              "meaning_vi": "với tư cách là N, làm N"
+            }
+          ]
+        },
+        {
+          "pattern": "〜にしたがって",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜にしたがって",
+              "meaning_vi": "càng… thì càng… (thay đổi theo)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜において",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "Nにおいて",
+              "meaning_vi": "tại, ở, trong (văn trang trọng)"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 2 · câu 1 · câu 3"
+    },
+    {
+      "id": "ctnp-n3-group-3",
+      "number": 3,
+      "title": "Phó từ & từ chỉ thị",
+      "source_page": 8,
+      "rows": [
+        {
+          "pattern": "ついに／ようやく",
+          "occurrences": 5,
+          "variants": [
+            {
+              "pattern": "ついに",
+              "meaning_vi": "cuối cùng thì (kết quả sau quá trình dài)"
+            },
+            {
+              "pattern": "ようやく",
+              "meaning_vi": "cuối cùng cũng (sau bao chờ đợi, vất vả)"
+            }
+          ]
+        },
+        {
+          "pattern": "ちっとも／少しも〜ない",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "ちっとも〜ない",
+              "meaning_vi": "chẳng… chút nào"
+            },
+            {
+              "pattern": "少しも〜ない",
+              "meaning_vi": "không… một chút nào"
+            }
+          ]
+        },
+        {
+          "pattern": "どうしても",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "どうしても〜たい",
+              "meaning_vi": "nhất định muốn…, muốn bằng được"
+            },
+            {
+              "pattern": "どうしても〜ない",
+              "meaning_vi": "dù thế nào cũng không thể…"
+            }
+          ]
+        },
+        {
+          "pattern": "必ずしも〜ない",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "必ずしも〜ない",
+              "meaning_vi": "không hẳn là, chưa chắc đã"
+            }
+          ]
+        },
+        {
+          "pattern": "いつのまにか",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "いつのまにか",
+              "meaning_vi": "lúc nào không hay"
+            }
+          ]
+        },
+        {
+          "pattern": "ああ／こう／そう",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "ああ／こう／そう",
+              "meaning_vi": "như thế, như vậy (chỉ điều vừa thấy, vừa\nnói)"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 4 · câu 3 · câu 2"
+    },
+    {
+      "id": "ctnp-n3-group-4",
+      "number": 4,
+      "title": "Kính ngữ",
+      "source_page": 9,
+      "rows": [
+        {
+          "pattern": "ございます／でございます",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "N ＋ でございます",
+              "meaning_vi": "là… (lịch sự)"
+            },
+            {
+              "pattern": "(nơi) に ＋ ございます",
+              "meaning_vi": "có, ở… (lịch sự)"
+            }
+          ]
+        },
+        {
+          "pattern": "いらっしゃる",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "いらっしゃる",
+              "meaning_vi": "(người trên) ở, đi, đến"
+            }
+          ]
+        },
+        {
+          "pattern": "おっしゃる",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "おっしゃる",
+              "meaning_vi": "(người trên) nói"
+            }
+          ]
+        },
+        {
+          "pattern": "なさる",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "なさる",
+              "meaning_vi": "(người trên) làm"
+            }
+          ]
+        },
+        {
+          "pattern": "ご〜いたします",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "ご／お〜いたします",
+              "meaning_vi": "(tôi) xin được làm… (khiêm nhường)"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 7 · câu 8 · câu 11"
+    },
+    {
+      "id": "ctnp-n3-group-5",
+      "number": 5,
+      "title": "Cho – nhận · Bị động · Sai khiến",
+      "source_page": 10,
+      "rows": [
+        {
+          "pattern": "Bị động（〜られる）",
+          "occurrences": 6,
+          "variants": [
+            {
+              "pattern": "V bị động",
+              "meaning_vi": "bị / được (người khác tác động)"
+            },
+            {
+              "pattern": "Nによって ＋ bị động",
+              "meaning_vi": "được (ai) tổ chức, làm ra"
+            }
+          ]
+        },
+        {
+          "pattern": "〜てもらう／〜ていただく",
+          "occurrences": 6,
+          "variants": [
+            {
+              "pattern": "Nに〜てもらう／いただく",
+              "meaning_vi": "được N làm cho"
+            },
+            {
+              "pattern": "〜てもらえますか／ていただけませんか",
+              "meaning_vi": "nhờ… được không ạ (lịch sự tăng dần)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜てくれる／〜てあげる",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜てくれる",
+              "meaning_vi": "(người khác) làm cho tôi; nhờ thân mật"
+            },
+            {
+              "pattern": "〜てあげる",
+              "meaning_vi": "(tôi) làm cho người khác; đề nghị giúp"
+            }
+          ]
+        },
+        {
+          "pattern": "〜させてください／〜させていただく",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜させてください",
+              "meaning_vi": "xin cho tôi được…"
+            },
+            {
+              "pattern": "〜させていただく",
+              "meaning_vi": "(tôi) xin phép được…"
+            }
+          ]
+        },
+        {
+          "pattern": "Sai khiến（〜させる）",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "V sai khiến",
+              "meaning_vi": "bắt / cho / làm cho (ai) làm…"
+            }
+          ]
+        },
+        {
+          "pattern": "Sai khiến bị động（〜させられる）",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "V sai khiến bị động",
+              "meaning_vi": "bị bắt phải…"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 13 · câu 12 · câu 8"
+    },
+    {
+      "id": "ctnp-n3-group-6",
+      "number": 6,
+      "title": "Trợ động từ sau thể て",
+      "source_page": 11,
+      "rows": [
+        {
+          "pattern": "〜てしまう／〜ちゃう",
+          "occurrences": 7,
+          "variants": [
+            {
+              "pattern": "〜てしまう",
+              "meaning_vi": "lỡ…, … mất rồi (tiếc nuối); làm xong hẳn"
+            },
+            {
+              "pattern": "〜ちゃう／〜じゃう",
+              "meaning_vi": "như 〜てしまう"
+            }
+          ]
+        },
+        {
+          "pattern": "〜てくる／〜ていく",
+          "occurrences": 6,
+          "variants": [
+            {
+              "pattern": "〜てくる",
+              "meaning_vi": "dần… (đến nay); đi… rồi về; tiến lại gần"
+            },
+            {
+              "pattern": "〜ていく",
+              "meaning_vi": "dần… (từ nay về sau); mang, đi ra xa"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ている／〜てある",
+          "occurrences": 6,
+          "variants": [
+            {
+              "pattern": "〜ている",
+              "meaning_vi": "đang…; trạng thái còn lại"
+            },
+            {
+              "pattern": "〜てある",
+              "meaning_vi": "đã được làm sẵn, kết quả còn lại"
+            }
+          ]
+        },
+        {
+          "pattern": "〜てみる",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜てみる",
+              "meaning_vi": "thử…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ておく",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜ておく",
+              "meaning_vi": "làm sẵn, làm trước; để nguyên"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 11 · câu 7 · câu 9"
+    },
+    {
+      "id": "ctnp-n3-group-7",
+      "number": 7,
+      "title": "Động từ ghép & mốc hành động",
+      "source_page": 12,
+      "rows": [
+        {
+          "pattern": "〜やすい／〜にくい",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜やすい",
+              "meaning_vi": "dễ…"
+            },
+            {
+              "pattern": "〜にくい",
+              "meaning_vi": "khó…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜始める／出す／続ける／終わる",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜始める",
+              "meaning_vi": "bắt đầu…"
+            },
+            {
+              "pattern": "〜出す",
+              "meaning_vi": "bỗng… (bắt đầu đột ngột: 降り出す)"
+            },
+            {
+              "pattern": "〜続ける",
+              "meaning_vi": "tiếp tục…, … mãi"
+            },
+            {
+              "pattern": "〜終わる",
+              "meaning_vi": "… xong"
+            }
+          ]
+        },
+        {
+          "pattern": "〜直す",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜直す",
+              "meaning_vi": "làm lại (かけ直す・やり直す)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ところだ",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜るところだ",
+              "meaning_vi": "sắp…"
+            },
+            {
+              "pattern": "〜ているところだ",
+              "meaning_vi": "đang…"
+            },
+            {
+              "pattern": "〜たところだ",
+              "meaning_vi": "vừa mới…"
+            },
+            {
+              "pattern": "〜ていたところだ",
+              "meaning_vi": "đúng lúc đang… (thì)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ことがある／〜たことがある",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜ことがある",
+              "meaning_vi": "có khi, đôi khi…"
+            },
+            {
+              "pattern": "〜たことがある",
+              "meaning_vi": "đã từng…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜すぎる",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜すぎる",
+              "meaning_vi": "quá…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜たばかり",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜たばかり",
+              "meaning_vi": "vừa mới…"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 12 · câu 5 · câu 6"
+    },
+    {
+      "id": "ctnp-n3-group-8",
+      "number": 8,
+      "title": "Phỏng đoán · Truyền đạt",
+      "source_page": 13,
+      "rows": [
+        {
+          "pattern": "〜そうにない",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜そうにない",
+              "meaning_vi": "có vẻ không thể…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜って (gọi là／nghe nói)",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "N ＋ って ＋ N",
+              "meaning_vi": "tên là…, gọi là…"
+            },
+            {
+              "pattern": "〜って (言っていた)",
+              "meaning_vi": "(ai đó) nói là…, nghe nói…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜そうだ（様態）",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜そうだ (trông có vẻ)",
+              "meaning_vi": "trông có vẻ…; sắp… (落ちそうだ)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜らしい／〜みたいだ",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜らしい",
+              "meaning_vi": "nghe nói, hình như"
+            },
+            {
+              "pattern": "Nらしい",
+              "meaning_vi": "đúng chất N, ra dáng N"
+            },
+            {
+              "pattern": "〜みたいだ",
+              "meaning_vi": "hình như, có vẻ (văn nói)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ても不思議ではない",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜ても不思議ではない",
+              "meaning_vi": "có… cũng không lạ"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 2 · câu 13 · câu 6"
+    },
+    {
+      "id": "ctnp-n3-group-9",
+      "number": 9,
+      "title": "Ý chí · Mong muốn · Nghĩa vụ",
+      "source_page": 14,
+      "rows": [
+        {
+          "pattern": "〜なければならない／〜ないといけない",
+          "occurrences": 5,
+          "variants": [
+            {
+              "pattern": "〜なければならない",
+              "meaning_vi": "phải…"
+            },
+            {
+              "pattern": "〜ないといけない",
+              "meaning_vi": "phải…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜（よ）うと思う／〜（よ）うとする",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜（よ）うと思う",
+              "meaning_vi": "định…, đang tính…"
+            },
+            {
+              "pattern": "〜（よ）うとする",
+              "meaning_vi": "định làm… (thì); sắp…"
+            }
+          ]
+        },
+        {
+          "pattern": "Mệnh lệnh・cấm・rủ・dặn",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "Thể mệnh lệnh",
+              "meaning_vi": "Hãy…! (mệnh lệnh mạnh)"
+            },
+            {
+              "pattern": "Thể cấm chỉ",
+              "meaning_vi": "Cấm…! Không được…!"
+            },
+            {
+              "pattern": "〜ないか",
+              "meaning_vi": "… không? (rủ rê)"
+            },
+            {
+              "pattern": "〜ように言う",
+              "meaning_vi": "bảo, dặn (ai) làm / đừng làm"
+            }
+          ]
+        },
+        {
+          "pattern": "〜てよかった／〜といい",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜てよかった",
+              "meaning_vi": "may mà…, … thật tốt"
+            },
+            {
+              "pattern": "〜といい",
+              "meaning_vi": "mong là…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜たがる",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜たがる",
+              "meaning_vi": "(người khác) muốn…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜たい（たくて・たいと思う）",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜たい／〜たくて",
+              "meaning_vi": "muốn…; vì muốn… nên"
+            }
+          ]
+        },
+        {
+          "pattern": "〜たほうがいい",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜たほうがいい",
+              "meaning_vi": "nên… / không nên…"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 13 · câu 10 · câu 8"
+    },
+    {
+      "id": "ctnp-n3-group-10",
+      "number": 10,
+      "title": "Điều kiện · Nhượng bộ",
+      "source_page": 15,
+      "rows": [
+        {
+          "pattern": "たら・ば・と・なら",
+          "occurrences": 7,
+          "variants": [
+            {
+              "pattern": "〜たら",
+              "meaning_vi": "nếu / khi… thì"
+            },
+            {
+              "pattern": "〜ば",
+              "meaning_vi": "nếu… thì (〜なくてもよければ: không…\ncũng được thì)"
+            },
+            {
+              "pattern": "〜と",
+              "meaning_vi": "hễ… thì (tất yếu); khi… thì (phát hiện)"
+            },
+            {
+              "pattern": "〜なら／〜んだったら",
+              "meaning_vi": "nếu (là chuyện đó) thì"
+            },
+            {
+              "pattern": "〜としたら",
+              "meaning_vi": "giả sử…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ても／〜たって／〜としても",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜ても",
+              "meaning_vi": "dù… cũng"
+            },
+            {
+              "pattern": "〜たって",
+              "meaning_vi": "dù… cũng"
+            },
+            {
+              "pattern": "〜としても",
+              "meaning_vi": "dù cho… thì cũng"
+            },
+            {
+              "pattern": "〜ときでも",
+              "meaning_vi": "ngay cả lúc…"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 5 · câu 6 · câu 12"
+    },
+    {
+      "id": "ctnp-n3-group-11",
+      "number": 11,
+      "title": "Thời điểm · Nguyên nhân · Mục đích",
+      "source_page": 16,
+      "rows": [
+        {
+          "pattern": "〜おかげで／〜おかげだ",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜おかげで／〜おかげだ",
+              "meaning_vi": "nhờ… (kết quả tốt)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜うちに／〜ないうちに",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜うちに",
+              "meaning_vi": "trong lúc còn…"
+            },
+            {
+              "pattern": "〜ないうちに",
+              "meaning_vi": "trước khi (kịp)…"
+            }
+          ]
+        },
+        {
+          "pattern": "Vまで／V前に",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "Vるまで",
+              "meaning_vi": "cho đến khi…"
+            },
+            {
+              "pattern": "V前に",
+              "meaning_vi": "trước khi…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜てから",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜てから",
+              "meaning_vi": "sau khi…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ため（に）",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜ために (nguyên nhân)",
+              "meaning_vi": "vì…"
+            },
+            {
+              "pattern": "〜ために (mục đích)",
+              "meaning_vi": "để…, vì mục đích…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜のに／〜には (mục đích)",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜のに",
+              "meaning_vi": "để… (cần, mất bao lâu)"
+            },
+            {
+              "pattern": "〜には",
+              "meaning_vi": "để… thì (cần)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜せいで",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜せいで",
+              "meaning_vi": "tại vì… (kết quả xấu)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜たびに",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜たびに",
+              "meaning_vi": "mỗi lần…"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 5 · câu 10 · câu 6"
+    },
+    {
+      "id": "ctnp-n3-group-12",
+      "number": 12,
+      "title": "Nối câu & mẫu câu khác",
+      "source_page": 17,
+      "rows": [
+        {
+          "pattern": "〜か (câu hỏi lồng)",
+          "occurrences": 5,
+          "variants": [
+            {
+              "pattern": "〜か／〜かどうか",
+              "meaning_vi": "… thế nào / … hay không (câu hỏi lồng)"
+            }
+          ]
+        },
+        {
+          "pattern": "〜一方で／〜だけでなく",
+          "occurrences": 4,
+          "variants": [
+            {
+              "pattern": "〜一方で",
+              "meaning_vi": "mặt khác…"
+            },
+            {
+              "pattern": "〜だけでなく／ばかりでなく",
+              "meaning_vi": "không chỉ… mà còn…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ないで／〜ずに／〜んじゃなくて",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜ないで",
+              "meaning_vi": "không… mà… (傘を持たないで出かける)"
+            },
+            {
+              "pattern": "〜ずに",
+              "meaning_vi": "không… mà… (văn viết)"
+            },
+            {
+              "pattern": "〜んじゃなくて",
+              "meaning_vi": "không phải… mà là…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ことにする／〜ことになっている",
+          "occurrences": 3,
+          "variants": [
+            {
+              "pattern": "〜ことにする",
+              "meaning_vi": "quyết định…; giữ thói quen…"
+            },
+            {
+              "pattern": "〜ことになっている",
+              "meaning_vi": "được quy định là…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜たり／〜とか",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜たり〜たりする",
+              "meaning_vi": "lúc thì…, nào là…"
+            },
+            {
+              "pattern": "〜とか〜とか",
+              "meaning_vi": "nào là… nào là…"
+            }
+          ]
+        },
+        {
+          "pattern": "〜ようになる／〜ように",
+          "occurrences": 2,
+          "variants": [
+            {
+              "pattern": "〜ようになる",
+              "meaning_vi": "trở nên (có thể)…"
+            },
+            {
+              "pattern": "〜ように",
+              "meaning_vi": "theo như…, theo cách…"
+            }
+          ]
+        }
+      ],
+      "question_hint": "hay ở câu 6 · câu 10 · câu 3"
+    }
+  ]
+}

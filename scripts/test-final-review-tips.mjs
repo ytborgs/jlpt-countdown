@@ -34,8 +34,8 @@ assert.equal((html.match(/class="lesson-card review-tip-card"/g) || []).length, 
 assert.equal(cards.filter(c => c.id.startsWith('tip-reading-') && ['action','reason','purpose','advice','change','main-point'].some(s => c.id.endsWith(s))).length, 6);
 assert(!html.includes('giọng cao lên đa số là đồng ý'));
 assert(!html.includes('thanh Hán–Việt để dự đoán'));
-assert(html.includes(`exam-final-review.css?v=${release}-tips-7`));
-assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-7'));
+assert(html.includes(`exam-final-review.css?v=${release}-tips-8`));
+assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-8'));
 for (const id of ['sec-plan','sec-top100','sec-reuse','sec-grammar','sec-traps','sec-tech','sec-listening','sec-star-tips','sec-practice']) {
   assert(html.includes(`id="${id}"`));
   assert(html.includes(`href="#${id}"`));
@@ -75,3 +75,5 @@ console.log('test-final-review-navigation PASS: deep link, dropdown, ancestor ex
 execFileSync('python3', [new URL('test-final-review-structure.py', import.meta.url).pathname], { stdio: 'inherit' });
 
 execFileSync('python3', [new URL('test-final-review-theory.py', import.meta.url).pathname], { stdio: 'inherit' });
+
+execFileSync('python3', [new URL('test-final-review-condensed.py', import.meta.url).pathname], { stdio: 'inherit' });
