@@ -164,6 +164,25 @@ TIP_CARD_CSS = """
 .theory-jumps { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
 .theory-jumps a { border:1px solid var(--line); border-radius:999px; padding:6px 10px; color:var(--accent); font-size:14px; }
 .exam-compact-review .review-theory-card[id] { scroll-margin-top:calc(var(--review-header-height,120px) + 12px); }
+
+.review-theory-card.has-phrases[open] { grid-column:1 / -1; }
+.review-phrase-tables h4 { margin:18px 0 8px; font-size:17px; }
+.review-phrase-table { width:100%; border-collapse:collapse; table-layout:fixed; margin:16px 0; font-size:15px; }
+.review-phrase-table caption { text-align:left; font-weight:700; color:var(--accent); margin-bottom:8px; }
+.review-phrase-table th, .review-phrase-table td { padding:10px; border:1px solid var(--line); text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+.review-phrase-table th { background:var(--bg); font-weight:600; }
+.review-phrase-table td[lang="ja"] { font-size:18px; line-height:1.8; }
+.review-phrase-table th:first-child { width:34%; }
+.review-phrase-table th:nth-child(2) { width:24%; }
+@media screen and (max-width:600px) {
+  .review-phrase-table, .review-phrase-table tbody { display:block; }
+  .review-phrase-table thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+  .review-phrase-table tr { display:block; border:1px solid var(--line); border-radius:10px; margin:8px 0; padding:8px 10px; }
+  .review-phrase-table td { display:block; border:0; padding:4px 0; font-size:16px; }
+  .review-phrase-table td::before { content:attr(data-label) " · "; color:var(--muted); font-size:13px; font-weight:600; }
+  .review-phrase-table td[lang="ja"] { font-size:20px; }
+}
+
 /* Supplemental study notes: collapsed summaries keep the page easy to scan. */
 .review-tip-group { margin-top: 22px; }
 .review-tip-group > h3 { margin: 0 0 10px; font-size: 18px; }
@@ -193,10 +212,17 @@ def render_reading_listening_theory() -> dict[str, str]:
         for card in group["cards"]:
             steps = "<ol>" + "".join(f"<li>{esc(step)}</li>" for step in card["steps"]) + "</ol>"
             signals = '<dl class="lesson-signals">' + "".join(f'<dt lang="ja">{esc(jp)}</dt><dd>{esc(vi)}</dd>' for jp, vi in card.get("signals", [])) + '</dl>' if card.get("signals") else ""
+            phrase_tables = []
+            for phrase_group in card.get("phrase_groups", []):
+                rows = "".join('<tr><td lang="ja" data-label="Cụm từ">' + esc(row["jp"]) + '</td><td data-label="Nghĩa">' + esc(row["meaning_vi"]) + '</td><td data-label="Lưu ý">' + esc(row["note_vi"]) + '</td></tr>' for row in phrase_group["rows"])
+                phrase_tables.append('<table class="review-phrase-table"><caption>' + esc(phrase_group["title"]) + '</caption><thead><tr><th scope="col">Cụm từ</th><th scope="col">Nghĩa</th><th scope="col">Cách nhận diện / lưu ý</th></tr></thead><tbody>' + rows + '</tbody></table>')
+            phrases = '<div class="review-phrase-tables"><h4>Cụm từ cần nhớ</h4>' + "".join(phrase_tables) + '</div>' if phrase_tables else ""
+            if card.get("phrase_note"):
+                phrases += '<p class="review-tip-note">' + esc(card["phrase_note"]) + '</p>'
             note = f'<p class="review-tip-note"><strong>Lưu ý:</strong> {esc(card["note"])}</p>' if card.get("note") else ""
-            cards.append(f'<details class="lesson-card review-theory-card" id="{esc(card["id"])}">'
+            cards.append(f'<details class="lesson-card review-theory-card{ " has-phrases" if phrase_tables else "" }" id="{esc(card["id"])}">'
                          + f'<summary><strong>{esc(card["title"])}</strong><span class="review-tip-summary">{esc(card["summary"])}</span></summary>'
-                         + '<div class="review-tip-content">' + steps + signals + note + '</div></details>')
+                         + '<div class="review-tip-content">' + steps + signals + phrases + note + '</div></details>')
         jumps = '<nav class="theory-jumps" aria-label="' + esc(group["title"]) + '">' + "".join(f'<a href="#{esc(c["id"])}">' + (f'Mondai {c["mondai"]}' if c.get("mondai") else esc(c["title"].split(":")[0])) + '</a>' for c in group["cards"]) + '</nav>'
         rendered[group["id"]] = f'<div class="review-theory-group"><h3>{esc(group["title"])}</h3>' + jumps + '<div class="lesson-grid">' + "".join(cards) + '</div></div>'
     return rendered
@@ -304,7 +330,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-5">
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-6">
   <script type="module" src="./exam-final-review.js?v={rel}-sections-2"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">

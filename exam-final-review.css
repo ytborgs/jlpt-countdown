@@ -153,6 +153,25 @@ body {
 .theory-jumps { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
 .theory-jumps a { border:1px solid var(--line); border-radius:999px; padding:6px 10px; color:var(--accent); font-size:14px; }
 .exam-compact-review .review-theory-card[id] { scroll-margin-top:calc(var(--review-header-height,120px) + 12px); }
+
+.review-theory-card.has-phrases[open] { grid-column:1 / -1; }
+.review-phrase-tables h4 { margin:18px 0 8px; font-size:17px; }
+.review-phrase-table { width:100%; border-collapse:collapse; table-layout:fixed; margin:16px 0; font-size:15px; }
+.review-phrase-table caption { text-align:left; font-weight:700; color:var(--accent); margin-bottom:8px; }
+.review-phrase-table th, .review-phrase-table td { padding:10px; border:1px solid var(--line); text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+.review-phrase-table th { background:var(--bg); font-weight:600; }
+.review-phrase-table td[lang="ja"] { font-size:18px; line-height:1.8; }
+.review-phrase-table th:first-child { width:34%; }
+.review-phrase-table th:nth-child(2) { width:24%; }
+@media screen and (max-width:600px) {
+  .review-phrase-table, .review-phrase-table tbody { display:block; }
+  .review-phrase-table thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+  .review-phrase-table tr { display:block; border:1px solid var(--line); border-radius:10px; margin:8px 0; padding:8px 10px; }
+  .review-phrase-table td { display:block; border:0; padding:4px 0; font-size:16px; }
+  .review-phrase-table td::before { content:attr(data-label) " · "; color:var(--muted); font-size:13px; font-weight:600; }
+  .review-phrase-table td[lang="ja"] { font-size:20px; }
+}
+
 /* Supplemental study notes: collapsed summaries keep the page easy to scan. */
 .review-tip-group { margin-top: 22px; }
 .review-tip-group > h3 { margin: 0 0 10px; font-size: 18px; }

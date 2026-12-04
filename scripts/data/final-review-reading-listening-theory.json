@@ -114,33 +114,94 @@
             "Nguyên nhân – kết quả: xác định đâu là lý do, đâu là hệ quả của đúng sự việc được hỏi.",
             "Bổ sung: ghép các ý liên quan; diễn đạt lại: tìm phần tóm tắt; chuyển chủ đề: xác định nội dung mới."
           ],
-          "signals": [
-            [
-              "しかし／けれども／ところが",
-              "Đối lập hoặc trái với điều dự kiến."
-            ],
-            [
-              "だから／そのため／したがって",
-              "Kết quả; vẫn kiểm tra quan hệ nghĩa trong ngữ cảnh."
-            ],
-            [
-              "そして／それに／さらに",
-              "Bổ sung, nối thêm thông tin."
-            ],
-            [
-              "つまり／要するに／言い換えると",
-              "Tóm tắt hoặc diễn đạt lại."
-            ],
-            [
-              "ところで／さて",
-              "Chuyển chủ đề, mở nội dung mới."
-            ],
-            [
-              "ただし／たとえば",
-              "ただし: điều kiện/ngoại lệ; たとえば: ví dụ minh họa."
-            ]
-          ],
-          "note": "のだ có thể giải thích tình huống, không luôn thay được bằng からです. Ví dụ không tự động là ý chính."
+          "note": "のだ có thể giải thích tình huống, không luôn thay được bằng からです. Ví dụ không tự động là ý chính.",
+          "phrase_groups": [
+            {
+              "title": "Đối lập và ngoại lệ",
+              "rows": [
+                {
+                  "jp": "が／だが／しかし／けれど／けれども／だけど",
+                  "meaning_vi": "Nhưng; tuy nhiên.",
+                  "note_vi": "Chú ý vế điều chỉnh sau từ nối, đồng thời giữ điều kiện vế trước."
+                },
+                {
+                  "jp": "それでも／それなのに",
+                  "meaning_vi": "Dù vậy / thế mà.",
+                  "note_vi": "Xác định kết quả trái dự kiến; không bỏ qua thông tin tạo ra dự kiến ban đầu."
+                },
+                {
+                  "jp": "ただし",
+                  "meaning_vi": "Tuy nhiên có điều; với điều kiện; ngoại trừ.",
+                  "note_vi": "Thường thêm điều kiện/ngoại lệ, không chỉ là trái nghĩa."
+                }
+              ]
+            },
+            {
+              "title": "Nguyên nhân, kết quả và điều kiện",
+              "rows": [
+                {
+                  "jp": "そのため／ので／なので／から／ですから／だから／それで／したがって／その結果",
+                  "meaning_vi": "Các dấu hiệu giải thích lý do hoặc kết quả.",
+                  "note_vi": "Xác định hướng nguyên nhân → kết quả của đúng sự việc được hỏi."
+                },
+                {
+                  "jp": "～ため／～て・で／～くて／～のだ／～んです",
+                  "meaning_vi": "Có thể nối hoặc giải thích sự việc.",
+                  "note_vi": "ため còn chỉ mục đích; て・で còn nối ý; のだ không luôn thay được bằng からです."
+                },
+                {
+                  "jp": "だって／～わけで",
+                  "meaning_vi": "Vì… / do vậy…",
+                  "note_vi": "Sắc thái và chức năng thay đổi theo câu; không coi là tín hiệu chọn tự động."
+                },
+                {
+                  "jp": "すると／そうすると／だったら／ならば",
+                  "meaning_vi": "Khi đó, thế thì; nếu vậy.",
+                  "note_vi": "Có thể nối diễn biến hoặc điều kiện, không luôn là nguyên nhân."
+                },
+                {
+                  "jp": "によって／このような／そうして",
+                  "meaning_vi": "Do, tùy theo… / như thế này… / rồi, theo cách đó…",
+                  "note_vi": "Không gom tất cả thành từ nối nguyên nhân; xét chức năng cụ thể trong câu."
+                }
+              ]
+            },
+            {
+              "title": "Bổ sung và nhấn mạnh",
+              "rows": [
+                {
+                  "jp": "そして／それから／それに／その上／さらに／また",
+                  "meaning_vi": "Và; tiếp đó; thêm nữa.",
+                  "note_vi": "Đọc các ý được bổ sung, không chỉ vế sau."
+                },
+                {
+                  "jp": "それより／何より",
+                  "meaning_vi": "Hơn điều đó / hơn hết.",
+                  "note_vi": "Tìm tiêu chí được so hoặc điều được nhấn mạnh."
+                }
+              ]
+            },
+            {
+              "title": "Diễn đạt lại, ví dụ và chuyển chủ đề",
+              "rows": [
+                {
+                  "jp": "つまり／すなわち／要するに／言い換えると／いわば",
+                  "meaning_vi": "Nói cách khác; tóm lại; có thể nói là.",
+                  "note_vi": "Đối chiếu phần diễn đạt lại với nội dung trước đó; không bỏ bối cảnh."
+                },
+                {
+                  "jp": "たとえば",
+                  "meaning_vi": "Ví dụ.",
+                  "note_vi": "Ví dụ minh họa chưa chắc là kết luận hoặc quan điểm toàn bài."
+                },
+                {
+                  "jp": "では／それでは／さて／次に／ところで",
+                  "meaning_vi": "Vậy thì; bây giờ; tiếp theo; nhân tiện.",
+                  "note_vi": "Có thể chuyển giai đoạn/chủ đề; đọc xem nội dung mới liên quan câu hỏi ra sao."
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "theory-reading-evidence",
@@ -175,25 +236,99 @@
             "Loại lựa chọn đảo nghĩa; bỏ thiếu điều kiện cần; thêm chi tiết không có căn cứ; hoặc nói về sự việc khác.",
             "Với câu hỏi ý kiến: xác định đó là quan điểm của tác giả, không lấy lời trích dẫn hoặc suy nghĩ của bản thân."
           ],
-          "signals": [
-            [
-              "なぜ／どうして",
-              "Tìm nguyên nhân của đúng sự việc được hỏi."
-            ],
-            [
-              "これ／それ／このこと",
-              "Thử thay bằng nội dung mà từ đó chỉ tới, rồi đọc lại."
-            ],
-            [
-              "筆者が最も言いたいこと",
-              "Tìm ý bao quát mạch bài; đối chiếu mở bài, lập luận và kết luận."
-            ],
-            [
-              "正しいもの／合っているもの",
-              "Kiểm tra mọi chi tiết quan trọng, không chỉ một từ khóa."
-            ]
-          ],
-          "note": "必ず／全部／だけ chỉ sai khi mức độ không khớp văn bản. Cách diễn đạt khác nguyên văn vẫn có thể đúng."
+          "note": "必ず／全部／だけ chỉ sai khi mức độ không khớp văn bản. Cách diễn đạt khác nguyên văn vẫn có thể đúng.",
+          "phrase_groups": [
+            {
+              "title": "Lý do và nội dung chỉ định",
+              "rows": [
+                {
+                  "jp": "なぜ／どうして／理由",
+                  "meaning_vi": "Tại sao / vì sao / lý do.",
+                  "note_vi": "Tìm nguyên nhân của đúng hành động hoặc nhận xét được hỏi."
+                },
+                {
+                  "jp": "これ・それ・あれ／この・その・あの＋N",
+                  "meaning_vi": "Từ chỉ định.",
+                  "note_vi": "Tìm người, vật, hành động hoặc nhận xét mà từ đó thay thế; đọc trước/sau."
+                },
+                {
+                  "jp": "このこと／そのこと／あること／あるもの／こういう／そういう",
+                  "meaning_vi": "Việc này/đó; một việc/vật; như thế này/đó.",
+                  "note_vi": "Nội dung được giải thích có thể nằm phía trước hoặc phía sau."
+                }
+              ]
+            },
+            {
+              "title": "Ý kiến tác giả và nội dung phù hợp",
+              "rows": [
+                {
+                  "jp": "筆者がもっとも言いたいこと／一番伝えたいこと",
+                  "meaning_vi": "Điều tác giả muốn nói hoặc truyền đạt nhất.",
+                  "note_vi": "Tìm ý bao quát lập luận, không chọn riêng một ví dụ."
+                },
+                {
+                  "jp": "この人の意見として合っているもの／～と考えているか／～と言っているか",
+                  "meaning_vi": "Ý kiến phù hợp / đang nghĩ, nói thế nào?",
+                  "note_vi": "Phân biệt ý tác giả với người được trích dẫn."
+                },
+                {
+                  "jp": "文章からわかること／正しいもの／正しい説明／合うのは",
+                  "meaning_vi": "Điều hiểu được từ bài / mô tả đúng, phù hợp.",
+                  "note_vi": "So chủ thể, thời, điều kiện và mức độ với căn cứ."
+                },
+                {
+                  "jp": "どのようにするか／どういう意味か／どのようなことか／どうしたらいいか",
+                  "meaning_vi": "Làm thế nào / nghĩa gì / việc gì / nên làm gì?",
+                  "note_vi": "Xác định câu hỏi hỏi hành động, giải thích hay lời khuyên."
+                },
+                {
+                  "jp": "そのときとはいつか／どうなるか／どうすることにしたか",
+                  "meaning_vi": "Lúc đó là khi nào / sẽ thế nào / đã quyết định làm gì?",
+                  "note_vi": "Tách diễn biến, mốc thời gian và quyết định sau cùng."
+                }
+              ]
+            },
+            {
+              "title": "Cấu trúc bày tỏ suy nghĩ, mong muốn và đánh giá",
+              "rows": [
+                {
+                  "jp": "～と思う／～と思われる／～と考える",
+                  "meaning_vi": "Nghĩ rằng / được cho là / cho rằng.",
+                  "note_vi": "Kiểm tra ai đang có nhận xét; không tự gán mọi lời trích dẫn cho tác giả."
+                },
+                {
+                  "jp": "～のではないでしょうか／～のではないだろうか／問題ではないか",
+                  "meaning_vi": "Chẳng phải… sao / có lẽ… / chẳng phải là vấn đề sao?",
+                  "note_vi": "Có thể thể hiện ý kiến hoặc câu hỏi tu từ; không coi là phủ định máy móc."
+                },
+                {
+                  "jp": "～と言わざるを得ない",
+                  "meaning_vi": "Không thể không nói rằng…",
+                  "note_vi": "Nhận diện kết luận/đánh giá bắt buộc theo lập luận."
+                },
+                {
+                  "jp": "～べきだ／～たほうがいい／～なければならない／～なくてはならない／～ないといけない",
+                  "meaning_vi": "Nên làm / phải làm.",
+                  "note_vi": "Phân biệt lời khuyên với nghĩa vụ và chủ thể chịu trách nhiệm."
+                },
+                {
+                  "jp": "～たい／～たいものである／～てほしい／～たら…のに",
+                  "meaning_vi": "Muốn; mong; ước gì…",
+                  "note_vi": "Phân biệt mong muốn với điều thực tế đã xảy ra."
+                },
+                {
+                  "jp": "～だろう／～のである／必要がある／～はず",
+                  "meaning_vi": "Suy đoán; giải thích; cần; dự kiến, lẽ ra.",
+                  "note_vi": "Mỗi mẫu có chức năng riêng, không tự động chỉ đúng một câu làm đáp án."
+                },
+                {
+                  "jp": "大切／大事／必要／重要",
+                  "meaning_vi": "Quan trọng; cần thiết.",
+                  "note_vi": "Tìm xem điều gì được đánh giá quan trọng và vì sao."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -235,23 +370,46 @@
             "Tìm thông tin ngày giờ, địa điểm, đối tượng, điều kiện; phân biệt yêu cầu với lời gợi ý.",
             "Đối chiếu đủ bốn lựa chọn; nếu hỏi chỉ thị từ/gạch chân, đọc cả câu trước và sau để làm rõ."
           ],
-          "signals": [
-            [
-              "ご案内／お知らせ",
-              "Thông báo, hướng dẫn."
-            ],
-            [
-              "お願い／ご確認",
-              "Nhờ thực hiện / đề nghị xác nhận."
-            ],
-            [
-              "～ていただけませんか／～てほしい",
-              "Yêu cầu lịch sự / mong người khác làm."
-            ]
-          ],
           "note": "Email là một dạng văn bản có thể gặp, không phải mọi bài đoản văn đều là email.",
           "mondai": 4,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_groups": [
+            {
+              "title": "Mục đích gửi thư và yêu cầu",
+              "rows": [
+                {
+                  "jp": "ご案内／お知らせ／お願い／ご確認／ご提案／ご報告",
+                  "meaning_vi": "Thông báo, nhờ, xác nhận, đề xuất, báo cáo.",
+                  "note_vi": "Dùng để xác định mục đích liên lạc; đối chiếu nội dung thư."
+                },
+                {
+                  "jp": "～ください／～ませんか／～なければならない／～ないといけない",
+                  "meaning_vi": "Yêu cầu / mời / nghĩa vụ.",
+                  "note_vi": "Phân biệt người cần thực hiện và việc bắt buộc hay tùy chọn."
+                },
+                {
+                  "jp": "～たい／～ほしい／～たら…のに／～もらいたい／～いただきたい",
+                  "meaning_vi": "Muốn, mong, ước; muốn được người khác làm giúp.",
+                  "note_vi": "Mong muốn không có nghĩa người nhận thư đã làm hoặc chắc chắn sẽ làm."
+                },
+                {
+                  "jp": "～いただけないでしょうか／～いただけませんか／～可能でしょうか",
+                  "meaning_vi": "Có thể làm giúp… / việc đó có thể không?",
+                  "note_vi": "Câu hỏi lịch sự thường mang ý nhờ hoặc xác nhận khả năng."
+                },
+                {
+                  "jp": "～お願い／～ますよう…／実は／さて／なお",
+                  "meaning_vi": "Lời nhờ; thực ra; chuyển vào việc chính; thêm thông tin.",
+                  "note_vi": "Đọc phần sau để biết việc chính hoặc điều kiện bổ sung."
+                },
+                {
+                  "jp": "この件／この案／それ／このこと",
+                  "meaning_vi": "Việc này; phương án này; điều đó.",
+                  "note_vi": "Tìm nội dung cụ thể được chỉ tới, không tự lấy danh từ gần nhất."
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "theory-reading-m5",
@@ -288,7 +446,34 @@
           ],
           "note": "Câu hỏi thường theo mạch văn, nhưng không áp cứng “đoạn 1 trả lời câu 1”. Không chốt số bài hay số câu/bài từ lịch luyện của lớp.",
           "mondai": 5,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_groups": [
+            {
+              "title": "Khoanh căn cứ và đối chiếu mạch lập luận",
+              "rows": [
+                {
+                  "jp": "～からだ／～ので／～ため／なぜなら",
+                  "meaning_vi": "Các cách có thể giải thích nguyên nhân.",
+                  "note_vi": "Đọc quanh phần được hỏi; phân biệt mục đích với nguyên nhân khi có ため."
+                },
+                {
+                  "jp": "～とあるが、どういうことか／どんなことか",
+                  "meaning_vi": "Bài viết như vậy nghĩa là gì / là việc gì?",
+                  "note_vi": "Giải thích ý trong ngữ cảnh, không chỉ dịch riêng từ."
+                },
+                {
+                  "jp": "しかし／つまり／～と思う／～のではないか",
+                  "meaning_vi": "Đối lập; tóm tắt; ý kiến.",
+                  "note_vi": "Theo dõi suy nghĩ của tác giả xuyên suốt đoạn."
+                },
+                {
+                  "jp": "必ず／絶対に／すべて",
+                  "meaning_vi": "Nhất định; tuyệt đối; tất cả.",
+                  "note_vi": "Chỉ loại khi mức độ khẳng định mạnh hơn bài, không loại tự động."
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "theory-reading-m6",
@@ -317,7 +502,34 @@
           ],
           "note": "Không mặc định câu hỏi cuối luôn hỏi ý chính hay đáp án luôn nằm ở đoạn cuối; làm theo câu hỏi thực tế.",
           "mondai": 6,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_groups": [
+            {
+              "title": "Ý chính và thay đổi quan điểm",
+              "rows": [
+                {
+                  "jp": "～のはなぜですか／筆者が言いたいことは何か",
+                  "meaning_vi": "Vì sao… / điều tác giả muốn nói là gì?",
+                  "note_vi": "Phân biệt câu hỏi cục bộ và ý toàn bài."
+                },
+                {
+                  "jp": "これ／このこと",
+                  "meaning_vi": "Điều này; việc này.",
+                  "note_vi": "Thay nội dung được chỉ tới vào câu rồi kiểm tra lại quan hệ nghĩa."
+                },
+                {
+                  "jp": "しかし／だが／もっとも",
+                  "meaning_vi": "Đối lập hoặc bổ sung điều kiện, tùy câu.",
+                  "note_vi": "Đọc cả hai phía, không tự bỏ phần trước từ nối."
+                },
+                {
+                  "jp": "つまり／要するに／～と思う／～ではないだろうか",
+                  "meaning_vi": "Tóm tắt; suy nghĩ; nhận định.",
+                  "note_vi": "Dùng để tìm ý kết luận, rồi kiểm tra căn cứ toàn bài."
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "theory-reading-m7",
@@ -345,7 +557,8 @@
           ],
           "note": "Có thể ưu tiên dạng này nếu bạn làm nhanh hơn, nhưng vẫn chừa thời gian cho các bài đọc khác. Không tự động loại từ như だれでも hay いつでも.",
           "mondai": 7,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_note": "Tài liệu hướng dẫn tra điều kiện, số liệu và ngoại lệ; không có bảng cụm từ riêng cho Mondai này."
         }
       ]
     },
@@ -372,31 +585,136 @@
             "Theo dõi đề xuất, việc đã làm, việc không cần làm và thay đổi quyết định.",
             "Nghe câu hỏi cuối rồi chọn hành động đáp ứng yêu cầu; không chọn chỉ vì xuất hiện đầu tiên."
           ],
-          "signals": [
-            [
-              "まず／最初に／先に",
-              "Trước hết, làm trước."
-            ],
-            [
-              "後で／最後に／後回し",
-              "Để sau, cuối cùng."
-            ],
-            [
-              "XてからY／Yの前にX",
-              "Làm X trước Y."
-            ],
-            [
-              "～なくてもいい／もう～てある",
-              "Không cần làm / đã được làm sẵn."
-            ],
-            [
-              "～なきゃ／～なくちゃ／～ないと",
-              "Khẩu ngữ diễn đạt việc cần/phải làm, tùy ngữ cảnh."
-            ]
-          ],
           "note": "いいよ／大丈夫 có thể nhận lời hoặc từ chối. Phải nghe cả tình huống và lượt đáp, không dùng làm từ khóa loại tự động.",
           "mondai": 1,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_groups": [
+            {
+              "title": "Thứ tự và mức độ khẩn cấp",
+              "rows": [
+                {
+                  "jp": "まず／最初に／はじめに／先に",
+                  "meaning_vi": "Trước hết; đầu tiên; làm trước.",
+                  "note_vi": "Nếu hỏi làm gì trước, theo dõi thứ tự thực tế, không theo thứ tự nhắc đến."
+                },
+                {
+                  "jp": "今すぐ／すぐに／急いで",
+                  "meaning_vi": "Ngay bây giờ; ngay; nhanh lên.",
+                  "note_vi": "Xác định việc nào được yêu cầu làm gấp và ai phải làm."
+                },
+                {
+                  "jp": "後で／最後に／～は後でいい／後回し",
+                  "meaning_vi": "Để sau; cuối cùng; việc đó làm sau cũng được.",
+                  "note_vi": "Việc được để sau không phải hành động đầu tiên."
+                },
+                {
+                  "jp": "XてからY／Xの後でY／XたらY／X、それからY／Yの前にX",
+                  "meaning_vi": "Trong cách dùng chỉ thứ tự: X trước, Y sau.",
+                  "note_vi": "～たら còn có cách dùng điều kiện/phát hiện; đọc cả ngữ cảnh."
+                }
+              ]
+            },
+            {
+              "title": "Yêu cầu, gợi ý và nhận làm",
+              "rows": [
+                {
+                  "jp": "悪いんだけど／すみませんが／申し訳ないんですが",
+                  "meaning_vi": "Xin lỗi nhưng…",
+                  "note_vi": "Thường mở đầu lời nhờ; nội dung cần làm nằm ở phần sau."
+                },
+                {
+                  "jp": "～て／～てくれない？／～ていただけますか／～てもらえる？",
+                  "meaning_vi": "Hãy làm… / làm giúp được không?",
+                  "note_vi": "Người nghe được nhờ làm. Hình thức phủ định くれない？ vẫn có thể là lời yêu cầu."
+                },
+                {
+                  "jp": "～てみたら／～たらどう",
+                  "meaning_vi": "Thử làm… xem sao / làm… thì thế nào?",
+                  "note_vi": "Lời gợi ý; cần nghe người kia có nhận lời hoặc đổi sang việc khác không."
+                },
+                {
+                  "jp": "～ましょうか／～ませんか",
+                  "meaning_vi": "Đề nghị làm / mời cùng làm.",
+                  "note_vi": "～ましょうか có thể là người nói đề nghị làm giúp; ～ませんか thường mời người nghe cùng làm, tùy tình huống."
+                },
+                {
+                  "jp": "～ておこうか／～ますよ",
+                  "meaning_vi": "Để tôi làm trước / tôi sẽ làm cho.",
+                  "note_vi": "Theo dõi chủ thể nhận làm; không gán cho người đang được hỏi nếu là người khác."
+                },
+                {
+                  "jp": "～なきゃ／～なくちゃ／～ないと",
+                  "meaning_vi": "Phải làm / nếu không làm thì…",
+                  "note_vi": "Khẩu ngữ có thể lược phần sau; xác định việc cần làm theo hội thoại."
+                },
+                {
+                  "jp": "～が要る／～が必要",
+                  "meaning_vi": "Cần có…",
+                  "note_vi": "Kiểm tra đồ vật hoặc việc cần chuẩn bị."
+                },
+                {
+                  "jp": "～たほうがいい",
+                  "meaning_vi": "Nên làm…",
+                  "note_vi": "Lời khuyên chưa chắc là quyết định cuối cùng."
+                }
+              ]
+            },
+            {
+              "title": "Dấu hiệu đồng ý",
+              "rows": [
+                {
+                  "jp": "うん／そうだね／わかった／いいね",
+                  "meaning_vi": "Ừ; đúng nhỉ; hiểu rồi; hay đấy.",
+                  "note_vi": "Có thể xác nhận đề xuất, nhưng phải nghe rõ đang đồng ý với việc nào."
+                },
+                {
+                  "jp": "頼むね／よろしく／お願い",
+                  "meaning_vi": "Nhờ nhé; trông cậy bạn; làm ơn nhé.",
+                  "note_vi": "Có thể chốt người kia nhận làm, tùy nội dung trước đó."
+                }
+              ]
+            },
+            {
+              "title": "Việc không cần làm, đã làm hoặc cần nghe tiếp",
+              "rows": [
+                {
+                  "jp": "～（は）いいよ",
+                  "meaning_vi": "Có thể là: việc đó không cần đâu.",
+                  "note_vi": "いいよ cũng có thể là đồng ý/cho phép; không tự động loại chỉ vì gặp cụm này."
+                },
+                {
+                  "jp": "要らない／必要がない",
+                  "meaning_vi": "Không cần.",
+                  "note_vi": "Loại hành động nếu đúng việc được nói là không cần và không bị thay đổi sau đó."
+                },
+                {
+                  "jp": "Vないほうがいい",
+                  "meaning_vi": "Không nên làm.",
+                  "note_vi": "Phân biệt không nên với không cần và cấm làm."
+                },
+                {
+                  "jp": "～なくてもいい／～なくてもかまいません",
+                  "meaning_vi": "Không làm cũng được.",
+                  "note_vi": "Không phải bắt buộc làm; cũng không có nghĩa là bị cấm."
+                },
+                {
+                  "jp": "もう～てある／もう～ている／昨日・さっき～た",
+                  "meaning_vi": "Đã làm sẵn / đã làm / đã làm hôm qua, lúc nãy.",
+                  "note_vi": "Kiểm tra thời và nghĩa động từ; ～ている tự nó không luôn có nghĩa đã hoàn thành."
+                },
+                {
+                  "jp": "うーん／あー／そうかな／それはどうかな",
+                  "meaning_vi": "Ừm; à; vậy sao; như thế có ổn không nhỉ.",
+                  "note_vi": "Có thể do dự hoặc phản biện; chưa đủ để chốt đồng ý hay từ chối."
+                },
+                {
+                  "jp": "それはちょっと…／大丈夫／そのまま（にして）",
+                  "meaning_vi": "Việc đó hơi… / ổn, không sao / cứ để nguyên.",
+                  "note_vi": "それはちょっと… thường từ chối gián tiếp; 大丈夫 phụ thuộc ngữ cảnh; そのまま có thể yêu cầu không thay đổi."
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "theory-listening-m2",
@@ -416,27 +734,81 @@
             "Vừa nghe vừa đối chiếu: điều nào được nêu, phủ định, điều chỉnh hoặc ưu tiên.",
             "Chọn thông tin trả lời đúng câu hỏi; phân biệt lý do chính với các lý do chỉ được nhắc thêm."
           ],
-          "signals": [
-            [
-              "どうして／なぜ",
-              "Hỏi nguyên nhân."
-            ],
-            [
-              "どんな／どの／いつ／どこ",
-              "Hỏi đặc điểm, lựa chọn, thời gian, nơi chốn."
-            ],
-            [
-              "でも／実は／それが",
-              "Chú ý phần đổi hướng hoặc giải thích tiếp."
-            ],
-            [
-              "何より／一番／もっとも",
-              "Có thể báo hiệu điều được ưu tiên."
-            ]
-          ],
           "note": "Không mặc định thứ tự lựa chọn trùng thứ tự hội thoại; ngữ pháp giải thích cũng không tự bảo đảm đó là đáp án.",
           "mondai": 2,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_groups": [
+            {
+              "title": "Xác định chính xác điều câu hỏi yêu cầu",
+              "rows": [
+                {
+                  "jp": "どうして／なんで／なぜ",
+                  "meaning_vi": "Tại sao?",
+                  "note_vi": "Tìm lý do của đúng sự việc, không lấy lý do của chuyện khác."
+                },
+                {
+                  "jp": "どう／どの／どんな／何",
+                  "meaning_vi": "Thế nào; cái nào; loại gì; gì?",
+                  "note_vi": "Theo dõi đặc điểm/phương án được hỏi; nghĩa cụ thể tùy câu."
+                },
+                {
+                  "jp": "どこ／いつ",
+                  "meaning_vi": "Ở đâu / khi nào?",
+                  "note_vi": "Tách nơi, mốc giờ ban đầu và mốc sau khi thay đổi."
+                },
+                {
+                  "jp": "一番いいのは／目的は／何だと言っていましたか",
+                  "meaning_vi": "Điều tốt nhất là gì / mục đích là gì / đã nói là gì?",
+                  "note_vi": "Giữ tiêu chí được hỏi trong suốt bài nghe."
+                }
+              ]
+            },
+            {
+              "title": "Chuyển ý hoặc giải thích thêm",
+              "rows": [
+                {
+                  "jp": "でも／しかし／ですが／けれども",
+                  "meaning_vi": "Nhưng; tuy nhiên.",
+                  "note_vi": "Ý phía sau có thể điều chỉnh ý trước; vẫn giữ bối cảnh cả hai vế."
+                },
+                {
+                  "jp": "実は／それが",
+                  "meaning_vi": "Thực ra / chuyện là…",
+                  "note_vi": "Chú ý thông tin bổ sung hoặc điều không như dự kiến."
+                }
+              ]
+            },
+            {
+              "title": "Lý do, mức ưu tiên và ý kiến cần chú ý",
+              "rows": [
+                {
+                  "jp": "から／ので／ため／～くて／んです",
+                  "meaning_vi": "Các cách có thể giải thích lý do.",
+                  "note_vi": "Không phải mọi ～ため đều chỉ nguyên nhân; ～くて có thể nối ý; んです còn giải thích tình huống."
+                },
+                {
+                  "jp": "何より／それより／もっとも",
+                  "meaning_vi": "Hơn hết / hơn điều đó / nhất hoặc tuy nhiên.",
+                  "note_vi": "もっとも có nhiều nghĩa; chỉ xem là ưu tiên khi cấu trúc và ngữ cảnh phù hợp."
+                },
+                {
+                  "jp": "そのうち",
+                  "meaning_vi": "Trong số đó; hoặc chẳng bao lâu nữa.",
+                  "note_vi": "Xác định nghĩa đang dùng, không coi đây luôn là từ chốt đáp án."
+                },
+                {
+                  "jp": "どうしても／なくてはならない",
+                  "meaning_vi": "Bằng mọi cách, nhất định / phải làm.",
+                  "note_vi": "Kiểm tra mức độ cần thiết và chủ thể."
+                },
+                {
+                  "jp": "のではないだろう（でしょうか）／んじゃない…",
+                  "meaning_vi": "Có thể nêu suy đoán, ý kiến hoặc hỏi xác nhận.",
+                  "note_vi": "Không tự hiểu mọi ない là phủ định nội dung; んじゃない phải nghe hết câu và ngữ điệu/ngữ cảnh."
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "theory-listening-m3",
@@ -456,23 +828,51 @@
             "Ghi ngắn chủ đề + nhận xét/ý định chính; đừng giữ mỗi chi tiết hoặc ví dụ đầu tiên.",
             "Sau bài nghe, nghe câu hỏi và lựa chọn rồi đối chiếu với mạch thông tin toàn bài."
           ],
-          "signals": [
-            [
-              "～をご紹介します",
-              "Sắp giới thiệu nội dung."
-            ],
-            [
-              "最近～が増えています",
-              "Nêu hiện tượng/xu hướng để mở chủ đề."
-            ],
-            [
-              "～を知っていますか／ご存じですか",
-              "Gợi chủ đề bằng điều người nghe có thể biết."
-            ]
-          ],
           "note": "Câu mở đầu giúp định hướng; nó chưa chắc chứa ý chính cuối cùng. Cần nghe tiếp lập luận và kết luận.",
           "mondai": 3,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_groups": [
+            {
+              "title": "Nhận diện chủ đề mở đầu",
+              "rows": [
+                {
+                  "jp": "最近、～が増えています／よく～ています",
+                  "meaning_vi": "Gần đây… tăng lên / thường đang làm, xảy ra…",
+                  "note_vi": "Định hướng hiện tượng được nói tới, rồi nghe tiếp đánh giá hoặc mục đích."
+                },
+                {
+                  "jp": "～（こと）があります／よく～（こと）があります",
+                  "meaning_vi": "Có / có khi, thường có việc…",
+                  "note_vi": "Cấu trúc nghĩa khác nhau tùy câu; dùng để nhận diện nội dung đang được giới thiệu."
+                },
+                {
+                  "jp": "～をご紹介します",
+                  "meaning_vi": "Xin giới thiệu…",
+                  "note_vi": "Nghe xem giới thiệu điều gì và đặc điểm/chủ trương chính là gì."
+                },
+                {
+                  "jp": "これは～です／ここは～です",
+                  "meaning_vi": "Đây là… / ở đây là…",
+                  "note_vi": "Xác định đối tượng hoặc địa điểm, không chỉ giữ lại tên riêng."
+                },
+                {
+                  "jp": "～を知っていますか／ご存じですか",
+                  "meaning_vi": "Bạn có biết… không?",
+                  "note_vi": "Lời mở vào chủ đề; thông điệp chính có thể xuất hiện sau đó."
+                }
+              ]
+            },
+            {
+              "title": "Chủ đề và thông điệp toàn bài",
+              "rows": [
+                {
+                  "jp": "何について話していますか",
+                  "meaning_vi": "Đang nói về điều gì?",
+                  "note_vi": "Chọn ý bao quát nội dung; không chỉ một ví dụ hoặc chi tiết mở bài."
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "theory-listening-m4",
@@ -492,27 +892,61 @@
             "Nghe các lựa chọn, kiểm tra lời nói có đúng tình huống, thời điểm và vai giao tiếp không.",
             "Xem chủ thể hành động trước khi chọn kính ngữ/khiêm nhường."
           ],
-          "signals": [
-            [
-              "～てもいいですか",
-              "Người nói xin phép làm."
-            ],
-            [
-              "～ましょうか",
-              "Người nói đề nghị làm giúp, tùy ngữ cảnh."
-            ],
-            [
-              "～てください／～てもらえますか",
-              "Nhờ người nghe thực hiện."
-            ],
-            [
-              "～させてください",
-              "Xin được phép làm."
-            ]
-          ],
           "note": "Phương án được đọc trong audio; không suy ra đáp án chỉ từ nét mặt hay một từ nghe giống tình huống.",
           "mondai": 4,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_groups": [
+            {
+              "title": "Hành động do người nói thực hiện",
+              "rows": [
+                {
+                  "jp": "～（さ）せてください／～（さ）せて",
+                  "meaning_vi": "Xin cho tôi làm…",
+                  "note_vi": "Xác định động từ gốc và ngữ cảnh xin phép; không nhầm với bắt người khác làm."
+                },
+                {
+                  "jp": "～てもいい（ですか）",
+                  "meaning_vi": "Làm… có được không?",
+                  "note_vi": "Người nói xin phép làm; không phải lời nhờ người nghe làm thay."
+                },
+                {
+                  "jp": "～ましょうか",
+                  "meaning_vi": "Để tôi làm giúp nhé? / cùng làm nhé?",
+                  "note_vi": "Phân biệt đề nghị giúp với đề nghị cùng làm theo tình huống."
+                }
+              ]
+            },
+            {
+              "title": "Hành động do người nghe thực hiện",
+              "rows": [
+                {
+                  "jp": "～てください",
+                  "meaning_vi": "Xin hãy làm…",
+                  "note_vi": "Người nghe được yêu cầu làm."
+                },
+                {
+                  "jp": "～てほしい",
+                  "meaning_vi": "Muốn người khác làm…",
+                  "note_vi": "Xác định người mà người nói mong thực hiện."
+                },
+                {
+                  "jp": "～たらどう（ですか）",
+                  "meaning_vi": "Làm… thì thế nào?",
+                  "note_vi": "Gợi ý/khuyên người nghe, không phải bản thân đã nhận làm."
+                }
+              ]
+            },
+            {
+              "title": "Vai giao tiếp và sắc thái",
+              "rows": [
+                {
+                  "jp": "尊敬語／謙譲語",
+                  "meaning_vi": "Kính ngữ / khiêm nhường ngữ.",
+                  "note_vi": "Xác định ai thực hiện hành động và quan hệ giao tiếp; không chọn chỉ vì câu lịch sự hơn."
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "theory-listening-m5",
@@ -533,27 +967,111 @@
             "Đối chiếu vai người nói/người nghe; không dùng kính ngữ nâng bản thân khi ngữ cảnh không phù hợp.",
             "Nếu lỡ một câu, chọn theo căn cứ còn nhớ rồi tập trung câu kế tiếp, không cố dịch lại câu cũ."
           ],
-          "signals": [
-            [
-              "～ている → ～てる／～ておく → ～とく",
-              "Các dạng rút gọn thường gặp trong lời nói."
-            ],
-            [
-              "～てしまう → ～ちゃう／～でしまう → ～じゃう",
-              "Dạng rút gọn diễn đạt hoàn thành/lỡ làm."
-            ],
-            [
-              "～なければ → ～なきゃ／～なくては → ～なくちゃ",
-              "Dạng rút gọn, thường đi với ý phải làm."
-            ],
-            [
-              "その日はちょっと…／せっかくですが…",
-              "Có thể mở lời từ chối lịch sự, tùy ngữ cảnh."
-            ]
-          ],
           "note": "Không loại chỉ vì lặp từ hoặc bắt đầu bằng はい; phải kiểm tra toàn bộ lời đáp. Thời gian chờ phụ thuộc audio, không đặt mốc cố định.",
           "mondai": 5,
-          "official_reference": "jlpt-n3-format"
+          "official_reference": "jlpt-n3-format",
+          "phrase_groups": [
+            {
+              "title": "Từ để hỏi và ý định ở cuối câu",
+              "rows": [
+                {
+                  "jp": "いつ／どこ／だれ／どうして／どのくらい",
+                  "meaning_vi": "Khi nào / ở đâu / ai / vì sao / bao lâu, bao nhiêu?",
+                  "note_vi": "Lời đáp cần giải quyết điều được hỏi; không loại chỉ vì mở đầu bằng はい nếu phần sau trả lời phù hợp."
+                },
+                {
+                  "jp": "～ませんか",
+                  "meaning_vi": "Lời mời cùng làm.",
+                  "note_vi": "Chọn nhận lời hoặc từ chối phù hợp, không dịch máy móc thành không làm."
+                },
+                {
+                  "jp": "～てください",
+                  "meaning_vi": "Lời yêu cầu.",
+                  "note_vi": "Lời đáp cần phù hợp việc được nhờ và vai người nghe."
+                },
+                {
+                  "jp": "～てもいいですか",
+                  "meaning_vi": "Xin phép.",
+                  "note_vi": "Phân biệt đồng ý/không đồng ý cho phép với tự nhận làm."
+                },
+                {
+                  "jp": "～たほうがいいですよ",
+                  "meaning_vi": "Lời khuyên.",
+                  "note_vi": "Đối đáp theo nội dung lời khuyên và tình huống."
+                }
+              ]
+            },
+            {
+              "title": "Nhận diện dạng nói rút gọn",
+              "rows": [
+                {
+                  "jp": "～ている → ～てる",
+                  "meaning_vi": "Đang… / trạng thái…",
+                  "note_vi": "Hiểu nghĩa động từ và ngữ cảnh; không luôn là đang làm."
+                },
+                {
+                  "jp": "～ておく → ～とく",
+                  "meaning_vi": "Làm trước / giữ trạng thái.",
+                  "note_vi": "Có thể liên quan việc chuẩn bị hoặc để nguyên."
+                },
+                {
+                  "jp": "～てしまう → ～ちゃう／～でしまう → ～じゃう",
+                  "meaning_vi": "Hoàn thành / lỡ làm.",
+                  "note_vi": "Nghe sắc thái tiếc nuối hay hoàn thành theo tình huống."
+                },
+                {
+                  "jp": "～なければ → ～なきゃ／～なくては → ～なくちゃ",
+                  "meaning_vi": "Dạng rút gọn, thường dùng khi nói phải làm.",
+                  "note_vi": "Phần ならない／いけない có thể bị lược trong khẩu ngữ."
+                }
+              ]
+            },
+            {
+              "title": "Từ chối lịch sự và phản hồi đồng cảm",
+              "rows": [
+                {
+                  "jp": "すみません、ちょっと…",
+                  "meaning_vi": "Xin lỗi, hơi…",
+                  "note_vi": "Có thể là từ chối gián tiếp; nghe lời mời/yêu cầu phía trước."
+                },
+                {
+                  "jp": "その日はちょっと用事があって…",
+                  "meaning_vi": "Hôm đó tôi có chút việc bận nên…",
+                  "note_vi": "Thường giải thích không thể nhận lời trong ngày được mời."
+                },
+                {
+                  "jp": "せっかくですが…",
+                  "meaning_vi": "Rất cảm ơn nhã ý nhưng…",
+                  "note_vi": "Thường mở lời từ chối lịch sự; nghe phần tiếp theo."
+                },
+                {
+                  "jp": "暑いなあ／電車が遅れてるね",
+                  "meaning_vi": "Nóng quá nhỉ / tàu đang chậm nhỉ.",
+                  "note_vi": "Nhận diện lời than/nhận xét để chọn cách đáp phù hợp."
+                },
+                {
+                  "jp": "ほんとだね／困ったね",
+                  "meaning_vi": "Thật vậy nhỉ / rắc rối thật đấy.",
+                  "note_vi": "Có thể đồng cảm với lời than; vẫn kiểm tra nội dung trước đó."
+                }
+              ]
+            },
+            {
+              "title": "Kiểm tra kính ngữ và bẫy lặp từ",
+              "rows": [
+                {
+                  "jp": "尊敬語／謙譲語",
+                  "meaning_vi": "Kính ngữ / khiêm nhường ngữ.",
+                  "note_vi": "Xác định chủ thể: nếu đang nói về thầy/cô, lời đáp có thể tiếp tục dùng kính ngữ cho thầy/cô; không tự đổi thành hành động bản thân."
+                },
+                {
+                  "jp": "同じ言葉",
+                  "meaning_vi": "Từ giống/lặp lại.",
+                  "note_vi": "Lặp từ không làm đáp án tự đúng hoặc tự sai; điều quyết định là lời đáp có phù hợp ý định và tình huống không."
+                }
+              ]
+            }
+          ]
         }
       ]
     }

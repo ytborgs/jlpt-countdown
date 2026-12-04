@@ -39,3 +39,37 @@ for c in cards:
     assert '#'+c['id'] in parser.links
 assert 'source_printed' not in json.dumps(data)
 print('test-final-review-theory PASS: 12 theory cards, 5 sources, reading 4–7/listening 1–5, no exercises')
+
+# Each phrase row renders all three fields; ambiguous signals require context notes.
+phrase_groups = [g for c in cards for g in c.get('phrase_groups', [])]
+phrase_rows = [r for g in phrase_groups for r in g['rows']]
+assert len(phrase_groups) == 26
+assert len(phrase_rows) == 103
+for g in phrase_groups:
+    assert g['title'] and g['rows']
+    for row in g['rows']:
+        assert set(row) == {'jp','meaning_vi','note_vi'}
+        assert all(isinstance(v,str) and v.strip() for v in row.values())
+class Tables(HTMLParser):
+    def __init__(self):
+        super().__init__();self.cells=[];self.current=None;self.text=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='td' and a.get('data-label') in ['Cụm từ','Nghĩa','Lưu ý']:
+            self.current=a['data-label'];self.text=[]
+    def handle_data(self,data):
+        if self.current:self.text.append(data)
+    def handle_endtag(self,tag):
+        if tag=='td' and self.current:
+            self.cells.append((self.current,''.join(self.text)));self.current=None
+parsed=Tables();parsed.feed((root/'exam-final-review.html').read_text())
+expected=[]
+for r in phrase_rows:expected += [('Cụm từ',r['jp']),('Nghĩa',r['meaning_vi']),('Lưu ý',r['note_vi'])]
+assert parsed.cells == expected, 'missing, escaped incorrectly or reordered phrase fields'
+byid = {c['id']:c for c in cards}
+m1 = ' '.join(r['jp'] for g in byid['theory-listening-m1']['phrase_groups'] for r in g['rows'])
+for phrase in ['はじめに','今すぐ','後回し','申し訳ないんですが','てくれない','たらどう','ておこうか','必要','頼むね','なくてもかまいません','そうかな','そのまま']:
+    assert phrase in m1, phrase
+assert byid['theory-reading-m7'].get('phrase_note')
+assert not byid['theory-reading-m7'].get('phrase_groups'), 'do not invent a source phrase table'
+print('test-mondai-phrase-tables PASS: 26 groups, 103 rows, all three columns and context notes')
