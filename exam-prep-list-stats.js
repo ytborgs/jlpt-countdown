@@ -1,6 +1,6 @@
 /** Shared pre-exam list filters and historical statistics. */
 const releaseMatch = import.meta.url.match(/[?&]v=(\d+)/);
-const DATA_V = releaseMatch?.[1] || '75';
+const DATA_V = releaseMatch?.[1] || '76';
 
 export const matchesExamFilter = (mode, priority, known) =>
   mode === 'trong-diem' ? priority : mode === 'unknown' ? !known :

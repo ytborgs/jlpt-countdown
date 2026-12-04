@@ -26,6 +26,10 @@ const studyFiles = [
   'study-render.js',
   'study-flash.js',
   'study-storage.js',
+  'mock.js',
+  'mock-core.js',
+  'mock-render.js',
+  'mock-listening.js',
 ];
 for (const file of studyFiles) {
   const text = read(file);
@@ -51,7 +55,7 @@ if (!html.includes(`study.css?v=${RELEASE}`)) errors.push(`study.html missing st
 if (!html.includes(`release: '${RELEASE}'`)) errors.push('study.html boot release mismatch');
 
 const sw = read('sw.js');
-for (const file of ['index.html', 'settings.html', 'profile.html', 'grammar.html', 'study.html', 'exam-kanji-day-1.html', 'exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam-vocab-day-2-quiz.html', 'exam-synonym-day-3.html', 'exam-usage-day-3.html', 'exam-synonym-day-3-quiz.html']) {
+for (const file of ['index.html', 'settings.html', 'profile.html', 'grammar.html', 'study.html', 'exam-kanji-day-1.html', 'exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam-vocab-day-2-quiz.html', 'exam-synonym-day-3.html', 'exam-usage-day-3.html', 'exam-synonym-day-3-quiz.html', 'mock.html', 'mock-listening.html']) {
   const page = read(file);
   for (const asset of ['theme.js', 'theme.css']) {
     if (!page.includes(`${asset}?v=${RELEASE}`)) errors.push(`${file}: theme release mismatch for ${asset}`);
@@ -61,6 +65,16 @@ for (const asset of ['theme.js', 'theme.css', 'settings.css']) {
   if (!sw.includes(`${asset}?v=\${RELEASE}`)) errors.push(`sw.js missing versioned ${asset}`);
 }
 if (!sw.includes(`const RELEASE = '${RELEASE}'`)) errors.push('sw.js RELEASE mismatch');
+for (const page of ['mock.html', 'mock-listening.html']) {
+  const text = read(page);
+  for (const asset of ['mock.css', page === 'mock.html' ? 'mock.js' : 'mock-listening.js']) {
+    if (!text.includes(`${asset}?v=${RELEASE}`)) errors.push(`${page}: ${asset} release mismatch`);
+    if (!sw.includes(`${asset}?v=\${RELEASE}`)) errors.push(`sw.js missing versioned ${asset}`);
+  }
+}
+for (const file of ['mock-core.js', 'mock-render.js']) {
+  if (!sw.includes(`${file}?v=\${RELEASE}`)) errors.push(`sw.js missing versioned ${file}`);
+}
 for (const name of ['study.js', 'study-render.js', 'study-storage.js', 'study-session.js', 'study-flash.js', 'grammar.js']) {
   if (!sw.includes(`${name}?v=\${RELEASE}`) && !sw.includes(`${name}?v=${RELEASE}`)) {
     errors.push(`sw.js ASSETS missing versioned ${name}`);
