@@ -136,6 +136,7 @@ def render_review_tips() -> dict[str, str]:
 
 TIP_CARD_CSS = """
 /* Section headings toggle the entire content while preserving anchor IDs. */
+.exam-compact-review main section.block[id], .exam-compact-review .review-tip-card[id] { scroll-margin-top:calc(var(--review-header-height, 120px) + 12px); }
 .review-section > .review-section-title { display:flex; align-items:center; gap:12px; cursor:pointer; list-style:none; min-height:48px; border-bottom:1px solid var(--line); padding:8px 0; }
 .review-section-title::-webkit-details-marker { display:none; }
 .review-section > .review-section-title::after { content:"＋"; margin-left:auto; color:var(--accent); flex:none; }
@@ -238,7 +239,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-2">
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-3">
   <script type="module" src="./exam-final-review.js?v={rel}-sections-1"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">

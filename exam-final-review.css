@@ -126,6 +126,7 @@ body {
 
 
 /* Section headings toggle the entire content while preserving anchor IDs. */
+.exam-compact-review main section.block[id], .exam-compact-review .review-tip-card[id] { scroll-margin-top:calc(var(--review-header-height, 120px) + 12px); }
 .review-section > .review-section-title { display:flex; align-items:center; gap:12px; cursor:pointer; list-style:none; min-height:48px; border-bottom:1px solid var(--line); padding:8px 0; }
 .review-section-title::-webkit-details-marker { display:none; }
 .review-section > .review-section-title::after { content:"＋"; margin-left:auto; color:var(--accent); flex:none; }
