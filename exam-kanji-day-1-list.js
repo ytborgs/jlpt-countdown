@@ -1,5 +1,5 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=76';
-import { attachExamPrepStats } from './exam-prep-list-stats.js?v=76';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=77';
+import { attachExamPrepStats } from './exam-prep-list-stats.js?v=77';
 
 const topicId = 'exam-kanji-day-1-list';
 const entries = [...document.querySelectorAll('main .entry')];
