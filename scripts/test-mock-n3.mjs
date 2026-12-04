@@ -217,3 +217,16 @@ for (const q of flat.questions.filter(x => x.mondai !== 'R7')) {
   assert.ok(!/knowledge_source|jlpt-n3-20/.test(done), `${q.id}: source note shown to learner`);
 }
 console.log(`test-mock-n3 PASS (${Object.values(EXPECT).join('+')} written, ${audioSeen.size} listening)`);
+
+const revised = core.flatten(load('mock-n3-01')).questions;
+const findQ = id => revised.find(q => q.id === id);
+assert.equal(findQ('mock01-g1-07').stem_jp.replace('（　）',findQ('mock01-g1-07').choices[1].text_jp),'来月から、会社の近くに引っ越すことにした。');
+for (const name of Object.keys(EXPECT)) for (const q of core.flatten(load(name)).questions.filter(q=>q.mondai==='G2')) {
+  const byKey = Object.fromEntries(q.choices.map(c=>[c.key,c.text_jp]));
+  assert.equal(q.stem_jp.replace('＿＿ ＿＿ ★ ＿＿',q.correct_order.map(k=>byKey[k]).join('')),q.completed_jp,q.id);
+}
+for (const it of load('mock-n3-01-listening').items.filter(i=>i.accepted_answers)) {
+  assert.ok(it.accepted_answers.includes(it.correct_answer));
+  assert.equal(it.choice_analyses.filter(a=>a.status==='accepted').length,it.accepted_answers.length-1);
+  for (const k of it.accepted_answers) assert.ok(it.choices.some(c=>c.key===k));
+}

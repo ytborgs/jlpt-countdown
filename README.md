@@ -398,3 +398,5 @@ Release 75: Tổng ôn dùng chữ Nhật 28px trên mobile và lặp lại nguy
 Release 75: giải thích nhanh ưu tiên lý do ngôn ngữ, bỏ ghi chú nguồn khỏi nội dung học; giữ metadata gốc.
 
 Release 76: thêm nhóm **Thi mô phỏng JLPT N3** (Mock Test 01, Mini Mock 01, Luyện nghe mô phỏng) trong Ôn tủ; không thay đổi dữ liệu hay tiến độ của các bộ hiện có.
+
+Release 77: hiệu chỉnh ngữ pháp, cách dùng từ, phương án nhiễu và furigana trong đề mô phỏng. Hai câu nghe chấp nhận phản hồi tự nhiên thay thế; giữ audio, ID, dữ liệu tiến độ, và trạng thái self_checked.
