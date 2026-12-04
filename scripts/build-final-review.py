@@ -176,6 +176,8 @@ TIP_CARD_CSS = """
 .review-phrase-table th:nth-child(2) { width:24%; }
 @media screen and (max-width:600px) {
   .review-phrase-table, .review-phrase-table tbody { display:block; }
+  /* A block table needs a block caption too; table-caption otherwise creates a narrow anonymous table. */
+  .review-phrase-table caption { display:block; width:100%; min-width:0; max-width:100%; white-space:normal; word-break:normal; overflow-wrap:normal; line-height:1.5; }
   .review-phrase-table thead { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
   .review-phrase-table tr { display:block; border:1px solid var(--line); border-radius:10px; margin:8px 0; padding:8px 10px; }
   .review-phrase-table td { display:block; border:0; padding:4px 0; font-size:16px; }
@@ -330,7 +332,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-6">
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-7">
   <script type="module" src="./exam-final-review.js?v={rel}-sections-2"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">

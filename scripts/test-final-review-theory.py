@@ -73,3 +73,10 @@ for phrase in ['はじめに','今すぐ','後回し','申し訳ないんです�
 assert byid['theory-reading-m7'].get('phrase_note')
 assert not byid['theory-reading-m7'].get('phrase_groups'), 'do not invent a source phrase table'
 print('test-mondai-phrase-tables PASS: 26 groups, 103 rows, all three columns and context notes')
+
+# The mobile block-table layout must also reset the caption's table-caption role.
+css = (root / 'exam-final-review.css').read_text()
+mobile = css.split('@media screen and (max-width:600px) {')[1].split('\n}')[0]
+assert '.review-phrase-table caption { display:block; width:100%;' in mobile
+assert 'word-break:normal; overflow-wrap:normal;' in mobile
+print('test-mobile-phrase-caption PASS: full-width block caption in mobile media only')
