@@ -87,7 +87,7 @@ Thứ tự danh mục: **Tổng ôn trước giờ thi → Ngày 1 Kanji → Ng�
 
 Các trang tài liệu tĩnh dùng header gọn: tiêu đề và nút luyện tập ở hàng trên; bộ lọc cùng menu **Đi tới** ở dưới. Mô tả và cách xác định trọng điểm nằm trong **Thông tin** (nhấn để mở, nhấn ngoài hoặc Escape để đóng). Tiến độ/Đã nhớ và cỡ chữ thẻ học giữ nguyên.
 
-Trang **Tổng ôn trước giờ thi** bổ sung 16 thẻ mẹo trong 5 nhóm: cụm từ, 6 dạng câu hỏi đọc hiểu, tìm căn cứ/điều kiện, chức năng lời nói khi nghe và bài ★. Nhấn từng thẻ để mở ví dụ; bài ★ có phần xem thứ tự riêng. Đây là nội dung ôn tập đã biên tập, ví dụ tự luyện không phải câu hỏi JLPT gốc. Nguồn và trang đối chiếu lưu tại `scripts/data/final-review-tips.json`; không tải ảnh/PDF nguồn lên website. Không đổi 43 câu luyện hay khóa tiến độ.
+Trang **Tổng ôn trước giờ thi** có 24 thẻ mẹo trong 7 nhóm: kế hoạch giữ điểm, cụm từ, kiểm tra ngữ pháp, 6 dạng câu hỏi đọc hiểu, tìm căn cứ/điều kiện, chức năng và cách xử lý bài nghe, bài ★. Menu **Đi tới** đánh số 0–8 khớp tiêu đề. Chạm tiêu đề để thu gọn/mở toàn bộ mục; chọn menu tự mở mục đang thu gọn. Mục 0 phân biệt ngưỡng 95/180 và 19/60 mỗi phần với số câu đúng; mốc chia thời gian chỉ là gợi ý, có liên kết nguồn JLPT. Nhấn từng thẻ để mở ví dụ; bài ★ có phần xem thứ tự riêng. Đây là nội dung ôn tập đã biên tập, ví dụ tự luyện không phải câu hỏi JLPT gốc. Nguồn và trang đối chiếu lưu tại `scripts/data/final-review-tips.json`; không tải ảnh/PDF nguồn lên website. Không đổi 43 câu luyện hay khóa tiến độ.
 
 Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; danh sách tĩnh không cộng vào count topic practice (các bộ MCQ ngày 1–3 vẫn nằm trong `topics.json`).
 

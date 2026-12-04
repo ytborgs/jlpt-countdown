@@ -24,6 +24,26 @@
       "id": "jpf-language-functions",
       "url": "https://marugoto.jpf.go.jp/assets/docs/teacher/resource/elementary1_c/elementary1_competences_teachers_notes.pdf",
       "scope": "Phân biệt yêu cầu giúp đỡ, đề nghị giúp và việc học theo cụm/ngữ cảnh."
+    },
+    {
+      "id": "jlpt-results",
+      "url": "https://www.jlpt.jp/e/guideline/results.html",
+      "scope": "Ngưỡng đạt tổng và từng phần tính điểm N3."
+    },
+    {
+      "id": "jlpt-scaled",
+      "url": "https://www.jlpt.jp/e/about/points.html",
+      "scope": "Điểm quy đổi không phải phép đếm câu đúng."
+    },
+    {
+      "id": "jlpt-sections",
+      "url": "https://www.jlpt.jp/e/guideline/testsections.html",
+      "scope": "Thời lượng và mục tiêu dạng bài; cách chia phút là gợi ý tự luyện."
+    },
+    {
+      "id": "jlpt-samples",
+      "url": "https://www.jlpt.jp/e/samples/sampleindex.html",
+      "scope": "Định dạng bài mẫu chính thức; không sao chép câu hỏi."
     }
   ],
   "editorial_policy": {
@@ -37,6 +57,84 @@
     ]
   },
   "groups": [
+    {
+      "id": "exam-strategy",
+      "title": "Ưu tiên sát ngày thi",
+      "cards": [
+        {
+          "id": "tip-strategy-scores",
+          "title": "Giữ cả ba phần, đừng chỉ nhắm tổng điểm",
+          "summary": "N3: tổng từ 95/180; kiến thức ngôn ngữ, đọc hiểu và nghe hiểu đều phải từ 19/60.",
+          "source_pages": [],
+          "content_origin": "editorial_study_supplement",
+          "basis": "Official format where referenced; strategies and examples are editorial advice, not official scoring guarantees.",
+          "reference_ids": [
+            "jlpt-results",
+            "jlpt-scaled"
+          ],
+          "steps": [
+            "Từ vựng và ngữ pháp gộp thành một phần tính điểm. Đọc hiểu và nghe hiểu là hai phần riêng, mỗi phần tối đa 60 điểm.",
+            "Dành một lượt ôn cho phần yếu nhất; không dùng điểm từ vựng cao để bù một phần dưới ngưỡng.",
+            "Không tự suy ra “đúng bao nhiêu câu là chắc qua”: JLPT dùng điểm quy đổi."
+          ],
+          "note": "Đây là điều kiện đạt, không phải cam kết đỗ hay tỷ lệ câu đúng tối thiểu."
+        },
+        {
+          "id": "tip-strategy-time",
+          "title": "Chừa thời gian cho đọc hiểu",
+          "summary": "Ba phần thi N3: từ vựng 30 phút; ngữ pháp + đọc 70 phút; nghe khoảng 40 phút.",
+          "source_pages": [],
+          "content_origin": "editorial_study_supplement",
+          "basis": "Official format where referenced; strategies and examples are editorial advice, not official scoring guarantees.",
+          "reference_ids": [
+            "jlpt-sections",
+            "jlpt-results"
+          ],
+          "steps": [
+            "Trong 70 phút ngữ pháp + đọc, có thể thử mốc tự luyện: khoảng 25 phút ngữ pháp, 40 phút đọc và 5 phút kiểm tra. Điều chỉnh theo tốc độ thật của bạn.",
+            "Câu từ vựng/ngữ pháp chưa có hướng sau khoảng 45–60 giây: loại phương án chắc sai, chọn tạm, ghi số câu để quay lại trong cùng buổi nếu còn giờ.",
+            "Không dành hết 70 phút cho ngữ pháp: đọc hiểu có ngưỡng điểm riêng. Không quay lại đề của buổi thi đã kết thúc."
+          ],
+          "note": "Mốc 25/40/5 và 45–60 giây là gợi ý luyện tập, không phải thời gian bắt buộc của JLPT; phần nghe chạy theo audio."
+        },
+        {
+          "id": "tip-strategy-sheet",
+          "title": "Đừng mất điểm vì lệch ô trả lời",
+          "summary": "Mỗi lần chuyển trang hoặc bỏ qua câu, kiểm tra lại số câu trên phiếu.",
+          "source_pages": [],
+          "content_origin": "editorial_study_supplement",
+          "basis": "Official format where referenced; strategies and examples are editorial advice, not official scoring guarantees.",
+          "reference_ids": [
+            "jlpt-samples"
+          ],
+          "steps": [
+            "Đọc kỹ câu hỏi đang yêu cầu đúng, không đúng, lý do hay việc cần làm trước.",
+            "Tô đáp án theo số câu; khi sửa, tẩy sạch lựa chọn cũ và chỉ để một lựa chọn cuối cùng.",
+            "Trước khi hết mỗi buổi, rà câu bỏ trống và lệch số. Câu chưa chắc: loại phương án thiếu căn cứ rồi chọn phương án hợp lý nhất."
+          ],
+          "note": "Làm theo hướng dẫn trên đề và của giám thị. Không tin quy luật vị trí đáp án hay “câu dài nhất luôn đúng”."
+        },
+        {
+          "id": "tip-strategy-weakest",
+          "title": "Ôn phần yếu theo lỗi, không mở thêm cả bộ mới",
+          "summary": "Một vòng ngắn có sửa lỗi hữu ích hơn đọc lại toàn bộ mà không tự nhớ.",
+          "source_pages": [],
+          "content_origin": "editorial_study_supplement",
+          "basis": "Official format where referenced; strategies and examples are editorial advice, not official scoring guarantees.",
+          "reference_ids": [
+            "jlpt-results",
+            "jlpt-samples"
+          ],
+          "steps": [
+            "Từ vựng/ngữ pháp: tự nhớ trước khi xem, làm lại câu sai và đọc vì sao từng phương án không phù hợp.",
+            "Đọc hiểu: luyện một đoạn ngắn và một bài tìm thông tin; chỉ ra câu làm căn cứ cho từng đáp án.",
+            "Nghe: làm một cụm câu theo audio; xem transcript sau khi trả lời, xác định mình bỏ lỡ phủ định, chủ thể, thứ tự hay quyết định.",
+            "Lượt cuối: xem lại lỗi cá nhân và các mục chưa thuộc; đừng cố học toàn bộ từ mới sát giờ thi."
+          ],
+          "note": "Đây là kế hoạch tự ôn. Không có mẹo nào bảo đảm tránh điểm liệt nếu bỏ một phần thi."
+        }
+      ]
+    },
     {
       "id": "collocations",
       "title": "Học cụm từ để chọn cách dùng đúng",
@@ -421,6 +519,58 @@
             ]
           ],
           "note": "～たら cũng có thể là điều kiện; ～ない cũng có thể là phủ định. Chức năng gợi ý/lời mời phải được xác định từ cả câu và tình huống. 即時応答 của N3 là 問題5 với 3 lựa chọn trả lời."
+        },
+        {
+          "id": "tip-listening-map",
+          "title": "Nghe đúng mục tiêu của từng dạng",
+          "summary": "N3 có 5 dạng nghe: nhiệm vụ, điểm chính, khái quát, phát ngôn và ứng đáp.",
+          "source_pages": [],
+          "content_origin": "editorial_study_supplement",
+          "basis": "Official format where referenced; strategies and examples are editorial advice, not official scoring guarantees.",
+          "reference_ids": [
+            "jlpt-sections",
+            "jlpt-samples"
+          ],
+          "signals": [
+            [
+              "課題理解",
+              "Hỏi việc phải làm: theo dõi ai làm gì, trước/sau, điều kiện và quyết định cuối."
+            ],
+            [
+              "ポイント理解",
+              "Giữ đúng thông tin câu hỏi cần tìm: lý do, thời gian, đặc điểm…"
+            ],
+            [
+              "概要理解",
+              "Nghe chủ đề, ý kiến hoặc mục đích chung; không giữ mỗi chi tiết đầu."
+            ],
+            [
+              "発話表現",
+              "Nhìn tình huống/hình: xác định vai người nói và câu nói phù hợp."
+            ],
+            [
+              "即時応答",
+              "Chọn lời đáp phù hợp ý định và quan hệ giao tiếp; không chọn chỉ vì nghe lặp lại một từ."
+            ]
+          ],
+          "note": "Chỉ đọc trước câu hỏi/lựa chọn khi đề có in và hướng dẫn cho phép. Không phải dạng nghe nào cũng có lựa chọn trên giấy."
+        },
+        {
+          "id": "tip-listening-recover",
+          "title": "Lỡ một câu: chuyển sang câu tiếp theo",
+          "summary": "Không để một câu không nghe được kéo theo mất nhiều câu phía sau.",
+          "source_pages": [],
+          "content_origin": "editorial_study_supplement",
+          "basis": "Official format where referenced; strategies and examples are editorial advice, not official scoring guarantees.",
+          "reference_ids": [
+            "jlpt-samples"
+          ],
+          "steps": [
+            "Khi có thời gian đọc trước: xác định thông tin phải nghe; ghi ngắn người / việc / giờ nếu cần.",
+            "Nghe hết phần liên quan: phương án được đề xuất ban đầu có thể đã bị từ chối hoặc thay đổi.",
+            "Nếu đã lỡ: chọn theo căn cứ còn nhớ, rồi tập trung câu tiếp. Đừng cố dịch lại câu cũ trong lúc audio mới đang chạy."
+          ],
+          "note": "Không có dấu hiệu như một cao độ giọng hoặc một từ cuối câu luôn cho biết đáp án. Cần hiểu cả lượt thoại."
         }
       ]
     },
@@ -521,6 +671,68 @@
             ]
           ],
           "note": "Dạng nối phải phù hợp với ý câu, thời gian và chủ thể. Việc nhận ra một mẫu quen thuộc không thay thế bước đọc lại toàn bộ câu."
+        }
+      ]
+    },
+    {
+      "id": "grammar-checks",
+      "title": "Hai bước kiểm tra dễ bỏ sót",
+      "cards": [
+        {
+          "id": "tip-grammar-negation",
+          "title": "Đọc hết phủ định trước khi chọn",
+          "summary": "なくてもいい khác なければならない; わけではない khác わけがない.",
+          "source_pages": [],
+          "content_origin": "editorial_study_supplement",
+          "basis": "Official format where referenced; strategies and examples are editorial advice, not official scoring guarantees.",
+          "reference_ids": [
+            "jlpt-samples"
+          ],
+          "signals": [
+            [
+              "～なくてもいい",
+              "Không cần làm, không có nghĩa là bị cấm."
+            ],
+            [
+              "～なければならない／～なくてはいけない",
+              "Phải làm."
+            ],
+            [
+              "～てはいけない",
+              "Không được làm."
+            ],
+            [
+              "～とは限らない／～わけではない",
+              "Không hẳn / không phải lúc nào cũng vậy."
+            ],
+            [
+              "～わけがない",
+              "Không thể nào, xét theo suy luận/ngữ cảnh."
+            ]
+          ],
+          "example": {
+            "jp": "全部覚える必要はありません。大切なところだけ確認してください。",
+            "vi": "Không cần nhớ hết. Hãy chỉ kiểm tra những chỗ quan trọng.",
+            "explanation": "Không được đổi “không cần nhớ hết” thành “không được nhớ” hoặc “không cần học gì”."
+          },
+          "note": "Đối chiếu mức độ khẳng định với câu gốc. Từ như 必ず／全部／だけ không tự động là phương án sai."
+        },
+        {
+          "id": "tip-grammar-passage",
+          "title": "Điền ngữ pháp đoạn văn: nối với câu trước và sau",
+          "summary": "Một lựa chọn đúng cấu trúc trong riêng câu vẫn có thể sai với cả đoạn.",
+          "source_pages": [],
+          "content_origin": "editorial_study_supplement",
+          "basis": "Official format where referenced; strategies and examples are editorial advice, not official scoring guarantees.",
+          "reference_ids": [
+            "jlpt-samples"
+          ],
+          "steps": [
+            "Trước khi xem lựa chọn: xác định chủ đề, người nói, mốc thời gian và quan hệ với câu trước.",
+            "Kiểm tra từ nối: bổ sung, đối lập, nguyên nhân, kết luận; tìm xem từ chỉ định nói tới gì.",
+            "Điền phương án rồi đọc liền câu trước → câu có chỗ trống → câu sau. Chọn cách nối giữ được chủ thể, thời và ý của đoạn."
+          ],
+          "note": "Không chọn theo một từ khóa riêng lẻ. Bài ★ cũng phải ghép cả câu, không chỉ tìm một cặp từ đi cùng."
         }
       ]
     }

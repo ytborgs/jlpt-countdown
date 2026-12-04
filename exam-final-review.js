@@ -72,3 +72,30 @@ window.addEventListener('pageshow', restore);
 window.addEventListener('storage', ev => {
   if (ev.key === KNOWN_KEY || ev.key === null) restore();
 });
+// Numbered section navigation: open the destination before the browser scrolls.
+function openReviewTarget(hash) {
+  if (!hash || !hash.startsWith('#')) return null;
+  let id;
+  try { id = decodeURIComponent(hash.slice(1)); } catch { return null; }
+  const target = document.getElementById(id);
+  if (!target) return null;
+  const own = target.querySelector(':scope > .review-section');
+  if (own) own.open = true;
+  for (let parent = target.parentElement; parent; parent = parent.parentElement) {
+    if (parent.tagName === 'DETAILS') parent.open = true;
+  }
+  return target;
+}
+function revealReviewHash() {
+  const target = openReviewTarget(window.location.hash);
+  if (target) requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+}
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link) openReviewTarget(link.getAttribute('href'));
+});
+document.addEventListener('change', event => {
+  if (event.target.matches('.review-jump-label select')) openReviewTarget(event.target.value);
+}, true);
+window.addEventListener('hashchange', revealReviewHash);
+revealReviewHash();

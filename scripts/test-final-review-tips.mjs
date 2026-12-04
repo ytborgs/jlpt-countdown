@@ -8,9 +8,9 @@ const html = read('exam-final-review.html');
 assert.equal(doc.answer_source, 'linguistic');
 assert.notEqual(doc.review_status, 'verified');
 assert.equal(doc.source_document.file_published, false);
-assert.equal(doc.groups.length, 5);
+assert.equal(doc.groups.length, 7);
 const cards = doc.groups.flatMap(g => g.cards);
-assert.equal(cards.length, 16);
+assert.equal(cards.length, 24);
 assert.equal(new Set(cards.map(c => c.id)).size, cards.length);
 for (const c of cards) {
   assert(c.title && c.summary);
@@ -33,6 +33,38 @@ assert.equal((html.match(/class="lesson-card review-tip-card"/g) || []).length, 
 assert.equal(cards.filter(c => c.id.startsWith('tip-reading-') && ['action','reason','purpose','advice','change','main-point'].some(s => c.id.endsWith(s))).length, 6);
 assert(!html.includes('giọng cao lên đa số là đồng ý'));
 assert(!html.includes('thanh Hán–Việt để dự đoán'));
-assert(html.includes(`exam-final-review.css?v=${release}-tips-1`));
-assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-1'));
-console.log('test-final-review-tips PASS: 5 groups, 16 cards, consistent star answer and preserved source status');
+assert(html.includes(`exam-final-review.css?v=${release}-tips-2`));
+assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-2'));
+for (const id of ['sec-plan','sec-top100','sec-reuse','sec-grammar','sec-traps','sec-tech','sec-listening','sec-star-tips','sec-practice']) {
+  assert(html.includes(`id="${id}"`));
+  assert(html.includes(`href="#${id}"`));
+}
+assert.equal((html.match(/class="review-section" open/g) || []).length, 10);
+assert(html.includes(`exam-final-review.js?v=${release}-sections-1`));
+assert(read('sw.js').includes('exam-final-review.js?v=${RELEASE}-sections-1'));
+assert(html.includes('95/180') && html.includes('19/60'));
+for (const c of cards) for (const id of c.reference_ids || []) assert(doc.references.some(r => r.id === id));
+console.log('test-final-review-tips PASS: 7 groups, 24 cards, consistent star answer and preserved source status');
+
+// Exercise actual navigation code against closed sections and a nested target.
+const { runInNewContext } = await import('node:vm');
+const navCode = read('exam-final-review.js').slice(read('exam-final-review.js').indexOf('function openReviewTarget('));
+assert(navCode);
+const callbacks = {}, windowEvents = {}, frames = [];
+const readingDetails = { tagName: 'DETAILS', open: false, parentElement: null };
+const nested = { parentElement: readingDetails, querySelector: () => null, scrollIntoView() { this.scrolled = true; } };
+const listeningDetails = { open: false };
+const listening = { parentElement: null, querySelector: () => listeningDetails, scrollIntoView() { this.scrolled = true; } };
+const docMock = { getElementById: id => ({ 'sec-listening': listening, 'tip-reading-action': nested })[id], addEventListener: (type, fn) => { callbacks[type] = fn; } };
+const winMock = { location: { hash: '#sec-listening' }, addEventListener: (type, fn) => { windowEvents[type] = fn; } };
+runInNewContext(navCode, { document: docMock, window: winMock, requestAnimationFrame: fn => frames.push(fn) });
+assert(listeningDetails.open, 'initial deep link reveals closed section');
+frames.shift()(); assert(listening.scrolled);
+listeningDetails.open = false;
+callbacks.change({target: { matches: () => true, value: '#sec-listening' }});
+assert(listeningDetails.open, 'select reveals section even when hash has not changed');
+callbacks.click({target: { closest: () => ({ getAttribute: () => '#tip-reading-action' }) }});
+assert(readingDetails.open, 'in-page links reveal ancestor details');
+winMock.location.hash = '#%E0%A4%A';
+assert.doesNotThrow(() => windowEvents.hashchange(), 'malformed hash must not crash progress UI');
+console.log('test-final-review-navigation PASS: deep link, dropdown, ancestor expansion, invalid hash');

@@ -135,6 +135,24 @@ def render_review_tips() -> dict[str, str]:
 
 
 TIP_CARD_CSS = """
+/* Section headings toggle the entire content while preserving anchor IDs. */
+.review-section > .review-section-title { display:flex; align-items:center; gap:12px; cursor:pointer; list-style:none; min-height:48px; border-bottom:1px solid var(--line); padding:8px 0; }
+.review-section-title::-webkit-details-marker { display:none; }
+.review-section > .review-section-title::after { content:"＋"; margin-left:auto; color:var(--accent); flex:none; }
+.review-section[open] > .review-section-title::after { content:"−"; }
+.review-section-title h2 { margin:0; font-size:inherit; }
+.review-section > .review-section-title { font-size:20px; font-weight:700; }
+.review-section-title:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+.review-section-content { padding-top:12px; }
+.review-plan-steps { padding-left:1.4em; margin:10px 0; }
+.review-plan-steps li { margin:6px 0; }
+.review-plan-lead { margin:0; }
+@media print {
+  .review-section > .review-section-title::after { display:none; }
+  .review-section > .review-section-content { display:block !important; }
+  .review-section::details-content { content-visibility:visible; }
+}
+
 /* Supplemental study notes: collapsed summaries keep the page easy to scan. */
 .review-tip-group { margin-top: 22px; }
 .review-tip-group > h3 { margin: 0 0 10px; font-size: 18px; }
@@ -153,6 +171,19 @@ TIP_CARD_CSS = """
   .review-tip-content .lesson-signals dd { margin: 0 0 8px; }
 }
 """
+
+
+def fold_review_sections(markup: str) -> str:
+    """Each numbered section keeps its stable anchor; native details work without JS."""
+    def fold(match):
+        attrs, content = match.group(1), match.group(2)
+        heading = re.match(r"\s*(<h2[^>]*>.*?</h2>)(.*)", content, re.S)
+        if not heading:
+            raise ValueError("Review section needs a leading h2")
+        return ('<section ' + attrs + '><details class="review-section" open>'
+                + '<summary class="review-section-title">' + heading.group(1) + '</summary>'
+                + '<div class="review-section-content">' + heading.group(2) + '</div></details></section>')
+    return re.sub(r'<section ([^>]*id="sec-[^"]+"[^>]*)>(.*?)</section>', fold, markup, flags=re.S)
 
 
 def build_html(bundle: dict, questions: list[dict]) -> str:
@@ -197,7 +228,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
     unsynced_count = sum(1 for r in top100 if not r.get("sync_targets"))
     reuse_kinds = {k: sum(1 for r in reuse if str(r.get("reuse_type", "")).startswith(k)) for k in ("A", "B", "C")}
 
-    return f"""<!doctype html>
+    return fold_review_sections(f"""<!doctype html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
@@ -207,8 +238,8 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-1">
-  <script type="module" src="./exam-final-review.js?v={rel}"></script>
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-2">
+  <script type="module" src="./exam-final-review.js?v={rel}-sections-1"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">
   <script src="./exam-review-header.js?v={rel}-compact-1" defer></script>
@@ -219,20 +250,24 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
     <h1>Tổng ôn trước giờ thi</h1>
     <p class="disclaimer">{esc(disclaimer)}</p>
     <nav class="review-jumps" aria-label="Mục ôn">
-      <a href="#sec-top100">Từ vựng</a>
-      <a href="#sec-reuse">Kiến thức lặp lại</a>
-      <a href="#sec-grammar">Ngữ pháp</a>
-      <a href="#sec-traps">Bẫy</a>
-      <a href="#sec-tech">Đọc hiểu</a>\n      <a href="#sec-listening">Nghe hiểu</a>
-      <a href="#sec-star-tips">Bài ★</a>
-      <a href="./study.html#final-review-quiz">{quiz_count} câu luyện</a>
+      <a href="#sec-plan">0. Kế hoạch giữ điểm</a>
+      <a href="#sec-top100">1. Từ vựng</a>
+      <a href="#sec-reuse">2. Kiến thức từng hỏi lại</a>
+      <a href="#sec-grammar">3. Ngữ pháp</a>
+      <a href="#sec-traps">4. Bẫy Kanji, từ vựng</a>
+      <a href="#sec-tech">5. Đọc hiểu</a>\n      <a href="#sec-listening">6. Nghe hiểu</a>
+      <a href="#sec-star-tips">7. Bài ★</a>
+      <a href="#sec-practice">8. Luyện {quiz_count} câu</a>
     </nav>
   </header>
   <main>
-    <section class="study-guide" aria-label="Cách học">
-      <h2>Học theo 3 bước</h2>
-      <ol><li><a href="#sec-top100">Ôn 100 từ ưu tiên</a>: tự nhớ cách đọc và nghĩa, đánh dấu Đã nhớ; lọc Chưa thuộc để học tiếp.</li><li><a href="./study.html#final-review-quiz">Làm 43 câu luyện tập</a>: chọn đáp án trước khi xem giải thích, làm lại câu sai.</li><li><a href="#sec-grammar">Ôn 10 nhóm ngữ pháp</a>, rồi xem bẫy Kanji và mẹo đọc, nghe.</li></ol>
-      <p class="lede">Không cần học thuộc mã phân loại hay năm thi. Nếu còn thời gian, ôn thêm từ vựng bổ sung.</p>
+    <section id="sec-plan" class="block study-guide" aria-label="Kế hoạch ôn sát ngày thi">
+      <h2>0. Kế hoạch giữ điểm sát ngày thi</h2>
+      <p class="review-plan-lead"><strong>Ưu tiên phần yếu, sửa câu sai, bảo vệ cả đọc và nghe.</strong> Mẹo giúp xử lý câu hỏi; không bảo đảm đỗ.</p>
+      <ol class="review-plan-steps"><li><a href="#sec-top100">Tự nhớ từ chưa thuộc</a> → kiểm tra cách đọc, nghĩa và cụm đi kèm.</li><li><a href="#sec-practice">Làm câu luyện, sửa lỗi</a> → chọn trước, xem giải thích sau; không học thuộc vị trí đáp án.</li><li><a href="#sec-grammar">Rà ngữ pháp</a> → <a href="#sec-tech">đọc</a> → <a href="#sec-listening">nghe</a> → <a href="#sec-star-tips">bài ★</a>; dành lượt cuối cho phần yếu nhất.</li></ol>
+      <p class="lede">N3 cần tổng từ 95/180 và từng phần tính điểm từ 19/60. Đây là điểm quy đổi, không phải số câu đúng. Mở các thẻ dưới để xem kế hoạch; chạm tiêu đề mỗi mục để thu gọn.</p>
+      {tip_groups["exam-strategy"]}
+      <details class="review-help"><summary>Nguồn cấu trúc và cách tính điểm</summary><p><a href="https://www.jlpt.jp/e/guideline/results.html">Ngưỡng đạt</a> · <a href="https://www.jlpt.jp/e/about/points.html">Điểm quy đổi</a> · <a href="https://www.jlpt.jp/e/guideline/testsections.html">Cấu trúc và thời lượng</a> · <a href="https://www.jlpt.jp/e/samples/sampleindex.html">Bài mẫu JLPT</a>. Chiến thuật chia phút và ví dụ trên trang là gợi ý ôn tập, không phải hướng dẫn chấm điểm chính thức.</p></details>
     </section>
     <section id="sec-top100" class="block">
       <h2>1. 100 từ vựng ưu tiên</h2>
@@ -250,7 +285,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
       <div class="entry-list" data-list="top100">{top100_html}</div>
     </section>
   <section id="sec-top300" class="block" hidden>
-      <h2>Top 101–300 · {len(top300)} mục đã kiểm chứng khớp Ngày 1–3</h2>
+      <h2>1b. Top 101–300 · {len(top300)} mục đã kiểm chứng khớp Ngày 1–3</h2>
       <p class="lede">Chỉ hiển thị mục đã đối chiếu chính xác; mục chưa kiểm chứng không được thêm để đủ 200.</p>
       <div class="entry-list" data-list="top300">{top300_html}</div>
     </section>
@@ -275,6 +310,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
 <article class="lesson-card"><h3 lang="ja">～てもらう／～ていただく</h3><p><strong>Được ai đó làm giúp</strong></p><p><strong>Cấu trúc:</strong> Người nhận は／が + người giúp に＋Vて＋もらう／いただく</p><p class="lesson-jp" lang="ja">私は友達に宿題を手伝ってもらった。</p><p>Tôi được bạn giúp làm bài tập.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>～てくれる lấy người giúp làm chủ ngữ; いただく khiêm nhường.</p></details></article>
 <article class="lesson-card"><h3 lang="ja">～ていく／～てくる</h3><p><strong>Đi xa/đến gần; thay đổi theo thời gian</strong></p><p><strong>Cấu trúc:</strong> Vて＋いく／くる</p><p class="lesson-jp" lang="ja">これから寒くなっていく。今まで少しずつ寒くなってきた。</p><p>Từ nay sẽ lạnh dần. Cho đến nay trời đã lạnh dần.</p><details><summary>Phân biệt và cách chọn đáp án</summary><p>Chú ý mốc thời gian: これから hướng tới tương lai; 今まで hướng tới hiện tại.</p></details></article></div>
       <article class="lesson-card"><h3>Phân biệt kính ngữ và khiêm nhường</h3><p class="lesson-jp" lang="ja">先生がいらっしゃる。／私が伺う。</p><p>Thầy/cô đến. / Tôi đến thăm. 尊敬語 nâng người thực hiện hành động; 謙譲語 hạ mình hoặc người thuộc phía mình khi nói với đối tượng được tôn trọng.</p><p><strong>Bẫy:</strong> Xác định ai thực hiện hành động trước khi chọn.</p></article>
+      {tip_groups["grammar-checks"]}
       <p><a href="./study.html#grammar-day-4">Ôn 50 mẫu ngữ pháp</a> · <a href="./study.html#grammar-day-4-quiz">Luyện 50 câu</a></p>
     </section>
     <section id="sec-traps" class="block">
@@ -293,16 +329,24 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
       <article class="lesson-card"><h3>Từ nối và dấu hiệu cần chú ý</h3><dl class="lesson-signals"><dt lang="ja">しかし・ところが</dt><dd>Ý đối lập; đọc cả hai vế.</dd><dt lang="ja">つまり・要するに</dt><dd>Tóm tắt hoặc diễn đạt lại ý chính.</dd><dt lang="ja">たとえば</dt><dd>Ví dụ minh họa, không nhất thiết là kết luận.</dd><dt lang="ja">なぜなら</dt><dd>Giải thích nguyên nhân.</dd><dt lang="ja">したがって</dt><dd>Kết quả, kết luận.</dd><dt lang="ja">ただし</dt><dd>Điều kiện bổ sung hoặc ngoại lệ.</dd></dl><p><strong>Cách làm:</strong> Đọc câu hỏi, tìm đoạn chứa căn cứ, đọc thêm câu trước/sau, kiểm tra từng lựa chọn. Không chọn chỉ vì trùng từ.</p></article>
       {tip_groups["reading-questions"]}
       {tip_groups["reading-evidence"]}
-      <h2 id="sec-listening">6. Mẹo nghe hiểu</h2>
+      </section>
+    <section id="sec-listening" class="block">
+      <h2>6. Mẹo nghe hiểu</h2>
       <article class="lesson-card"><h3>Bẫy thay đổi quyết định</h3><p class="lesson-jp" lang="ja">A：明日は10時に会いましょうか。<br>B：10時はちょっと…。11時なら大丈夫です。<br>A：じゃあ、11時にしましょう。</p><p>A đề xuất 10 giờ, B không tiện và đề nghị 11 giờ. A đồng ý.</p><details><summary>Hai người quyết định gặp lúc mấy giờ?</summary><p><strong>11 giờ.</strong> Không chọn ngay thông tin đầu tiên; chú ý lời từ chối và quyết định cuối cùng.</p></details></article>
       <article class="lesson-card"><h3>Nhận diện yêu cầu và thứ tự hành động</h3><dl class="lesson-signals"><dt lang="ja">～なくてもいい</dt><dd>Không cần làm.</dd><dt lang="ja">～なければならない</dt><dd>Phải làm.</dd><dt lang="ja">まだ／もう</dt><dd>Chưa, vẫn còn / đã, rồi (tùy ngữ cảnh).</dd><dt lang="ja">先に／～てから</dt><dd>Làm trước / làm sau khi hoàn thành việc khác.</dd><dt lang="ja">けど・でも・じゃあ</dt><dd>Có thể chuyển ý hoặc đưa ra quyết định; nghe tiếp.</dd></dl><p><strong>Cách làm:</strong> Xác định câu hỏi hỏi ai, làm gì, khi nào; ghi nhớ thay đổi và điều kiện. Không đoán theo vị trí đáp án.</p></article>
       {tip_groups["listening-functions"]}
     </section>
     {tip_groups["star"]}
+    <section id="sec-practice" class="block">
+      <h2>8. Luyện {quiz_count} câu và sửa lỗi</h2>
+      <p>Chọn trước khi xem giải thích. Sau lượt đầu, lọc Câu sai để làm lại; đối chiếu lý do của từng lựa chọn.</p>
+      <p><a class="review-cta" href="./study.html#final-review-quiz">Luyện {quiz_count} câu →</a></p>
+      <p class="lede">Đây là bộ ôn tập biên soạn, không phải đề thi thử đủ ba kỹ năng. Để luyện nghe và đọc theo định dạng, dùng bài mẫu chính thức ở mục 0.</p>
+    </section>
   </main>
 </body>
 </html>
-"""
+""")
 
 
 def build_js() -> str:
@@ -382,6 +426,33 @@ window.addEventListener('pageshow', restore);
 window.addEventListener('storage', ev => {{
   if (ev.key === KNOWN_KEY || ev.key === null) restore();
 }});
+// Numbered section navigation: open the destination before the browser scrolls.
+function openReviewTarget(hash) {{
+  if (!hash || !hash.startsWith('#')) return null;
+  let id;
+  try {{ id = decodeURIComponent(hash.slice(1)); }} catch {{ return null; }}
+  const target = document.getElementById(id);
+  if (!target) return null;
+  const own = target.querySelector(':scope > .review-section');
+  if (own) own.open = true;
+  for (let parent = target.parentElement; parent; parent = parent.parentElement) {{
+    if (parent.tagName === 'DETAILS') parent.open = true;
+  }}
+  return target;
+}}
+function revealReviewHash() {{
+  const target = openReviewTarget(window.location.hash);
+  if (target) requestAnimationFrame(() => target.scrollIntoView({{ block: 'start' }}));
+}}
+document.addEventListener('click', event => {{
+  const link = event.target.closest('a[href^="#"]');
+  if (link) openReviewTarget(link.getAttribute('href'));
+}});
+document.addEventListener('change', event => {{
+  if (event.target.matches('.review-jump-label select')) openReviewTarget(event.target.value);
+}}, true);
+window.addEventListener('hashchange', revealReviewHash);
+revealReviewHash();
 """
 
 

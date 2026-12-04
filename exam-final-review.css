@@ -125,6 +125,24 @@ body {
 }
 
 
+/* Section headings toggle the entire content while preserving anchor IDs. */
+.review-section > .review-section-title { display:flex; align-items:center; gap:12px; cursor:pointer; list-style:none; min-height:48px; border-bottom:1px solid var(--line); padding:8px 0; }
+.review-section-title::-webkit-details-marker { display:none; }
+.review-section > .review-section-title::after { content:"＋"; margin-left:auto; color:var(--accent); flex:none; }
+.review-section[open] > .review-section-title::after { content:"−"; }
+.review-section-title h2 { margin:0; font-size:inherit; }
+.review-section > .review-section-title { font-size:20px; font-weight:700; }
+.review-section-title:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+.review-section-content { padding-top:12px; }
+.review-plan-steps { padding-left:1.4em; margin:10px 0; }
+.review-plan-steps li { margin:6px 0; }
+.review-plan-lead { margin:0; }
+@media print {
+  .review-section > .review-section-title::after { display:none; }
+  .review-section > .review-section-content { display:block !important; }
+  .review-section::details-content { content-visibility:visible; }
+}
+
 /* Supplemental study notes: collapsed summaries keep the page easy to scan. */
 .review-tip-group { margin-top: 22px; }
 .review-tip-group > h3 { margin: 0 0 10px; font-size: 18px; }
