@@ -329,6 +329,8 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
   <link rel="stylesheet" href="./exam-prep-list-stats.css?v={release}">
   <script type="module" src="./exam-vocab-day-2.js"></script>
   <script src="./register-sw.js" defer></script>
+  <link rel="stylesheet" href="./exam-review-header.css?v={release}-compact-1">
+  <script src="./exam-review-header.js?v={release}-compact-1" defer></script>
 </head>
 <body>
   <header class="review-header">

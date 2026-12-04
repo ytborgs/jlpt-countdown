@@ -255,6 +255,8 @@ a:focus-visible{{outline:2px solid var(--accent);outline-offset:3px}}
 }}
   </style>
   <script src="./register-sw.js" defer></script>
+  <link rel="stylesheet" href="./exam-review-header.css?v={release}-compact-1">
+  <script src="./exam-review-header.js?v={release}-compact-1" defer></script>
 </head>
 <body>
   <header class="review-header">

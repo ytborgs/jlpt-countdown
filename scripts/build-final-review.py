@@ -145,6 +145,8 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./exam-final-review.css?v={rel}">
   <script type="module" src="./exam-final-review.js?v={rel}"></script>
   <script src="./register-sw.js" defer></script>
+  <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">
+  <script src="./exam-review-header.js?v={rel}-compact-1" defer></script>
 </head>
 <body>
   <header class="review-header">

@@ -85,6 +85,8 @@ Trên mobile, nội dung ôn tủ Ngày 1–3 dùng cỡ chữ lớn hơn. Các 
 
 Thứ tự danh mục: **Tổng ôn trước giờ thi → Ngày 1 Kanji → Ngày 2 Từ vựng → Ngày 3 Đồng nghĩa & cách dùng → Ngày 4 Ngữ pháp**. Mỗi ngày đặt danh sách trước bài luyện; ưu tiên Tổng ôn khi thời gian còn ít. Đây là thứ tự tài liệu, không bắt buộc học đủ bốn ngày.
 
+Các trang tài liệu tĩnh dùng header gọn: tiêu đề và nút luyện tập ở hàng trên; bộ lọc cùng menu **Đi tới** ở dưới. Mô tả và cách xác định trọng điểm nằm trong **Thông tin** (nhấn để mở, nhấn ngoài hoặc Escape để đóng). Tiến độ/Đã nhớ và cỡ chữ thẻ học giữ nguyên.
+
 Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; danh sách tĩnh không cộng vào count topic practice (các bộ MCQ ngày 1–3 vẫn nằm trong `topics.json`).
 
 | Tài liệu | Nội dung | Cách học |

@@ -1,0 +1,63 @@
+/* Scope to enhanced review headers; the cards keep their existing typography/layout. */
+@media screen {
+  .review-header.review-compact-header {
+    position: sticky; top: 0; z-index: 30;
+    padding: calc(8px + env(safe-area-inset-top)) 0 8px;
+    margin-bottom: 12px;
+    display: grid; gap: 6px;
+  }
+  .review-compact-top {
+    display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center; gap: 12px;
+  }
+  .review-compact-top .review-title-row { display: contents !important; }
+  .review-compact-top .review-back { min-height: 36px; font-size: 12px; white-space: nowrap; }
+  .review-header.review-compact-header h1 {
+    min-width: 0; margin: 0 !important; font-size: clamp(20px, 2vw, 26px); line-height: 1.3;
+  }
+  .review-compact-top:not(:has(.review-quick)) h1 { grid-column: 2 / -1; }
+  .review-compact-top .review-quick { min-height: 36px !important; padding: 6px 14px !important; font-size: 13px !important; }
+  .review-compact-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+  .review-compact-tools .filter-bar { display: flex; flex-wrap: wrap; margin: 0; gap: 5px; }
+  .review-compact-tools .filter-chip { min-height: 34px; padding: 4px 10px; font-size: 12px; }
+  .review-compact-tools .review-jumps { display: flex; margin: 0; padding: 0; overflow: visible; }
+  .review-jump-label { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; }
+  .review-jump-label select {
+    max-width: 230px; min-width: 130px; min-height: 34px;
+    border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px;
+    font: inherit; color: var(--text); background: var(--card);
+  }
+  .review-header-info { position: relative; margin-left: auto; font-size: 12px; }
+  .review-header-info > summary {
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+    list-style: none; min-height: 34px; padding: 4px 10px;
+    border: 1px solid var(--line); border-radius: 8px; color: var(--muted); background: var(--card);
+  }
+  .review-header-info > summary::-webkit-details-marker { display: none; }
+  .review-header-info[open] > summary { border-color: var(--accent); color: var(--accent); }
+  .review-header-info-content {
+    position: absolute; right: 0; top: calc(100% + 6px); z-index: 40;
+    width: min(460px, calc(100vw - 32px)); box-sizing: border-box;
+    max-height: 50dvh; overflow: auto; padding: 14px 16px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    box-shadow: 0 12px 28px #0003;
+  }
+  .review-header .review-header-info-content p { margin: 0 0 8px; font-size: 13px; line-height: 1.6; }
+  .review-compact-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+  .review-header.review-compact-header .review-compact-meta > p { margin: 0; font-size: 12px; line-height: 1.4; }
+  .review-compact-header :is(.review-compact-meta, .review-header-info, .review-jumps)[hidden] { display: none !important; }
+  .exam-compact-review :is(.entry[id], main section[id]) { scroll-margin-top: calc(var(--review-header-height, 140px) + 12px); }
+  .review-compact-header :is(select, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+}
+@media screen and (max-width: 600px) {
+  .review-compact-top { display: flex; flex-wrap: wrap; gap: 4px 8px; }
+  .review-compact-top .review-back { flex-basis: 100%; min-height: 28px; }
+  .review-header.review-compact-header h1 { flex: 1; font-size: 20px; }
+  .review-compact-top .review-quick { min-height: 44px !important; padding: 6px 10px !important; font-size: 12px !important; }
+  .review-compact-tools .filter-bar { flex-basis: 100%; }
+  .review-compact-tools .filter-chip, .review-jump-label select, .review-header-info > summary { min-height: 40px; }
+}
+@media print {
+  .review-compact-top { display: contents; }
+  .review-compact-tools, .review-compact-meta { display: none !important; }
+}

@@ -214,6 +214,8 @@ article:target{{border-color:var(--accent)}}
 @page{{size:A4;margin:9mm}}
   </style>
   <script src="./register-sw.js" defer></script>
+  <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">
+  <script src="./exam-review-header.js?v={rel}-compact-1" defer></script>
 </head>
 <body>
   <header class="review-header">

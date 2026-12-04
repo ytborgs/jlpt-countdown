@@ -90,6 +90,14 @@ for (const name of ['exam-vocab-day-2', 'exam-synonym-day-3']) {
   }
 }
 
+for (const pageName of ['exam-kanji-day-1-list', 'exam-kanji-day-1', 'exam-vocab-day-2', 'exam-vocab-day-2-quiz', 'exam-synonym-day-3', 'exam-synonym-day-3-quiz', 'exam-usage-day-3', 'exam-final-review']) {
+  for (const ext of ['css', 'js']) {
+    const asset = `exam-review-header.${ext}?v=${RELEASE}-compact-1`;
+    if (!read(`${pageName}.html`).includes(asset)) errors.push(`${pageName}: missing compact header ${ext}`);
+    if (!sw.includes(`exam-review-header.${ext}?v=\${RELEASE}-compact-1`)) errors.push(`sw.js missing compact header ${ext}`);
+  }
+}
+
 if (errors.length) {
   console.error('check-asset-versions FAIL:', errors.length);
   for (const line of errors) console.error(' -', line);
