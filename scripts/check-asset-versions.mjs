@@ -112,9 +112,18 @@ for (const pageName of ['exam-kanji-day-1-list', 'exam-kanji-day-1', 'exam-vocab
   }
 }
 
+for (const page of ['exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam-synonym-day-3.html', 'study.html']) {
+  for (const ext of ['js', 'css']) {
+    const asset = `exam-summary-view.${ext}?v=${RELEASE}-summary-1`;
+    if (!read(page).includes(asset)) errors.push(`${page}: missing summary view ${ext}`);
+    if (!sw.includes(`exam-summary-view.${ext}?v=\${RELEASE}-summary-1`)) errors.push(`sw.js missing summary view ${ext}`);
+  }
+}
+
 if (errors.length) {
   console.error('check-asset-versions FAIL:', errors.length);
   for (const line of errors) console.error(' -', line);
   process.exit(1);
 }
 console.log('check-asset-versions PASS: RELEASE', RELEASE);
+

@@ -1,7 +1,8 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v94-final-review-mobile-caption';
+const CACHE = 'jlpt-n3-v95-exam-summary-view';
 const RELEASE = '77';
 const ASSETS = [
+  `./exam-summary-view.css?v=${RELEASE}-summary-1`, `./exam-summary-view.js?v=${RELEASE}-summary-1`,
   `./exam-review-header.css?v=${RELEASE}-compact-1`, `./exam-review-header.js?v=${RELEASE}-compact-1`,
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',
@@ -99,3 +100,4 @@ self.addEventListener('fetch', event => {
     }
   })());
 });
+

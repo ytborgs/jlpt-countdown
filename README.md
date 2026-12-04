@@ -85,6 +85,8 @@ Trên mobile, nội dung ôn tủ Ngày 1–3 dùng cỡ chữ lớn hơn. Các 
 
 Thứ tự danh mục: **Tổng ôn trước giờ thi → Ngày 1 Kanji → Ngày 2 Từ vựng → Ngày 3 Đồng nghĩa & cách dùng → Ngày 4 Ngữ pháp**. Mỗi ngày đặt danh sách trước bài luyện; ưu tiên Tổng ôn khi thời gian còn ít. Đây là thứ tự tài liệu, không bắt buộc học đủ bốn ngày.
 
+Các trang **Ngày 1 – Danh sách Kanji**, **Ngày 2 – Từ vựng**, **Ngày 3 – Đồng nghĩa** và [`Ngày 4 – Ngữ pháp`](https://ytborgs.github.io/jlpt-countdown/study.html#grammar-day-4) có nút **Bảng tổng hợp** ngay trên trang. Nhấn để chuyển sang danh sách dạng bảng gọn; nhấn **Dạng thẻ** để quay lại. Desktop có hàng tên cột cố định; mobile dùng dòng gọn tự xuống hàng, không kéo ngang. Từ và cách đọc đi chung một cột; Hán Việt và nghĩa đi chung một cột. Ngữ pháp có cột cấu trúc và phần mở cách dùng/ví dụ. Dùng nguyên các mục và nút Đã nhớ/Đã thuộc hiện có nên bộ lọc, trạng thái và ID không thay đổi; chế độ xem chỉ giữ trong lần mở trang, không ghi thêm khóa lưu trữ. Các bộ khác và chế độ Ôn nhanh giữ nguyên.
+
 Các trang tài liệu tĩnh dùng header gọn: tiêu đề và nút luyện tập ở hàng trên; bộ lọc cùng menu **Đi tới** ở dưới. Mô tả và cách xác định trọng điểm nằm trong **Thông tin** (nhấn để mở, nhấn ngoài hoặc Escape để đóng). Tiến độ/Đã nhớ và cỡ chữ thẻ học giữ nguyên.
 
 Trang **Tổng ôn trước giờ thi** có 24 thẻ mẹo trong 7 nhóm: kế hoạch giữ điểm, cụm từ, kiểm tra ngữ pháp, 6 dạng câu hỏi đọc hiểu, tìm căn cứ/điều kiện, chức năng và cách xử lý bài nghe, bài ★. Menu **Đi tới** đánh số 0–8 khớp tiêu đề. Chạm tiêu đề để thu gọn/mở toàn bộ mục; chọn menu tự mở mục đang thu gọn. Mục 0 phân biệt ngưỡng 95/180 và 19/60 mỗi phần với số câu đúng; mốc chia thời gian chỉ là gợi ý, có liên kết nguồn JLPT. Nhấn từng thẻ để mở ví dụ; bài ★ có phần xem thứ tự riêng. Đây là nội dung ôn tập đã biên tập, ví dụ tự luyện không phải câu hỏi JLPT gốc. Nguồn và trang đối chiếu lưu tại `scripts/data/final-review-tips.json`; không tải ảnh/PDF nguồn lên website. Không đổi 43 câu luyện hay khóa tiến độ.
@@ -404,3 +406,4 @@ Release 75: giải thích nhanh ưu tiên lý do ngôn ngữ, bỏ ghi chú ngu�
 Release 76: thêm nhóm **Thi mô phỏng JLPT N3** (Mock Test 01, Mini Mock 01, Luyện nghe mô phỏng) trong Ôn tủ; không thay đổi dữ liệu hay tiến độ của các bộ hiện có.
 
 Release 77: hiệu chỉnh ngữ pháp, cách dùng từ, phương án nhiễu và furigana trong đề mô phỏng. Hai câu nghe chấp nhận phản hồi tự nhiên thay thế; giữ audio, ID, dữ liệu tiến độ, và trạng thái self_checked.
+

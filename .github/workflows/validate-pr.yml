@@ -62,5 +62,8 @@ jobs:
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-mock-n3.mjs
       - name: Exam stats Day 1–3 lists
         run: node scripts/test-exam-stats-day-1-3.mjs
+      - name: Exam summary view toggle
+        run: node scripts/test-exam-summary-view.mjs
       - name: Public data hygiene
         run: node scripts/test-public-data-hygiene.mjs
+
