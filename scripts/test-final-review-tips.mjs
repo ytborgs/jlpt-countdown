@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const root = new URL('../', import.meta.url);
@@ -69,3 +70,5 @@ assert(readingDetails.open, 'in-page links reveal ancestor details');
 winMock.location.hash = '#%E0%A4%A';
 assert.doesNotThrow(() => windowEvents.hashchange(), 'malformed hash must not crash progress UI');
 console.log('test-final-review-navigation PASS: deep link, dropdown, ancestor expansion, invalid hash');
+
+execFileSync('python3', [new URL('test-final-review-structure.py', import.meta.url).pathname], { stdio: 'inherit' });

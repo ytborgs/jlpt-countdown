@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html
+from html.parser import HTMLParser
 import json
 import re
 from datetime import datetime, timezone
@@ -175,16 +176,52 @@ TIP_CARD_CSS = """
 
 
 def fold_review_sections(markup: str) -> str:
-    """Each numbered section keeps its stable anchor; native details work without JS."""
-    def fold(match):
-        attrs, content = match.group(1), match.group(2)
-        heading = re.match(r"\s*(<h2[^>]*>.*?</h2>)(.*)", content, re.S)
-        if not heading:
-            raise ValueError("Review section needs a leading h2")
-        return ('<section ' + attrs + '><details class="review-section" open>'
-                + '<summary class="review-section-title">' + heading.group(1) + '</summary>'
-                + '<div class="review-section-content">' + heading.group(2) + '</div></details></section>')
-    return re.sub(r'<section ([^>]*id="sec-[^"]+"[^>]*)>(.*?)</section>', fold, markup, flags=re.S)
+    """Insert wrappers around balanced sections, preserving nested entry sections verbatim."""
+    offsets = [0]
+    for line in markup.splitlines(keepends=True):
+        offsets.append(offsets[-1] + len(line))
+    insertions = []
+
+    class SectionParser(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=False)
+            self.sections = []
+
+        def position(self):
+            line, column = self.getpos()
+            return offsets[line - 1] + column
+
+        def handle_starttag(self, tag, attrs):
+            if tag == "section":
+                section_id = dict(attrs).get("id", "")
+                self.sections.append({"fold": section_id.startswith("sec-"), "heading": False})
+            elif tag == "h2" and self.sections and self.sections[-1]["fold"]:
+                section = self.sections[-1]
+                if section["heading"]:
+                    raise ValueError("Numbered section has more than one h2")
+                section["heading"] = True
+                insertions.append((self.position(), '<details class="review-section" open><summary class="review-section-title">'))
+
+        def handle_endtag(self, tag):
+            if tag == "h2" and self.sections and self.sections[-1]["fold"]:
+                insertions.append((self.position() + len("</h2>"), '</summary><div class="review-section-content">'))
+            elif tag == "section":
+                if not self.sections:
+                    raise ValueError("Unmatched section closing tag")
+                section = self.sections.pop()
+                if section["fold"]:
+                    if not section["heading"]:
+                        raise ValueError("Numbered section needs a heading")
+                    insertions.append((self.position(), '</div></details>'))
+
+    parser = SectionParser()
+    parser.feed(markup)
+    parser.close()
+    if parser.sections:
+        raise ValueError("Unclosed section")
+    for position, text in sorted(insertions, reverse=True):
+        markup = markup[:position] + text + markup[position:]
+    return markup
 
 
 def build_html(bundle: dict, questions: list[dict]) -> str:

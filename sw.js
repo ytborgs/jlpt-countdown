@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v90-final-review-listening-anchor';
+const CACHE = 'jlpt-n3-v91-final-review-complete-section-fold';
 const RELEASE = '77';
 const ASSETS = [
   `./exam-review-header.css?v=${RELEASE}-compact-1`, `./exam-review-header.js?v=${RELEASE}-compact-1`,
