@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v85-mock-n3';
-const RELEASE = '76';
+const CACHE = 'jlpt-n3-v86-release-77-mock-quality';
+const RELEASE = '77';
 const ASSETS = [
   `./exam-review-header.css?v=${RELEASE}-compact-1`, `./exam-review-header.js?v=${RELEASE}-compact-1`,
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
