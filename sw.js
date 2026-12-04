@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v84-compact-exam-headers';
-const RELEASE = '75';
+const CACHE = 'jlpt-n3-v85-mock-n3';
+const RELEASE = '76';
 const ASSETS = [
   `./exam-review-header.css?v=${RELEASE}-compact-1`, `./exam-review-header.js?v=${RELEASE}-compact-1`,
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
@@ -20,6 +20,9 @@ const ASSETS = [
   `./study-data/bi-kip.json?v=${RELEASE}`, `./study-data/connectors.json?v=${RELEASE}`, `./study-data/exam-tips.json?v=${RELEASE}`,
   `./study-data/grammar-set.json?v=${RELEASE}`, `./study-data/jido-tado.json?v=${RELEASE}`, `./study-data/ebook-grammar.json?v=${RELEASE}`,
   `./study-data/so-tay-idioms.json?v=${RELEASE}`,
+  './mock.html', './mock-listening.html', `./mock.css?v=${RELEASE}`, `./mock.js?v=${RELEASE}`, `./mock-core.js?v=${RELEASE}`, `./mock-render.js?v=${RELEASE}`, `./mock-listening.js?v=${RELEASE}`,
+  `./study-data/mock/mock-n3-01.json?v=${RELEASE}`, `./study-data/mock/mini-mock-n3-01.json?v=${RELEASE}`,
+  `./study-data/mock/mock-n3-01-listening.json?v=${RELEASE}`, `./study-data/mock/mini-mock-n3-01-listening.json?v=${RELEASE}`,
 ];
 
 const isNavRequest = request =>
@@ -43,6 +46,8 @@ const htmlFallback = url => {
   if (path.endsWith('/exam-synonym-day-3.html')) return './exam-synonym-day-3.html';
   if (path.endsWith('/exam-synonym-day-3-quiz.html')) return './exam-synonym-day-3-quiz.html';
   if (path.endsWith('/exam-usage-day-3.html')) return './exam-usage-day-3.html';
+  if (path.endsWith('/mock.html')) return './mock.html';
+  if (path.endsWith('/mock-listening.html')) return './mock-listening.html';
   return './index.html';
 };
 
@@ -69,6 +74,8 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
+  // Audio is streamed with Range requests; Safari iOS breaks if a worker answers them with a cached 200.
+  if (event.request.headers.has('range') || /\.(?:m4a|mp3|aac|wav)$/i.test(url.pathname)) return;
 
   event.respondWith((async () => {
     try {

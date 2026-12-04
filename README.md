@@ -112,6 +112,22 @@ Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; d
 Trắc nghiệm Kanji ngày 1 ẩn furigana ở từ cần hỏi. Năm câu có phương án in trùng nhau chấp nhận các key tương đương đã đánh dấu trong tài liệu; không tự tạo đáp án mới.
 
 <a id="danh-muc"></a>
+### Thi mô phỏng JLPT N3 (Release 76)
+
+Nhóm đầu tiên của màn hình Ôn tủ. Đề **tự biên soạn** theo xu hướng đề N3 2010–2026 (không phải đề chính thức của JEES, không dự đoán chắc chắn đề thi). Đáp án và giải thích ở trạng thái `self_checked`: đã soát nội bộ, **chưa có người bản ngữ duyệt**; không dùng nhãn `verified`/`official`.
+
+| Trang | Nội dung |
+| --- | --- |
+| `mock.html?set=mock-n3-01` | Mock Test 01: 73 câu viết (từ vựng 35, ngữ pháp 22, đọc hiểu 16). |
+| `mock.html?set=mini-mock-n3-01` | Mini Mock 01: 40 câu trọng điểm (từ vựng 26, ngữ pháp và đọc hiểu 14). |
+| `mock-listening.html` | Luyện nghe mô phỏng: 16 câu (Mock 10 + Mini 6), tách riêng vì âm thanh do giọng máy tạo ra và cấu trúc rút gọn, không giống đề nghe thật. |
+
+- **Thi thử (tính giờ):** chia hai phần như đề thật. Mock Test: 文字・語彙 30 phút, 文法・読解 70 phút. Mini Mock: 20 + 25 phút (tỷ lệ theo số câu). Trước khi nộp không hiện đáp án, dịch, giải thích hay furigana thêm. Chuyển câu tự do, đánh dấu xem lại, danh sách câu (đã chọn / đánh dấu), đếm số câu chưa làm. Bài đang làm và thời gian còn lại tự lưu; mở lại trang thì đồng hồ tiếp tục từ số phút còn lại lúc đóng. Chấm khi nộp hoặc khi hết giờ từng phần. Kết quả chỉ là **tỷ lệ câu đúng** theo Mondai, không quy đổi sang điểm JLPT chính thức.
+- **Luyện tập:** hiện đáp án và giải thích ngay sau khi chọn (dịch, lý do đúng/sai từng phương án, câu ★ hoàn chỉnh); furigana bật/tắt; lọc Chưa làm / Đúng / Sai và theo Mondai; Phiên; **Làm lại câu sai**.
+- **Nghe:** âm thanh chỉ phát khi chạm nút phát (Safari iOS). Lời thoại, câu hỏi và đáp án chỉ hiện sau khi chọn. Dạng 概要理解 và 即時応答 không hiện lựa chọn như đề thật (có nút hiện để luyện).
+- Tiến độ lưu riêng ở `localStorage` key `jlpt-mock-v1`; không đọc hay ghi các key của bộ học khác. Service worker không chặn yêu cầu âm thanh (Range), nên nghe cần mạng.
+- Dữ liệu ở `study-data/mock/` (`mock-n3-01.json`, `mini-mock-n3-01.json`, `*-listening.json`, `audio/*.m4a`); không thêm vào `topics.json`. Furigana của đề tạo tự động, đã đối chiếu khớp văn bản; Mondai 1 không ghi ruby cho từ gạch chân, Mondai 2 không ruby ở phương án.
+
 ## Danh mục tài liệu
 
 Nguồn danh mục là [`study-data/topics.json`](study-data/topics.json): **55 topic**. Các bảng dưới phản ánh `group` dùng cho bộ lọc giao diện; một số bộ thuộc nhóm Từ vựng & Hán tự vẫn họp câu hỏi `type: practice`.
@@ -228,6 +244,7 @@ Không đưa `_work`, PDF nguồn hoặc thư mục runtime vào bản website. 
 | --- | --- |
 | Lựa chọn và kết quả practice theo topic | `localStorage`: `jlpt-study-progress-v1` |
 | Đã thuộc và Đã nhớ của các danh sách ôn tủ | `localStorage`: `jlpt-study-known-v1`, tách theo topic/trang |
+| Thi mô phỏng: bài đang làm, giờ còn lại, luyện tập, nghe | `localStorage`: `jlpt-mock-v1` |
 | Giao diện Theo hệ thống / Sáng / Tối | `localStorage`: `jlpt-n3-theme-v1` |
 | Tên, ngạn ngữ và ngữ pháp lượt trước | Các key `jlpt-n3-*` trong `localStorage` |
 | Vị trí danh mục, tìm kiếm, ngữ cảnh quay về thư mục | `sessionStorage` |
@@ -285,7 +302,10 @@ Kiểm tra dữ liệu ôn tủ và vệ sinh dữ liệu công khai:
 ```bash
 node scripts/test-exam-stats-day-1-3.mjs
 node scripts/test-public-data-hygiene.mjs
+node --import ./scripts/strip-asset-query-hook.mjs scripts/test-mock-n3.mjs
 ```
+
+`test-mock-n3` kiểm tra schema và số câu (73 / 40 / 10 / 6), đáp án và phân tích từng phương án, ruby khớp văn bản, đường dẫn và số file âm thanh, đồng hồ (hết giờ, nộp, khôi phục sau tải lại), không lộ đáp án ở chế độ thi, và dữ liệu không chứa đường dẫn máy cá nhân.
 
 `test-grammar-day-4` và `test-final-review` kiểm tra câu trùng, placeholder/fallback, phân bố vị trí đáp án, đáp án khớp đúng mẫu, trường bắt buộc, ruby có reading và ghép đúng chuỗi, đồng bộ Đã nhớ hai chiều và số lượng bộ lọc. Các test này không thay thế việc người review nội dung tiếng Nhật.
 
@@ -316,6 +336,8 @@ Workflow [`pages.yml`](.github/workflows/pages.yml) kiểm tra và deploy từ m
 | `study-data/topics.json`, `collections.json`, `*.json` | Danh mục, quan hệ thư mục và dữ liệu bài học. |
 | `exam-kanji-day-1.html` | Tài liệu đọc 215 câu có sẵn đáp án. |
 | `exam-kanji-day-1-list.*`, `exam-vocab-day-2.*` | Danh sách ôn tủ, layout responsive và Đã nhớ. |
+| `mock.html`, `mock.js`, `mock-core.js`, `mock-render.js`, `mock-listening.html`, `mock-listening.js`, `mock.css` | Thi mô phỏng: logic thuần (giờ, chấm, lưu), dựng giao diện, trang nghe. |
+| `study-data/mock/` | Đề mô phỏng (JSON) và âm thanh `.m4a`. |
 | `settings.html`, `profile.html`, `settings.js`, `settings.css` | Cài đặt và sửa tên. |
 | `theme.js`, `theme.css` | Lựa chọn và token màu Sáng/Tối. |
 | `release.js`, `sw.js`, `register-sw.js` | Phiên bản tài nguyên, cache và thông báo cập nhật. |
@@ -374,3 +396,5 @@ Release 74: Ôn tủ trước thi có màn hình riêng `exam-prep.html`, mở t
 Release 75: Tổng ôn dùng chữ Nhật 28px trên mobile và lặp lại nguyên mặt chữ không furigana màu nhạt cho mục có furigana; giữ nguyên tiến độ học.
 
 Release 75: giải thích nhanh ưu tiên lý do ngôn ngữ, bỏ ghi chú nguồn khỏi nội dung học; giữ metadata gốc.
+
+Release 76: thêm nhóm **Thi mô phỏng JLPT N3** (Mock Test 01, Mini Mock 01, Luyện nghe mô phỏng) trong Ôn tủ; không thay đổi dữ liệu hay tiến độ của các bộ hiện có.

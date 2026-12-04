@@ -38,6 +38,10 @@ jobs:
           node --check exam-review-header.js
           node --check exam-final-review.js
           node --check exam-final-review-sync.js
+          node --check mock-core.js
+          node --check mock-render.js
+          node --check mock.js
+          node --check mock-listening.js
       - name: Check asset version consistency
         run: node scripts/check-asset-versions.mjs
       - name: Theme preference regression
@@ -62,6 +66,8 @@ jobs:
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-final-review.mjs
       - name: Grammar day 4
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-grammar-day-4.mjs
+      - name: Test mock N3 (schema, audio, timer, restore)
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-mock-n3.mjs
       - name: Exam stats Day 1–3 lists
         run: node scripts/test-exam-stats-day-1-3.mjs
       - name: Public data hygiene
