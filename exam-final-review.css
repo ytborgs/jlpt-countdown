@@ -144,6 +144,15 @@ body {
   .review-section::details-content { content-visibility:visible; }
 }
 
+.review-theory-group { margin:18px 0; }
+.review-theory-group > h3 { font-size:18px; margin:0 0 8px; }
+.review-theory-card { align-self:start; }
+.review-theory-card > summary { cursor:pointer; line-height:1.6; }
+.review-theory-more { margin:20px 0; padding:12px; border:1px solid var(--line); border-radius:12px; }
+.review-theory-more > summary { cursor:pointer; color:var(--accent); font-weight:600; min-height:36px; }
+.theory-jumps { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
+.theory-jumps a { border:1px solid var(--line); border-radius:999px; padding:6px 10px; color:var(--accent); font-size:14px; }
+.exam-compact-review .review-theory-card[id] { scroll-margin-top:calc(var(--review-header-height,120px) + 12px); }
 /* Supplemental study notes: collapsed summaries keep the page easy to scan. */
 .review-tip-group { margin-top: 22px; }
 .review-tip-group > h3 { margin: 0 0 10px; font-size: 18px; }

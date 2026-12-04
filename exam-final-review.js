@@ -79,6 +79,7 @@ function openReviewTarget(hash) {
   try { id = decodeURIComponent(hash.slice(1)); } catch { return null; }
   const target = document.getElementById(id);
   if (!target) return null;
+  if (target.tagName === 'DETAILS') target.open = true;
   const own = target.querySelector(':scope > .review-section');
   if (own) own.open = true;
   for (let parent = target.parentElement; parent; parent = parent.parentElement) {

@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "content_origin": "teacher_theory_summary",
+  "review_status": "editorial_review",
+  "human_reviewed": false,
+  "includes_exercises": false,
+  "includes_source_pdf": false,
+  "sources": [
+    {
+      "id": "session-1",
+      "label": "Bí quyết Đọc – Nghe N3 · Buổi 1",
+      "pages": 35
+    },
+    {
+      "id": "session-2",
+      "label": "Bí quyết Đọc – Nghe N3 · Buổi 2",
+      "pages": 22
+    },
+    {
+      "id": "session-3",
+      "label": "Bí quyết Đọc – Nghe N3 · Buổi 3",
+      "pages": 19
+    },
+    {
+      "id": "session-4",
+      "label": "Bí quyết Đọc – Nghe N3 · Buổi 4",
+      "pages": 24
+    },
+    {
+      "id": "session-5",
+      "label": "Bí quyết Đọc – Nghe N3 · Buổi 5",
+      "pages": 24
+    }
+  ],
+  "official_references": [
+    {
+      "id": "jlpt-n3-format",
+      "url": "https://www.jlpt.jp/cn/guideline/pdf/n3_cn.pdf",
+      "scope": "Tên và số Mondai; không phải nguồn đáp án."
+    },
+    {
+      "id": "jlpt-scaled-scores",
+      "url": "https://www.jlpt.jp/e/about/points.html",
+      "scope": "Không quy điểm cố định cho từng câu."
+    }
+  ],
+  "editorial_notes": [
+    "Chỉ tóm tắt lý thuyết; không nhập bài 練習, ỨNG DỤNG, đề thi, lựa chọn hoặc đáp án.",
+    "Không nhập bảng điểm/câu hay coi số câu, độ khó, thời gian chờ là cố định.",
+    "Các phần trung văn trong nguồn nêu phân bố số bài/câu chưa thống nhất; chỉ giữ kỹ năng và tên dạng bài.",
+    "Không coi ただし là từ trái nghĩa thuần túy, たとえば là cách nói tương đương, hay このような là từ nối nguyên nhân.",
+    "Không coi のだ luôn bằng からです; không bỏ vế trước khi có từ đối lập; không tự gán chủ ngữ ẩn là tôi.",
+    "Không loại tự động vì từ tuyệt đối, từ khác với bài, từ lặp hoặc lời đáp bắt đầu bằng はい.",
+    "Phân biệt hành động của người nói/người nghe trong kính ngữ; 大丈夫 và いい có thể đồng ý hoặc từ chối tùy ngữ cảnh."
+  ],
+  "groups": [
+    {
+      "id": "reading-method",
+      "title": "Kỹ năng chung trước khi vào từng Mondai",
+      "cards": [
+        {
+          "id": "theory-reading-sentence",
+          "title": "Đọc câu nhanh: tìm vị ngữ và chủ thể",
+          "summary": "Chia câu thành mệnh đề để biết ai làm gì, trong hoàn cảnh nào.",
+          "sources": [
+            {
+              "document_id": "session-1",
+              "pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "steps": [
+            "Tìm vị ngữ cuối câu để xác định hành động, trạng thái, thời và phủ định.",
+            "Ghép vị ngữ với chủ thể thích hợp; は có thể là chủ đề, không phải lúc nào cũng là người thực hiện hành động.",
+            "Tách phần bổ nghĩa dài và các vế nối bằng が／ので／けれども…; đọc lại quan hệ giữa các vế.",
+            "Nếu chủ ngữ bị lược: nối với người/sự việc trong ngữ cảnh, không mặc định là 私."
+          ],
+          "note": "Không cần dịch từng chữ sang tiếng Việt. Cần giữ đúng chủ thể, thời điểm, phạm vi và quan hệ ý."
+        },
+        {
+          "id": "theory-reading-connectives",
+          "title": "Nhóm từ nối: đọc quan hệ giữa hai vế",
+          "summary": "Dùng từ nối để khoanh vùng ý; không biến thành quy tắc “thấy từ này là chọn ngay”.",
+          "sources": [
+            {
+              "document_id": "session-2",
+              "pages": [
+                2
+              ]
+            },
+            {
+              "document_id": "session-3",
+              "pages": [
+                2
+              ]
+            },
+            {
+              "document_id": "session-4",
+              "pages": [
+                3
+              ]
+            },
+            {
+              "document_id": "session-5",
+              "pages": [
+                2
+              ]
+            }
+          ],
+          "steps": [
+            "Đối lập: chú ý ý được điều chỉnh ở vế sau, đồng thời giữ điều kiện và đối tượng ở vế trước.",
+            "Nguyên nhân – kết quả: xác định đâu là lý do, đâu là hệ quả của đúng sự việc được hỏi.",
+            "Bổ sung: ghép các ý liên quan; diễn đạt lại: tìm phần tóm tắt; chuyển chủ đề: xác định nội dung mới."
+          ],
+          "signals": [
+            [
+              "しかし／けれども／ところが",
+              "Đối lập hoặc trái với điều dự kiến."
+            ],
+            [
+              "だから／そのため／したがって",
+              "Kết quả; vẫn kiểm tra quan hệ nghĩa trong ngữ cảnh."
+            ],
+            [
+              "そして／それに／さらに",
+              "Bổ sung, nối thêm thông tin."
+            ],
+            [
+              "つまり／要するに／言い換えると",
+              "Tóm tắt hoặc diễn đạt lại."
+            ],
+            [
+              "ところで／さて",
+              "Chuyển chủ đề, mở nội dung mới."
+            ],
+            [
+              "ただし／たとえば",
+              "ただし: điều kiện/ngoại lệ; たとえば: ví dụ minh họa."
+            ]
+          ],
+          "note": "のだ có thể giải thích tình huống, không luôn thay được bằng からです. Ví dụ không tự động là ý chính."
+        },
+        {
+          "id": "theory-reading-evidence",
+          "title": "So đủ bốn lựa chọn bằng căn cứ",
+          "summary": "Đáp án đúng có thể dùng từ đồng nghĩa; trùng từ chưa đủ để kết luận.",
+          "sources": [
+            {
+              "document_id": "session-2",
+              "pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "document_id": "session-3",
+              "pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "document_id": "session-4",
+              "pages": [
+                3
+              ]
+            }
+          ],
+          "steps": [
+            "Đọc câu hỏi để biết cần tìm lý do, nội dung chỉ định, ý kiến hay thông tin phù hợp.",
+            "Khoanh đoạn liên quan; đọc cả câu trước và sau nếu cần.",
+            "So từng lựa chọn theo người, hành động, thời gian, điều kiện và mức độ khẳng định.",
+            "Loại lựa chọn đảo nghĩa; bỏ thiếu điều kiện cần; thêm chi tiết không có căn cứ; hoặc nói về sự việc khác.",
+            "Với câu hỏi ý kiến: xác định đó là quan điểm của tác giả, không lấy lời trích dẫn hoặc suy nghĩ của bản thân."
+          ],
+          "signals": [
+            [
+              "なぜ／どうして",
+              "Tìm nguyên nhân của đúng sự việc được hỏi."
+            ],
+            [
+              "これ／それ／このこと",
+              "Thử thay bằng nội dung mà từ đó chỉ tới, rồi đọc lại."
+            ],
+            [
+              "筆者が最も言いたいこと",
+              "Tìm ý bao quát mạch bài; đối chiếu mở bài, lập luận và kết luận."
+            ],
+            [
+              "正しいもの／合っているもの",
+              "Kiểm tra mọi chi tiết quan trọng, không chỉ một từ khóa."
+            ]
+          ],
+          "note": "必ず／全部／だけ chỉ sai khi mức độ không khớp văn bản. Cách diễn đạt khác nguyên văn vẫn có thể đúng."
+        }
+      ]
+    },
+    {
+      "id": "reading-mondai",
+      "title": "Đọc hiểu · Mondai 4–7",
+      "cards": [
+        {
+          "id": "theory-reading-m4",
+          "title": "Mondai 4 · Đoản văn — 短文",
+          "summary": "Đọc đoạn ngắn; với email/thông báo, xác định người gửi, người nhận và việc cần làm.",
+          "sources": [
+            {
+              "document_id": "session-1",
+              "pages": [
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "document_id": "session-2",
+              "pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "document_id": "session-3",
+              "pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "steps": [
+            "Đọc câu hỏi, xác định điều cần tìm: mục đích gửi, yêu cầu hành động, lý do hay nội dung gạch chân.",
+            "Với thư/email: xem người gửi – người nhận – quan hệ và mục đích liên lạc. Với đoạn tự sự: theo dõi nhân vật và sự việc.",
+            "Tìm thông tin ngày giờ, địa điểm, đối tượng, điều kiện; phân biệt yêu cầu với lời gợi ý.",
+            "Đối chiếu đủ bốn lựa chọn; nếu hỏi chỉ thị từ/gạch chân, đọc cả câu trước và sau để làm rõ."
+          ],
+          "signals": [
+            [
+              "ご案内／お知らせ",
+              "Thông báo, hướng dẫn."
+            ],
+            [
+              "お願い／ご確認",
+              "Nhờ thực hiện / đề nghị xác nhận."
+            ],
+            [
+              "～ていただけませんか／～てほしい",
+              "Yêu cầu lịch sự / mong người khác làm."
+            ]
+          ],
+          "note": "Email là một dạng văn bản có thể gặp, không phải mọi bài đoản văn đều là email.",
+          "mondai": 4,
+          "official_reference": "jlpt-n3-format"
+        },
+        {
+          "id": "theory-reading-m5",
+          "title": "Mondai 5 · Trung văn — 中文",
+          "summary": "Theo mạch từng đoạn; kết hợp chi tiết, nguyên nhân và suy nghĩ tác giả.",
+          "sources": [
+            {
+              "document_id": "session-4",
+              "pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "document_id": "session-2",
+              "pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "document_id": "session-3",
+              "pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "steps": [
+            "Lướt các câu hỏi để biết cần tìm gì, đánh dấu vị trí gạch chân hoặc chi tiết được hỏi.",
+            "Đọc theo mạch bài, xác định mỗi đoạn đang nêu sự việc, giải thích hay kết luận.",
+            "Câu hỏi cục bộ: khoanh vùng gần phần liên quan; câu hỏi ý chính: nối các đoạn trước khi chọn.",
+            "Loại suy diễn ngoài bài và lựa chọn khẳng định mạnh hơn nội dung gốc."
+          ],
+          "note": "Câu hỏi thường theo mạch văn, nhưng không áp cứng “đoạn 1 trả lời câu 1”. Không chốt số bài hay số câu/bài từ lịch luyện của lớp.",
+          "mondai": 5,
+          "official_reference": "jlpt-n3-format"
+        },
+        {
+          "id": "theory-reading-m6",
+          "title": "Mondai 6 · Trường văn — 長文",
+          "summary": "Nắm chủ đề và diễn biến lập luận; nối thông tin ở nhiều đoạn.",
+          "sources": [
+            {
+              "document_id": "session-5",
+              "pages": [
+                2
+              ]
+            },
+            {
+              "document_id": "session-3",
+              "pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "steps": [
+            "Đọc lướt các câu hỏi để biết cần chú ý lý do, chi tiết, thay đổi suy nghĩ hay ý chính.",
+            "Dùng mở bài và kết bài để định hướng, rồi kiểm tra các đoạn giữa làm căn cứ.",
+            "Ghi ngắn vai trò từng đoạn: vấn đề → ví dụ/diễn biến → đánh giá/kết luận.",
+            "Với suy nghĩ thay đổi: tách trước đây và hiện tại. Với ý chính: chọn nội dung bao quát lập luận, không chỉ một ví dụ."
+          ],
+          "note": "Không mặc định câu hỏi cuối luôn hỏi ý chính hay đáp án luôn nằm ở đoạn cuối; làm theo câu hỏi thực tế.",
+          "mondai": 6,
+          "official_reference": "jlpt-n3-format"
+        },
+        {
+          "id": "theory-reading-m7",
+          "title": "Mondai 7 · Tìm kiếm thông tin — 情報検索",
+          "summary": "Từ câu hỏi lập danh sách điều kiện, rồi tra đúng hàng/cột của bảng hoặc thông báo.",
+          "sources": [
+            {
+              "document_id": "session-1",
+              "pages": [
+                16
+              ]
+            },
+            {
+              "document_id": "session-2",
+              "pages": [
+                4
+              ]
+            }
+          ],
+          "steps": [
+            "Ghi các điều kiện của người trong câu hỏi: ngày, giờ, tuổi/tư cách, ngân sách, mục đích…",
+            "Chỉ tra phần liên quan; so các điều kiện cần đồng thời, không dừng ở một điều kiện khớp.",
+            "Kiểm tra chú thích, ngoại lệ, hạn đăng ký, phí và điều kiện miễn/giảm.",
+            "Đọc lại lựa chọn cuối cùng cùng toàn bộ điều kiện."
+          ],
+          "note": "Có thể ưu tiên dạng này nếu bạn làm nhanh hơn, nhưng vẫn chừa thời gian cho các bài đọc khác. Không tự động loại từ như だれでも hay いつでも.",
+          "mondai": 7,
+          "official_reference": "jlpt-n3-format"
+        }
+      ]
+    },
+    {
+      "id": "listening-mondai",
+      "title": "Nghe hiểu · Mondai 1–5",
+      "cards": [
+        {
+          "id": "theory-listening-m1",
+          "title": "Mondai 1 · Việc cần làm — 課題理解",
+          "summary": "Nghe đúng người được hỏi, hành động cần làm và thứ tự thực hiện.",
+          "sources": [
+            {
+              "document_id": "session-1",
+              "pages": [
+                24,
+                25
+              ]
+            }
+          ],
+          "steps": [
+            "Nghe tình huống và câu hỏi để xác định đang hỏi nam/nữ hoặc nhân vật nào; hỏi làm gì hay làm gì trước.",
+            "Khi có lựa chọn in sẵn, xem nhanh sự khác biệt giữa các hành động.",
+            "Theo dõi đề xuất, việc đã làm, việc không cần làm và thay đổi quyết định.",
+            "Nghe câu hỏi cuối rồi chọn hành động đáp ứng yêu cầu; không chọn chỉ vì xuất hiện đầu tiên."
+          ],
+          "signals": [
+            [
+              "まず／最初に／先に",
+              "Trước hết, làm trước."
+            ],
+            [
+              "後で／最後に／後回し",
+              "Để sau, cuối cùng."
+            ],
+            [
+              "XてからY／Yの前にX",
+              "Làm X trước Y."
+            ],
+            [
+              "～なくてもいい／もう～てある",
+              "Không cần làm / đã được làm sẵn."
+            ],
+            [
+              "～なきゃ／～なくちゃ／～ないと",
+              "Khẩu ngữ diễn đạt việc cần/phải làm, tùy ngữ cảnh."
+            ]
+          ],
+          "note": "いいよ／大丈夫 có thể nhận lời hoặc từ chối. Phải nghe cả tình huống và lượt đáp, không dùng làm từ khóa loại tự động.",
+          "mondai": 1,
+          "official_reference": "jlpt-n3-format"
+        },
+        {
+          "id": "theory-listening-m2",
+          "title": "Mondai 2 · Điểm được hỏi — ポイント理解",
+          "summary": "Biết trước cần nghe điều gì: lý do, đặc điểm, thời gian, địa điểm hoặc ưu tiên.",
+          "sources": [
+            {
+              "document_id": "session-2",
+              "pages": [
+                12
+              ]
+            }
+          ],
+          "steps": [
+            "Nghe câu hỏi mở đầu để xác định thông tin mục tiêu, tránh ghi mọi chi tiết.",
+            "Trong khoảng đọc trước do audio hướng dẫn, so khác biệt giữa các lựa chọn.",
+            "Vừa nghe vừa đối chiếu: điều nào được nêu, phủ định, điều chỉnh hoặc ưu tiên.",
+            "Chọn thông tin trả lời đúng câu hỏi; phân biệt lý do chính với các lý do chỉ được nhắc thêm."
+          ],
+          "signals": [
+            [
+              "どうして／なぜ",
+              "Hỏi nguyên nhân."
+            ],
+            [
+              "どんな／どの／いつ／どこ",
+              "Hỏi đặc điểm, lựa chọn, thời gian, nơi chốn."
+            ],
+            [
+              "でも／実は／それが",
+              "Chú ý phần đổi hướng hoặc giải thích tiếp."
+            ],
+            [
+              "何より／一番／もっとも",
+              "Có thể báo hiệu điều được ưu tiên."
+            ]
+          ],
+          "note": "Không mặc định thứ tự lựa chọn trùng thứ tự hội thoại; ngữ pháp giải thích cũng không tự bảo đảm đó là đáp án.",
+          "mondai": 2,
+          "official_reference": "jlpt-n3-format"
+        },
+        {
+          "id": "theory-listening-m3",
+          "title": "Mondai 3 · Ý khái quát — 概要理解",
+          "summary": "Nghe toàn bài để hiểu chủ đề, ý định hoặc điều người nói muốn truyền đạt.",
+          "sources": [
+            {
+              "document_id": "session-3",
+              "pages": [
+                19
+              ]
+            }
+          ],
+          "steps": [
+            "Không trông chờ câu hỏi/lựa chọn in sẵn; nghe bối cảnh mở đầu và nhận diện chủ đề.",
+            "Theo dõi người nói đang giới thiệu, thông báo, khuyên, giải thích vấn đề hay bày tỏ ý kiến.",
+            "Ghi ngắn chủ đề + nhận xét/ý định chính; đừng giữ mỗi chi tiết hoặc ví dụ đầu tiên.",
+            "Sau bài nghe, nghe câu hỏi và lựa chọn rồi đối chiếu với mạch thông tin toàn bài."
+          ],
+          "signals": [
+            [
+              "～をご紹介します",
+              "Sắp giới thiệu nội dung."
+            ],
+            [
+              "最近～が増えています",
+              "Nêu hiện tượng/xu hướng để mở chủ đề."
+            ],
+            [
+              "～を知っていますか／ご存じですか",
+              "Gợi chủ đề bằng điều người nghe có thể biết."
+            ]
+          ],
+          "note": "Câu mở đầu giúp định hướng; nó chưa chắc chứa ý chính cuối cùng. Cần nghe tiếp lập luận và kết luận.",
+          "mondai": 3,
+          "official_reference": "jlpt-n3-format"
+        },
+        {
+          "id": "theory-listening-m4",
+          "title": "Mondai 4 · Nói theo tình huống — 発話表現",
+          "summary": "Nhìn tranh, xác định nhân vật có mũi tên và câu người đó nên nói.",
+          "sources": [
+            {
+              "document_id": "session-4",
+              "pages": [
+                24
+              ]
+            }
+          ],
+          "steps": [
+            "Nhìn tranh kết hợp lời giải thích để xác định ai nói với ai, đang ở đâu và muốn làm gì.",
+            "Phân biệt người nói tự làm, xin phép làm, đề nghị giúp hay nhờ người nghe làm.",
+            "Nghe các lựa chọn, kiểm tra lời nói có đúng tình huống, thời điểm và vai giao tiếp không.",
+            "Xem chủ thể hành động trước khi chọn kính ngữ/khiêm nhường."
+          ],
+          "signals": [
+            [
+              "～てもいいですか",
+              "Người nói xin phép làm."
+            ],
+            [
+              "～ましょうか",
+              "Người nói đề nghị làm giúp, tùy ngữ cảnh."
+            ],
+            [
+              "～てください／～てもらえますか",
+              "Nhờ người nghe thực hiện."
+            ],
+            [
+              "～させてください",
+              "Xin được phép làm."
+            ]
+          ],
+          "note": "Phương án được đọc trong audio; không suy ra đáp án chỉ từ nét mặt hay một từ nghe giống tình huống.",
+          "mondai": 4,
+          "official_reference": "jlpt-n3-format"
+        },
+        {
+          "id": "theory-listening-m5",
+          "title": "Mondai 5 · Đối đáp nhanh — 即時応答",
+          "summary": "Nghe ý định câu nói và chọn một trong ba lời đáp phù hợp.",
+          "sources": [
+            {
+              "document_id": "session-5",
+              "pages": [
+                23,
+                24
+              ]
+            }
+          ],
+          "steps": [
+            "Nghe từ để hỏi và đuôi câu để phân biệt hỏi thông tin, mời, nhờ, xin phép, khuyên hay than phiền.",
+            "Chọn lời đáp giải quyết đúng ý định; câu hỏi thời gian/nơi chốn thường cần thông tin tương ứng.",
+            "Đối chiếu vai người nói/người nghe; không dùng kính ngữ nâng bản thân khi ngữ cảnh không phù hợp.",
+            "Nếu lỡ một câu, chọn theo căn cứ còn nhớ rồi tập trung câu kế tiếp, không cố dịch lại câu cũ."
+          ],
+          "signals": [
+            [
+              "～ている → ～てる／～ておく → ～とく",
+              "Các dạng rút gọn thường gặp trong lời nói."
+            ],
+            [
+              "～てしまう → ～ちゃう／～でしまう → ～じゃう",
+              "Dạng rút gọn diễn đạt hoàn thành/lỡ làm."
+            ],
+            [
+              "～なければ → ～なきゃ／～なくては → ～なくちゃ",
+              "Dạng rút gọn, thường đi với ý phải làm."
+            ],
+            [
+              "その日はちょっと…／せっかくですが…",
+              "Có thể mở lời từ chối lịch sự, tùy ngữ cảnh."
+            ]
+          ],
+          "note": "Không loại chỉ vì lặp từ hoặc bắt đầu bằng はい; phải kiểm tra toàn bộ lời đáp. Thời gian chờ phụ thuộc audio, không đặt mốc cố định.",
+          "mondai": 5,
+          "official_reference": "jlpt-n3-format"
+        }
+      ]
+    }
+  ]
+}

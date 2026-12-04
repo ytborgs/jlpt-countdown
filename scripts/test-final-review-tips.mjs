@@ -34,15 +34,15 @@ assert.equal((html.match(/class="lesson-card review-tip-card"/g) || []).length, 
 assert.equal(cards.filter(c => c.id.startsWith('tip-reading-') && ['action','reason','purpose','advice','change','main-point'].some(s => c.id.endsWith(s))).length, 6);
 assert(!html.includes('giọng cao lên đa số là đồng ý'));
 assert(!html.includes('thanh Hán–Việt để dự đoán'));
-assert(html.includes(`exam-final-review.css?v=${release}-tips-4`));
-assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-4'));
+assert(html.includes(`exam-final-review.css?v=${release}-tips-5`));
+assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-5'));
 for (const id of ['sec-plan','sec-top100','sec-reuse','sec-grammar','sec-traps','sec-tech','sec-listening','sec-star-tips','sec-practice']) {
   assert(html.includes(`id="${id}"`));
   assert(html.includes(`href="#${id}"`));
 }
 assert.equal((html.match(/class="review-section" open/g) || []).length, 10);
-assert(html.includes(`exam-final-review.js?v=${release}-sections-1`));
-assert(read('sw.js').includes('exam-final-review.js?v=${RELEASE}-sections-1'));
+assert(html.includes(`exam-final-review.js?v=${release}-sections-2`));
+assert(read('sw.js').includes('exam-final-review.js?v=${RELEASE}-sections-2'));
 assert(!read('exam-final-review.css').includes('#sec-listening { margin-top:28px; scroll-margin-top:16px; }'));
 assert(html.includes('95/180') && html.includes('19/60'));
 for (const c of cards) for (const id of c.reference_ids || []) assert(doc.references.some(r => r.id === id));
@@ -54,7 +54,7 @@ const navCode = read('exam-final-review.js').slice(read('exam-final-review.js').
 assert(navCode);
 const callbacks = {}, windowEvents = {}, frames = [];
 const readingDetails = { tagName: 'DETAILS', open: false, parentElement: null };
-const nested = { parentElement: readingDetails, querySelector: () => null, scrollIntoView() { this.scrolled = true; } };
+const nested = { tagName: 'DETAILS', open: false, parentElement: readingDetails, querySelector: () => null, scrollIntoView() { this.scrolled = true; } };
 const listeningDetails = { open: false };
 const listening = { parentElement: null, querySelector: () => listeningDetails, scrollIntoView() { this.scrolled = true; } };
 const docMock = { getElementById: id => ({ 'sec-listening': listening, 'tip-reading-action': nested })[id], addEventListener: (type, fn) => { callbacks[type] = fn; } };
@@ -67,8 +67,11 @@ callbacks.change({target: { matches: () => true, value: '#sec-listening' }});
 assert(listeningDetails.open, 'select reveals section even when hash has not changed');
 callbacks.click({target: { closest: () => ({ getAttribute: () => '#tip-reading-action' }) }});
 assert(readingDetails.open, 'in-page links reveal ancestor details');
+assert(nested.open, 'theory jump opens the target card itself');
 winMock.location.hash = '#%E0%A4%A';
 assert.doesNotThrow(() => windowEvents.hashchange(), 'malformed hash must not crash progress UI');
 console.log('test-final-review-navigation PASS: deep link, dropdown, ancestor expansion, invalid hash');
 
 execFileSync('python3', [new URL('test-final-review-structure.py', import.meta.url).pathname], { stdio: 'inherit' });
+
+execFileSync('python3', [new URL('test-final-review-theory.py', import.meta.url).pathname], { stdio: 'inherit' });

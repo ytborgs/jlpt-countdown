@@ -89,6 +89,8 @@ Các trang tài liệu tĩnh dùng header gọn: tiêu đề và nút luyện t�
 
 Trang **Tổng ôn trước giờ thi** có 24 thẻ mẹo trong 7 nhóm: kế hoạch giữ điểm, cụm từ, kiểm tra ngữ pháp, 6 dạng câu hỏi đọc hiểu, tìm căn cứ/điều kiện, chức năng và cách xử lý bài nghe, bài ★. Menu **Đi tới** đánh số 0–8 khớp tiêu đề. Chạm tiêu đề để thu gọn/mở toàn bộ mục; chọn menu tự mở mục đang thu gọn. Mục 0 phân biệt ngưỡng 95/180 và 19/60 mỗi phần với số câu đúng; mốc chia thời gian chỉ là gợi ý, có liên kết nguồn JLPT. Nhấn từng thẻ để mở ví dụ; bài ★ có phần xem thứ tự riêng. Đây là nội dung ôn tập đã biên tập, ví dụ tự luyện không phải câu hỏi JLPT gốc. Nguồn và trang đối chiếu lưu tại `scripts/data/final-review-tips.json`; không tải ảnh/PDF nguồn lên website. Không đổi 43 câu luyện hay khóa tiến độ.
 
+Phần **5. Đọc hiểu** và **6. Nghe hiểu** có 12 thẻ lý thuyết tóm tắt từ 5 buổi học: kỹ năng đọc chung; Đọc Mondai 4–7; Nghe Mondai 1–5. Các thẻ mở/đóng và có liên kết nhảy nhanh tới từng Mondai; mẹo/ví dụ cũ nằm trong nhóm bổ sung. Chỉ nhập lý thuyết, không nhập bài tập, đề, ảnh hay PDF. Nội dung lặp giữa các buổi đã gộp; mẹo tuyệt đối được diễn đạt có điều kiện, không dùng bảng điểm cố định theo câu. Nguồn buổi/trang và ghi chú biên tập lưu ở `scripts/data/final-review-reading-listening-theory.json`.
+
 Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; danh sách tĩnh không cộng vào count topic practice (các bộ MCQ ngày 1–3 vẫn nằm trong `topics.json`).
 
 | Tài liệu | Nội dung | Cách học |

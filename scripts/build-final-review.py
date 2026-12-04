@@ -155,6 +155,15 @@ TIP_CARD_CSS = """
   .review-section::details-content { content-visibility:visible; }
 }
 
+.review-theory-group { margin:18px 0; }
+.review-theory-group > h3 { font-size:18px; margin:0 0 8px; }
+.review-theory-card { align-self:start; }
+.review-theory-card > summary { cursor:pointer; line-height:1.6; }
+.review-theory-more { margin:20px 0; padding:12px; border:1px solid var(--line); border-radius:12px; }
+.review-theory-more > summary { cursor:pointer; color:var(--accent); font-weight:600; min-height:36px; }
+.theory-jumps { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
+.theory-jumps a { border:1px solid var(--line); border-radius:999px; padding:6px 10px; color:var(--accent); font-size:14px; }
+.exam-compact-review .review-theory-card[id] { scroll-margin-top:calc(var(--review-header-height,120px) + 12px); }
 /* Supplemental study notes: collapsed summaries keep the page easy to scan. */
 .review-tip-group { margin-top: 22px; }
 .review-tip-group > h3 { margin: 0 0 10px; font-size: 18px; }
@@ -173,6 +182,24 @@ TIP_CARD_CSS = """
   .review-tip-content .lesson-signals dd { margin: 0 0 8px; }
 }
 """
+
+
+def render_reading_listening_theory() -> dict[str, str]:
+    """Theory-only summaries from five lessons; exercises are intentionally excluded."""
+    document = json.loads((ROOT / "scripts/data/final-review-reading-listening-theory.json").read_text(encoding="utf-8"))
+    rendered = {}
+    for group in document["groups"]:
+        cards = []
+        for card in group["cards"]:
+            steps = "<ol>" + "".join(f"<li>{esc(step)}</li>" for step in card["steps"]) + "</ol>"
+            signals = '<dl class="lesson-signals">' + "".join(f'<dt lang="ja">{esc(jp)}</dt><dd>{esc(vi)}</dd>' for jp, vi in card.get("signals", [])) + '</dl>' if card.get("signals") else ""
+            note = f'<p class="review-tip-note"><strong>Lưu ý:</strong> {esc(card["note"])}</p>' if card.get("note") else ""
+            cards.append(f'<details class="lesson-card review-theory-card" id="{esc(card["id"])}">'
+                         + f'<summary><strong>{esc(card["title"])}</strong><span class="review-tip-summary">{esc(card["summary"])}</span></summary>'
+                         + '<div class="review-tip-content">' + steps + signals + note + '</div></details>')
+        jumps = '<nav class="theory-jumps" aria-label="' + esc(group["title"]) + '">' + "".join(f'<a href="#{esc(c["id"])}">' + (f'Mondai {c["mondai"]}' if c.get("mondai") else esc(c["title"].split(":")[0])) + '</a>' for c in group["cards"]) + '</nav>'
+        rendered[group["id"]] = f'<div class="review-theory-group"><h3>{esc(group["title"])}</h3>' + jumps + '<div class="lesson-grid">' + "".join(cards) + '</div></div>'
+    return rendered
 
 
 def fold_review_sections(markup: str) -> str:
@@ -226,6 +253,7 @@ def fold_review_sections(markup: str) -> str:
 
 def build_html(bundle: dict, questions: list[dict]) -> str:
     tip_groups = render_review_tips()
+    theory = render_reading_listening_theory()
     quiz_count = len(questions)
     rel = release_id()
     top100 = bundle.get("top100") or []
@@ -276,8 +304,8 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-4">
-  <script type="module" src="./exam-final-review.js?v={rel}-sections-1"></script>
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-5">
+  <script type="module" src="./exam-final-review.js?v={rel}-sections-2"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">
   <script src="./exam-review-header.js?v={rel}-compact-1" defer></script>
@@ -362,17 +390,26 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
       <p><a href="./exam-kanji-day-1.html">Luyện Kanji</a> · <a href="./exam-usage-day-3.html">Luyện cách dùng từ</a></p>
     </section>
     <section id="sec-tech" class="block">
-      <h2>5. Mẹo đọc hiểu</h2>
+      <h2>5. Đọc hiểu · Lý thuyết theo dạng bài</h2>
+      <p class="lede">Tổng hợp lý thuyết từ 5 buổi học; không kèm bài tập. Đọc được đánh số Mondai 4–7 trong phần Ngữ pháp · Đọc hiểu. Mở từng thẻ để xem các bước và dấu hiệu cần nghe/đọc.</p>
+      {theory["reading-method"]}
+      {theory["reading-mondai"]}
+      <details class="review-theory-more"><summary>Mẹo đọc bổ sung theo câu hỏi và ví dụ đã có</summary>
       <article class="lesson-card"><h3>Tìm ý tương đương, không chỉ tìm từ giống nhau</h3><p class="lesson-jp" lang="ja">この店は少し高いが、料理がおいしいので、よく行きます。</p><p>Quán này hơi đắt, nhưng vì đồ ăn ngon nên tôi thường đến.</p><p><strong>Câu hỏi:</strong> Vì sao người viết thường đến quán?</p><ol lang="ja"><li>値段が安いから。</li><li>料理の味がいいから。</li><li>店が近いから。</li><li>店が有名だから。</li></ol><details><summary>Xem đáp án và cách loại bẫy</summary><p><strong>Đáp án 2.</strong> 料理の味がいい diễn đạt lại 料理がおいしい. Đáp án 1 trái với 少し高い; 3 và 4 không có căn cứ.</p></details></article>
       <article class="lesson-card"><h3>Từ nối và dấu hiệu cần chú ý</h3><dl class="lesson-signals"><dt lang="ja">しかし・ところが</dt><dd>Ý đối lập; đọc cả hai vế.</dd><dt lang="ja">つまり・要するに</dt><dd>Tóm tắt hoặc diễn đạt lại ý chính.</dd><dt lang="ja">たとえば</dt><dd>Ví dụ minh họa, không nhất thiết là kết luận.</dd><dt lang="ja">なぜなら</dt><dd>Giải thích nguyên nhân.</dd><dt lang="ja">したがって</dt><dd>Kết quả, kết luận.</dd><dt lang="ja">ただし</dt><dd>Điều kiện bổ sung hoặc ngoại lệ.</dd></dl><p><strong>Cách làm:</strong> Đọc câu hỏi, tìm đoạn chứa căn cứ, đọc thêm câu trước/sau, kiểm tra từng lựa chọn. Không chọn chỉ vì trùng từ.</p></article>
       {tip_groups["reading-questions"]}
       {tip_groups["reading-evidence"]}
+      </details>
       </section>
     <section id="sec-listening" class="block">
-      <h2>6. Mẹo nghe hiểu</h2>
+      <h2>6. Nghe hiểu · Lý thuyết theo Mondai</h2>
+      <p class="lede">SS chia Nghe thành Mondai 1–5, mỗi buổi một dạng. Số Mondai của Nghe độc lập với số Mondai trong phần Ngữ pháp · Đọc hiểu.</p>
+      {theory["listening-mondai"]}
+      <details class="review-theory-more"><summary>Mẹo nghe bổ sung và ví dụ đã có</summary>
       <article class="lesson-card"><h3>Bẫy thay đổi quyết định</h3><p class="lesson-jp" lang="ja">A：明日は10時に会いましょうか。<br>B：10時はちょっと…。11時なら大丈夫です。<br>A：じゃあ、11時にしましょう。</p><p>A đề xuất 10 giờ, B không tiện và đề nghị 11 giờ. A đồng ý.</p><details><summary>Hai người quyết định gặp lúc mấy giờ?</summary><p><strong>11 giờ.</strong> Không chọn ngay thông tin đầu tiên; chú ý lời từ chối và quyết định cuối cùng.</p></details></article>
       <article class="lesson-card"><h3>Nhận diện yêu cầu và thứ tự hành động</h3><dl class="lesson-signals"><dt lang="ja">～なくてもいい</dt><dd>Không cần làm.</dd><dt lang="ja">～なければならない</dt><dd>Phải làm.</dd><dt lang="ja">まだ／もう</dt><dd>Chưa, vẫn còn / đã, rồi (tùy ngữ cảnh).</dd><dt lang="ja">先に／～てから</dt><dd>Làm trước / làm sau khi hoàn thành việc khác.</dd><dt lang="ja">けど・でも・じゃあ</dt><dd>Có thể chuyển ý hoặc đưa ra quyết định; nghe tiếp.</dd></dl><p><strong>Cách làm:</strong> Xác định câu hỏi hỏi ai, làm gì, khi nào; ghi nhớ thay đổi và điều kiện. Không đoán theo vị trí đáp án.</p></article>
       {tip_groups["listening-functions"]}
+      </details>
     </section>
     {tip_groups["star"]}
     <section id="sec-practice" class="block">
@@ -471,6 +508,7 @@ function openReviewTarget(hash) {{
   try {{ id = decodeURIComponent(hash.slice(1)); }} catch {{ return null; }}
   const target = document.getElementById(id);
   if (!target) return null;
+  if (target.tagName === 'DETAILS') target.open = true;
   const own = target.querySelector(':scope > .review-section');
   if (own) own.open = true;
   for (let parent = target.parentElement; parent; parent = parent.parentElement) {{
