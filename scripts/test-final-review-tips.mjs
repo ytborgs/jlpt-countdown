@@ -33,8 +33,8 @@ assert.equal((html.match(/class="lesson-card review-tip-card"/g) || []).length, 
 assert.equal(cards.filter(c => c.id.startsWith('tip-reading-') && ['action','reason','purpose','advice','change','main-point'].some(s => c.id.endsWith(s))).length, 6);
 assert(!html.includes('giọng cao lên đa số là đồng ý'));
 assert(!html.includes('thanh Hán–Việt để dự đoán'));
-assert(html.includes(`exam-final-review.css?v=${release}-tips-3`));
-assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-3'));
+assert(html.includes(`exam-final-review.css?v=${release}-tips-4`));
+assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-4'));
 for (const id of ['sec-plan','sec-top100','sec-reuse','sec-grammar','sec-traps','sec-tech','sec-listening','sec-star-tips','sec-practice']) {
   assert(html.includes(`id="${id}"`));
   assert(html.includes(`href="#${id}"`));
@@ -42,6 +42,7 @@ for (const id of ['sec-plan','sec-top100','sec-reuse','sec-grammar','sec-traps',
 assert.equal((html.match(/class="review-section" open/g) || []).length, 10);
 assert(html.includes(`exam-final-review.js?v=${release}-sections-1`));
 assert(read('sw.js').includes('exam-final-review.js?v=${RELEASE}-sections-1'));
+assert(!read('exam-final-review.css').includes('#sec-listening { margin-top:28px; scroll-margin-top:16px; }'));
 assert(html.includes('95/180') && html.includes('19/60'));
 for (const c of cards) for (const id of c.reference_ids || []) assert(doc.references.some(r => r.id === id));
 console.log('test-final-review-tips PASS: 7 groups, 24 cards, consistent star answer and preserved source status');

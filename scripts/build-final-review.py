@@ -239,7 +239,7 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-3">
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-4">
   <script type="module" src="./exam-final-review.js?v={rel}-sections-1"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">
@@ -561,7 +561,7 @@ body {
 .lesson-card summary { cursor:pointer; color:var(--accent); padding:8px 0; }
 .lesson-signals dt { font-size:18px; font-weight:650; margin-top:10px; }
 .lesson-signals dd { margin:2px 0 0; }
-#sec-listening { margin-top:28px; scroll-margin-top:16px; }
+#sec-listening { margin-top:28px; }
 @media(min-width:900px){ .lesson-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
 /* Match Day 1 typography and preserve the unannotated Japanese face for recall. */
