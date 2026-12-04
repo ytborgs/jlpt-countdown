@@ -65,7 +65,10 @@ export function startSummaryView() {
     preferred = !preferred;
     refresh();
     if (anchor && before != null) requestAnimationFrame(() => {
-      if (anchor.isConnected) window.scrollBy(0, anchor.getBoundingClientRect().top - before);
+      if (!anchor.isConnected) return;
+      const columns = root.querySelector(':scope > .review-summary-columns');
+      const minimum = (header?.getBoundingClientRect().bottom || 0) + (columns && !columns.hidden ? columns.offsetHeight : 0) + 4;
+      window.scrollBy(0, anchor.getBoundingClientRect().top - Math.max(before, minimum));
     });
   });
   const info = toolbar.querySelector('.review-header-info');
