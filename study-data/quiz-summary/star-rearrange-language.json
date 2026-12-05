@@ -1,0 +1,961 @@
+{
+  "schema_version": 1,
+  "set_id": "star-rearrange",
+  "base_sha256": "2bdae7b34c66ad3b308fe06906147102c5172c00b5fb8d0f76f4cd6dc3a3bdcd",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "star-q-001": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Vào kỳ nghỉ hè, tôi đã băn khoăn không biết đi du lịch ở đâu, cuối cùng lại chẳng đi đâu cả."
+    },
+    "star-q-002": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Ngay khoảnh khắc mở cửa sổ ra thì một luồng gió rất mạnh tràn vào."
+    },
+    "star-q-003": {
+      "choices": {
+        "4": {
+          "meaning_vi": "đã nhận"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonyms/synonym-q-10"
+      ],
+      "stem_gloss_vi": "Những thứ được người khác tặng thì tôi luôn trân trọng."
+    },
+    "star-q-004": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Hôm qua nói dọn thì tôi đã dọn rồi nhưng lại bừa bãi lộn xộn rồi."
+    },
+    "star-q-005": {
+      "choices": {
+        "4": {
+          "meaning_vi": "sự mệt mỏi"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "kanji-day-1-quiz/kanji-day-1-q-120"
+      ],
+      "stem_gloss_vi": "Tôi đã kiệt sức vì chăm sóc con cái."
+    },
+    "star-q-006": {
+      "choices": {
+        "4": {
+          "meaning_vi": "Đến muộn"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "kanji-day-1-list/kanji-day-1-list-264"
+      ],
+      "stem_gloss_vi": "Tôi nhận được cuộc gọi từ bạn nói rằng sẽ đến muộn giờ hẹn."
+    },
+    "star-q-007": {
+      "choices": {
+        "4": {
+          "meaning_vi": "thật sự"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-015"
+      ],
+      "stem_gloss_vi": "Tạm chưa bàn đến việc thực sự có thể đi được hay không, tôi có hứng thú với việc du lịch vòng quanh thế giới."
+    },
+    "star-q-008": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Đang trong lúc"
+        },
+        "4": {
+          "meaning_vi": "lá"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "vocab-day-2/vocab-day-2-411",
+        "kanji-day-1-quiz/kanji-day-1-q-210"
+      ],
+      "stem_gloss_vi": "Lúc đang chơi game thì trẻ con có gọi cũng không trả lời."
+    },
+    "star-q-009": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Nhắc đến Kyoto thì tôi nhớ đến những ngôi chùa cổ."
+    },
+    "star-q-010": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Nếu con bị sốt thì dù đang trong giờ làm việc tôi cũng buộc phải về."
+    },
+    "star-q-011": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đi"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q035"
+      ],
+      "stem_gloss_vi": "Từ khi nghỉ công ty đến giờ, tôi chưa đến cửa hàng này lần nào."
+    },
+    "star-q-012": {
+      "choices": {
+        "2": {
+          "meaning_vi": "sức khỏe, khỏe mạnh"
+        },
+        "3": {
+          "meaning_vi": "ngon / tuyệt"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "speed-master-n3/speed-0666",
+        "synonyms/synonym-q-08"
+      ],
+      "stem_gloss_vi": "Nghe nói món ăn này không chỉ ngon mà còn tốt cho sức khỏe."
+    },
+    "star-q-013": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Bệnh càng được phát hiện sớm thì càng dễ chữa."
+    },
+    "star-q-014": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Đạo Hokkaido"
+        },
+        "4": {
+          "meaning_vi": "đến mức"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "speed-master-n3/speed-0487",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-49"
+      ],
+      "stem_gloss_vi": "Cho dù nói là lạnh nhưng cũng không lạnh bằng Hokkaido."
+    },
+    "star-q-015": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Gần đây có rất nhiều sách nấu ăn dành cho nam giới được xuất bản."
+    },
+    "star-q-016": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nổi tiếng"
+        },
+        "3": {
+          "meaning_vi": "được làm sẵn"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-014",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-08"
+      ],
+      "stem_gloss_vi": "Đúng là cửa hàng nổi tiếng với giới trẻ nên quần áo nào cũng rẻ."
+    },
+    "star-q-017": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Người bạn thân thiết qua đời khiến tôi khóc đến mức cạn nước mắt."
+    },
+    "star-q-018": {
+      "choices": {
+        "1": {
+          "meaning_vi": "questionnaire"
+        },
+        "2": {
+          "meaning_vi": "Trong giao tiếp で là dạng rút gọn của それで"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "vocab-day-2-quiz/vocab-day-2-q-050",
+        "connectors/connector-で"
+      ],
+      "stem_gloss_vi": "Tôi quyết định sẽ làm khảo sát qua điện thoại trong cuộc họp."
+    },
+    "star-q-019": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Cuốn tiểu thuyết này được viết dựa trên trải nghiệm của tác giả."
+    },
+    "star-q-020": {
+      "choices": {
+        "4": {
+          "meaning_vi": "đọc nhiễu / sai của 「伝え」"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "kanji-quiz/kanji96-m2-q16"
+      ],
+      "stem_gloss_vi": "Dù có chuyện gì xảy ra với tôi thì tôi vẫn sẽ giữ lời hứa."
+    },
+    "star-q-021": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Trường cấp 3"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "dong-am/dongam-013"
+      ],
+      "stem_gloss_vi": "Tôi đã chơi bóng đá suốt 3 năm thời cấp ba."
+    },
+    "star-q-022": {
+      "choices": {
+        "2": {
+          "meaning_vi": "luôn / rất thường"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonyms/synonym-q-30"
+      ],
+      "stem_gloss_vi": "Không phải lúc nào lời của giáo viên cũng đúng."
+    },
+    "star-q-023": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Con chó mất tích đã 3 ngày rồi nhưng không có cách nào biết nó đi đâu."
+    },
+    "star-q-024": {
+      "choices": {
+        "1": {
+          "meaning_vi": "người"
+        },
+        "3": {
+          "meaning_vi": "đọc nhiễu / sai của 「忙しい」"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "vocab-day-2-quiz/vocab-day-2-q-230",
+        "kanji-quiz/kanji96-m3-q23"
+      ],
+      "stem_gloss_vi": "Anh Yamada là người nghiêm khắc với bản thân."
+    },
+    "star-q-025": {
+      "choices": {
+        "3": {
+          "meaning_vi": "cuối cùng"
+        },
+        "2": {
+          "meaning_vi": "đến; ngay cả"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/gan-nghia-hq-p1/ganhq-p1-q074",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Công việc đã nói sẽ làm thì dù vất vả cũng chỉ còn cách làm đến cùng."
+    },
+    "star-q-026": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Nếu được sinh ra lại với giới tính khác thì bạn muốn là nam hay nữ?"
+    },
+    "star-q-027": {
+      "choices": {
+        "4": {
+          "meaning_vi": "tất nhiên"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-088"
+      ],
+      "stem_gloss_vi": "Nếu học ở đại học Nhật Bản thì tiếng Nhật là đương nhiên, cần cả kỹ năng đọc viết tiếng Anh."
+    },
+    "star-q-028": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Nếu mỗi ngày tiết kiệm 100 yên thì một tháng sẽ để dành được khoảng 30 nghìn yên."
+    },
+    "star-q-029": {
+      "choices": {
+        "2": {
+          "meaning_vi": "vất vả"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-146"
+      ],
+      "stem_gloss_vi": "Có vẻ việc làm thêm của em trai rất vất vả nên cứ về nhà là ngủ ngay."
+    },
+    "star-q-030": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Thường xuyên; giỏi/thành thạo"
+        },
+        "3": {
+          "meaning_vi": "đến mức"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "so-tay-pho-tu/sotaypt-002",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-49"
+      ],
+      "stem_gloss_vi": "Dạo gần đây đồ càng rẻ thì càng bán chạy."
+    },
+    "star-q-031": {
+      "choices": {
+        "1": {
+          "meaning_vi": "quy định"
+        },
+        "2": {
+          "meaning_vi": "am hiểu, chi tiết"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "gan-nghia-hq-p1/ganhq-p1-q030",
+        "vocab-day-2-quiz/vocab-day-2-q-178"
+      ],
+      "stem_gloss_vi": "Về việc đó, khi nào quyết định xong việc chi tiết thì hãy liên lạc với tôi."
+    },
+    "star-q-032": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ngay cả bây giờ; đến nay vẫn"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ông tôi hồi trẻ từng chơi tennis nên đến giờ 70 tuổi vẫn khỏe hơn mọi người trong gia đình."
+    },
+    "star-q-033": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nhân tiện / tiện thể"
+        },
+        "3": {
+          "meaning_vi": "do; tùy theo (trong によって)"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "grammar-15-mau/grammar-15-mau-11",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nhân tiện đi mua đồ, tôi đã ghé vàp bưu điện mua tem về."
+    },
+    "star-q-034": {
+      "choices": {
+        "2": {
+          "meaning_vi": "lá"
+        },
+        "3": {
+          "meaning_vi": "Thêm nữa"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "kanji-day-1-quiz/kanji-day-1-q-210",
+        "connectors/connector-あと"
+      ],
+      "stem_gloss_vi": "Sau khi ăn thì đúng là bia là tuyệt nhất."
+    },
+    "star-q-035": {
+      "choices": {
+        "1": {
+          "meaning_vi": "bởi (tác nhân)"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-22"
+      ],
+      "stem_gloss_vi": "Bức tranh này nổi tiếng vì được vẽ bởi những đứa trẻ không nhìn thấy."
+    },
+    "star-q-036": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Càng sống lâu ở Nhật thì tôi càng thích đồ ăn Nhật hơn."
+    },
+    "star-q-037": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Nghĩ đến việc từ giờ sẽ không bao giờ được gặp anh ấy nữa, tôi thật sự buồn."
+    },
+    "star-q-038": {
+      "choices": {
+        "4": {
+          "meaning_vi": "sao cho; để không"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-16"
+      ],
+      "stem_gloss_vi": "Bảng hướng dẫn ở ga được viết sao cho cả người nước ngoài cũng hiểu được."
+    },
+    "star-q-039": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Rất khó để nói bằng ngoại ngữ đúng như điều mình nghĩ."
+    },
+    "star-q-040": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Có sân bay nên trở nên thuận tiện hơn, nhưng mặt khác khách du lịch tăng lên làm trở nên ồn ào."
+    },
+    "star-q-041": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Đây là công việc mà từ trước đến giờ tôi luôn muốn làm nên có thể cho tôi làm được không?"
+    },
+    "star-q-042": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Khác nhau"
+        },
+        "4": {
+          "meaning_vi": "do; tùy theo (trong によって)"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "kanji-day-1-list/kanji-day-1-list-266",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi thấy việc lương khác nhau chỉ vì là nam hay nữ thì thật vô lý."
+    },
+    "star-q-043": {
+      "choices": {
+        "1": {
+          "meaning_vi": "công ty"
+        },
+        "3": {
+          "meaning_vi": "Chính~(chứ k phải cái khác)"
+        },
+        "4": {
+          "meaning_vi": "Vì vậy, do vậy (dùng khi nói)"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-012",
+        "connectors/connector-こそ",
+        "connectors/connector-だから"
+      ],
+      "stem_gloss_vi": "Chính vì đã làm việc ở công ty lâu năm nên tôi muốn sửa những điểm chưa tốt của công ty."
+    },
+    "star-q-044": {
+      "choices": {
+        "2": {
+          "meaning_vi": "giỏi, thế mạnh"
+        },
+        "1": {
+          "meaning_vi": "với ý định"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "near-synonyms/nearsyn-p5-q26",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-31"
+      ],
+      "stem_gloss_vi": "Dù cứ nghĩ mình giỏi tiếng Anh nhưng tôi lại không hiểu cô ấy nói gì."
+    },
+    "star-q-045": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Vì trưởng phòng không thể tham dự nên tôi sẽ tham dự thay trưởng phòng."
+    },
+    "star-q-046": {
+      "choices": {
+        "1": {
+          "meaning_vi": "kính trọng"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "vocab-day-2-quiz/vocab-day-2-q-219"
+      ],
+      "stem_gloss_vi": "Tôi kính trọng thái độ và cách suy nghĩ của anh Yamada đối với công việc."
+    },
+    "star-q-047": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Mua được"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "dong-am/dongam-033"
+      ],
+      "stem_gloss_vi": "Một người nghèo như tôi thì làm gì có chuyện mua được chiếc xe tuyệt như thế chứ."
+    },
+    "star-q-048": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ngày nghỉ"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "speed-master-n3/speed-0012"
+      ],
+      "stem_gloss_vi": "Ngày mai là ngày nghỉ mà vẫn phải đi công ty. Chán thật."
+    },
+    "star-q-049": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mặc dù"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-39"
+      ],
+      "stem_gloss_vi": "Tòa thị chính ở đây lúc nào cũng đông. Có khi chỉ để nhận một tờ giấy mà phải chờ tận 1 tiếng."
+    },
+    "star-q-050": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Khi vào trường đại học này thì cần một khoản tiền lớn gồm học phí và phí nhập học."
+    },
+    "star-q-051": {
+      "choices": {
+        "2": {
+          "meaning_vi": "vì"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-40"
+      ],
+      "stem_gloss_vi": "Tôi muốn chỉ tập trung học nhưng vì không đủ chi phí sinh hoạt nên đành phải làm thêm."
+    },
+    "star-q-052": {
+      "choices": {
+        "1": {
+          "meaning_vi": "muộn, khuya"
+        },
+        "2": {
+          "meaning_vi": "vì (kết quả xấu)"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "kanji-day-1-quiz/kanji-day-1-q-057",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-20"
+      ],
+      "stem_gloss_vi": "Hôm nay vì ngủ quên nên bị muộn và đã không ăn sáng."
+    },
+    "star-q-053": {
+      "choices": {
+        "3": {
+          "meaning_vi": "cái gọi là; lý do là"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-27"
+      ],
+      "stem_gloss_vi": "“Ngoại ngữ” nghĩa là ngôn ngữ đến từ nước ngoài."
+    },
+    "star-q-054": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tạm gác chuyện đó sang một bên; dù sao thì… Trang trọng hơn とにかく."
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "so-tay-pho-tu/sotaypt-076"
+      ],
+      "stem_gloss_vi": "Con tôi thì không bàn đến thành tích thi cử, vì thích toán nên tôi rất mong chờ tương lai của nó."
+    },
+    "star-q-055": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Như thế nào."
+        },
+        "4": {
+          "meaning_vi": "Nhất định; rất mong. ※ Thường đi với ～たい・～てください・～ましょう."
+        },
+        "3": {
+          "meaning_vi": "đi"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "so-tay-pho-tu/sotaypt-121",
+        "so-tay-pho-tu/sotaypt-059",
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q035"
+      ],
+      "stem_gloss_vi": "Biển Okinawa rất đẹp nên bạn nhất định hãy thử đến xem sao nhé?"
+    },
+    "star-q-056": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Vì thỉnh thoảng tôi bị đau đầu nên lúc nào cũng mang thuốc trong cặp."
+    },
+    "star-q-057": {
+      "choices": {
+        "2": {
+          "meaning_vi": "mưa hoặc tuyết rơi"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "kanji-day-1-quiz/kanji-day-1-q-028"
+      ],
+      "stem_gloss_vi": "Trận đấu sẽ được tiến hành theo kế hoạch bất kể dù trời có mưa hay không."
+    },
+    "star-q-058": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Từ sau lần gặp người đó ở đám cưới bạn tôi thì tôi không có cơ hội gặp lại nữa."
+    },
+    "star-q-059": {
+      "choices": {
+        "4": {
+          "meaning_vi": "sao cho; để không"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-16"
+      ],
+      "stem_gloss_vi": "Nghe nói cũng có những bậc phụ huynh cố gắng không cho con ăn socola vì đồ ngọt không tốt cho răng."
+    },
+    "star-q-060": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Trưởng phòng đã xem qua tài liệu của cuộc họp hôm nay chưa ạ?"
+    },
+    "star-q-061": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Khi chụp ảnh ở sở thú, xin hãy chú ý đừng làm động vật hoảng sợ."
+    },
+    "star-q-062": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Năm nay so với năm ngoái thì nhiệt độ mùa đông cao hơn nên dễ sinh hoạt hơn."
+    },
+    "star-q-063": {
+      "choices": {
+        "1": {
+          "meaning_vi": "có vẻ theo căn cứ gián tiếp; nghe nói"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Mấy ngày gần đây trời ấm áp với thời tiết giống mùa xuân, nhưng hôm nay lại là một ngày rất lạnh."
+    },
+    "star-q-064": {
+      "choices": {
+        "3": {
+          "meaning_vi": "tuần trước"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/mondai3-vocab-p2/mondai3-p2-q029"
+      ],
+      "stem_gloss_vi": "Việc tôi nghe chuyện đó từ giám đốc là vào tuần trước."
+    },
+    "star-q-065": {
+      "choices": {
+        "3": {
+          "meaning_vi": "hầu như"
+        },
+        "1": {
+          "meaning_vi": "ghét"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonyms/synonym-q-16",
+        "quiz-summary/gan-nghia-hq-p1/ganhq-p1-q066"
+      ],
+      "stem_gloss_vi": "Không phải là tôi ghét đồ đắng, nhưng hầu như không ăn."
+    },
+    "star-q-066": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Mùa đông năm nay có nguy cơ cúm chủng mới sẽ bùng phát trên toàn quốc nên hãy chú ý."
+    },
+    "star-q-067": {
+      "choices": {
+        "4": {
+          "meaning_vi": "kết thúc (tan làm)"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "gan-nghia-hq-p2/ganhq-p2-q044"
+      ],
+      "stem_gloss_vi": "Vào mùa hè, cùng với việc nhiệt độ tăng lên thì lượng điện sử dụng cũng tăng."
+    },
+    "star-q-068": {
+      "choices": {
+        "2": {
+          "meaning_vi": "đúng lúc"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-29"
+      ],
+      "stem_gloss_vi": "Hôm nay xin cảm ơn quý vị đã đến dù đang bận rộn."
+    },
+    "star-q-069": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mưa lớn"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "speed-master-n3/speed-0614"
+      ],
+      "stem_gloss_vi": "Thiệt hại do trận mưa lớn từ hôm qua không chỉ lan ở khu Tây mà còn sang cả khu Đông."
+    },
+    "star-q-070": {
+      "choices": {
+        "4": {
+          "meaning_vi": "Dự báo"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "vocab-day-2/vocab-day-2-138"
+      ],
+      "stem_gloss_vi": "Hôm qua trái với dự báo là trời sẽ mưa, thời tiết lại đẹp."
+    },
+    "star-q-071": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhỏ"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-020"
+      ],
+      "stem_gloss_vi": "Em trai tôi tuy người nhỏ nhưng lại khỏe."
+    },
+    "star-q-072": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Tình hình, dáng vẻ"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "vocab-day-2/vocab-day-2-186"
+      ],
+      "stem_gloss_vi": "Ừ, có vẻ sẽ mất khá nhiều thời gian cho đến khi tàu chạy lại nhỉ."
+    },
+    "star-q-073": {
+      "choices": {
+        "3": {
+          "meaning_vi": "quyết định việc"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-16"
+      ],
+      "stem_gloss_vi": "Nghe nói anh Yamada quyết định duy trì việc tập thể dục mỗi sáng để giữ sức khỏe."
+    },
+    "star-q-074": {
+      "choices": {
+        "2": {
+          "meaning_vi": "như; dạng bổ nghĩa danh từ"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Thật tốt vì thời còn là học sinh tôi đã gặp được người bạn như bạn."
+    },
+    "star-q-075": {
+      "choices": {
+        "3": {
+          "meaning_vi": "hoàn toàn (đi với thể phủ định ➔ hoàn toàn không)"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "adverbs/adverb-まったく"
+      ],
+      "stem_gloss_vi": "Tôi hoàn toàn không thể tưởng tượng được Hiroko người từng là học sinh hiền lành như thế lại trở thành chính trị gia."
+    },
+    "star-q-076": {
+      "choices": {
+        "4": {
+          "meaning_vi": "trôi qua"
+        },
+        "1": {
+          "meaning_vi": "khó"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/gan-nghia-hq-p1/ganhq-p1-q072",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-41"
+      ],
+      "stem_gloss_vi": "Tôi thấy bài phát biểu của người đó có chủ đề quá khó nên khó hiểu."
+    },
+    "star-q-077": {
+      "choices": {
+        "2": {
+          "meaning_vi": "chơi"
+        },
+        "4": {
+          "meaning_vi": "vừa mới; chỉ"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-125",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-19"
+      ],
+      "stem_gloss_vi": "Takashi à, là học sinh ôn thi mà cứ chỉ chơi không học vậy có được không?"
+    },
+    "star-q-078": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Đúng lúc tôi định gọi điện cho mẹ thì mẹ gọi tới."
+    },
+    "star-q-079": {
+      "choices": {
+        "4": {
+          "meaning_vi": "Không đến mức… (thường đi với ～ない). Cũng có thể dùng trong câu khẳng định để nhấn mạnh mức độ."
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "so-tay-pho-tu/sotaypt-040"
+      ],
+      "stem_gloss_vi": "Người ta đã xin lỗi nhiều lần rồi nên có lẽ không cần mắng nhiều như vậy nữa đâu?"
+    },
+    "star-q-080": {
+      "choices": {
+        "2": {
+          "meaning_vi": "giống như"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-23"
+      ],
+      "stem_gloss_vi": "Dù luyện tập bao nhiêu tôi cũng không thể hát hay như anh Yamada."
+    },
+    "star-q-081": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Vì nhà tôi rất cũ nên tôi nghĩ nếu có động đất lớn thì có thể sẽ bị sập."
+    },
+    "star-q-082": {
+      "choices": {
+        "2": {
+          "meaning_vi": "thích"
+        },
+        "1": {
+          "meaning_vi": "cùng với sự thay đổi"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-135",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-24"
+      ],
+      "stem_gloss_vi": "Cùng với tuổi tác tăng lên thì sở thích ăn uống đôi khi cũng thay đổi."
+    },
+    "star-q-083": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Khi bị bệnh thì dù là gì cũng được, nếu không ăn thì sẽ không khỏi."
+    },
+    "star-q-084": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Vấn đề môi trường không chỉ ở Nhật mà đang trở nên nghiêm trọng trên toàn thế giới."
+    }
+  }
+}

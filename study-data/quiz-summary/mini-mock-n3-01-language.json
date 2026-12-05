@@ -1,0 +1,699 @@
+{
+  "schema_version": 1,
+  "set_id": "mini-mock-n3-01",
+  "base_sha256": "ff06fa9aafcf7e48bb7c3c3dac89f54dfe8523b238b63082da71249e9291a0eb",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "mini01-m2-01": {
+      "choices": {
+        "3": {
+          "meaning_vi": "gửi, gửi giữ"
+        },
+        "1": {
+          "meaning_vi": "cách ghép chữ sai cho あずけて"
+        },
+        "2": {
+          "meaning_vi": "cách ghép chữ sai cho あずけて"
+        },
+        "4": {
+          "meaning_vi": "cách ghép chữ sai cho あずけて"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-145",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m2-02": {
+      "choices": {
+        "4": {
+          "meaning_vi": "từ chối"
+        },
+        "1": {
+          "meaning_vi": "cách ghép chữ sai cho ことわった"
+        },
+        "2": {
+          "meaning_vi": "cách ghép chữ sai cho ことわった"
+        },
+        "3": {
+          "meaning_vi": "cách ghép chữ sai cho ことわった; 絶つ là cắt đứt"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q46",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m2-04": {
+      "choices": {
+        "2": {
+          "meaning_vi": "sắp xếp"
+        },
+        "1": {
+          "meaning_vi": "cách ghép chữ sai cho せいり"
+        },
+        "3": {
+          "meaning_vi": "cách ghép chữ sai cho せいり"
+        },
+        "4": {
+          "meaning_vi": "cách ghép chữ sai cho せいり"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q078",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m3-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lơ đễnh, sơ ý, lỡ cuối cùng thì (sự kiện được mong chờN3 いよいよ いよいよ nào đó cũng đến, cũng thành hiện thực); càng lúc càng (tăng) tha thẩn, quanh quẩn (không mục"
+        },
+        "2": {
+          "meaning_vi": "ngủ say, ngủ ngon lạch cạch, cộp cộp (tiếng vật cứng vaN3 chạm, tiếng bánh xe lăn...); khanh khách (tiếng cười);"
+        },
+        "3": {
+          "meaning_vi": "Rõ ràng; dứt khoát. ※ Thường đi với 言う・見える・聞こえる・分かる."
+        },
+        "4": {
+          "meaning_vi": "nhẹ / lén"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-うっかり",
+        "adverbs/adverb-ぐっすり",
+        "so-tay-pho-tu/sotaypt-096",
+        "synonyms/synonym-q-12"
+      ]
+    },
+    "mini01-m3-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Rõ ràng; dứt khoát. ※ Thường đi với 言う・見える・聞こえる・分かる."
+        },
+        "2": {
+          "meaning_vi": "ngủ say, ngủ ngon lạch cạch, cộp cộp (tiếng vật cứng vaN3 chạm, tiếng bánh xe lăn...); khanh khách (tiếng cười);"
+        },
+        "3": {
+          "meaning_vi": "loạng choạng"
+        },
+        "4": {
+          "meaning_vi": "vừa vặn"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-096",
+        "adverbs/adverb-ぐっすり",
+        "mondai3-vocab-p2/mondai3-p2-q092",
+        "mondai3-vocab-p1/mondai3-p1-q31"
+      ]
+    },
+    "mini01-m3-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "loạng choạng"
+        },
+        "2": {
+          "meaning_vi": "rải rác, rời rạc, tản mát"
+        },
+        "3": {
+          "meaning_vi": "hồi hộp, thình thịch khoan nói đến...; dù sao đi nữa (giống とにかく) dù... thế nào đi nữa, dù... đến mức nào (đi với mẫu câu nhượng bộ như ても...); biết bao (đi với mẫu câu thể hiện cảm xúc, tâm trạng như ことか) như là (nêu ví dụ); など などN3 mấy thứ như (thể hiện sự coi nhẹ không ưa); cái thứ như (thể hiện sự khiêm tốn VD: 私など ➔ thứ như tôi, kẻ như tôi) càng... càng tốt (cố gắng trong khả năng có thể) có gì đó (biến âm của なにか VD: なんか文句があるか。➔ Có gì đó không vừa lòng à?);"
+        },
+        "4": {
+          "meaning_vi": "y hệt, y đúc (khi này そっくり là tính từ đuôi な, VD: 父にそっくりな顔) khẽ khàng (không gây ra tiếng động); lén lút, bí mật (làm gì đó không cho người khác biết); để mặc, để yên (không làm phiền ai đó)"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q092",
+        "adverbs/adverb-ばらばら",
+        "adverbs/adverb-どきどき",
+        "adverbs/adverb-そっくり"
+      ]
+    },
+    "mini01-m3-04": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Mệnh lệnh"
+        },
+        "2": {
+          "meaning_vi": "phàn nàn, kêu ca"
+        },
+        "3": {
+          "meaning_vi": "quy tắc"
+        },
+        "4": {
+          "meaning_vi": "kỳ vọng"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-154",
+        "mondai3-vocab-p2/mondai3-p2-q011",
+        "synonym-day-3-quiz/synonym-day-3-q-077",
+        "mondai3-vocab-p2/mondai3-p2-q096"
+      ]
+    },
+    "mini01-m3-05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nói đùa"
+        },
+        "2": {
+          "meaning_vi": "quy tắc"
+        },
+        "3": {
+          "meaning_vi": "phàn nàn, kêu ca"
+        },
+        "4": {
+          "meaning_vi": "Mệnh lệnh"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q017",
+        "synonym-day-3-quiz/synonym-day-3-q-077",
+        "mondai3-vocab-p2/mondai3-p2-q011",
+        "vocab-day-2/vocab-day-2-154"
+      ]
+    },
+    "mini01-m3-06": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tài nguyên"
+        },
+        "2": {
+          "meaning_vi": "kế hoạch, lịch"
+        },
+        "3": {
+          "meaning_vi": "hoạt động"
+        },
+        "4": {
+          "meaning_vi": "điểm yếu"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q063",
+        "synonym-day-3-quiz/synonym-day-3-q-035",
+        "speed-master-n3/speed-0433",
+        "gan-nghia-hq-p1/ganhq-p1-q087"
+      ]
+    },
+    "mini01-m3-07": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tắc nghẽn"
+        },
+        "2": {
+          "meaning_vi": "đông kín người, hết chỗ"
+        },
+        "3": {
+          "meaning_vi": "tắc đường"
+        },
+        "4": {
+          "meaning_vi": "khứ hồi"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0276",
+        "cach-dung-tu-hq/cach-dung-tu-hq-q37",
+        "mondai3-vocab-p2/mondai3-p2-q065",
+        "speed-master-n3/speed-0203"
+      ]
+    },
+    "mini01-m3-08": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hủy"
+        },
+        "2": {
+          "meaning_vi": "signature, sign"
+        },
+        "3": {
+          "meaning_vi": "cut"
+        },
+        "4": {
+          "meaning_vi": "set, cài đặt"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q070",
+        "vocab-day-2-quiz/vocab-day-2-q-045",
+        "vocab-day-2-quiz/vocab-day-2-q-043",
+        "mondai3-vocab-p1/mondai3-p1-q24"
+      ]
+    },
+    "mini01-m4-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "niềm vui"
+        },
+        "2": {
+          "meaning_vi": "Đáng tiếc"
+        },
+        "3": {
+          "meaning_vi": "lo lắng"
+        },
+        "4": {
+          "meaning_vi": "chán, không thú vị"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-068",
+        "vocab-day-2/vocab-day-2-423",
+        "synonym-day-3-quiz/synonym-day-3-q-034",
+        "gan-nghia-hq-p1/ganhq-p1-q005"
+      ]
+    },
+    "mini01-m4-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã rất chán"
+        },
+        "2": {
+          "meaning_vi": "đã sợ"
+        },
+        "3": {
+          "meaning_vi": "thú vị"
+        },
+        "4": {
+          "meaning_vi": "đã buồn"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-006",
+        "kanji-day-1-quiz/kanji-day-1-q-133",
+        "synonym-day-3-quiz/synonym-day-3-q-041",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m4-04": {
+      "choices": {
+        "3": {
+          "meaning_vi": "lặng lẽ"
+        },
+        "1": {
+          "meaning_vi": "mạnh"
+        },
+        "2": {
+          "meaning_vi": "nhanh nhẹn; tức thì"
+        },
+        "4": {
+          "meaning_vi": "với tiếng động lớn"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-007",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-g1-03": {
+      "choices": {
+        "4": {
+          "meaning_vi": "cất vào"
+        },
+        "1": {
+          "meaning_vi": "làm sẵn"
+        },
+        "2": {
+          "meaning_vi": "thử"
+        },
+        "3": {
+          "meaning_vi": "được làm sẵn"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q040",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-08"
+      ]
+    },
+    "mini01-g1-04": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Như thế đó; như vậy."
+        },
+        "2": {
+          "meaning_vi": "việc cần làm"
+        },
+        "4": {
+          "meaning_vi": "do; vì"
+        },
+        "3": {
+          "meaning_vi": "có vẻ theo căn cứ gián tiếp; nghe nói"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-123",
+        "kanji-day-1-quiz/kanji-day-1-q-024",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-31",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-g2-01": {
+      "choices": {
+        "3": {
+          "meaning_vi": "ngon / tuyệt"
+        },
+        "4": {
+          "meaning_vi": "rất"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonyms/synonym-q-08",
+        "synonym-day-3-quiz/synonym-day-3-q-004"
+      ],
+      "stem_gloss_vi": "Quán này vừa rẻ lại vừa ngon nên lúc nào cũng được ưa chuộng."
+    },
+    "mini01-g2-02": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Trong khả năng có thể; càng… càng tốt. Khách quan hơn なるべく."
+        },
+        "4": {
+          "meaning_vi": "cần"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "so-tay-pho-tu/sotaypt-144",
+        "gan-nghia-hq-p2/ganhq-p2-q050"
+      ],
+      "stem_gloss_vi": "Vì sức khỏe, tôi cố gắng đi bộ càng nhiều càng tốt."
+    },
+    "mini01-g3-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Rồi sao?"
+        },
+        "3": {
+          "meaning_vi": "Nói cách khác…/Tóm lại có nghĩa là=>văn nói dùng nghĩa rộng nhất"
+        },
+        "4": {
+          "meaning_vi": "Tuy nhiên"
+        },
+        "2": {
+          "meaning_vi": "ví dụ"
+        }
+      },
+      "source_refs": [
+        "tu-noi-collection/tu-noi-col-031-それで",
+        "connectors/connector-つまり",
+        "connectors/connector-しかし",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-02"
+      ]
+    },
+    "mini01-g3-01-q2": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tuy nhiên"
+        },
+        "2": {
+          "meaning_vi": "À này/ mà này/ nhân đây"
+        },
+        "3": {
+          "meaning_vi": "Rồi sao?"
+        },
+        "4": {
+          "meaning_vi": "ví dụ"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-しかし",
+        "connectors/connector-ところで",
+        "tu-noi-collection/tu-noi-col-031-それで",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-02"
+      ]
+    },
+    "mini01-m2-03": {
+      "choices": {
+        "4": {
+          "meaning_vi": "chạy trốn"
+        },
+        "1": {
+          "meaning_vi": "cách ghép chữ sai cho にげた"
+        },
+        "2": {
+          "meaning_vi": "cách ghép chữ sai cho にげた"
+        },
+        "3": {
+          "meaning_vi": "cách ghép chữ sai cho にげた"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/mondai3-vocab-p1/mondai3-p1-q25",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m4-01": {
+      "choices": {
+        "4": {
+          "meaning_vi": "hay ăn"
+        },
+        "1": {
+          "meaning_vi": "hay sủa"
+        },
+        "2": {
+          "meaning_vi": "hay chạy"
+        },
+        "3": {
+          "meaning_vi": "yên lặng, không quậy phá"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q014",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-g1-01": {
+      "choices": {
+        "3": {
+          "meaning_vi": "vì"
+        },
+        "4": {
+          "meaning_vi": "sao cho; để không"
+        },
+        "1": {
+          "meaning_vi": "nếu là; nếu định"
+        },
+        "2": {
+          "meaning_vi": "dù; ngay cả khi"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-40",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-16",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-g1-06": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sao cho; để không"
+        },
+        "2": {
+          "meaning_vi": "nhằm mục đích"
+        },
+        "3": {
+          "meaning_vi": "quyết định việc"
+        },
+        "4": {
+          "meaning_vi": "đúng lúc; vào lúc"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-16",
+        "linguistic_translation"
+      ]
+    },
+    "mini01-g1-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã giúp tôi"
+        },
+        "2": {
+          "meaning_vi": "đã giúp người khác"
+        },
+        "3": {
+          "meaning_vi": "đã nhận sự giúp đỡ"
+        },
+        "4": {
+          "meaning_vi": "đã giúp người trên (khiêm nhường)"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-g1-05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đoạn nối dạng bị động trong câu"
+        },
+        "2": {
+          "meaning_vi": "đoạn nối dạng sai khiến trong câu"
+        },
+        "3": {
+          "meaning_vi": "đoạn của dạng bị động/sai khiến tùy động từ"
+        },
+        "4": {
+          "meaning_vi": "đoạn nối dạng sai khiến bị động"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m5-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi “đảm nhận” hành lý nặng rồi đi đến ga (sai ý mang hành lý)."
+        },
+        "2": {
+          "meaning_vi": "Tôi vui vẻ nhận công việc bạn nhờ."
+        },
+        "3": {
+          "meaning_vi": "Sau khi mua, nhân viên “đảm nhận” hành lý về nhà (sai ý giao hàng)."
+        },
+        "4": {
+          "meaning_vi": "Tôi “đảm nhận bệnh cảm” nên nghỉ làm (sai ý bị cảm)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m5-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Căng thẳng nhiều nên lo “hoạt động sức khỏe” (sai ý tình trạng)."
+        },
+        "2": {
+          "meaning_vi": "Mỗi Chủ nhật tôi tham gia hoạt động vệ sinh địa phương."
+        },
+        "3": {
+          "meaning_vi": "Gió lớn làm “hoạt động” tàu dừng (sai từ chỉ vận hành)."
+        },
+        "4": {
+          "meaning_vi": "Người ấy luôn khỏe và “là người 活動な” (sai cấu trúc danh từ)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m5-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Súp có vị “sạch sẽ”, rất ngon (sai từ chỉ vị)."
+        },
+        "2": {
+          "meaning_vi": "Hãy rửa tay và luôn giữ sạch sẽ."
+        },
+        "3": {
+          "meaning_vi": "Trời quang “sạch sẽ” thật dễ chịu (sai kết hợp từ)."
+        },
+        "4": {
+          "meaning_vi": "Giải thích này “sạch sẽ” nên dễ hiểu (sai ý rõ ràng)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-m5-04": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi “hoãn” bài tập rồi hoàn thành ngay (không hợp nghĩa)."
+        },
+        "2": {
+          "meaning_vi": "Điểm kiểm tra “hoãn” nên tôi vui (sai ý tăng)."
+        },
+        "3": {
+          "meaning_vi": "Tôi hoãn họp 30 phút rồi bắt đầu sớm (mâu thuẫn)."
+        },
+        "4": {
+          "meaning_vi": "Do mưa, hội thao được hoãn sang tuần sau."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-r4-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Từ khi tập chạy, ban đêm đã ngủ ngon hơn."
+        },
+        "2": {
+          "meaning_vi": "Ngay từ lúc mới tập đã chạy được một giờ."
+        },
+        "3": {
+          "meaning_vi": "Ngày mưa cũng chạy ở công viên."
+        },
+        "4": {
+          "meaning_vi": "Vì cơ thể nặng hơn nên đã ngừng chạy."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-r5-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "khen càng nhiều càng tốt"
+        },
+        "2": {
+          "meaning_vi": "nhìn quá trình cố gắng để khen"
+        },
+        "3": {
+          "meaning_vi": "chỉ khen khi kết quả tốt"
+        },
+        "4": {
+          "meaning_vi": "không khen khi thất bại"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-r6-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "được trẻ nói là giọng quá nhỏ"
+        },
+        "2": {
+          "meaning_vi": "được người đi trước nhắc rằng cần nhìn nét mặt trẻ"
+        },
+        "3": {
+          "meaning_vi": "được người ở thư viện nhắc đọc chậm"
+        },
+        "4": {
+          "meaning_vi": "được cậu bé mong lần sau đến nữa"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mini01-r7-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Đã đóng cửa nên không bơi được."
+        },
+        "2": {
+          "meaning_vi": "Cần người giám hộ nên nhờ đi cùng."
+        },
+        "3": {
+          "meaning_vi": "Được mượn mũ bơi nên mỗi người trả 200 yên."
+        },
+        "4": {
+          "meaning_vi": "Mang mũ bơi và mỗi người trả 400 yên."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    }
+  }
+}

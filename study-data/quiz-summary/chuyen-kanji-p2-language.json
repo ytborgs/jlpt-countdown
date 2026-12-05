@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "set_id": "chuyen-kanji-p2",
+  "base_sha256": "4d2acd281db8fc86bd0bb2aa4695f4f03d9a25e77300f387777173dfd0b29e44",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "chuyen-kanji-p2-q002": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「代表」 trong câu nghĩa là đại diện, tiêu biểu; cách đọc theo key tài liệu là 「だいひょう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Đây là tác phẩm tiêu biểu của văn học Mỹ hiện đại.",
+      "target_meaning_vi": "đại diện, tiêu biểu"
+    },
+    "chuyen-kanji-p2-q009": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「内容」 trong câu nghĩa là nội dung; cách đọc theo key tài liệu là 「ないよう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Ngân sách khá eo hẹp nhưng tôi muốn tổ chức một buổi diễn thuyết có nội dung phong phú.",
+      "target_meaning_vi": "nội dung"
+    },
+    "chuyen-kanji-p2-q010": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「日課」 trong câu nghĩa là công việc, thói quen hằng ngày; cách đọc theo key tài liệu là 「にっか」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Đọc báo trước bữa sáng là thói quen hằng ngày của tôi.",
+      "target_meaning_vi": "công việc, thói quen hằng ngày"
+    },
+    "chuyen-kanji-p2-q011": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「反対」 trong câu nghĩa là ngược lại, đối diện; cách đọc theo key tài liệu là 「はんたい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Chiếc xe đã chạy về hướng ngược với nhà ga.",
+      "target_meaning_vi": "ngược lại, đối diện"
+    },
+    "chuyen-kanji-p2-q018": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「貿易」 trong câu nghĩa là thương mại, mậu dịch; cách đọc theo key tài liệu là 「ぼうえき」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Thương mại của Nhật với Mỹ đang tăng lên qua từng năm.",
+      "target_meaning_vi": "thương mại, mậu dịch"
+    },
+    "chuyen-kanji-p2-q024": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「小包」 trong câu nghĩa là bưu kiện nhỏ; cách đọc theo key tài liệu là 「こづつみ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Gửi bưu kiện nhỏ này hết bao nhiêu tiền?",
+      "target_meaning_vi": "bưu kiện nhỏ"
+    },
+    "chuyen-kanji-p2-q034": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「歴史」 trong câu nghĩa là lịch sử; cách đọc theo key tài liệu là 「れきし」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Nhìn từ lịch sử lâu dài của loài người thì đây cũng chỉ là một thay đổi nhỏ.",
+      "target_meaning_vi": "lịch sử"
+    },
+    "chuyen-kanji-p2-q039": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「宇宙」 trong câu nghĩa là vũ trụ; cách đọc theo key tài liệu là 「うちゅう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Cảnh vật nhìn từ ngoài vũ trụ giống hệt một giấc mơ.",
+      "target_meaning_vi": "vũ trụ"
+    },
+    "chuyen-kanji-p2-q040": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「正直」 trong câu nghĩa là thành thật, thật lòng; cách đọc theo key tài liệu là 「しょうじき」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Nói thật thì tôi không thích cô ấy lắm.",
+      "target_meaning_vi": "thành thật, thật lòng"
+    },
+    "chuyen-kanji-p2-q001": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Việc chuyển công ty sang trụ sở mới mất một tuần.",
+      "target_meaning_vi": "di chuyển địa điểm, chuyển trụ sở",
+      "explanation": "「移転」 trong câu nghĩa là di chuyển địa điểm, chuyển trụ sở; cách đọc theo key tài liệu là 「いてん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q003": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ở Nhật, xe đi bên trái còn người đi bộ đi bên phải.",
+      "target_meaning_vi": "đi lại, lưu thông",
+      "explanation": "「通行」 trong câu nghĩa là đi lại, lưu thông; cách đọc theo key tài liệu là 「つうこう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q004": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi muốn có một chiếc bàn lớn vì sẽ trải ra nhiều cuốn sách.",
+      "target_meaning_vi": "bàn",
+      "explanation": "「机」 trong câu nghĩa là bàn; cách đọc theo key tài liệu là 「つくえ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q005": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Điều quan trọng là nhanh chóng tiếp nhận và xử lý khiếu nại.",
+      "target_meaning_vi": "tiếp đón, ứng đối",
+      "explanation": "「応対」 trong câu nghĩa là tiếp đón, ứng đối; cách đọc theo key tài liệu là 「おうたい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q006": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nguyên nhân chính của tai nạn đó là thời tiết thay đổi thất thường.",
+      "target_meaning_vi": "chính, chủ yếu",
+      "explanation": "「主な」 trong câu nghĩa là chính, chủ yếu; cách đọc theo key tài liệu là 「おもな」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q007": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tokyo tiếp nhận thông tin mới nhất từ các nước trên thế giới.",
+      "target_meaning_vi": "các nước",
+      "explanation": "「各国」 trong câu nghĩa là các nước; cách đọc theo key tài liệu là 「かっこく」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q008": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cuộc hội đàm kết thúc mà hai bên không đạt được thỏa thuận.",
+      "target_meaning_vi": "hội đàm",
+      "explanation": "「会談」 trong câu nghĩa là hội đàm; cách đọc theo key tài liệu là 「かいだん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q012": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đồng ý một phần với ý kiến của anh/chị Mori.",
+      "target_meaning_vi": "một phần, mang tính bộ phận",
+      "explanation": "「部分的」 trong câu nghĩa là một phần, mang tính bộ phận; cách đọc theo key tài liệu là 「ぶぶんてき」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q013": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Đội đó không có khả năng vô địch mùa giải này.",
+      "target_meaning_vi": "khả năng, tính khả thi",
+      "explanation": "「可能性」 trong câu nghĩa là khả năng, tính khả thi; cách đọc theo key tài liệu là 「かのうせい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q014": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Số học sinh mới giảm nên trường tiểu học trong làng sắp phải đóng cửa.",
+      "target_meaning_vi": "giảm",
+      "explanation": "「減って」 trong câu nghĩa là giảm; cách đọc theo key tài liệu là 「へって」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q015": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Đã có quyết định tổ chức cuộc họp lần tới ở Kyoto.",
+      "target_meaning_vi": "được quyết định",
+      "explanation": "「決まった」 trong câu nghĩa là được quyết định; cách đọc theo key tài liệu là 「きまった」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q016": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sau khi nghỉ ngơi đầy đủ, tôi đã khỏe lại hoàn toàn.",
+      "target_meaning_vi": "nghỉ ngơi",
+      "explanation": "「休息」 trong câu nghĩa là nghỉ ngơi; cách đọc theo key tài liệu là 「きゅうそく」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q017": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nếu liên lạc trước, họ sẽ đến đón bạn tại ga hoặc sân bay.",
+      "target_meaning_vi": "sân bay",
+      "explanation": "「空港」 trong câu nghĩa là sân bay; cách đọc theo key tài liệu là 「くうこう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q019": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Phe đối lập đã phản đối mạnh mẽ đường lối của chính phủ.",
+      "target_meaning_vi": "phương châm, đường lối",
+      "explanation": "「方針」 trong câu nghĩa là phương châm, đường lối; cách đọc theo key tài liệu là 「ほうしん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q020": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Đêm nay sáng đến mức chỉ nhờ ánh sao cũng có thể đọc sách.",
+      "target_meaning_vi": "ngôi sao",
+      "explanation": "「星」 trong câu nghĩa là ngôi sao; cách đọc theo key tài liệu là 「ほし」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q021": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Huấn luyện viên đã thay người ném bóng xuất phát ở hiệp thứ năm.",
+      "target_meaning_vi": "thay người, thay phiên",
+      "explanation": "「交代」 trong câu nghĩa là thay người, thay phiên; cách đọc theo key tài liệu là 「こうたい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q022": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sáng nay nước lạnh như băng.",
+      "target_meaning_vi": "băng, nước đá",
+      "explanation": "「氷」 trong câu nghĩa là băng, nước đá; cách đọc theo key tài liệu là 「こおり」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q023": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hành động của anh ấy không mang lại lợi ích gì cho cả hai nước.",
+      "target_meaning_vi": "cả hai nước",
+      "explanation": "「両国」 trong câu nghĩa là cả hai nước; cách đọc theo key tài liệu là 「りょうこく」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q025": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi nghĩ mình hiểu rõ nhiệm vụ của bản thân.",
+      "target_meaning_vi": "vai trò, nhiệm vụ",
+      "explanation": "「役目」 trong câu nghĩa là vai trò, nhiệm vụ; cách đọc theo key tài liệu là 「やくめ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q026": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Gần đây bố tôi không được khỏe.",
+      "target_meaning_vi": "không tốt, không khỏe",
+      "explanation": "「良くない」 trong câu nghĩa là không tốt, không khỏe; cách đọc theo key tài liệu là 「よくない」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q027": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã tận dụng báo cũ để làm túi thân thiện với môi trường.",
+      "target_meaning_vi": "tái sử dụng",
+      "explanation": "「再利用」 trong câu nghĩa là tái sử dụng; cách đọc theo key tài liệu là 「さいりよう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q028": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Khi ra ngoài, may mắn là tuyết đã ngừng rơi.",
+      "target_meaning_vi": "may mắn",
+      "explanation": "「幸い」 trong câu nghĩa là may mắn; cách đọc theo key tài liệu là 「さいわい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q029": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Đây là mẫu đồ bơi hiện đang thịnh hành trong giới trẻ.",
+      "target_meaning_vi": "người trẻ, giới trẻ",
+      "explanation": "「若者」 trong câu nghĩa là người trẻ, giới trẻ; cách đọc theo key tài liệu là 「わかもの」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q030": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Vụ gây thương tích đó đã được báo đưa tin chi tiết.",
+      "target_meaning_vi": "sự việc, vụ việc",
+      "explanation": "「事件」 trong câu nghĩa là sự việc, vụ việc; cách đọc theo key tài liệu là 「じけん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q031": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Luật đó cần được áp dụng không có ngoại lệ.",
+      "target_meaning_vi": "ngoại lệ",
+      "explanation": "「例外」 trong câu nghĩa là ngoại lệ; cách đọc theo key tài liệu là 「れいがい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q032": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Quý khách đến thăm công ty chúng tôi vui lòng vào bằng cổng chính.",
+      "target_meaning_vi": "cổng chính",
+      "explanation": "「正門」 trong câu nghĩa là cổng chính; cách đọc theo key tài liệu là 「せいもん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q033": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Phe đối lập đang hướng đến việc chiếm quá nửa số ghế trong Quốc hội.",
+      "target_meaning_vi": "chiếm",
+      "explanation": "「占める」 trong câu nghĩa là chiếm; cách đọc theo key tài liệu là 「しめる」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q035": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ca khúc này đứng đầu bảng xếp hạng đĩa đơn suốt năm tuần liên tiếp.",
+      "target_meaning_vi": "liên tiếp",
+      "explanation": "「連続」 trong câu nghĩa là liên tiếp; cách đọc theo key tài liệu là 「れんぞく」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q036": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đang tận hưởng cuộc sống thoải mái bên bờ biển.",
+      "target_meaning_vi": "thoải mái, dễ chịu",
+      "explanation": "「快適」 trong câu nghĩa là thoải mái, dễ chịu; cách đọc theo key tài liệu là 「かいてき」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q037": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Đúng 12 giờ trưa, tín hiệu báo giờ vang lên.",
+      "target_meaning_vi": "tín hiệu báo giờ",
+      "explanation": "「時報」 trong câu nghĩa là tín hiệu báo giờ; cách đọc theo key tài liệu là 「じほう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p2-q038": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Đánh hơi là hiện tượng sinh lý nên không tránh khỏi.",
+      "target_meaning_vi": "hiện tượng",
+      "explanation": "「現象」 trong câu nghĩa là hiện tượng; cách đọc theo key tài liệu là 「げんしょう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    }
+  }
+}

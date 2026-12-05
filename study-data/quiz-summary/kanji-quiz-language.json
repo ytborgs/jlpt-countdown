@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "set_id": "kanji-quiz",
+  "base_sha256": "a32e29bb5069bd093b6a298d0518d7a13f1f69b59f519e1348cbb92908c7e6e2",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "kanji96-m2-q09": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「方法」 đọc là 「ほうほう」, nghĩa là phương pháp. Giữ đúng trường âm và âm đục trong cách đọc này.",
+      "stem_gloss_vi": "Mọi người cùng nghĩ xem phương pháp nào phù hợp nhé."
+    },
+    "kanji96-m1-q01": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Vùng này có nhiều sự kiện độc đáo."
+    },
+    "kanji96-m1-q02": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Thủ đô của Mỹ là Washington."
+    },
+    "kanji96-m1-q03": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi ngạc nhiên khi thấy một người quen xuất hiện trên tivi."
+    },
+    "kanji96-m1-q04": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi sẽ suốt đời không quên lòng tốt của mọi người."
+    },
+    "kanji96-m1-q05": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Con chó mất tích hai ngày trước đã trở về bình an."
+    },
+    "kanji96-m1-q06": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Do công việc, tôi thường về nhà vào giữa đêm."
+    },
+    "kanji96-m1-q07": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ở Nhật, tiếng Anh không được hiểu rộng rãi lắm."
+    },
+    "kanji96-m1-q08": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hiện nay, thứ này đang thịnh hành trong giới trẻ."
+    },
+    "kanji96-m1-q09": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chị gái tôi đang học hội họa ở đại học."
+    },
+    "kanji96-m1-q10": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Làm thêm một chút nữa rồi chúng ta nghỉ một lát nhé."
+    },
+    "kanji96-m1-q11": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi vẫn luôn giữ quan hệ thân thiết với những người hàng xóm."
+    },
+    "kanji96-m1-q12": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Mọi việc trong xã hội đều có quy tắc."
+    },
+    "kanji96-m1-q13": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chị gái tôi làm thư ký cho giám đốc một công ty thương mại."
+    },
+    "kanji96-m1-q14": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã quyết định vào làm tại một hãng hàng không sau khi tốt nghiệp đại học."
+    },
+    "kanji96-m1-q15": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Trong buổi phỏng vấn, tôi được yêu cầu kể năm ưu điểm của bản thân."
+    },
+    "kanji96-m1-q16": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Khi sang đường, hãy nhìn kỹ bên trái và bên phải."
+    },
+    "kanji96-m1-q17": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cuối cùng thì ngày mai cũng công bố kết quả trúng tuyển đại học."
+    },
+    "kanji96-m1-q18": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi muốn mua một chiếc áo khoác mùa đông với ngân sách 30.000 yên."
+    },
+    "kanji96-m1-q19": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Điều quan trọng là mọi người cùng hợp tác."
+    },
+    "kanji96-m1-q20": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nghe nói trời sẽ mưa liên tục suốt tuần này."
+    },
+    "kanji96-m1-q21": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ai cũng có lúc thất bại."
+    },
+    "kanji96-m1-q22": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi chưa chắc cách này có phải tốt nhất hay không, nhưng cứ thử xem."
+    },
+    "kanji96-m1-q23": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Gần đây tôi bận việc nên bị thiếu ngủ."
+    },
+    "kanji96-m1-q24": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tuần sau tôi sẽ đi công tác ở Singapore."
+    },
+    "kanji96-m1-q25": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi thích đọc sách từ khi còn học tiểu học."
+    },
+    "kanji96-m1-q26": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hiếm khi thấy anh ấy uể oải đến như vậy."
+    },
+    "kanji96-m1-q27": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cuốn ca-ta-lô này miễn phí."
+    },
+    "kanji96-m1-q28": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Đây là con búp bê tôi mua ở Pháp."
+    },
+    "kanji96-m1-q29": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi thử đăng ký tham gia cuộc thi áo tắm xem sao."
+    },
+    "kanji96-m1-q30": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi không giỏi chơi thể thao nhưng rất thích xem."
+    },
+    "kanji96-m1-q31": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã đến thăm một người bạn ở Kyoto trong kỳ nghỉ Tuần lễ Vàng."
+    },
+    "kanji96-m1-q32": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sắp đến lượt tôi phát biểu rồi."
+    },
+    "kanji96-m2-q01": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nợ của đất nước lại tăng thêm nhiều nghìn tỷ yên."
+    },
+    "kanji96-m2-q02": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đang nghiên cứu các ngôn ngữ trên thế giới ở bậc cao học."
+    },
+    "kanji96-m2-q03": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cà phê này vẫn ngon ngay cả khi đã nguội."
+    },
+    "kanji96-m2-q04": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Trên Trái Đất có nhiều loài sinh vật khác nhau."
+    },
+    "kanji96-m2-q05": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ngay sau khi băng qua chỗ đèn giao thông này là có ngân hàng."
+    },
+    "kanji96-m2-q06": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cuối cùng cũng đã chọn được thủ tướng mới."
+    },
+    "kanji96-m2-q07": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi định đi du lịch nước ngoài vào kỳ nghỉ liền ngày tới."
+    },
+    "kanji96-m2-q08": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nếu không thích thì bạn nên nói rõ."
+    },
+    "kanji96-m2-q10": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi thường xuyên đến câu lạc bộ thể thao để giữ sức khỏe."
+    },
+    "kanji96-m2-q11": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi hoàn toàn không hiểu câu này muốn nói điều gì."
+    },
+    "kanji96-m2-q12": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chạy bộ 30 phút mỗi ngày là thói quen hằng ngày của tôi."
+    },
+    "kanji96-m2-q13": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chúng ta phải tuân thủ các quy tắc xã hội."
+    },
+    "kanji96-m2-q14": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Con sông này có vẻ khá sâu."
+    },
+    "kanji96-m2-q15": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã được chọn làm đại diện của trường tại giải bóng đá."
+    },
+    "kanji96-m2-q16": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi muốn bày tỏ tình cảm với người mình thích."
+    },
+    "kanji96-m2-q17": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi mở chiếc hộp trên bàn ra nhưng bên trong trống rỗng."
+    },
+    "kanji96-m2-q18": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bố tôi đã được cho phép xuất viện vào ngày mai."
+    },
+    "kanji96-m2-q19": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chủ nhật tuần sau nữa, bố mẹ tôi sẽ từ quê nhà sang chơi."
+    },
+    "kanji96-m2-q20": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Trời hơi lạnh nên hãy mặc thêm áo khoác rồi ra ngoài."
+    },
+    "kanji96-m2-q21": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chúng tôi đã đến cơ quan hành chính thành phố và chính thức trở thành vợ chồng."
+    },
+    "kanji96-m2-q22": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Đồ uống này sẽ ngon hơn nếu hâm nóng."
+    },
+    "kanji96-m2-q23": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Về khuya, bên ngoài căn hộ lại có tiếng động lạ."
+    },
+    "kanji96-m2-q24": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Thỉnh thoảng tôi bị đau đầu dữ dội."
+    },
+    "kanji96-m2-q25": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Xin chân thành cảm ơn về sự giúp đỡ hôm trước."
+    },
+    "kanji96-m2-q26": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bây giờ không tiện nên tôi sẽ gọi lại vào dịp khác."
+    },
+    "kanji96-m2-q27": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ở Nhật có nhiều kỳ nghỉ ba ngày liên tiếp do ngày lễ được bố trí vào thứ Hai."
+    },
+    "kanji96-m2-q28": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tokyo sắp bước vào mùa mưa."
+    },
+    "kanji96-m2-q29": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chiếc túi hàng hiệu cao cấp này là hàng thật."
+    },
+    "kanji96-m2-q30": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nếu là vấn đề thuộc lĩnh vực này thì anh Tanaka biết rất rõ."
+    },
+    "kanji96-m2-q31": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bữa trưa của tôi lúc nào cũng là cơm hộp mua ở cửa hàng tiện lợi."
+    },
+    "kanji96-m2-q32": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi rất thích đồ ăn cay."
+    },
+    "kanji96-m3-q01": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hai người ấy là một cặp vợ chồng rất đáng mến."
+    },
+    "kanji96-m3-q02": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã ghi lại lời nhắn gửi cho trưởng phòng."
+    },
+    "kanji96-m3-q03": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Trời bắt đầu lạnh nên tôi đã mua chăn."
+    },
+    "kanji96-m3-q04": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Anh chị em chúng tôi chia đều chiếc bánh lớn."
+    },
+    "kanji96-m3-q05": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi không hiểu phương ngữ của vùng đó."
+    },
+    "kanji96-m3-q06": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Phong cảnh nhìn từ cửa sổ này thật tuyệt vời."
+    },
+    "kanji96-m3-q07": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Món này không cần gấp nên gửi bằng đường biển cũng được."
+    },
+    "kanji96-m3-q08": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi bị gãy chân nên đã nhập viện."
+    },
+    "kanji96-m3-q09": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hành khách đã bị thương do sự cố tàu điện."
+    },
+    "kanji96-m3-q10": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Trên chiếc áo sơ mi trắng có dính vết son đỏ chót."
+    },
+    "kanji96-m3-q11": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cô ấy là một giáo viên rất tận tâm với việc giảng dạy."
+    },
+    "kanji96-m3-q12": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nhật Bản có nhiều chuyên gia về động đất."
+    },
+    "kanji96-m3-q13": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi lỡ làm bẩn cuốn sách quý vì cà phê."
+    },
+    "kanji96-m3-q14": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nếu đấu với đội đó thì kết quả thắng thua đã rõ rồi."
+    },
+    "kanji96-m3-q15": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chủ nhật tới là ngày bầu cử thị trưởng."
+    },
+    "kanji96-m3-q16": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Anh trai tôi làm bác sĩ ngoại khoa."
+    },
+    "kanji96-m3-q17": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nếu gặp điều gì khó khăn, bạn cứ trao đổi với tôi bất cứ lúc nào."
+    },
+    "kanji96-m3-q18": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ở khu vực này, đôi khi nước cũng đóng băng."
+    },
+    "kanji96-m3-q19": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi cảm thấy trà đen này hơi nhạt."
+    },
+    "kanji96-m3-q20": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ngày mai nhất định đừng đến muộn."
+    },
+    "kanji96-m3-q21": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nên mặc trang phục như thế nào để dự đám cưới?"
+    },
+    "kanji96-m3-q22": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Em trai tôi đang học chuyên ngành sinh vật học ở đại học."
+    },
+    "kanji96-m3-q23": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Kể từ khi vào công ty hiện nay, ngày nào tôi cũng bận rộn."
+    },
+    "kanji96-m3-q24": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi thường uống rượu ở quán nhậu gần đây."
+    },
+    "kanji96-m3-q25": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cửa hàng trước ga đang tuyển người làm thêm."
+    },
+    "kanji96-m3-q26": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Xung quanh tòa chung cư này có nhiều công viên."
+    },
+    "kanji96-m3-q27": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Vào ngày lạnh, súp nóng ăn rất ngon."
+    },
+    "kanji96-m3-q28": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ngày mai có phỏng vấn nên từ bây giờ tôi đã hồi hộp rồi."
+    },
+    "kanji96-m3-q29": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hãy chủ động phòng bệnh cúm trước khi mùa đông đến."
+    },
+    "kanji96-m3-q30": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi không giỏi tiếng Anh."
+    },
+    "kanji96-m3-q31": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Dường như giới trẻ không quan tâm nhiều đến chính trị."
+    },
+    "kanji96-m3-q32": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi rất khâm phục vốn kiến thức phong phú của cô ấy."
+    }
+  }
+}

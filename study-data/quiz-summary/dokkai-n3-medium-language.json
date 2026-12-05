@@ -1,0 +1,1917 @@
+{
+  "schema_version": 1,
+  "set_id": "dokkai-n3-medium",
+  "base_sha256": "66ae1fb8ebef50b5efa999ee97947f1091edd4a541e59491fc326f3b94f48ac2",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "dokkai-medium-009": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Ai ngại viết không làm được thiệp cá tính."
+        },
+        "2": {
+          "meaning_vi": "Máy tính có nhiều kiểu chữ, tranh khắc không có."
+        },
+        "3": {
+          "meaning_vi": "Gửi thiệp thiết kế giống nhau là thất lễ."
+        },
+        "4": {
+          "meaning_vi": "Máy tính đã đi vào đời sống và có vai trò lớn."
+        }
+      },
+      "source_refs": [
+        "mock-n3-01/mock01-r6-01-q4",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Điều tác giả muốn nói nhất là gì?",
+      "explanation": "Ví dụ thiệp cho thấy máy tính vừa thay đổi vừa giúp tiếp nối văn hóa; lựa chọn 4 bao quát hơn các nhận xét riêng lẻ."
+    },
+    "dokkai-medium-013": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tốt nghiệp."
+        },
+        "2": {
+          "meaning_vi": "Chuyển công tác."
+        },
+        "3": {
+          "meaning_vi": "Thành niên."
+        },
+        "4": {
+          "meaning_vi": "Bắt đầu đi làm."
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-022",
+        "kanji-day-1-quiz/kanji-day-1-q-162",
+        "speed-master-n3/speed-0518",
+        "speed-master-n3/speed-0831",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Dịp nào không thuộc các dịp nói ở đây theo key?",
+      "explanation": "Key nguồn loại chuyển công tác. Tuy nhiên bốn dịp này không được liệt kê trực tiếp trong đoạn; đây là suy luận theo nhóm dịp chúc mừng, cần giữ phân biệt với chứng cứ nêu rõ."
+    },
+    "dokkai-medium-048": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Huấn luyện viên."
+        },
+        "2": {
+          "meaning_vi": "Môi trường."
+        },
+        "3": {
+          "meaning_vi": "Ngân sách."
+        },
+        "4": {
+          "meaning_vi": "Dụng cụ."
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0540",
+        "kanji-quiz/kanji96-m1-q18",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Điều gì quan trọng để trẻ chơi thể thao?",
+      "explanation": "Toàn đoạn tập trung nơi chơi an toàn, ít cấm đoán và có điều kiện phù hợp; không bàn ngân sách hay người dạy."
+    },
+    "dokkai-medium-052": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Không tiếc."
+        },
+        "2": {
+          "meaning_vi": "Không chán."
+        },
+        "3": {
+          "meaning_vi": "Thấy phí, tiếc của."
+        },
+        "4": {
+          "meaning_vi": "Thấy nguy hiểm."
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q74",
+        "gan-nghia-hq-p2/ganhq-p2-q006",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cảm giác chống lại việc bỏ đồ là gì?",
+      "explanation": "Lớn lên thời thiếu đồ, tác giả hay cất lại thứ định bỏ; đó là cảm giác もったいない."
+    },
+    "dokkai-medium-053": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Phòng khách."
+        },
+        "2": {
+          "meaning_vi": "Ngăn kéo."
+        },
+        "3": {
+          "meaning_vi": "Tủ bát."
+        },
+        "4": {
+          "meaning_vi": "Phòng kiểu Nhật."
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0227",
+        "speed-master-n3/speed-0236",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "“Những chỗ nhỏ” trong bài là đâu?",
+      "explanation": "Trình tự từ giấy tờ rồi ngăn kéo tủ quần áo/tủ bát, sau mới các phòng lớn; “chỗ nhỏ” phù hợp ngăn kéo."
+    },
+    "dokkai-medium-065": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Suy thoái kinh tế."
+        },
+        "2": {
+          "meaning_vi": "Thời tiết."
+        },
+        "3": {
+          "meaning_vi": "Xu hướng thời trang."
+        },
+        "4": {
+          "meaning_vi": "Giá cả."
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m1-q08",
+        "vocab-day-2/vocab-day-2-197",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "“Tình hình xã hội” chỉ điều gì?",
+      "explanation": "Trước đó mẹ nhận xét vì suy thoái nên thư viện đông hơn mọi năm; tác giả muốn dịch vụ điều chỉnh theo bối cảnh và nhu cầu đó."
+    },
+    "dokkai-medium-068": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Thiên đường."
+        },
+        "2": {
+          "meaning_vi": "Hiệu thuốc."
+        },
+        "3": {
+          "meaning_vi": "Nhà hộ sinh."
+        },
+        "4": {
+          "meaning_vi": "Trước búp bê lễ hội."
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0245",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bố sẽ “nhìn” từ đâu?",
+      "explanation": "Đầu bài dùng 天国へ旅立った để nói bố qua đời; lời cuối là gửi tới bố trên thiên đường."
+    },
+    "dokkai-medium-001": {
+      "stem_gloss_vi": "Giải thích nào đúng về freeter?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Từ ra đời khoảng 1980, lúc đó có hàng triệu người."
+        },
+        "2": {
+          "meaning_vi": "Người có thể chọn nhiều lối sống."
+        },
+        "3": {
+          "meaning_vi": "Người sống bằng việc bán thời gian/ngắn hạn."
+        },
+        "4": {
+          "meaning_vi": "Đỉnh điểm là năm 1990."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Định nghĩa hiện nay nằm ở câu nói không làm nhân viên chính thức mà sống bằng パート/アルバイト ngắn hạn."
+    },
+    "dokkai-medium-002": {
+      "stem_gloss_vi": "Bối cảnh nào khiến freeter tăng?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tuyển lao động thường xuyên giảm."
+        },
+        "2": {
+          "meaning_vi": "Thay đổi ý thức, ghét ràng buộc của nhân viên chính thức."
+        },
+        "3": {
+          "meaning_vi": "Xu hướng coi tự do hơn thu nhập."
+        },
+        "4": {
+          "meaning_vi": "Nghề đa dạng nên được chọn tự do."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key chọn 1, được hỗ trợ bởi câu doanh nghiệp giảm lao động thường xuyên. Bài cũng nêu ý 2 như một yếu tố, nên câu hỏi hiện tại có thể chưa loại trừ hết nhiều đáp án; cần đối chiếu nguồn.",
+      "review_note_vi": "Cần đối chiếu nguồn: nhiều lựa chọn có thể phù hợp bản chép hiện tại; không tự đổi key."
+    },
+    "dokkai-medium-003": {
+      "stem_gloss_vi": "Doanh nghiệp tăng freeter nhằm mục đích gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Coi trọng bằng đại học nổi tiếng."
+        },
+        "2": {
+          "meaning_vi": "Tìm lao động dài hạn."
+        },
+        "3": {
+          "meaning_vi": "Cần lao động trung niên có kinh nghiệm."
+        },
+        "4": {
+          "meaning_vi": "Chuyển sang lao động không thường xuyên để giảm chi phí lương."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cuối bài nói giảm lao động thường xuyên tốn chi phí, tăng người làm thêm; vì vậy động cơ là chi phí, không phải bằng cấp hay tuổi."
+    },
+    "dokkai-medium-004": {
+      "stem_gloss_vi": "Giải thích nào đúng về NEET?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người cần hỗ trợ tự lập."
+        },
+        "2": {
+          "meaning_vi": "Người hoàn toàn không có việc."
+        },
+        "3": {
+          "meaning_vi": "Người không làm và cũng không học."
+        },
+        "4": {
+          "meaning_vi": "Người không phù hợp chính sách việc làm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Định nghĩa đầu bài gồm cả không làm việc lẫn không nhận giáo dục/đào tạo nghề; chỉ thất nghiệp là chưa đủ."
+    },
+    "dokkai-medium-005": {
+      "stem_gloss_vi": "“Điểm hấp dẫn để quảng bá” ở đây là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Cơ sở hỗ trợ."
+        },
+        "2": {
+          "meaning_vi": "Số tiền đầu tư."
+        },
+        "3": {
+          "meaning_vi": "Quán cà phê ngon."
+        },
+        "4": {
+          "meaning_vi": "Thực phẩm tự nhiên."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Các job cafe được quảng bá bằng không khí thời thượng và Internet miễn phí; trong lựa chọn, đó là cơ sở hỗ trợ, không phải món ăn."
+    },
+    "dokkai-medium-006": {
+      "stem_gloss_vi": "Hệ quả của việc “chưa có hiệu quả” là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tiền đầu tư bị lãng phí."
+        },
+        "2": {
+          "meaning_vi": "Xuất hiện tầng lớp nghèo."
+        },
+        "3": {
+          "meaning_vi": "Mọi người tụ tập ở job cafe."
+        },
+        "4": {
+          "meaning_vi": "Từ NEET trở thành mốt."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Câu tiếp theo lo nếu tiếp diễn sẽ sinh tầng lớp nghèo; cần chọn hệ quả được tác giả nêu, không chỉ suy luận về tiền."
+    },
+    "dokkai-medium-007": {
+      "stem_gloss_vi": "“Điểm yếu của mình” chỉ điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không có thành ý."
+        },
+        "2": {
+          "meaning_vi": "Chữ viết xấu."
+        },
+        "3": {
+          "meaning_vi": "Thiết kế giống nhau."
+        },
+        "4": {
+          "meaning_vi": "Không dùng được máy tính."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Ngay trước đó nói máy tính cho chữ đẹp, giúp người viết/vẽ không giỏi che điểm yếu; phương án 2 trùng một điểm cụ thể."
+    },
+    "dokkai-medium-008": {
+      "stem_gloss_vi": "“Văn hóa” được kế thừa ở đây là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Làm thiệp chúc năm mới."
+        },
+        "2": {
+          "meaning_vi": "Vẽ tranh."
+        },
+        "3": {
+          "meaning_vi": "Dùng máy tính."
+        },
+        "4": {
+          "meaning_vi": "Làm tranh khắc gỗ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói công nghệ hỗ trợ tiếp tục gửi thiệp năm mới mang cá tính; máy tính là phương tiện, không phải văn hóa được kế thừa."
+    },
+    "dokkai-medium-010": {
+      "stem_gloss_vi": "Silver seat trước đây có ý nghĩa gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Ghế cho người già tóc bạc."
+        },
+        "2": {
+          "meaning_vi": "Ghế cho mọi người tóc bạc."
+        },
+        "3": {
+          "meaning_vi": "Ghế dành riêng cho người cao tuổi."
+        },
+        "4": {
+          "meaning_vi": "Ghế cho người cao tuổi bị khuyết tật."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tên silver xuất phát từ tóc bạc để nói người già nói chung; ý nghĩa chức năng là ghế dành cho người cao tuổi, không đặt điều kiện màu tóc."
+    },
+    "dokkai-medium-011": {
+      "stem_gloss_vi": "Vì sao đổi tên silver seat?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì silver coi thường người già."
+        },
+        "2": {
+          "meaning_vi": "Vì người cần nhường ghế không chỉ là người già."
+        },
+        "3": {
+          "meaning_vi": "Vì tên cũ không nổi bật."
+        },
+        "4": {
+          "meaning_vi": "Để người già cần ngồi được ngồi sớm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đoạn đầu nói đối tượng cần nhường không chỉ người già nên đổi thành ghế ưu tiên, bao gồm người có nhu cầu khác."
+    },
+    "dokkai-medium-012": {
+      "stem_gloss_vi": "“Suy giảm đạo đức” chỉ điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người khỏe nhường ghế là đương nhiên."
+        },
+        "2": {
+          "meaning_vi": "Người già/khuyết tật đang ngồi."
+        },
+        "3": {
+          "meaning_vi": "Người khỏe ngồi ghế thường không nhường nữa."
+        },
+        "4": {
+          "meaning_vi": "Có người già/khuyết tật không muốn ngồi."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả lo ghế ưu tiên khiến người khỏe nghĩ ngồi ghế thường thì khỏi nhường; đó là lập luận trong đoạn cuối."
+    },
+    "dokkai-medium-014": {
+      "stem_gloss_vi": "“Một người gửi hàng trăm thiệp năm mới” muốn nói điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Thu nhập bưu điện."
+        },
+        "2": {
+          "meaning_vi": "Chi tiêu gia đình."
+        },
+        "3": {
+          "meaning_vi": "Sự bận rộn cuối năm."
+        },
+        "4": {
+          "meaning_vi": "Khoe số lượng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Theo key, số lượng lớn gợi việc chuẩn bị/gửi thiệp khiến cuối năm bận rộn; không có câu nào nói mục đích là khoe hay thống kê thu nhập."
+    },
+    "dokkai-medium-015": {
+      "stem_gloss_vi": "Bài thể hiện mặt nào của người Nhật?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Coi trọng lễ nghĩa."
+        },
+        "2": {
+          "meaning_vi": "Nhiệt tình với sự kiện."
+        },
+        "3": {
+          "meaning_vi": "Thích quà."
+        },
+        "4": {
+          "meaning_vi": "Lợi nhuận bách hóa."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài mở từ quà chúc mừng/cảm ơn và thiệp duy trì quan hệ: key khái quát là lễ nghĩa, không chỉ mua sắm hay thích quà."
+    },
+    "dokkai-medium-016": {
+      "stem_gloss_vi": "Tâm trạng người phụ nữ mua chocolate nghĩa vụ là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không tặng cũng được nhưng không tặng thì khó xử."
+        },
+        "2": {
+          "meaning_vi": "Không muốn nên miễn cưỡng tặng."
+        },
+        "3": {
+          "meaning_vi": "Muốn tặng nên vui vẻ tặng."
+        },
+        "4": {
+          "meaning_vi": "Không muốn nhưng sợ bị mắng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "義理チョコ gắn với quan hệ xã hội/cảm ơn người giúp đỡ, không phải tỏ tình. Văn bản không nói có người đe dọa mắng."
+    },
+    "dokkai-medium-017": {
+      "stem_gloss_vi": "White Day là ngày gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nữ tặng chocolate cho nam."
+        },
+        "2": {
+          "meaning_vi": "Nam tặng chocolate cho nữ."
+        },
+        "3": {
+          "meaning_vi": "Nữ tặng chocolate trắng và quà trắng cho nam."
+        },
+        "4": {
+          "meaning_vi": "Nam tặng chocolate trắng và quà tương tự đáp lại nữ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói người nhận chocolate 14/2 đáp lễ vào 14/3 và liên hệ các món trắng; chọn 4 theo mô tả nguồn."
+    },
+    "dokkai-medium-018": {
+      "stem_gloss_vi": "Bài cho thấy mặt nào của người Nhật?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Thích đồ ngọt."
+        },
+        "2": {
+          "meaning_vi": "Tận hưởng các dịp lễ."
+        },
+        "3": {
+          "meaning_vi": "Quý người yêu."
+        },
+        "4": {
+          "meaning_vi": "Giúp nhà sản xuất bánh kẹo."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Giáng sinh, Valentine, White Day được mô tả như những dịp tham gia trao quà; câu cuối bình luận thương mại chứ không nói họ chủ ý giúp nhà sản xuất."
+    },
+    "dokkai-medium-019": {
+      "stem_gloss_vi": "Giải thích nào đúng về chính trị gia?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không được làm việc gây chú ý."
+        },
+        "2": {
+          "meaning_vi": "Không được bận tâm danh tiếng."
+        },
+        "3": {
+          "meaning_vi": "Phải giỏi giao tiếp xã hội."
+        },
+        "4": {
+          "meaning_vi": "Phải làm điều có ích cho người dân."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Điểm nhấn しかし là được chú ý thôi chưa đủ, còn phải làm cho người ủng hộ. Ý 3 là đặc tính thường thấy, không phải nghĩa vụ chính nêu ở đây."
+    },
+    "dokkai-medium-020": {
+      "stem_gloss_vi": "Giải thích nào đúng về nghệ sĩ?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không cần danh tiếng tốt."
+        },
+        "2": {
+          "meaning_vi": "Có cá tính và coi trọng suy nghĩ riêng."
+        },
+        "3": {
+          "meaning_vi": "Phải học điều gì từ chính trị gia."
+        },
+        "4": {
+          "meaning_vi": "Cần nghĩ về kinh tế, kinh doanh."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Nửa sau khẳng định ý tưởng riêng quan trọng; nghe ý người khác quá nhiều có thể thành tầm thường, nên đáp án 2."
+    },
+    "dokkai-medium-021": {
+      "stem_gloss_vi": "Ý nào hợp nội dung?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chính trị gia thường lên tivi."
+        },
+        "2": {
+          "meaning_vi": "Chính trị gia giỏi giao tiếp."
+        },
+        "3": {
+          "meaning_vi": "Nghệ sĩ ghét tivi."
+        },
+        "4": {
+          "meaning_vi": "Mọi nghệ sĩ đều cứng nhắc."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Câu đầu nói đa số chính trị gia 社交的. Với nghệ sĩ, chỉ một số cứng nhắc; không có thông tin ghét tivi."
+    },
+    "dokkai-medium-022": {
+      "stem_gloss_vi": "Vì sao xu hướng chồng ngoài, vợ trong xuất hiện ở các gia đình nói đến?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì học vấn nữ tăng."
+        },
+        "2": {
+          "meaning_vi": "Vì thu nhập nam tăng."
+        },
+        "3": {
+          "meaning_vi": "Vì toàn công việc máy tính."
+        },
+        "4": {
+          "meaning_vi": "Vì doanh nghiệp không tuyển nữ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Mở đầu nói các gia đình trở nên khá giả sớm; key suy ra thu nhập người chồng đủ để vai trò tách ra. Không nêu doanh nghiệp từ chối nữ."
+    },
+    "dokkai-medium-023": {
+      "stem_gloss_vi": "Theo bài, học vấn mẹ và thành tích con liên hệ ra sao?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không thể nói có hay không."
+        },
+        "2": {
+          "meaning_vi": "Không liên quan."
+        },
+        "3": {
+          "meaning_vi": "Có liên quan."
+        },
+        "4": {
+          "meaning_vi": "Không thể nói là không liên quan."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Văn bản khẳng định quan hệ trực tiếp rồi khảo sát mức độ; theo lập luận bài, chọn khẳng định có liên quan. Đây là nội dung nguồn, không suy rộng thành kết luận nghiên cứu hiện hành."
+    },
+    "dokkai-medium-024": {
+      "stem_gloss_vi": "Theo mô tả biểu đồ, có thể nói gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Mẹ học vấn thấp thì con học lâu hơn."
+        },
+        "2": {
+          "meaning_vi": "Mẹ học vấn cao thì con học lâu hơn."
+        },
+        "3": {
+          "meaning_vi": "Không phụ thuộc học vấn mẹ, thời gian con học giảm."
+        },
+        "4": {
+          "meaning_vi": "Không phụ thuộc học vấn mẹ, thời gian con học giảm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đoạn cuối mô tả khi học vấn mẹ cao, tỷ lệ học ít giảm và tỷ lệ học từ khoảng hai giờ tăng. Hai lựa chọn 3–4 bị in trùng, key giữ nguyên."
+    },
+    "dokkai-medium-025": {
+      "stem_gloss_vi": "“Ai cũng cố gắng nhỉ” nói về ai?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tác giả."
+        },
+        "2": {
+          "meaning_vi": "Người tham gia."
+        },
+        "3": {
+          "meaning_vi": "Người dẫn."
+        },
+        "4": {
+          "meaning_vi": "Nghị viên hội đồng thành phố."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Sau lời giới thiệu “thầy”, người xuất hiện là nghị viên địa phương; tác giả nhận xét người này đang nỗ lực."
+    },
+    "dokkai-medium-026": {
+      "stem_gloss_vi": "Vì sao tác giả muốn bỏ cách gọi nghị viên là “thầy”?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì họ muốn chào hỏi."
+        },
+        "2": {
+          "meaning_vi": "Vì là nghị viên mới."
+        },
+        "3": {
+          "meaning_vi": "Vì nghị viên là đại diện nhân dân."
+        },
+        "4": {
+          "meaning_vi": "Vì mọi người đều không thích."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Nghị viên là đại diện, cần quan hệ bình đẳng; bị gọi “thầy” mãi có thể khiến họ nhìn xuống người khác. Không phải ai cũng bị khẳng định là không thích."
+    },
+    "dokkai-medium-027": {
+      "stem_gloss_vi": "“Khiêm tốn” trong ngữ cảnh này nghĩa là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Làm việc hết sức."
+        },
+        "2": {
+          "meaning_vi": "Để mọi người có thể nói chuyện thoải mái."
+        },
+        "3": {
+          "meaning_vi": "Địa vị được gọi là thầy."
+        },
+        "4": {
+          "meaning_vi": "Nhìn người khác từ trên xuống."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Nghị viên mới muốn thành người mà ai cũng dễ nói chuyện, đối lập tư thế bề trên; đó là sự khiêm nhường mà đoạn nhắc."
+    },
+    "dokkai-medium-028": {
+      "stem_gloss_vi": "“Chuyện trớ trêu” nói tới điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Ngôi sao thực ra đã phẫu thuật thẩm mỹ."
+        },
+        "2": {
+          "meaning_vi": "Ngôi sao không có khuôn mặt thon."
+        },
+        "3": {
+          "meaning_vi": "Phí phẫu thuật cao hơn dự kiến."
+        },
+        "4": {
+          "meaning_vi": "Bản thân không đẹp lên."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cô gái muốn giống vẻ đẹp của ngôi sao mà không biết vẻ đẹp ấy cũng qua phẫu thuật; tính trớ trêu nằm ở sự thật bị che giấu đó."
+    },
+    "dokkai-medium-029": {
+      "stem_gloss_vi": "“Tới đó” chỉ hành động nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Phẫu thuật."
+        },
+        "2": {
+          "meaning_vi": "Đẹp lên."
+        },
+        "3": {
+          "meaning_vi": "Hết tiền tiêu vặt."
+        },
+        "4": {
+          "meaning_vi": "Bán máu."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cụm そこまで ngay sau việc định bán máu lấy tiền mổ; phải truy ngược hành động gần nhất, không dừng ở chuyện phẫu thuật đầu đoạn."
+    },
+    "dokkai-medium-030": {
+      "stem_gloss_vi": "Người bạn muốn nói điều gì theo các lựa chọn?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không nên mổ để đẹp."
+        },
+        "2": {
+          "meaning_vi": "Có thể mổ nhưng không nên để mắc bệnh."
+        },
+        "3": {
+          "meaning_vi": "Nên chọn bác sĩ giỏi."
+        },
+        "4": {
+          "meaning_vi": "Nên tìm bệnh viện rẻ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key chọn 2 vì sự việc sau “tới đó còn tạm được” là bệnh do nhiễm từ kim. Kết bài thực tế còn khuyên đừng thần tượng quá mức; đây là diễn giải cốt truyện, không phải khuyến nghị y khoa."
+    },
+    "dokkai-medium-031": {
+      "stem_gloss_vi": "Mục đích chương trình tiết kiệm năng lượng Hachioji là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Giúp tài chính gia đình người già."
+        },
+        "2": {
+          "meaning_vi": "Khiến người dân quan tâm tiết kiệm năng lượng."
+        },
+        "3": {
+          "meaning_vi": "Yêu cầu công ty điện giảm giá."
+        },
+        "4": {
+          "meaning_vi": "Quảng bá dịch vụ thành phố."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Chương trình ghi nhận hoạt động của hộ dân và trả kết quả để họ tiếp tục tiết kiệm; không giới hạn người già hay yêu cầu giảm đơn giá điện."
+    },
+    "dokkai-medium-032": {
+      "stem_gloss_vi": "“Nỗ lực nhỏ” là việc nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Các thành viên tắm liên tiếp nhau."
+        },
+        "2": {
+          "meaning_vi": "Tiết kiệm được nửa tiền mừng tuổi."
+        },
+        "3": {
+          "meaning_vi": "Mua tủ lạnh tiết kiệm điện."
+        },
+        "4": {
+          "meaning_vi": "Giảm được 24.772 yên."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tắm liên tiếp là thay đổi nhỏ trong sinh hoạt; mua tủ là khoản lớn, còn các số tiền là kết quả chứ không phải hành động."
+    },
+    "dokkai-medium-033": {
+      "stem_gloss_vi": "Đặc điểm cách làm của thành phố là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nhắm đến người già và trẻ em."
+        },
+        "2": {
+          "meaning_vi": "Giới thiệu thiết bị tiết kiệm."
+        },
+        "3": {
+          "meaning_vi": "Báo kết quả bằng con số, biểu đồ."
+        },
+        "4": {
+          "meaning_vi": "Dạy quý trọng nước."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Gửi bảng tiêu thụ/chi phí sẽ được trả biểu đồ tròn và cột, khiến gia đình thấy kết quả cụ thể."
+    },
+    "dokkai-medium-034": {
+      "stem_gloss_vi": "Người trẻ không có thời gian hẹn hò làm gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Kết hôn mai mối truyền thống."
+        },
+        "2": {
+          "meaning_vi": "Làm ở công ty giới thiệu hẹn hò."
+        },
+        "3": {
+          "meaning_vi": "Dùng hình thức mai mối mới."
+        },
+        "4": {
+          "meaning_vi": "Không mai mối, không cưới."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói dùng công ty giới thiệu bạn hẹn là kiểu お見合い mới; không phải vào làm ở công ty ấy."
+    },
+    "dokkai-medium-035": {
+      "stem_gloss_vi": "“Giấc mơ của giấc mơ” nghĩa là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Mơ hết giấc này đến giấc khác."
+        },
+        "2": {
+          "meaning_vi": "Giấc mơ chắc chắn thành thật."
+        },
+        "3": {
+          "meaning_vi": "Sống vui như mơ."
+        },
+        "4": {
+          "meaning_vi": "Xa vời, khó có khả năng thực hiện."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "夢のまた夢 diễn tả điều quá xa vời; ở đây ngay cả tận hưởng sở thích cũng khó vì không có thời gian."
+    },
+    "dokkai-medium-036": {
+      "stem_gloss_vi": "Tác giả nói gì về người trẻ Nhật?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Đáng khen vì làm cho kinh tế."
+        },
+        "2": {
+          "meaning_vi": "Đáng thương vì không có thời gian riêng."
+        },
+        "3": {
+          "meaning_vi": "Đáng ghen tị vì tận hưởng sở thích."
+        },
+        "4": {
+          "meaning_vi": "Lo vì nhiều người béo."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả đối lập đóng góp kinh tế với thiếu thời gian hẹn hò, thể thao và sở thích, bày tỏ lo về cuộc sống sau hưu."
+    },
+    "dokkai-medium-037": {
+      "stem_gloss_vi": "Tham gia múa Bon đem lại điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Biết sự vui của sự kiện."
+        },
+        "2": {
+          "meaning_vi": "Gặp nụ cười trẻ."
+        },
+        "3": {
+          "meaning_vi": "Nhận ra tầm quan trọng quan hệ hàng xóm."
+        },
+        "4": {
+          "meaning_vi": "Biết khu vực đông người."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Sau khi tham gia trọn từ chuẩn bị đến dọn, tác giả muốn quan tâm cộng đồng và nói chuyện, nhớ mặt hàng xóm nhiều hơn."
+    },
+    "dokkai-medium-038": {
+      "stem_gloss_vi": "Ý nào KHÔNG hợp thái độ trước đây với khu vực?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chỉ chào hỏi."
+        },
+        "2": {
+          "meaning_vi": "Thường tham gia sự kiện."
+        },
+        "3": {
+          "meaning_vi": "Không mấy quan tâm."
+        },
+        "4": {
+          "meaning_vi": "Biết mặt và tên hàng xóm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key chọn 4 vì tác giả gần như không biết ai, giờ mới định nhớ mặt. Tuy nhiên ý 2 cũng trái câu trước chỉ ghé một chút; bản hiện tại cần đối chiếu để phân biệt đáp án duy nhất.",
+      "review_note_vi": "Cần đối chiếu nguồn: nhiều lựa chọn có thể phù hợp bản chép hiện tại; không tự đổi key."
+    },
+    "dokkai-medium-039": {
+      "stem_gloss_vi": "Hoạt động cộng đồng hữu ích trong việc gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Khi có thiên tai."
+        },
+        "2": {
+          "meaning_vi": "An toàn trẻ."
+        },
+        "3": {
+          "meaning_vi": "Sức khỏe gia đình."
+        },
+        "4": {
+          "meaning_vi": "Kinh tế địa phương."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đoạn しかし nêu rõ khi thiên tai xảy ra, việc giúp nhau trong cộng đồng rất quan trọng."
+    },
+    "dokkai-medium-040": {
+      "stem_gloss_vi": "Vì sao ban đầu em gái phớt lờ?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì vừa cãi nhau với anh."
+        },
+        "2": {
+          "meaning_vi": "Vì chưa ngủ."
+        },
+        "3": {
+          "meaning_vi": "Vì đang làm điều thích trong phòng."
+        },
+        "4": {
+          "meaning_vi": "Vì đêm đã khuya."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đoạn trước nói hai anh em hay cãi và hôm ấy vừa tranh luận; đó là lý do trực tiếp khiến em không phản ứng ngay."
+    },
+    "dokkai-medium-041": {
+      "stem_gloss_vi": "“Cảm xúc đã phát triển tốt” nói tới điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Yêu chiều em."
+        },
+        "2": {
+          "meaning_vi": "Có người thân."
+        },
+        "3": {
+          "meaning_vi": "Lo cho mẹ."
+        },
+        "4": {
+          "meaning_vi": "Cảm nhận trăng đẹp."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Người mẹ yên tâm khi con nhận ra cảnh trăng đẹp và muốn chia sẻ; trong lựa chọn, cảm thụ vẻ đẹp là nội dung phù hợp."
+    },
+    "dokkai-medium-042": {
+      "stem_gloss_vi": "Vì sao anh rủ em ra ngoài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Muốn cãi tiếp."
+        },
+        "2": {
+          "meaning_vi": "Có việc muốn bàn."
+        },
+        "3": {
+          "meaning_vi": "Muốn cho em xem trăng."
+        },
+        "4": {
+          "meaning_vi": "Không muốn làm mẹ thức."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Anh thấy trăng trung thu đẹp trên đường về nên muốn chia sẻ với em dù trước đó cãi nhau."
+    },
+    "dokkai-medium-043": {
+      "stem_gloss_vi": "Tác giả cho rằng mình mất phương hướng vì đâu?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì cảnh sát."
+        },
+        "2": {
+          "meaning_vi": "Vì tuổi tác."
+        },
+        "3": {
+          "meaning_vi": "Vì vốn kém định hướng."
+        },
+        "4": {
+          "meaning_vi": "Vì bản đồ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả tự điều chỉnh suy nghĩ: 年のせいというより、もともと方向音痴, không hẳn do già mà vốn mù đường."
+    },
+    "dokkai-medium-044": {
+      "stem_gloss_vi": "Vì sao muốn bình tĩnh lại?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì quá đói."
+        },
+        "2": {
+          "meaning_vi": "Vì người hẹn mãi chưa đến."
+        },
+        "3": {
+          "meaning_vi": "Vì đau đầu lâu."
+        },
+        "4": {
+          "meaning_vi": "Vì tìm mãi không thấy nơi cần tìm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Không tìm được tòa nhà, tác giả bực và tự trách rồi ngồi ghế để bình tĩnh, sau đó hỏi cảnh sát."
+    },
+    "dokkai-medium-045": {
+      "stem_gloss_vi": "Từ nay người này định làm gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Mang bản đồ khi ra ngoài."
+        },
+        "2": {
+          "meaning_vi": "Không biết thì hỏi người khác."
+        },
+        "3": {
+          "meaning_vi": "Nhờ người biết đi cùng."
+        },
+        "4": {
+          "meaning_vi": "Cứ tự đi tìm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Câu kết 「迷うより聞け」を実行 nói thay vì đi lạc mãi, hãy hỏi người khác."
+    },
+    "dokkai-medium-046": {
+      "stem_gloss_vi": "Vì sao trẻ gần đây ít chơi thể thao ngoài trời?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì game trong nhà thịnh hành."
+        },
+        "2": {
+          "meaning_vi": "Vì số công viên giảm."
+        },
+        "3": {
+          "meaning_vi": "Vì nơi có thể vận động giảm."
+        },
+        "4": {
+          "meaning_vi": "Vì đường rộng nguy hiểm hơn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài liệt kê công viên cấm bóng, cỏ quá cao, đường bê tông khó chơi an toàn: thiếu nơi thực sự chơi được, không khẳng định số công viên giảm."
+    },
+    "dokkai-medium-047": {
+      "stem_gloss_vi": "Cậu bé muốn có gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chỗ đá bóng."
+        },
+        "2": {
+          "meaning_vi": "Môi trường có thể chơi thể thao."
+        },
+        "3": {
+          "meaning_vi": "Chỗ ném bắt bóng."
+        },
+        "4": {
+          "meaning_vi": "Đường chạy marathon."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cậu muốn công viên và môi trường chơi thể thao an toàn, rộng hơn riêng bóng đá hay môn chạy hiện đang làm."
+    },
+    "dokkai-medium-049": {
+      "stem_gloss_vi": "Vì sao học sinh này trước đó không học thêm?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì dù học cũng không vào được trường liên cấp."
+        },
+        "2": {
+          "meaning_vi": "Vì ít bạn khác học."
+        },
+        "3": {
+          "meaning_vi": "Vì cha mẹ muốn con tự học bằng sức mình."
+        },
+        "4": {
+          "meaning_vi": "Vì học thêm vất vả và tốn tiền."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Mẹ nói rõ chính sách muốn con tự học cùng lý do kinh tế. Đáp án 3 nêu một lý do có trong bài; đáp án 4 thêm chuyện vất vả không được nói."
+    },
+    "dokkai-medium-050": {
+      "stem_gloss_vi": "Vì sao mẹ có tâm trạng phức tạp?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì ép con vào lớp dù con không muốn."
+        },
+        "2": {
+          "meaning_vi": "Vì phải chắt bóp khổ sở."
+        },
+        "3": {
+          "meaning_vi": "Vì vui con vào được lớp tưởng không được."
+        },
+        "4": {
+          "meaning_vi": "Vì nghĩ có lẽ nên cho con học sớm hơn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Thấy con vui học thêm, mẹ tự hỏi có nên xoay tiền cho học từ trước và có cản mầm phát triển không; đó là sự băn khoăn."
+    },
+    "dokkai-medium-051": {
+      "stem_gloss_vi": "Mẹ mong điều gì ở con?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Học để không thua bạn trong lớp."
+        },
+        "2": {
+          "meaning_vi": "Tự mở đường mình bằng sức mình."
+        },
+        "3": {
+          "meaning_vi": "Đỗ trường liên cấp."
+        },
+        "4": {
+          "meaning_vi": "Đừng lo việc nhà và cha mẹ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Câu kết nhấn mạnh 自分の道を自分で切り開く; đỗ trường chỉ là mục tiêu trước mắt, không phải mong muốn cuối cùng."
+    },
+    "dokkai-medium-054": {
+      "stem_gloss_vi": "Chỗ nào cho thấy tác giả chưa duy trì chăm sóc hằng ngày?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Biên lai phí tiện ích."
+        },
+        "2": {
+          "meaning_vi": "Đồ một năm không dùng."
+        },
+        "3": {
+          "meaning_vi": "Thiết bị chiếu sáng."
+        },
+        "4": {
+          "meaning_vi": "Ngoài vườn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đèn và quạt hút nhà bếp ở trạng thái tệ nhất, phải nhờ chồng lau; đó là nơi việc vệ sinh thường ngày chưa tốt."
+    },
+    "dokkai-medium-055": {
+      "stem_gloss_vi": "Hai con gái đã học làm được gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Khiêng xe hoa."
+        },
+        "2": {
+          "meaning_vi": "Khiêng kiệu."
+        },
+        "3": {
+          "meaning_vi": "Đánh trống."
+        },
+        "4": {
+          "meaning_vi": "Vỗ tay."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói từ chưa từng cầm dùi, nay hai bé đã đánh trống được; không nói đã khiêng xe hoa/kiệu."
+    },
+    "dokkai-medium-056": {
+      "stem_gloss_vi": "“Môi trường này” chỉ nơi nào trong bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Thị trấn có lễ hội."
+        },
+        "2": {
+          "meaning_vi": "Thị trấn dễ kết bạn."
+        },
+        "3": {
+          "meaning_vi": "Gia đình không phải hạt nhân."
+        },
+        "4": {
+          "meaning_vi": "Nơi nhiều người cao tuổi."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Môi trường là cộng đồng có lễ hội và giao lưu liên thế hệ, nơi trẻ được dạy lễ nghĩa, lịch sử khu phố."
+    },
+    "dokkai-medium-057": {
+      "stem_gloss_vi": "Trẻ trưởng thành thông qua điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Biết đánh trống."
+        },
+        "2": {
+          "meaning_vi": "Biết nói với người lớn."
+        },
+        "3": {
+          "meaning_vi": "Hằng ngày học những điều mới."
+        },
+        "4": {
+          "meaning_vi": "Được tham gia lễ đền."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Câu gần cuối nhấn mạnh học điều mới mỗi ngày từ cộng đồng; đánh trống và lễ hội là ví dụ/cơ hội, không bao quát bằng 3."
+    },
+    "dokkai-medium-058": {
+      "stem_gloss_vi": "“Lấy can đảm” ở đây là để làm gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Giấu chân giả."
+        },
+        "2": {
+          "meaning_vi": "Tháo chân giả."
+        },
+        "3": {
+          "meaning_vi": "Nói về chân giả."
+        },
+        "4": {
+          "meaning_vi": "Xin tư vấn về chân giả."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Theo lời thầy, cô bé đến lớp một kể đúng sự thật về chân giả; không phải giấu hay tháo nó."
+    },
+    "dokkai-medium-059": {
+      "stem_gloss_vi": "“Cú sốc” là chuyện gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chân giả được ngưỡng mộ."
+        },
+        "2": {
+          "meaning_vi": "Chân giả được thương hại."
+        },
+        "3": {
+          "meaning_vi": "Chân giả bị gọi chế giễu."
+        },
+        "4": {
+          "meaning_vi": "Chân giả bị mắng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Trẻ lớp một gọi “chân giả/không thật”, khiến cô bé tổn thương; sau giải thích các em hiểu hơn. Không nên suy ra các em cố ý ác vì thầy nói có thể do chưa biết."
+    },
+    "dokkai-medium-060": {
+      "stem_gloss_vi": "Bài nói về người thuộc hoàn cảnh nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người khuyết tật."
+        },
+        "2": {
+          "meaning_vi": "Trẻ bị bắt nạt."
+        },
+        "3": {
+          "meaning_vi": "Người nghèo."
+        },
+        "4": {
+          "meaning_vi": "Trẻ học kém."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Nhân vật sống với chân giả từ lúc tập đi; bài tập trung chia sẻ tình trạng khuyết tật và vượt tổn thương, không có thông tin nghèo/học kém."
+    },
+    "dokkai-medium-061": {
+      "stem_gloss_vi": "Điều gì khiến tác giả bắt đầu email di động?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chán khi sống một mình."
+        },
+        "2": {
+          "meaning_vi": "Cô đơn khi sống một mình."
+        },
+        "3": {
+          "meaning_vi": "Niềm vui của email."
+        },
+        "4": {
+          "meaning_vi": "Sự tiện lợi của email."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đoạn đầu nói 便利さに引かれ: bị hấp dẫn bởi tiện lợi nên bắt đầu, rồi mới thích trao đổi."
+    },
+    "dokkai-medium-062": {
+      "stem_gloss_vi": "Vì sao tác giả dần thấy cô đơn?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì cách email ấy thiếu hơi ấm."
+        },
+        "2": {
+          "meaning_vi": "Vì email nhiều lời dối."
+        },
+        "3": {
+          "meaning_vi": "Vì email chỉ dùng một lần."
+        },
+        "4": {
+          "meaning_vi": "Vì email luôn phải viết trong khi làm việc khác."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cuối bài đối lập bưu thiếp/điện thoại có vui và ấm áp với kiểu email vừa làm việc khác vừa viết; không khẳng định email tất yếu chỉ viết được khi đa nhiệm."
+    },
+    "dokkai-medium-063": {
+      "stem_gloss_vi": "Tác giả nghĩ gì về email di động?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tiện vì viết trong lúc việc nhà."
+        },
+        "2": {
+          "meaning_vi": "Dễ dùng và vui nên tốt."
+        },
+        "3": {
+          "meaning_vi": "Câu ngắn dễ gây hiểu nhầm."
+        },
+        "4": {
+          "meaning_vi": "Bày tỏ cảm xúc dễ hơn thư cuối năm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nêu chuỗi câu ngắn gây hiểu nhầm và khó chịu giữa người gửi/nhận; đây là nhược điểm tác giả trực tiếp trải qua."
+    },
+    "dokkai-medium-064": {
+      "stem_gloss_vi": "Năm đó kỳ nghỉ năm ngày bắt đầu/kết thúc lúc nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "18–22."
+        },
+        "2": {
+          "meaning_vi": "19–23."
+        },
+        "3": {
+          "meaning_vi": "20–24."
+        },
+        "4": {
+          "meaning_vi": "21–25."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả đến ngày 19,20 và thư viện đóng ba ngày 21–23 trong cùng kỳ nghỉ năm ngày, suy ra 19–23."
+    },
+    "dokkai-medium-066": {
+      "stem_gloss_vi": "Tác giả yêu cầu thư viện điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chiếu phim."
+        },
+        "2": {
+          "meaning_vi": "Đóng cửa trong kỳ nghỉ."
+        },
+        "3": {
+          "meaning_vi": "Cho mượn miễn phí."
+        },
+        "4": {
+          "meaning_vi": "Mở cửa trong kỳ nghỉ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Muốn đổi ngày nghỉ sang ngày thường ít khách để dân dùng vào kỳ nghỉ, không yêu cầu đóng cửa thêm."
+    },
+    "dokkai-medium-067": {
+      "stem_gloss_vi": "Nhân vật phàn nàn về điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không có tấm ảnh nào với bố."
+        },
+        "2": {
+          "meaning_vi": "Bố không từng bế như bế anh."
+        },
+        "3": {
+          "meaning_vi": "Ảnh bố với anh nhiều nhưng với mình ít."
+        },
+        "4": {
+          "meaning_vi": "Bố mất khi mình còn bé."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Có đúng một ảnh được bố bế, trong khi anh có nhiều ảnh vui chơi; vì thế không phải hoàn toàn không có ảnh."
+    },
+    "dokkai-medium-069": {
+      "stem_gloss_vi": "Điều gì trong lời kể khiến nhân vật ấn tượng sâu?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Bố là dược sĩ giỏi."
+        },
+        "2": {
+          "meaning_vi": "Bố mất lúc mình sáu tháng."
+        },
+        "3": {
+          "meaning_vi": "Bố ngạc nhiên vì mình ra đời."
+        },
+        "4": {
+          "meaning_vi": "Bố để lại lời nhắn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Lời nhắn trên máy tính hứa về dịp lễ búp bê cùng tình yêu bố làm tác giả xúc động. Câu hỏi ghi 祖父 nhưng đoạn kể 祖母; giữ nội dung và ghi chú lỗi xưng hô nguồn.",
+      "review_note_vi": "Câu hỏi ghi 祖父 (ông) nhưng phần kể trong đoạn là 祖母 (bà); bản dịch bám diễn biến, không sửa dữ liệu nguồn."
+    },
+    "dokkai-medium-070": {
+      "stem_gloss_vi": "Vì sao nhân vật tỏ ra mạnh miệng?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì ngại khen cơm hộp mẹ."
+        },
+        "2": {
+          "meaning_vi": "Vì ngại cơm dở."
+        },
+        "3": {
+          "meaning_vi": "Vì ngại không tự làm được."
+        },
+        "4": {
+          "meaning_vi": "Vì cơm trông xấu."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Thật lòng thấy rất ngon nhưng trước bạn lại chê, là cách giấu tình cảm/ngượng khi khen mẹ, không do cơm thật sự dở."
+    },
+    "dokkai-medium-071": {
+      "stem_gloss_vi": "Nhân vật xin lỗi vì việc gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không ăn cơm hộp."
+        },
+        "2": {
+          "meaning_vi": "Không cảm ơn."
+        },
+        "3": {
+          "meaning_vi": "Rêu rao cơm hộp dở."
+        },
+        "4": {
+          "meaning_vi": "Không nói cơm ít."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói cụ thể đã nói với bạn món mẹ nấu dở dù chưa hề nghĩ vậy; lời xin lỗi nhắm hành vi ấy."
+    },
+    "dokkai-medium-072": {
+      "stem_gloss_vi": "Mẹ của người này là người như thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nội trợ toàn thời gian, nấu giỏi."
+        },
+        "2": {
+          "meaning_vi": "Công chức, luôn lộ vẻ mệt."
+        },
+        "3": {
+          "meaning_vi": "Nội trợ toàn thời gian, làm cơm mỗi ngày."
+        },
+        "4": {
+          "meaning_vi": "Công chức và luôn hỗ trợ con."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả nói mẹ không phải nội trợ toàn thời gian mà là công chức, làm bận vẫn dậy sớm làm cơm và không để con thấy vẻ mệt."
+    },
+    "dokkai-medium-073": {
+      "stem_gloss_vi": "“Hành xử kém của một số người” chỉ điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người đàn ông nhắc nhở."
+        },
+        "2": {
+          "meaning_vi": "Có người ngồi gần cửa."
+        },
+        "3": {
+          "meaning_vi": "Có cha mẹ để con gây ồn."
+        },
+        "4": {
+          "meaning_vi": "Nghệ sĩ piano tức giận."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả thất vọng vì ra vào liên tục và tiếng trẻ trong lúc diễn; người nhắc giữ yên lặng không phải đối tượng bị chê."
+    },
+    "dokkai-medium-074": {
+      "stem_gloss_vi": "Tác giả muốn buổi hòa nhạc thành cơ hội gì cho trẻ?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Học phép ứng xử."
+        },
+        "2": {
+          "meaning_vi": "Thưởng thức âm nhạc."
+        },
+        "3": {
+          "meaning_vi": "Tập đúng giờ."
+        },
+        "4": {
+          "meaning_vi": "Gắn bó cha mẹ và con."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đoạn sau nói rõ マナーを教える場として活用: dạy yên lặng khi diễn và ra ngoài nếu chưa giữ yên được."
+    },
+    "dokkai-medium-075": {
+      "stem_gloss_vi": "Tác giả mong ban tổ chức làm gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không cho trẻ vào."
+        },
+        "2": {
+          "meaning_vi": "Phát loa nhắc yên lặng."
+        },
+        "3": {
+          "meaning_vi": "Đuổi người thiếu ý thức."
+        },
+        "4": {
+          "meaning_vi": "Bố trí ghế cho cha mẹ và trẻ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Yêu cầu cụ thể là ghế gần lối đi để cha mẹ–con dễ ra vào; tác giả mong sự kiện tiếp tục, không cấm trẻ."
+    },
+    "dokkai-medium-076": {
+      "stem_gloss_vi": "“Nhà 110 dành cho trẻ” là nơi nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nơi trẻ ghé."
+        },
+        "2": {
+          "meaning_vi": "Nơi bảo vệ an toàn trẻ."
+        },
+        "3": {
+          "meaning_vi": "Nơi trẻ tụ tập chơi."
+        },
+        "4": {
+          "meaning_vi": "Nơi chỉ cho dùng nước và vệ sinh."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Việc cho trú nhờ, nước, đưa về lúc tối là các hỗ trợ an toàn; chức năng khái quát là bảo vệ trẻ, không chỉ tiện ích."
+    },
+    "dokkai-medium-077": {
+      "stem_gloss_vi": "“Giữa đường” ở đây là khi nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Trẻ trên đường đến trường."
+        },
+        "2": {
+          "meaning_vi": "Hai vợ chồng đang đi dạo."
+        },
+        "3": {
+          "meaning_vi": "Trẻ trên đường về nhà."
+        },
+        "4": {
+          "meaning_vi": "Hai vợ chồng đi họp khu phố."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bối cảnh chiều tối, người chồng đưa trẻ sợ tối về nhà và gặp gia đình đến đón, nên là đường về."
+    },
+    "dokkai-medium-078": {
+      "stem_gloss_vi": "Hai vợ chồng là những người làm gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chào trẻ đi qua đường tới trường."
+        },
+        "2": {
+          "meaning_vi": "Nhận nhà an toàn nhưng thấy vất vả."
+        },
+        "3": {
+          "meaning_vi": "Mỗi ngày vừa đi dạo vừa xem trẻ."
+        },
+        "4": {
+          "meaning_vi": "Nhận nhiệm vụ vì đến lượt."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đầu bài nói họ thích trẻ, bước ra chào 行ってらっしゃい; không có ý than khó hay nhận vì luân phiên."
+    },
+    "dokkai-medium-079": {
+      "stem_gloss_vi": "Giải thích nào đúng về giáo viên tiếng Anh năm nhất?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Dạy xã hội nhưng nói lớn."
+        },
+        "2": {
+          "meaning_vi": "Dạy ngữ pháp nhiệt tình."
+        },
+        "3": {
+          "meaning_vi": "Chỉ giao bài, không dạy gì."
+        },
+        "4": {
+          "meaning_vi": "Không hướng dẫn phát âm nhưng có dạy từ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Giáo viên thiếu tự tin phát âm, giọng nhỏ, giao chép từ 100 lần; ý 4 hợp hơn khẳng định cực đoan không dạy gì."
+    },
+    "dokkai-medium-080": {
+      "stem_gloss_vi": "Vì sao tác giả không muốn môn này bắt buộc?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì chất lượng giáo viên có vấn đề."
+        },
+        "2": {
+          "meaning_vi": "Vì quá sớm với tiểu học."
+        },
+        "3": {
+          "meaning_vi": "Vì không dạy nghe/nói."
+        },
+        "4": {
+          "meaning_vi": "Vì tự nhiên sinh cảm giác kém."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Điều kiện tác giả nêu là 教師の質が確保できないなら: nếu không bảo đảm chất lượng giáo viên thì đừng bắt buộc. Không phải phản đối mọi việc học sớm."
+    },
+    "dokkai-medium-081": {
+      "stem_gloss_vi": "“Giáo dục chúng tôi từng trải qua” là kiểu nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Được giáo viên chuyên Anh dạy."
+        },
+        "2": {
+          "meaning_vi": "Được giáo viên không tự tin dạy Anh."
+        },
+        "3": {
+          "meaning_vi": "Được giáo viên giúp trẻ tiến bộ dạy."
+        },
+        "4": {
+          "meaning_vi": "Được giáo viên không đọc được ký hiệu phát âm dạy."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Trải nghiệm năm đầu là giáo viên môn khác kiêm Anh, thiếu tự tin; người không đọc được ký hiệu sau đó là học sinh, không phải thông tin về thầy."
+    },
+    "dokkai-medium-082": {
+      "stem_gloss_vi": "Vì sao khỉ nhìn có vẻ lạ lẫm?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không hiểu vì sao được cho."
+        },
+        "2": {
+          "meaning_vi": "Không biết thứ được cho là gì."
+        },
+        "3": {
+          "meaning_vi": "Không biết bóc vỏ thế nào."
+        },
+        "4": {
+          "meaning_vi": "Không hiểu vì sao để nguyên vỏ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói dường như chưa từng thấy củ rakkyo nên nhìn dọc ngang trước khi yên tâm bóc; không phải không biết động tác bóc."
+    },
+    "dokkai-medium-083": {
+      "stem_gloss_vi": "Qua quan sát biết điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Khỉ tranh giành đồ."
+        },
+        "2": {
+          "meaning_vi": "Khỉ biết bóc vỏ trái cây."
+        },
+        "3": {
+          "meaning_vi": "Khỉ đuổi con nhỏ."
+        },
+        "4": {
+          "meaning_vi": "Khỉ không ăn rakkyo."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key chọn 2 gắn với nhận xét đầu bài khỉ không kém người về bóc vỏ. Các hành động tranh giành cũng xuất hiện nhưng không phải điểm mở đầu tác giả chứng minh."
+    },
+    "dokkai-medium-084": {
+      "stem_gloss_vi": "Cảm nghĩ phù hợp nhất của tác giả là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Xem khỉ ăn rakkyo thú vị."
+        },
+        "2": {
+          "meaning_vi": "Khỉ kéo đến vui."
+        },
+        "3": {
+          "meaning_vi": "Cách khỉ mẹ nuôi con đáng học."
+        },
+        "4": {
+          "meaning_vi": "Cho khỉ rakkyo thật đáng thương."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Kết bài khẩn thiết xin đừng cho thứ khỉ không ăn; thái độ là lo cho khỉ, không cổ vũ cảnh tranh giành cho vui."
+    },
+    "dokkai-medium-085": {
+      "stem_gloss_vi": "Mô tả nào đúng về chị và em?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chị không chủ động chào, bị gọi thì né tránh."
+        },
+        "2": {
+          "meaning_vi": "Em chào nhưng bị gọi thì chạy."
+        },
+        "3": {
+          "meaning_vi": "Chị chào và không chạy."
+        },
+        "4": {
+          "meaning_vi": "Em không chào nhưng không chạy."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Chị kể do lời mẹ dặn không nói với người lạ nên chỉ đáp không biết và tránh giao tiếp; em lại chủ động chào. Ý 1 là lựa chọn gần hành vi chị theo key."
+    },
+    "dokkai-medium-086": {
+      "stem_gloss_vi": "“Trẻ chạy đi cũng khổ” muốn nói gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không nói được lời chúc đi học."
+        },
+        "2": {
+          "meaning_vi": "Giữ lời mẹ dạy."
+        },
+        "3": {
+          "meaning_vi": "Nhìn bà lão có vẻ buồn."
+        },
+        "4": {
+          "meaning_vi": "Có nhiều vụ bắt cóc."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả vẫn không quên gương mặt buồn của bà bị từ chối chỉ đường; việc tự bảo vệ cũng khiến trẻ đau lòng vì không giúp người khác."
+    },
+    "dokkai-medium-087": {
+      "stem_gloss_vi": "Cô gái mong thế giới như thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Trẻ chào người lớn."
+        },
+        "2": {
+          "meaning_vi": "Không có tội phạm."
+        },
+        "3": {
+          "meaning_vi": "Người lớn gọi trẻ."
+        },
+        "4": {
+          "meaning_vi": "Giàu có, mạnh khỏe."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cuối bài mong mọi người an tâm gọi nhau. Trong lựa chọn, key lấy xã hội không tội phạm như điều kiện của sự an tâm, không chỉ tăng số lời chào."
+    },
+    "dokkai-medium-088": {
+      "stem_gloss_vi": "Lá cờ trắng trong chuyện có ý nghĩa gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chúng tôi có rượu."
+        },
+        "2": {
+          "meaning_vi": "Chúng tôi không mang vũ khí."
+        },
+        "3": {
+          "meaning_vi": "Các anh đã thua."
+        },
+        "4": {
+          "meaning_vi": "Chúng tôi đã thua."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Lính cầm cờ trắng bước ra mời cùng mừng Giáng sinh, biểu thị không tấn công/thiện chí, không phải tuyên bố thắng thua."
+    },
+    "dokkai-medium-089": {
+      "stem_gloss_vi": "Tác giả muốn nói gì về chiến tranh?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Cả hai nước đều thắng."
+        },
+        "2": {
+          "meaning_vi": "Chiến tranh không có thắng thua."
+        },
+        "3": {
+          "meaning_vi": "Tiếp tục cho đến thắng."
+        },
+        "4": {
+          "meaning_vi": "Chiến tranh thế là quá đủ rồi."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cách kể ngày không ai chết nhấn mạnh mong ngừng chiến, tương ứng 戦争はたくさんだ: quá đủ chiến tranh, không phải “chiến tranh nhiều”."
+    },
+    "dokkai-medium-090": {
+      "stem_gloss_vi": "Câu chuyện muốn nói điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Trong chiến tranh vẫn tổ chức Giáng sinh."
+        },
+        "2": {
+          "meaning_vi": "Thể thao nhẹ hơn chiến tranh."
+        },
+        "3": {
+          "meaning_vi": "Con người có thể tự chấm dứt chiến tranh."
+        },
+        "4": {
+          "meaning_vi": "Muốn thân nhau thì cần rượu."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Lính hai bên chủ động cùng ăn, hát, chơi thể thao nên ngày ấy không có người chết; đó là khả năng thay đổi do con người, không phải rượu hay lễ tự làm được."
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "set_id": "mini-mock-n3-01-listening",
+  "base_sha256": "7e76511f7f84acd6253973819bfca5954d603a488bb3ae61c4a69f6c5ceae74e",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "mini01-l1-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "làm tài liệu"
+        },
+        "2": {
+          "meaning_vi": "kiểm tra máy chiếu phòng họp"
+        },
+        "3": {
+          "meaning_vi": "photo tài liệu"
+        },
+        "4": {
+          "meaning_vi": "liên lạc với 12 người"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sau đây người đàn ông sẽ làm gì trước tiên?"
+    },
+    "mini01-l1-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chỉ máy ảnh"
+        },
+        "2": {
+          "meaning_vi": "máy ảnh và hóa đơn"
+        },
+        "3": {
+          "meaning_vi": "máy ảnh và thẻ tín dụng"
+        },
+        "4": {
+          "meaning_vi": "chỉ thẻ tín dụng"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ngày mai người đàn ông sẽ mang gì đến cửa hàng?"
+    },
+    "mini01-l2-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì tàu dừng do tai nạn"
+        },
+        "2": {
+          "meaning_vi": "vì đã tìm ví"
+        },
+        "3": {
+          "meaning_vi": "vì rời nhà muộn"
+        },
+        "4": {
+          "meaning_vi": "vì gặp bạn ở ga"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Lý do chính khiến nữ sinh đến muộn là gì?"
+    },
+    "mini01-l2-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhà hàng Hou"
+        },
+        "2": {
+          "meaning_vi": "nhà hàng Sakura"
+        },
+        "3": {
+          "meaning_vi": "nhà hàng Ý"
+        },
+        "4": {
+          "meaning_vi": "vẫn chưa quyết định"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hai người sẽ chọn nhà hàng nào?"
+    },
+    "mini01-l5-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Không, tôi không cần đâu ạ."
+        },
+        "2": {
+          "meaning_vi": "Vâng, xin cứ tự nhiên."
+        },
+        "3": {
+          "meaning_vi": "Vâng, tôi xin nhận/dùng ạ."
+        },
+        "4": {
+          "meaning_vi": "Xin lỗi, tôi đã ngồi rồi."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nam: Xin lỗi, tôi ngồi đây được không? "
+    },
+    "mini01-l5-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Xin lỗi đã để anh/chị chờ."
+        },
+        "2": {
+          "meaning_vi": "Xin lỗi vì đã thất lễ."
+        },
+        "3": {
+          "meaning_vi": "Tôi xin phép dùng bữa/nhận ạ."
+        },
+        "4": {
+          "meaning_vi": "Không có gì."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nữ: Anh Tanaka, hôm nay cảm ơn anh đã dành thời gian dù đang bận."
+    }
+  }
+}

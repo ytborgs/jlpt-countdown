@@ -101,6 +101,8 @@ export function createSummaryQuestion(row, options = {}) {
   const gloss=sentenceGloss(item) || item.translation_vi || (!item.stem_jp ? item.meaning_vi : '') || '';
   if(gloss)card.append(el('p','→ '+gloss,'qs-translation'));
   if(!keyed)card.append(el('p','Chưa có đáp án để đối chiếu.','qs-unkeyed'));
+  if(item.study_note_vi)card.append(el('p',item.study_note_vi,'qs-translation'));
+  if(item.review_note_vi)card.append(el('p',item.review_note_vi,'qs-unkeyed'));
   const list=el('ol','','qs-choices');
   if (item.choices.some(c=>String(c.text_jp || '').length>45)) list.classList.add('qs-long-choices');
   for(const choice of item.choices) {
@@ -128,7 +130,8 @@ export function createSummaryQuestion(row, options = {}) {
     if(item.completed_vi && item.completed_vi!==gloss)card.append(el('p',item.completed_vi,'qs-translation'));
   }
   if(keyed) {
-    const tip=quickExplanation(item) || item.tip_vi || '';
+    const quick=quickExplanation(item) || item.tip_vi || '';
+    const tip=item.summary_language_added && quick.length>180 ? '' : quick;
     if(tip && tip!==gloss)card.append(el('p',tip,'qs-tip'));
     const reasons=(item.choice_analyses || []).filter(a=>a.reason_vi);
     const explanation=learningExplanation(item);
@@ -166,4 +169,23 @@ export function createSummaryVocabulary({item,index}) {
   if(!item.meaning_en)english.setAttribute('aria-label','English chưa ghi trong tài liệu');
   card.append(word,english,el('p',item.meaning_vi || 'Chưa ghi nghĩa trong tài liệu.','qs-vocab-notes'));
   return card;
+}
+
+/** Add language fields only; keys/choices/provenance and the original objects stay intact. */
+export function applySummaryLanguage(row, supplement) {
+  const source=row.item, extra=supplement?.items?.[source.id];
+  if(!extra)return row;
+  const item={...source,summary_language_added:true};
+  if(!sentenceGloss(source) && !source.translation_vi && extra.stem_gloss_vi)item.stem_gloss_vi=extra.stem_gloss_vi;
+  if(!source.explanation && extra.explanation)item.explanation=extra.explanation;
+  if(!source.meaning_vi && extra.target_meaning_vi)item.meaning_vi=extra.target_meaning_vi;
+  if(extra.study_note_vi)item.study_note_vi=extra.study_note_vi;
+  if(extra.review_note_vi)item.review_note_vi=extra.review_note_vi;
+  const byKey=new Map((source.choice_analyses || []).map(a=>[String(a.key),a]));
+  item.choice_analyses=(source.choices || []).map(choice=>{
+    const original=byKey.get(String(choice.key)) || {}, fill=extra.choices?.[String(choice.key)] || {};
+    return {...original,key:String(choice.key),text_jp:original.text_jp || choice.text_jp,
+      meaning_vi:original.meaning_vi || fill.meaning_vi || '', reason_vi:original.reason_vi || fill.reason_vi || ''};
+  });
+  return {...row,item};
 }

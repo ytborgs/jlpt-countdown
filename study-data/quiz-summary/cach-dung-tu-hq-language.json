@@ -1,0 +1,1910 @@
+{
+  "schema_version": 1,
+  "set_id": "cach-dung-tu-hq",
+  "base_sha256": "a794c6d996704a9fa0c22d246ababc53590287732a998889530fea431d643e64",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "cach-dung-tu-hq-q01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Dân số thành phố bị “giảm giá” từ 200.000 xuống 180.000 trong mười năm (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Mang phiếu này đến cửa hàng đó sẽ được giảm 500 yên."
+        },
+        "3": {
+          "meaning_vi": "Anh Yamada nhận việc với “giảm giá nhẹ” (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Anh Nakamura không nhận ra vợ đã “giảm giá tóc” (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "割引 dùng cho giảm giá tiền hàng/dịch vụ. Dân số giảm dùng 減少する; cắt tóc dùng 髪を切る.",
+      "stem_gloss_vi": "Giảm giá; chiết khấu."
+    },
+    "cach-dung-tu-hq-q02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tuyến Chuo phát sinh “vượt quá” khoảng 30 phút (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Bài giảng vượt quá xa thời gian dự kiến."
+        },
+        "3": {
+          "meaning_vi": "Từ khi bố mất đã “vượt quá” năm năm (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Số người tham gia hội thảo “vượt quá” 30% so với lần trước (dùng sai cách diễn đạt tăng)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "時間をオーバーする là vượt thời gian quy định. Thời gian trôi qua dùng 経つ; số người tăng dùng 増える.",
+      "stem_gloss_vi": "Vượt quá."
+    },
+    "cach-dung-tu-hq-q03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi thường vận động đều đặn để tiêu hao calo."
+        },
+        "2": {
+          "meaning_vi": "Dữ liệu đã “tiêu thụ” không khôi phục được (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Anh Yamamoto “tiêu thụ” lịch làm việc bận rộn đúng kế hoạch (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Nếu “tiêu thụ” vấn đề này sai, tôi sẽ khó xử (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "消費 kết hợp với năng lượng, nhiên liệu, tiền hay hàng tiêu dùng; カロリーを消費する là cách dùng tự nhiên.",
+      "stem_gloss_vi": "Tiêu thụ; tiêu hao."
+    },
+    "cach-dung-tu-hq-q04": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Kệ cao nên tay tôi không “đuổi kịp” (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Bị cảm nặng nên tôi không “đuổi kịp” hạn nộp báo cáo (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Đi lạc nhiều nơi rồi cuối cùng chúng tôi “đuổi kịp” nhà hát (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Anh Kobayashi chăm học và đuổi kịp các bạn trong lớp."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "追いつく chỉ bắt kịp người hay trình độ. Với tay dùng 届く, kịp hạn dùng 間に合う, đến nơi dùng 着く.",
+      "stem_gloss_vi": "Đuổi kịp."
+    },
+    "cach-dung-tu-hq-q05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Lần đầu nắm tay cô ấy, tim tôi đập thình thịch."
+        },
+        "2": {
+          "meaning_vi": "Tưởng đèn chùm rung “thình thịch” thì hóa ra động đất (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Khi bệnh, cơ thể có lúc “thình thịch” (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Phòng yên đến mức nghe tiếng đồng hồ “thình thịch” (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-099",
+        "linguistic_translation"
+      ],
+      "explanation": "どきどき mô tả nhịp tim nhanh do hồi hộp, lo lắng hoặc vận động; không dùng cho tiếng đồng hồ.",
+      "stem_gloss_vi": "Tim đập thình thịch."
+    },
+    "cach-dung-tu-hq-q06": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nhiều người “nhận ra” rằng sắp có động đất lớn nữa (dùng sai với sự lo ngại về tương lai)."
+        },
+        "2": {
+          "meaning_vi": "Hồi nhỏ tôi “nhận ra” mình muốn làm y tá (dùng không đúng ý mong muốn)."
+        },
+        "3": {
+          "meaning_vi": "Về đến nhà tôi nhận ra ví đã mất."
+        },
+        "4": {
+          "meaning_vi": "Nhìn ảnh này tôi “nhận ra” những ngày ở Nhật (dùng sai ý hồi tưởng)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "気づく là phát hiện điều trước đó chưa biết; ～のに気づく. Hồi tưởng dùng 思い出す; lo tương lai dùng 心配する.",
+      "stem_gloss_vi": "Nhận ra."
+    },
+    "cach-dung-tu-hq-q07": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Chưa đến mức gọi là khuyết điểm nhưng tay lái chiếc xe này hơi lỏng."
+        },
+        "2": {
+          "meaning_vi": "Sự thờ ơ của học sinh là “khuyết điểm” ngăn đạt mục tiêu (dùng sai ý trở ngại)."
+        },
+        "3": {
+          "meaning_vi": "Bão đến gần khiến các chuyến bay liên tiếp “khuyết điểm” (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Bạn Mỹ sửa các “khuyết điểm” trong câu tiếng Anh tôi viết (dùng sai ý lỗi)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "欠点 là điểm chưa tốt của người/vật. Chướng ngại dùng 障害, hủy chuyến dùng 欠航, lỗi câu dùng 間違い.",
+      "stem_gloss_vi": "Khuyết điểm."
+    },
+    "cach-dung-tu-hq-q08": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Bức tranh do nghệ sĩ ấy “xây dựng” được định giá khoảng tám tỷ yên (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Nhà máy hôm qua tham quan “xây dựng” hơn 100 ô tô mỗi ngày (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Giới thiệu nỗ lực “xây dựng” môi trường làm việc thuận tiện (dùng sai phạm vi 建築)."
+        },
+        "4": {
+          "meaning_vi": "Nghe nói bảo tàng đó được xây cách đây 60 năm và hiện đang sửa."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-066",
+        "linguistic_translation"
+      ],
+      "explanation": "建築 dùng cho công trình như nhà, bảo tàng; ô tô dùng 製造, tranh dùng 描く, môi trường dùng 整える/作る.",
+      "stem_gloss_vi": "Xây dựng công trình."
+    },
+    "cach-dung-tu-hq-q09": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Mười năm qua dân số thành phố này liên tục giảm."
+        },
+        "2": {
+          "meaning_vi": "Thứ hạng của tôi “giảm” xuống thứ 15 trong lớp (dùng sai cách kết hợp)."
+        },
+        "3": {
+          "meaning_vi": "Tôi đang “giảm” tiền tiêu vặt để đi Nhật (dùng sai ý tiết kiệm)."
+        },
+        "4": {
+          "meaning_vi": "Nhờ được mùa, giá bắp cải “giảm về lượng” (dùng sai từ cho giá)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "人口が減少する tự nhiên. Giá hạ thường dùng 下がる; tiết kiệm tiền dùng 節約する/貯める.",
+      "stem_gloss_vi": "Giảm về lượng."
+    },
+    "cach-dung-tu-hq-q10": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Từ trưa tôi thấy khó chịu và sốt “sôi” lên nên đi viện (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Khi nước sôi hãy cho hành vào và hạ lửa một chút."
+        },
+        "3": {
+          "meaning_vi": "Nhà dễ “sôi” nhiệt độ phòng có thể do nhiều yếu tố kết cấu (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Trời nóng dần, trưa nhiệt độ “sôi” đến 36 độ (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "沸騰 dùng cho chất lỏng sôi; nhiệt độ hoặc thân nhiệt tăng dùng 上がる.",
+      "stem_gloss_vi": "Sôi."
+    },
+    "cach-dung-tu-hq-q11": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cà ri ở quán ấy cay đến mức lưỡi “loạng choạng” (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Nằm bệnh lâu nên chân tôi vẫn còn loạng choạng."
+        },
+        "3": {
+          "meaning_vi": "Căng thẳng quá, miệng “loạng choạng” nên không phát biểu được (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Làm trong trời nóng nên toàn thân “loạng choạng vì mồ hôi” (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "足がふらふらする diễn tả đứng đi không vững. Miệng khô dùng からから, mồ hôi đầm đìa dùng びしょびしょ.",
+      "stem_gloss_vi": "Loạng choạng; choáng váng."
+    },
+    "cach-dung-tu-hq-q12": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Ở giải sau, các cầu thủ trẻ này sẽ là “trung tuần” của đội (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Nhân viên chủ yếu tuổi 20 hoặc 50, không có “trung tuần” (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Em gái tôi sẽ về Nhật vào trung tuần tháng Bảy."
+        },
+        "4": {
+          "meaning_vi": "Giữa hồ có một hòn đảo nhỏ, nhưng dùng 中旬 là sai."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "中旬 chỉ khoảng giữa một tháng. Giữa hồ dùng 中央; độ tuổi trung niên không gọi là 中旬.",
+      "stem_gloss_vi": "Trung tuần, khoảng ngày 11–20."
+    },
+    "cach-dung-tu-hq-q13": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hãy đọc kỹ hướng dẫn và “quen biết” rồi mới dùng sản phẩm (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Mãi hai ba ngày trước tôi chưa “quen biết” rằng gần đây có công viên lớn (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Tôi quen anh Yamashita ở lớp piano."
+        },
+        "4": {
+          "meaning_vi": "Tôi vẫy tay nhưng anh Tanaka không “quen biết” (dùng sai ý nhận ra)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "知り合う chỉ bắt đầu có quan hệ quen biết với người. Hiểu hướng dẫn dùng 理解する; nhận ra dùng 気づく.",
+      "stem_gloss_vi": "Làm quen, quen biết nhau."
+    },
+    "cach-dung-tu-hq-q14": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Dù khó khăn cũng không được “từ chối hy vọng” (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Năm 50 tuổi tôi “từ chối ngân hàng” đang làm rồi làm nông (dùng sai ý nghỉ việc)."
+        },
+        "3": {
+          "meaning_vi": "Con mất tích nửa năm trở về, tôi không “từ chối mắt mình” (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Vì ăn mặc quá tệ, anh ấy bị từ chối cho vào nhà hàng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "入るのを断られる là bị từ chối cho vào. Nghỉ việc dùng 辞める; không tin mắt dùng 目を疑う.",
+      "stem_gloss_vi": "Từ chối."
+    },
+    "cach-dung-tu-hq-q15": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hiện câu lạc bộ tennis đang tuyển thành viên."
+        },
+        "2": {
+          "meaning_vi": "Tài liệu đó sẽ “tuyển” lại sau nên đừng mang về (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Thành phố đến “tuyển rác” thứ Ba và thứ Bảy (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Sở thích của tôi là “tuyển đồ chơi” (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "募集 dùng để tuyển người, bài dự thi hay ý kiến; thu lại tài liệu/rác dùng 回収, sưu tầm dùng 集める.",
+      "stem_gloss_vi": "Tuyển; kêu gọi tham gia."
+    },
+    "cach-dung-tu-hq-q16": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tàu này “lưu trú” ba phút ở Sendai (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Mệt nên tôi “lưu trú” mười phút dưới cây (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Sáng chúng tôi “lưu trú con ở bố mẹ” rồi đi làm (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Từ mai tôi lưu trú hai tuần ở Osaka để làm việc."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "滞在 là ở lại một địa điểm trong thời gian nhất định. Tàu dừng dùng 停車; nghỉ ngơi dùng 休憩; gửi con dùng 預ける.",
+      "stem_gloss_vi": "Lưu trú."
+    },
+    "cach-dung-tu-hq-q17": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Lúc đầu dùng đũa khó nhưng dần “thân thiết” (dùng sai ý quen thao tác)."
+        },
+        "2": {
+          "meaning_vi": "Tôi thích bức tranh ở chỗ “thân thiết” với cửa vào nhất (dùng sai ý gần)."
+        },
+        "3": {
+          "meaning_vi": "Bố tôi có quan hệ thân thiết với bố anh ấy."
+        },
+        "4": {
+          "meaning_vi": "Càng tiến bộ, lớp hội thoại càng “thân thiết” (dùng sai ý thú vị)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "親しい dùng cho quan hệ con người. Quen thao tác dùng 慣れる; khoảng cách gần dùng 近い.",
+      "stem_gloss_vi": "Thân thiết."
+    },
+    "cach-dung-tu-hq-q18": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Là con một, tôi ghen tị với gia đình “phát triển mạnh” (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Nhiều nước trẻ em không được giáo dục “sôi nổi” (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Vì học “phát triển mạnh” nên làm tốt bài kiểm tra (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Quê tôi có ngành đánh cá phát triển mạnh."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "漁業が盛ん nói hoạt động/ngành nghề phát triển mạnh. Học chăm chỉ thường dùng 熱心に/一生懸命.",
+      "stem_gloss_vi": "Phát triển mạnh; sôi nổi."
+    },
+    "cach-dung-tu-hq-q19": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi quyết định “phân loại” tiền điều hòa thành sáu lần trả (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Quanh đây vỉa hè và đường xe không được “phân loại” (dùng sai ý phân cách)."
+        },
+        "3": {
+          "meaning_vi": "Virus cúm được phân thành ba loại A, B, C."
+        },
+        "4": {
+          "meaning_vi": "Một điểm “phân loại” con người với động vật là ngôn ngữ (dùng sai ý phân biệt)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "分類 là xếp vào các nhóm theo loại. Chia tiền trả góp dùng 分ける, phân biệt dùng 区別する.",
+      "stem_gloss_vi": "Phân loại."
+    },
+    "cach-dung-tu-hq-q20": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nếu có “rỗng” xem tivi thì hãy dọn phòng (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Hãy cho lon và chai nhựa đã uống hết, rỗng vào hộp này."
+        },
+        "3": {
+          "meaning_vi": "Theo kế hoạch “rỗng”, công trình lẽ ra đã xong từ lâu (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Trà thêm đường sữa ngon nhưng tôi thích trà “rỗng” (dùng sai ý trà nguyên)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "空（から） là không có gì bên trong. Thời gian rảnh dùng 暇; kế hoạch ban đầu dùng 当初; trà nguyên dùng ストレート.",
+      "stem_gloss_vi": "Trống; rỗng."
+    },
+    "cach-dung-tu-hq-q21": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nếu thứ Bảy lịch mọi người “hợp vẻ” thì tổ chức tiệc hôm đó (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Chúng tôi “hợp vẻ” trong nhận thức anh ấy là giáo viên giỏi (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Họ không “hợp vẻ” ý kiến với thủ tướng về cải cách thuế (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Chiếc khăn đó rất hợp với chị Kobayashi."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "似合う dùng cho trang phục/phong cách phù hợp với người. Lịch hợp dùng 都合が合う, ý kiến thống nhất dùng 一致する.",
+      "stem_gloss_vi": "Hợp, tôn vẻ người mặc."
+    },
+    "cach-dung-tu-hq-q22": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Bố nói muốn học được kỹ năng nào đó để tìm việc lại."
+        },
+        "2": {
+          "meaning_vi": "Các học sinh tốt nghiệp “trang bị” bó hoa trên tay (dùng sai ý cầm)."
+        },
+        "3": {
+          "meaning_vi": "Cô ấy “trang bị con chó” đi dạo mỗi ngày hai lần (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Tôi “trang bị dinh dưỡng” nên rất khỏe (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-092",
+        "linguistic_translation"
+      ],
+      "explanation": "技術を身につける là học và làm chủ kỹ năng. Cầm hoa dùng 持つ; dắt chó dùng 連れる; bổ sung dinh dưỡng dùng 取る.",
+      "stem_gloss_vi": "Nắm vững; trang bị cho bản thân."
+    },
+    "cach-dung-tu-hq-q23": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Xe này nhanh nhưng tốn nhiều “dinh dưỡng” (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Về búp bê, cô ấy rất giàu “dinh dưỡng” (dùng sai ý kiến thức)."
+        },
+        "3": {
+          "meaning_vi": "Hãy tránh chế độ ăn mất cân bằng dinh dưỡng."
+        },
+        "4": {
+          "meaning_vi": "Công ty ra sản phẩm thành công, “dinh dưỡng” tăng liên tục (dùng sai ý lợi nhuận)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "栄養 dùng cho chất nuôi cơ thể. Xe tốn nhiên liệu dùng 燃料; kiến thức dùng 知識; lợi nhuận dùng 利益.",
+      "stem_gloss_vi": "Dinh dưỡng."
+    },
+    "cach-dung-tu-hq-q24": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Chuông “sủa” khiến anh Suzuki chạy ra cửa (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Nửa đêm chó sủa inh ỏi khiến tôi tỉnh giấc."
+        },
+        "3": {
+          "meaning_vi": "Nhạc nhẹ dễ chịu đang “sủa” trong phòng chờ (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Tiếng chim sẻ “sủa” líu ríu làm tôi thức giấc (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "犬がほえる là chó sủa. Chuông dùng 鳴る, chim dùng 鳴く, nhạc dùng 流れる.",
+      "stem_gloss_vi": "Sủa."
+    },
+    "cach-dung-tu-hq-q25": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì học “hoãn” hơn bình thường nên điểm lần này tăng (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Vì thời tiết xấu nên hội thao bị hoãn."
+        },
+        "3": {
+          "meaning_vi": "Có thể “hoãn” thời gian trả phòng đến 1 giờ chiều không (không phải cách dùng chuẩn ở đây)."
+        },
+        "4": {
+          "meaning_vi": "Sáng mệt nên tôi “hoãn giờ đi làm” ba tiếng (dùng không tự nhiên ở đây)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "延期 thường dùng cho sự kiện/lịch tổ chức bị dời sang dịp sau. Kéo dài thời gian sử dụng thường dùng 延長.",
+      "stem_gloss_vi": "Hoãn sang thời điểm sau."
+    },
+    "cach-dung-tu-hq-q26": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Chú tôi đi công tác nước ngoài vài lần mỗi năm."
+        },
+        "2": {
+          "meaning_vi": "Bài giảng thầy Yamada luôn nhiều học sinh “đi công tác” (dùng sai ý tham dự)."
+        },
+        "3": {
+          "meaning_vi": "Bố mẹ đi “công tác” suối nước nóng Hakone ba ngày hai đêm (sai ý du lịch)."
+        },
+        "4": {
+          "meaning_vi": "Điều có ý nghĩa là “đi công tác”, không phải thắng (dùng sai ý tham gia)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "出張 là rời nơi làm việc thường ngày để thực hiện công việc. Du lịch dùng 旅行; tham gia dùng 参加.",
+      "stem_gloss_vi": "Đi công tác."
+    },
+    "cach-dung-tu-hq-q27": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi không muốn nhưng quyết định “an ủi” nhận công việc (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Bố phản đối vào giới giải trí nhưng mẹ “an ủi” tôi (không đúng ý ủng hộ trong câu này)."
+        },
+        "3": {
+          "meaning_vi": "Thất bại nhưng tôi tự an ủi rằng lần đầu nên không tránh khỏi."
+        },
+        "4": {
+          "meaning_vi": "Chúng tôi “an ủi” kỷ niệm mười năm cưới bằng sâm-panh (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "自分を慰める là tự xoa dịu buồn phiền sau thất bại. Chúc mừng kỷ niệm dùng 祝う; động viên/ủng hộ phân biệt theo ngữ cảnh.",
+      "stem_gloss_vi": "An ủi."
+    },
+    "cach-dung-tu-hq-q28": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Đi viện nhất định hãy “cấp phát” thẻ bảo hiểm (dùng sai ý xuất trình)."
+        },
+        "2": {
+          "meaning_vi": "“Cấp phát” tháng trước vượt thu nhập 30.000 yên (dùng sai ý chi tiêu)."
+        },
+        "3": {
+          "meaning_vi": "Tháng trước cuối cùng đã xong việc “cấp phát” khoản vay nhà (dùng sai ý trả nợ)."
+        },
+        "4": {
+          "meaning_vi": "Ngoài lương còn được chi trả chi phí đi lại."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "支給 là cơ quan cấp tiền/vật cho người. Xuất trình dùng 提示; chi tiêu dùng 支出; trả nợ dùng 返済.",
+      "stem_gloss_vi": "Cấp phát; chi trả trợ cấp."
+    },
+    "cach-dung-tu-hq-q29": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cây nhiệt đới mang đến Nhật “chôn” xuống thường không tốt (dùng sai ý trồng)."
+        },
+        "2": {
+          "meaning_vi": "Ngăn kéo quá nhỏ để “chôn” hết áo len này (dùng sai ý cất)."
+        },
+        "3": {
+          "meaning_vi": "Nghe nói nhà anh Yamada chôn rác hữu cơ trong vườn."
+        },
+        "4": {
+          "meaning_vi": "Đeo găng tay “chôn” thì không mở được khóa cửa (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "ごみを埋める là chôn rác dưới đất. Trồng cây dùng 植える; cất áo dùng しまう; đeo găng dùng はめる.",
+      "stem_gloss_vi": "Chôn; lấp."
+    },
+    "cach-dung-tu-hq-q30": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Quên tưới hơn một tuần nên hoa trong vườn héo mất."
+        },
+        "2": {
+          "meaning_vi": "Bánh mochi sắp “héo”, hãy chờ (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Người tuyết con làm cũng “héo” lúc chiều (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Máy photocopy này “héo”, hãy dùng máy kia (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "植物が枯れる là cây héo. Tuyết tan dùng 溶ける; máy hỏng dùng 壊れる.",
+      "stem_gloss_vi": "Héo."
+    },
+    "cach-dung-tu-hq-q31": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Mâu thuẫn vợ chồng gây ảnh hưởng nghiêm trọng đến sự hình thành tâm lý trẻ."
+        },
+        "2": {
+          "meaning_vi": "Anh Ikeda không làm gì “nghiêm trọng” cho sức khỏe (dùng sai ý đặc biệt)."
+        },
+        "3": {
+          "meaning_vi": "Cảm ơn đã dành thời gian “nghiêm trọng” trả lời khảo sát (dùng sai ý quý báu)."
+        },
+        "4": {
+          "meaning_vi": "Con đang trước kỳ thi “nghiêm trọng” nên nhà tôi không du lịch (dùng không tự nhiên ở đây)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "重大な影響 là ảnh hưởng có hệ quả lớn. Thời gian quý báu dùng 貴重な時間; thời điểm quan trọng thường dùng 大切な時期.",
+      "stem_gloss_vi": "Quan trọng; nghiêm trọng."
+    },
+    "cach-dung-tu-hq-q32": {
+      "choices": {
+        "1": {
+          "meaning_vi": "“Phân biệt” trường phù hợp thật khó (dùng sai ý lựa chọn)."
+        },
+        "2": {
+          "meaning_vi": "Tiền tiêu vặt ít hơn chị như thế là “phân biệt” (dùng sai ý phân biệt đối xử)."
+        },
+        "3": {
+          "meaning_vi": "Mọi người được trao cơ hội bình đẳng không phân biệt nam nữ."
+        },
+        "4": {
+          "meaning_vi": "Ở đại học có thể tự do “phân biệt” môn học (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "区別 là nhận biết/đối chiếu sự khác nhau; phân biệt đối xử dùng 差別; lựa chọn dùng 選ぶ/選択する.",
+      "stem_gloss_vi": "Phân biệt."
+    },
+    "cach-dung-tu-hq-q33": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi hình như “nhận lời” bệnh cảm của cậu nên cũng sốt (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Tôi quyết định nhận làm người tổ chức tiệc cuối năm."
+        },
+        "3": {
+          "meaning_vi": "Trường tôi “nhận lời nghiêm khắc” việc đi muộn (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Mọi sản phẩm “nhận lời” kiểm tra kỹ trước khi xuất xưởng (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "幹事を引き受ける là nhận trách nhiệm. Bị lây cảm dùng うつる; chịu kiểm tra dùng 検査を受ける.",
+      "stem_gloss_vi": "Nhận lời; đảm nhận."
+    },
+    "cach-dung-tu-hq-q34": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hãy chỉ tôi cách xếp hành lý vào vali cho khéo."
+        },
+        "2": {
+          "meaning_vi": "Khi đến thăm tôi sẽ “nhét” các con ở nhà (dùng sai ý để lại)."
+        },
+        "3": {
+          "meaning_vi": "Hãy “nhét” thông tin giấy tờ bằng bút bi thay vì bút chì (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Cảm ơn đã “nhét” cả tôi vào bữa tiệc (dùng sai ý mời)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "荷物を詰める là cho đồ vào chặt gọn. Điền giấy dùng 記入する; mời tiệc dùng 招く.",
+      "stem_gloss_vi": "Nhét; xếp chặt vào."
+    },
+    "cach-dung-tu-hq-q35": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Khi hiểu luật, hứng thú với bóng bầu dục “phát sinh” (không tự nhiên ở đây)."
+        },
+        "2": {
+          "meaning_vi": "Cửa hàng “phát sinh” nhiều sản phẩm (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Nếu hủy ngay trong ngày sẽ phát sinh phí hủy."
+        },
+        "4": {
+          "meaning_vi": "Hóa chất này không còn được “phát sinh” (dùng sai ý sản xuất)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "料金が発生する là phát sinh khoản phí. 興味が湧く là nảy sinh hứng thú; sản xuất dùng 生産する.",
+      "stem_gloss_vi": "Phát sinh."
+    },
+    "cach-dung-tu-hq-q36": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hầu hết khách dự tiệc là nam, vài phụ nữ “khuấy” trong đó (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Tôi cho đường vào cà phê rồi dùng thìa khuấy chậm."
+        },
+        "3": {
+          "meaning_vi": "Tài liệu cậu tìm “khuấy” trong tập hồ sơ tôi (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Ba khoa được “khuấy” trong đại học này (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "かき混ぜる là dùng dụng cụ khuấy cho đều; lẫn vào dùng 混じる, bao gồm khoa dùng 学部から成る.",
+      "stem_gloss_vi": "Khuấy trộn."
+    },
+    "cach-dung-tu-hq-q37": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Khóa học vượt “đầy người” nên đóng đăng ký (dùng sai cấu trúc)."
+        },
+        "2": {
+          "meaning_vi": "Máy tính hỏng nên công việc “đầy người” (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Khu quanh nhà anh ấy “đầy người” đường nhỏ nên khó tìm (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Tàu đầy người nên tôi không lên được."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "電車が満員 là tàu kín người. Vượt số lượng quy định dùng 定員を超える; công việc tồn đọng dùng たまる.",
+      "stem_gloss_vi": "Đầy người, hết chỗ."
+    },
+    "cach-dung-tu-hq-q38": {
+      "choices": {
+        "1": {
+          "meaning_vi": "“Hoạt động” của cửa hàng từ 6 đến 11 giờ tối (dùng sai ý giờ kinh doanh)."
+        },
+        "2": {
+          "meaning_vi": "Đồng nghiệp đi xe đạp Saitama–Tokyo để “hoạt động” (dùng sai ý tập thể dục)."
+        },
+        "3": {
+          "meaning_vi": "Anh Yamamoto tích cực hoạt động trong phong trào bảo vệ môi trường."
+        },
+        "4": {
+          "meaning_vi": "Vì mưa lớn, “hoạt động” tàu đã dừng (không đúng từ cho vận hành tàu)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Phong trào dùng 活動する; giờ mở cửa dùng 営業時間; tàu vận hành dùng 運行.",
+      "stem_gloss_vi": "Hoạt động."
+    },
+    "cach-dung-tu-hq-q39": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hai ô tô đi lướt nhau với “khoảng cách” chưa tới 5 cm (cách dùng không được key chọn)."
+        },
+        "2": {
+          "meaning_vi": "Tôi lỡ chuyến cuối chỉ vì “khoảng cách” vài giây (dùng sai ý chênh thời gian)."
+        },
+        "3": {
+          "meaning_vi": "Khoảng cách từ Kyoto đến Nara là bao nhiêu?"
+        },
+        "4": {
+          "meaning_vi": "Tôi nhờ giảm “khoảng cách” váy 3 cm (dùng sai ý chiều dài)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "京都から奈良までの距離 là khoảng cách giữa địa điểm. Chiều dài váy dùng 丈/長さ; chênh thời gian dùng 差.",
+      "stem_gloss_vi": "Khoảng cách."
+    },
+    "cach-dung-tu-hq-q40": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Ở đại học anh Ikeda “đã qua sử dụng” hơn tôi hai năm (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Hôm qua tôi mua máy tính cũ rất rẻ ở cửa hàng."
+        },
+        "3": {
+          "meaning_vi": "Anh Ishihara là người bạn “đã qua sử dụng” từ tiểu học (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Hai người gắn bó bằng tình bạn “đã qua sử dụng” (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "中古 dùng cho đồ vật đã được sử dụng; bạn lâu năm dùng 古い友達, khóa trên dùng 先輩.",
+      "stem_gloss_vi": "Đã qua sử dụng."
+    },
+    "cach-dung-tu-hq-q41": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Chúng tôi “di chuyển kế hoạch” để đưa tin mới nhất (dùng sai ý thay đổi)."
+        },
+        "2": {
+          "meaning_vi": "Hãy chuyển chiếc bàn đó sang trái."
+        },
+        "3": {
+          "meaning_vi": "Ông tôi “di chuyển” đến Brazil hồi trẻ (không đúng ý di cư)."
+        },
+        "4": {
+          "meaning_vi": "Tuần sau chúng tôi “di chuyển” văn phòng (không phải cách chọn từ chuẩn của câu này)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "移動 chỉ đổi vị trí. Di cư dùng 移住; văn phòng chuyển địa chỉ thường dùng 移転.",
+      "stem_gloss_vi": "Di chuyển."
+    },
+    "cach-dung-tu-hq-q42": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hãy “hoạt động” từ điển nhiều hơn (dùng sai ý sử dụng)."
+        },
+        "2": {
+          "meaning_vi": "Hoạt động từ sáng sớm thật dễ chịu."
+        },
+        "3": {
+          "meaning_vi": "Tôi cho chó “hoạt động” mỗi sáng (không đúng ý vận động trong câu)."
+        },
+        "4": {
+          "meaning_vi": "Anh ấy sống một “hoạt động” yên bình (dùng sai ý cuộc sống)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "活動する là chủ thể vận động/làm việc. Dùng từ điển dùng 活用する; cuộc sống dùng 生活.",
+      "stem_gloss_vi": "Hoạt động."
+    },
+    "cach-dung-tu-hq-q43": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi từ chối công việc được nhờ."
+        },
+        "2": {
+          "meaning_vi": "Dù là anh em nhưng tính cách hoàn toàn “từ chối” (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Hôm nay khác thường, rất yên, nhưng dùng ことわる là sai."
+        },
+        "4": {
+          "meaning_vi": "Càng “từ chối tuổi” càng dễ mệt (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "ことわる（断る） là từ chối đề nghị. Khác nhau dùng 異なる; thêm tuổi dùng 年齢を重ねる.",
+      "stem_gloss_vi": "Từ chối."
+    },
+    "cach-dung-tu-hq-q44": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi “chỉ thị” nhân viên: nhà vệ sinh ở đâu (dùng sai ý hỏi)."
+        },
+        "2": {
+          "meaning_vi": "Tôi “chỉ thị” bạn đi xem phim (dùng sai ý rủ)."
+        },
+        "3": {
+          "meaning_vi": "Tôi chỉ thị thư ký photo trước 25 bản tài liệu này."
+        },
+        "4": {
+          "meaning_vi": "Tôi “chỉ thị” thầy xem giúp bài văn (dùng sai ý nhờ)."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-132",
+        "linguistic_translation"
+      ],
+      "explanation": "指示 là hướng dẫn/mệnh lệnh việc cần làm; hỏi vị trí dùng 尋ねる, mời bạn dùng 誘う, nhờ thầy dùng お願いする.",
+      "stem_gloss_vi": "Chỉ thị."
+    },
+    "cach-dung-tu-hq-q45": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Khi tàu “bình tĩnh” ở ga hãy gọi (dùng sai ý đến)."
+        },
+        "2": {
+          "meaning_vi": "Đừng hoảng, hãy bình tĩnh nói."
+        },
+        "3": {
+          "meaning_vi": "Chìa khóa nhà “bình tĩnh” vào lỗ (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Sản phẩm ế “bình tĩnh” trên kệ mãi (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-136",
+        "linguistic_translation"
+      ],
+      "explanation": "落ち着いて話す là nói bình tĩnh, không hoảng hốt; đến ga dùng 着く.",
+      "stem_gloss_vi": "Bình tĩnh; ổn định."
+    },
+    "cach-dung-tu-hq-q46": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Làm tình nguyện không thể duy trì chỉ nhờ cảm xúc “tươi mới” (dùng không hợp ý đơn thuần)."
+        },
+        "2": {
+          "meaning_vi": "Tôi nói với cảm xúc “tươi mới” nhưng bị phớt lờ (dùng sai ngữ cảnh)."
+        },
+        "3": {
+          "meaning_vi": "Bố mẹ bàn với thầy bằng vẻ mặt “tươi mới” (dùng sai ý nghiêm túc)."
+        },
+        "4": {
+          "meaning_vi": "Món ăn dùng nguyên liệu tươi rất ngon."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "新鮮な食材 là nguyên liệu tươi. Vẻ nghiêm túc dùng 真剣な顔; cảm xúc mới mẻ chỉ dùng khi thực sự nói sự mới mẻ.",
+      "stem_gloss_vi": "Tươi mới."
+    },
+    "cach-dung-tu-hq-q47": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Con tôi giao du với “nội dung” tốt (dùng sai ý bạn bè)."
+        },
+        "2": {
+          "meaning_vi": "Shizuoka nằm ở “nội dung” Tokyo và Nagoya (dùng sai ý giữa)."
+        },
+        "3": {
+          "meaning_vi": "Trẻ chỉ chơi “trong nội dung” tăng lên (dùng sai ý trong nhà)."
+        },
+        "4": {
+          "meaning_vi": "Chúng tôi mong một bài giảng có nội dung phong phú."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "内容 là điều chứa trong văn bản/bài nói. Giữa hai nơi dùng 間; trong nhà dùng 家の中.",
+      "stem_gloss_vi": "Nội dung."
+    },
+    "cach-dung-tu-hq-q48": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nóng ẩm làm cô ấy “lỏng” (dùng sai ý mệt)."
+        },
+        "2": {
+          "meaning_vi": "Tôi gầy đi nên quần trở nên rộng."
+        },
+        "3": {
+          "meaning_vi": "Cô ấy luôn nói điều “lỏng” với chồng (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Người phụ trách giải thích “lỏng” cho tôi (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "ズボンがゆるい là quần không ôm chặt. Mệt uể oải dùng だるい; giải thích dễ hiểu dùng わかりやすく.",
+      "stem_gloss_vi": "Lỏng; rộng."
+    },
+    "cach-dung-tu-hq-q49": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi thích “tiễn” cảnh vật từ cửa sổ tàu (dùng sai ý ngắm)."
+        },
+        "2": {
+          "meaning_vi": "Tôi thử “tiễn” vài trang nhưng khó quá không hiểu (dùng sai ý đọc)."
+        },
+        "3": {
+          "meaning_vi": "Tôi cố “tiễn” email mỗi ngày (dùng sai ý gửi)."
+        },
+        "4": {
+          "meaning_vi": "Tôi tiễn người yêu đến khi không còn nhìn thấy."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-133",
+        "linguistic_translation"
+      ],
+      "explanation": "見送る là tiễn và dõi theo người rời đi. Gửi email dùng 送る; ngắm cảnh dùng 眺める.",
+      "stem_gloss_vi": "Tiễn; nhìn theo."
+    },
+    "cach-dung-tu-hq-q50": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cô ấy “thu hồi” câu hỏi của tôi bằng thư (dùng sai ý trả lời)."
+        },
+        "2": {
+          "meaning_vi": "Tôi uống nước cam để “thu hồi mệt mỏi” (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Tôi đã thu lại toàn bộ giấy trả lời."
+        },
+        "4": {
+          "meaning_vi": "Công ty đang “thu hồi” nhân viên văn phòng (dùng sai ý tuyển)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "答案用紙を回収する là thu lại giấy đã phát. Phục hồi dùng 回復; trả lời dùng 回答; tuyển người dùng 募集.",
+      "stem_gloss_vi": "Thu hồi."
+    },
+    "cach-dung-tu-hq-q51": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Truyền đạt cảm xúc “sạch sẽ” thật khó (dùng sai ý chính xác)."
+        },
+        "2": {
+          "meaning_vi": "An ninh tốt, đường được quét thường xuyên nên sạch sẽ."
+        },
+        "3": {
+          "meaning_vi": "Hai tuần sau mổ trở lại sức khỏe “sạch sẽ” (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Tôi không có ký ức “sạch sẽ” về tối đó (dùng sai ý rõ)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "清潔 mô tả vệ sinh/sạch sẽ; ký ức rõ dùng はっきりした記憶; truyền đạt chính xác dùng 正確に.",
+      "stem_gloss_vi": "Sạch sẽ."
+    },
+    "cach-dung-tu-hq-q52": {
+      "choices": {
+        "1": {
+          "meaning_vi": "“Phát triển” tác phẩm mới của cô ấy bị chậm (dùng sai ý phát hành/hoàn thành)."
+        },
+        "2": {
+          "meaning_vi": "Tuyết làm “phát triển” đoàn tàu chậm vài giờ (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Chuyện đó phát triển thành một vụ chính trị lớn."
+        },
+        "4": {
+          "meaning_vi": "Từ nhà hàng thấy “phát triển” của máy bay (dùng sai ý cất cánh)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "～へと発展する là phát triển thành một tình huống lớn hơn. Tàu khởi hành dùng 発車, máy bay cất cánh dùng 離陸.",
+      "stem_gloss_vi": "Phát triển."
+    },
+    "cach-dung-tu-hq-q53": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Môn toán có “tính cách” tốt hơn dự kiến (dùng sai ý thành tích)."
+        },
+        "2": {
+          "meaning_vi": "Cô ấy có tính cách đáng quý."
+        },
+        "3": {
+          "meaning_vi": "Người như thế không có “tính cách” làm giáo viên (dùng sai ý tư cách)."
+        },
+        "4": {
+          "meaning_vi": "Cô ấy có “tính cách” dễ đau bụng (dùng sai ý thể chất)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "性格 là đặc điểm tâm lý. Tư cách dùng 資格; thể chất dùng 体質; thành tích dùng 成績.",
+      "stem_gloss_vi": "Tính cách."
+    },
+    "cach-dung-tu-hq-q54": {
+      "choices": {
+        "1": {
+          "meaning_vi": "“Trồng” đèn trên đường nên sáng hơn (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Sân bay này tạo ra bằng cách “trồng đất” xuống biển (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Công viên gần nhà có trồng nhiều loại hoa."
+        },
+        "4": {
+          "meaning_vi": "“Trồng” nhiều dâu và kem trên bánh (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-134",
+        "linguistic_translation"
+      ],
+      "explanation": "植える dùng cho cây cối; lắp đèn dùng 設置する; lấp biển dùng 埋め立てる; trang trí bánh dùng 飾る.",
+      "stem_gloss_vi": "Trồng."
+    },
+    "cach-dung-tu-hq-q55": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Người bán rau quả đo trọng lượng từng quả dưa bằng tay."
+        },
+        "2": {
+          "meaning_vi": "Tôi “đo” số táo, được 12 quả (dùng sai ý đếm)."
+        },
+        "3": {
+          "meaning_vi": "Tôi “đo” rằng bài tập xong trong một giờ (dùng sai ý ước tính)."
+        },
+        "4": {
+          "meaning_vi": "Tôi “đo” chi phí sinh hoạt tháng trước bằng máy tính (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "重さを量る là đo trọng lượng. Đếm số lượng dùng 数える; tính chi phí dùng 計算する; dự tính dùng 見積もる/予想する.",
+      "stem_gloss_vi": "Đo."
+    },
+    "cach-dung-tu-hq-q56": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cấp dưới gửi chìa khóa cho tôi mà vẫn chưa lấy."
+        },
+        "2": {
+          "meaning_vi": "Họ hàng quê “gửi nhờ giữ” rau tươi cho tôi (dùng sai ý biếu/gửi tặng)."
+        },
+        "3": {
+          "meaning_vi": "Khi khó khăn tôi được bạn “gửi nhờ giữ” nhiều (dùng sai ý giúp)."
+        },
+        "4": {
+          "meaning_vi": "Tôi “gửi nhờ giữ” nhà hàng giới thiệu trên tạp chí (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "鍵を預ける là giao chìa khóa cho người khác giữ; biếu/gửi hàng dùng 送る/くれる, được giúp dùng 助けてもらう.",
+      "stem_gloss_vi": "Gửi nhờ giữ."
+    },
+    "cach-dung-tu-hq-q57": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi “truyền đến” kỳ thi phiên dịch khó (dùng sai ý đỗ)."
+        },
+        "2": {
+          "meaning_vi": "Mọi người “truyền đến” vòng trò chuyện nên đông vui (dùng sai ý tham gia)."
+        },
+        "3": {
+          "meaning_vi": "Tôi cũng “truyền đến” trong danh sách người đỗ (dùng sai ý được gồm)."
+        },
+        "4": {
+          "meaning_vi": "Qua điện thoại, tôi cảm nhận được niềm vui của người kia truyền tới."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "気配が伝わる là trạng thái/cảm xúc được cảm nhận qua phương tiện; đỗ thi dùng 受かる; tham gia dùng 加わる.",
+      "stem_gloss_vi": "Truyền đến; được truyền đạt."
+    },
+    "cach-dung-tu-hq-q58": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Pháp đã tiếp nhận nhiều người tị nạn."
+        },
+        "2": {
+          "meaning_vi": "Điểm số được “tiếp nhận” riêng cho từng học sinh (dùng sai ý thông báo)."
+        },
+        "3": {
+          "meaning_vi": "“Tiếp nhận” trước thời tiết địa phương rồi lên đường (dùng sai ý tìm hiểu)."
+        },
+        "4": {
+          "meaning_vi": "Nếu “tiếp nhận” cả phí thì tổng là 100.000 yên (dùng sai ý bao gồm)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "難民を受け入れる là tiếp nhận người vào nơi mình. Bao gồm phí dùng 含める; tìm hiểu thời tiết dùng 調べる.",
+      "stem_gloss_vi": "Tiếp nhận; chấp nhận."
+    },
+    "cach-dung-tu-hq-q59": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi sẽ giải thích cách dùng “thật thà” của sản phẩm (dùng sai ý đúng)."
+        },
+        "2": {
+          "meaning_vi": "Tôi không biết đáp án “thật thà” của bài này (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Anh Uchida trung thực và tuyệt đối không nói dối."
+        },
+        "4": {
+          "meaning_vi": "Tôi không biết khoảng cách “thật thà”, chắc khoảng 10 km (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-135",
+        "linguistic_translation"
+      ],
+      "explanation": "正直 chỉ người/thái độ không gian dối. Đáp án đúng dùng 正しい; khoảng cách chính xác dùng 正確な.",
+      "stem_gloss_vi": "Trung thực; thật thà."
+    },
+    "cach-dung-tu-hq-q60": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Anh Yamada có khiếu hài hước nên ở cùng rất vui."
+        },
+        "2": {
+          "meaning_vi": "Tôi thích phim và thường xem phim “đã hài hước” (sai cấu trúc)."
+        },
+        "3": {
+          "meaning_vi": "Sách bạn cho mượn rất “là hài hước” (sai kết hợp danh từ)."
+        },
+        "4": {
+          "meaning_vi": "Anh ấy tự giới thiệu “một cách ユーモアに” (sai cấu trúc)."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-138",
+        "linguistic_translation"
+      ],
+      "explanation": "ユーモア là danh từ: ユーモアがある/ユーモアのある話. Không dùng như động từ ユーモアする hay tính từ đuôi な tùy ý.",
+      "stem_gloss_vi": "Sự hài hước."
+    },
+    "cach-dung-tu-hq-q61": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Thí nghiệm bị hủy sau khi “trộn thất bại” (dùng sai ý lặp lại)."
+        },
+        "2": {
+          "meaning_vi": "“Trộn” quà bằng ruy-băng cho đẹp (dùng sai ý buộc)."
+        },
+        "3": {
+          "meaning_vi": "Họ trộn gạo nhập khẩu với gạo trong nước để bán."
+        },
+        "4": {
+          "meaning_vi": "“Trộn” cuối tiểu thuyết bằng cảnh ấn tượng (dùng sai ý kết thúc)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "米を混ぜる là trộn các loại gạo. Thất bại lặp lại dùng 重ねる; buộc ruy-băng dùng 結ぶ.",
+      "stem_gloss_vi": "Trộn."
+    },
+    "cach-dung-tu-hq-q62": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Chiều đến chợ dần “quát sức sống” (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Điện thoại “quát” làm tôi tỉnh (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Thấy người bị thương, tôi hét “Gọi xe cấp cứu!”."
+        },
+        "4": {
+          "meaning_vi": "“Quát thay”, vừa mở cửa đã bán hết (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "どなる diễn tả người nói lớn tiếng; điện thoại reo dùng 鳴る; chợ náo nhiệt dùng 活気づく.",
+      "stem_gloss_vi": "Quát; hét lớn."
+    },
+    "cach-dung-tu-hq-q63": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Quyết định địa chỉ liên lạc khi “căng thẳng” (dùng sai ý khẩn cấp)."
+        },
+        "2": {
+          "meaning_vi": "Càng gần giờ thi đấu, sự căng thẳng càng tăng."
+        },
+        "3": {
+          "meaning_vi": "Anh ấy “căng thẳng” rằng mình đúng đến cùng (dùng sai ý khẳng định)."
+        },
+        "4": {
+          "meaning_vi": "Mọi người “căng thẳng” vào tương lai của cậu (dùng sai ý kỳ vọng)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "緊張が高まる là căng thẳng tăng. Khẩn cấp dùng 緊急; khẳng định dùng 主張する; kỳ vọng dùng 期待する.",
+      "stem_gloss_vi": "Căng thẳng."
+    },
+    "cach-dung-tu-hq-q64": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi có sách mỹ thuật “đã đến lúc” (dùng sai ý khá nhiều)."
+        },
+        "2": {
+          "meaning_vi": "Cũng đến lúc ăn trưa rồi nhỉ."
+        },
+        "3": {
+          "meaning_vi": "Con trai cũng “sắp đã” thành người lớn (không hợp với việc đã hoàn tất)."
+        },
+        "4": {
+          "meaning_vi": "Bên ngoài “đã đến lúc là tuyết” (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "そろそろ đi với việc sắp thực hiện/thời điểm đến gần; 昼食にしよう là lời đề nghị ăn trưa.",
+      "stem_gloss_vi": "Đã đến lúc; sắp."
+    },
+    "cach-dung-tu-hq-q65": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Dùng kệ ngăn một phòng để hai người sử dụng."
+        },
+        "2": {
+          "meaning_vi": "Mẹ đến nên tôi vội “ngăn” nhật ký (dùng sai ý đóng)."
+        },
+        "3": {
+          "meaning_vi": "Cửa hàng “ngăn” mãi, không kinh doanh (dùng sai ý đóng cửa)."
+        },
+        "4": {
+          "meaning_vi": "Tài xế “ngăn” cửa xe giúp tôi (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "部屋を区切る là chia không gian bằng ranh giới. Đóng sổ/cửa dùng 閉じる/閉める.",
+      "stem_gloss_vi": "Ngăn; chia thành phần."
+    },
+    "cach-dung-tu-hq-q66": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Vé này đã quá thời hạn có hiệu lực."
+        },
+        "2": {
+          "meaning_vi": "Đây là “thời hạn” việc tôi có thể làm (dùng sai ý giới hạn năng lực)."
+        },
+        "3": {
+          "meaning_vi": "Hôm nay cảm giác “thời hạn trôi” chậm (dùng sai ý thời gian)."
+        },
+        "4": {
+          "meaning_vi": "Chúng tôi đã đạt “thời hạn” thể lực (dùng sai ý giới hạn)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "有効期限 là hạn dùng. Giới hạn khả năng dùng 限界; thời gian trôi dùng 時間が経つ.",
+      "stem_gloss_vi": "Thời hạn."
+    },
+    "cach-dung-tu-hq-q67": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Bị cảm nên tôi rất uể oải."
+        },
+        "2": {
+          "meaning_vi": "Tôi rất “uể oải” với thành tích học kỳ này (dùng sai ý thất vọng)."
+        },
+        "3": {
+          "meaning_vi": "Kính cửa “uể oải”, hãy lau (dùng sai ý bẩn)."
+        },
+        "4": {
+          "meaning_vi": "Dòng sông ở đây “uể oải” (dùng sai ý chậm)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "だるい chỉ trạng thái cơ thể nặng nề, thiếu sức. Dòng chảy chậm dùng 緩やか.",
+      "stem_gloss_vi": "Uể oải."
+    },
+    "cach-dung-tu-hq-q68": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Có chuyện gì hãy liên lạc với “nơi đến” (không đúng ý đầu mối liên lạc ở đây)."
+        },
+        "2": {
+          "meaning_vi": "Nhất định nói nơi mình đi trước khi đi."
+        },
+        "3": {
+          "meaning_vi": "Cúm lan trong “nơi đến rộng” (dùng sai ý khu vực)."
+        },
+        "4": {
+          "meaning_vi": "Con gái thuê căn hộ ở “nơi đến” công ty (dùng sai ý gần)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "行き先 là đích đến; 行き先を言う là cho biết mình đi đâu. Đầu mối liên lạc dùng 連絡先.",
+      "stem_gloss_vi": "Nơi đến."
+    },
+    "cach-dung-tu-hq-q69": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi “ghi học thuộc” từ bảy tuổi (dùng sai ý ghi nhật ký)."
+        },
+        "2": {
+          "meaning_vi": "Giá được “học thuộc” trên nắp (dùng sai ý ghi)."
+        },
+        "3": {
+          "meaning_vi": "Tôi học thuộc từ tiếng Anh trên xe buýt."
+        },
+        "4": {
+          "meaning_vi": "Bức điện được viết bằng “học thuộc” (dùng sai ý mật mã)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "単語を暗記する là ghi nhớ nguyên từ. Nhật ký dùng 日記をつける; mã hóa dùng 暗号.",
+      "stem_gloss_vi": "Học thuộc lòng."
+    },
+    "cach-dung-tu-hq-q70": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Anh Uchida muốn làm nghề gì trong “tương lai” (câu nguồn muốn dùng 将来 tự nhiên hơn)."
+        },
+        "2": {
+          "meaning_vi": "“Giờ này tương lai” trường sẽ xây xong (dùng sai ý năm sau)."
+        },
+        "3": {
+          "meaning_vi": "Hãy cho biết lịch “tương lai” khi nào đến được (dùng sai cách kết hợp)."
+        },
+        "4": {
+          "meaning_vi": "Cứ thế này thì chúng ta không có tương lai."
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-139",
+        "linguistic_translation"
+      ],
+      "explanation": "未来 nói tương lai theo nghĩa rộng/viễn cảnh; nghề nghiệp cá nhân thường dùng 将来. Giữ nguyên key của tài liệu.",
+      "stem_gloss_vi": "Tương lai."
+    },
+    "cach-dung-tu-hq-q71": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Xong việc sớm nên “tích tụ” nửa ngày (dùng sai ý dư ra)."
+        },
+        "2": {
+          "meaning_vi": "Tạp chí cũ chất đống trên bàn."
+        },
+        "3": {
+          "meaning_vi": "Va chạm nhưng xe không “tích tụ” vết xước (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Hàng xe “tích tụ” vì tắc và không đi được (không phải cách được key chọn)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "雑誌がたまる là đồ tích dần thành đống. Thời gian dư dùng 余る; vết xước dùng 傷がつく.",
+      "stem_gloss_vi": "Tích tụ; tồn đọng."
+    },
+    "cach-dung-tu-hq-q72": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hôm qua hơi sốt nên tôi về sớm khỏi công ty."
+        },
+        "2": {
+          "meaning_vi": "“Về sớm” hai tuần trước nên sức khỏe khá lên (dùng sai ý xuất viện)."
+        },
+        "3": {
+          "meaning_vi": "Sau khi “về sớm” sẽ sống thong thả ở quê với vợ (dùng sai ý nghỉ hưu)."
+        },
+        "4": {
+          "meaning_vi": "Bận nên đến “giờ về sớm” vẫn không về được (dùng sai ý giờ tan làm)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "早退 là về trước giờ học/làm kết thúc. Xuất viện dùng 退院; nghỉ hưu dùng 退職; giờ tan làm dùng 退社時間.",
+      "stem_gloss_vi": "Về sớm trước giờ quy định."
+    },
+    "cach-dung-tu-hq-q73": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nỗi buồn mất đi cùng “quá cảnh thời gian” (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Không có “quá cảnh” đặc biệt để cắt tóc ngắn (dùng sai ý lý do)."
+        },
+        "3": {
+          "meaning_vi": "Thất tình thời sinh viên là “quá cảnh” tốt (dùng sai ý kinh nghiệm)."
+        },
+        "4": {
+          "meaning_vi": "Cô ấy đi Hawaii qua Narita."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "成田経由 là qua Narita trên hành trình. Thời gian trôi dùng 経過; lý do dùng 理由; kinh nghiệm dùng 経験.",
+      "stem_gloss_vi": "Đi qua; quá cảnh."
+    },
+    "cach-dung-tu-hq-q74": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Đừng “đi ngang ô tô” vào sân trường (dùng sai cấu trúc)."
+        },
+        "2": {
+          "meaning_vi": "Không nhanh sẽ “đi ngang” chuyến cuối (dùng sai ý lỡ chuyến)."
+        },
+        "3": {
+          "meaning_vi": "Dịch vụ khách sạn “đi ngang quá” (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Sau khi bão đi qua, trời quang đãng dễ chịu."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "台風が通り過ぎる là bão vượt qua khu vực. Lỡ tàu dùng 乗り遅れる.",
+      "stem_gloss_vi": "Đi ngang qua."
+    },
+    "cach-dung-tu-hq-q75": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Trên đường đi làm xe “tự sửa chữa mất” (dùng sai ý hỏng)."
+        },
+        "2": {
+          "meaning_vi": "Công ty bắt đầu “sửa chữa nhân sự” (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Máy hỏng đến mức không thể sửa."
+        },
+        "4": {
+          "meaning_vi": "Món này mất công “sửa chữa” (dùng sai ý nấu)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "修理 dùng cho vật dụng/máy hỏng. Xe bị hỏng dùng 故障する; nấu ăn dùng 調理.",
+      "stem_gloss_vi": "Sửa chữa."
+    },
+    "cach-dung-tu-hq-q76": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Vợ “thu nhỏ” tóc mà chồng không nhận ra (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Có người “thu nhỏ” việc đi máy bay (dùng sai ý sợ)."
+        },
+        "3": {
+          "meaning_vi": "Cần thu nhỏ quy mô nhà máy."
+        },
+        "4": {
+          "meaning_vi": "“Thu nhỏ” giờ lao động tăng hiệu suất (không đúng từ chỉ rút ngắn thời gian)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "規模を縮小する là thu quy mô; rút ngắn thời gian dùng 短縮; cắt tóc dùng 切る.",
+      "stem_gloss_vi": "Thu nhỏ quy mô."
+    },
+    "cach-dung-tu-hq-q77": {
+      "choices": {
+        "1": {
+          "meaning_vi": "“Tiến bộ” công trình đúng kế hoạch ban đầu (dùng sai ý tiến độ)."
+        },
+        "2": {
+          "meaning_vi": "Tôi đến giáo viên chủ nhiệm để tư vấn “tiến bộ” (dùng sai ý hướng học/nghề)."
+        },
+        "3": {
+          "meaning_vi": "Ngành ô tô Nhật “tiến bộ sang” nhiều nơi nước ngoài (dùng sai ý mở rộng)."
+        },
+        "4": {
+          "meaning_vi": "Khả năng nói tiếng Anh của anh ấy tiến bộ đáng kể."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "能力が進歩する là khả năng phát triển; tiến độ dùng 進捗, hướng tương lai dùng 進路, mở rộng ra ngoài dùng 進出.",
+      "stem_gloss_vi": "Tiến bộ."
+    },
+    "cach-dung-tu-hq-q78": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi nhờ “xây dựng” hệ thống sưởi mặt trời ở nhà (dùng không đúng ý lắp đặt)."
+        },
+        "2": {
+          "meaning_vi": "Tôi mua xe “xây dựng” ở nước ngoài (dùng sai)."
+        },
+        "3": {
+          "meaning_vi": "Nhà thể chất mới đã được xây dựng."
+        },
+        "4": {
+          "meaning_vi": "Nhà máy này “xây dựng” linh kiện ô tô (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "体育館を建設する là xây công trình; chế tạo xe/linh kiện dùng 製造; lắp thiết bị dùng 設置.",
+      "stem_gloss_vi": "Xây dựng."
+    },
+    "cach-dung-tu-hq-q79": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hãy “dịch” hiragana này thành katakana (dùng sai ý đổi hệ chữ)."
+        },
+        "2": {
+          "meaning_vi": "Tôi đã đọc tiểu thuyết đó qua bản dịch tiếng Nhật."
+        },
+        "3": {
+          "meaning_vi": "Hai người không trao đổi “bản dịch” mà ra hiệu bằng mắt (dùng sai ý lời nói)."
+        },
+        "4": {
+          "meaning_vi": "Điều ấy không thành “bản dịch” cho việc đi muộn (dùng sai ý biện minh)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "翻訳 là chuyển nội dung giữa ngôn ngữ; đổi hiragana sang katakana dùng 書き換える, không phải dịch ngôn ngữ.",
+      "stem_gloss_vi": "Biên dịch."
+    },
+    "cach-dung-tu-hq-q80": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Núi nhìn thoai thoải nhưng thực ra đầy đá."
+        },
+        "2": {
+          "meaning_vi": "Quả lê có kết cấu “thoai thoải” (dùng sai ý mịn)."
+        },
+        "3": {
+          "meaning_vi": "Phòng mát điều hòa thật “thoai thoải” (dùng sai ý dễ chịu)."
+        },
+        "4": {
+          "meaning_vi": "Cha mẹ thấy con mình dễ thương nhất là “thoai thoải” (dùng sai ý hiển nhiên)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "なだらか mô tả dốc/đường nét thoải; kết cấu mịn dùng なめらか; dễ chịu dùng 快適; hiển nhiên dùng 当たり前.",
+      "stem_gloss_vi": "Thoai thoải."
+    },
+    "cach-dung-tu-hq-q81": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Vùng ấy còn “giới hạn gia đình” đặc thù (dùng sai ý chế độ)."
+        },
+        "2": {
+          "meaning_vi": "Muốn học trường nữ thì nên chọn “giới hạn” đẹp (dùng sai ý đồng phục)."
+        },
+        "3": {
+          "meaning_vi": "Con gái gạt “giới hạn” của mẹ rồi bỏ đi (dùng sai ý ngăn cản)."
+        },
+        "4": {
+          "meaning_vi": "Đợt tuyển dụng này không giới hạn tuổi."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "年齢制限 là giới hạn tuổi; chế độ dùng 制度, đồng phục dùng 制服.",
+      "stem_gloss_vi": "Giới hạn."
+    },
+    "cach-dung-tu-hq-q82": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Bánh mì thừa đừng bỏ, hãy cho chim."
+        },
+        "2": {
+          "meaning_vi": "Bách hóa “dư” lúc 8 giờ rưỡi tối (dùng sai ý đóng cửa)."
+        },
+        "3": {
+          "meaning_vi": "Quảng trường “dư” nhiều người (dùng sai ý tụ tập)."
+        },
+        "4": {
+          "meaning_vi": "Nhận ra thì đồng hồ “dư” (dùng sai ý dừng/chậm)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "パンが余る là còn thừa thức ăn; cửa hàng đóng dùng 閉まる, tụ tập dùng 集まる.",
+      "stem_gloss_vi": "Dư; còn thừa."
+    },
+    "cach-dung-tu-hq-q83": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi “trang bị” bóng vào đầu nên bị thương (dùng sai ý va)."
+        },
+        "2": {
+          "meaning_vi": "Tôi “nắm vững” chuyện xưa rất rõ (dùng sai ý nhớ)."
+        },
+        "3": {
+          "meaning_vi": "Tôi muốn học được kỹ năng máy tính."
+        },
+        "4": {
+          "meaning_vi": "Cô ấy “trang bị” em bé (dùng sai ý bế)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "技術を身につける là tiếp thu và làm chủ kỹ năng. Bế em bé dùng 抱く; nhớ dùng 覚えている.",
+      "stem_gloss_vi": "Nắm vững kỹ năng."
+    },
+    "cach-dung-tu-hq-q84": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Phương tiện liên lạc “thăm viếng” đáng kinh ngạc mấy năm qua (dùng sai ý tiến bộ)."
+        },
+        "2": {
+          "meaning_vi": "Cuộc họp xong sớm hơn “thăm viếng” 30 phút (dùng sai ý dự định)."
+        },
+        "3": {
+          "meaning_vi": "Chúng tôi chưa nhận đáp án “thăm viếng” (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Anh ấy bắt đầu đến thăm doanh nghiệp để tìm việc."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "会社訪問 là đến công ty trực tiếp phục vụ tìm việc; tiến bộ dùng 進歩, dự định dùng 予定.",
+      "stem_gloss_vi": "Thăm viếng."
+    },
+    "cach-dung-tu-hq-q85": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Chồng và con trai giống hệt cả mặt lẫn giọng."
+        },
+        "2": {
+          "meaning_vi": "Sinh nhật bà tôi “giống hệt” (thiếu đối tượng so sánh, không hợp câu)."
+        },
+        "3": {
+          "meaning_vi": "Bố đi làm vào giờ “giống hệt” mỗi sáng (dùng sai ý cùng một giờ)."
+        },
+        "4": {
+          "meaning_vi": "Tôi tìm được quần áo cỡ “giống hệt tôi” (dùng sai ý vừa)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "顔や声がそっくり là giống hệt về hình/âm. Đúng giờ như nhau dùng 同じ時間; vừa cỡ dùng ぴったり.",
+      "stem_gloss_vi": "Giống hệt."
+    },
+    "cach-dung-tu-hq-q86": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hãy “bắt chuyện tai nạn” cho cảnh sát (dùng sai ý báo)."
+        },
+        "2": {
+          "meaning_vi": "Hãy “bắt chuyện lời chào” với người khác (dùng sai cấu trúc)."
+        },
+        "3": {
+          "meaning_vi": "Bây giờ tôi bận nên đừng bắt chuyện với tôi."
+        },
+        "4": {
+          "meaning_vi": "Tôi “bắt chuyện với bạn” rồi muộn học (không đúng cách kể trò chuyện kéo dài ở đây)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "話しかける là chủ động nói với người khác; người nhận đi với に. Báo tai nạn dùng 事故を知らせる, trò chuyện dùng 話す.",
+      "stem_gloss_vi": "Bắt chuyện; nói với ai."
+    },
+    "cach-dung-tu-hq-q87": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Khi thi, chúng tôi xếp bàn cách xa nhau."
+        },
+        "2": {
+          "meaning_vi": "Tôi “tách” đám cưới đến khi khỏi bệnh (dùng sai ý hoãn)."
+        },
+        "3": {
+          "meaning_vi": "Tôi “tách” gia đình yêu quý vì động đất (dùng sai ý mất người thân)."
+        },
+        "4": {
+          "meaning_vi": "“Tách” kim đồng hồ chạy nhanh năm phút (dùng sai ý chỉnh lùi)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "机を離す là đặt các bàn cách nhau. Hoãn cưới dùng 延期する; mất người thân dùng 失う; chỉnh lùi dùng 戻す.",
+      "stem_gloss_vi": "Tách ra; để cách nhau."
+    },
+    "cach-dung-tu-hq-q88": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nghe nói siêu thị sẽ “phát sinh” trước ga (dùng sai ý mở)."
+        },
+        "2": {
+          "meaning_vi": "Đến xuân, hoa trắng “phát sinh” trong vườn (dùng sai ý nở)."
+        },
+        "3": {
+          "meaning_vi": "Quyền nhận lương hưu phát sinh ở tuổi 65 theo câu ví dụ."
+        },
+        "4": {
+          "meaning_vi": "Hoạt động của bạn “phát sinh” trên báo (dùng sai ý được đăng)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "権利が発生する là quyền bắt đầu hình thành. Đây là nội dung ví dụ ngôn ngữ, không phải quy định lương hưu áp dụng cho mọi trường hợp.",
+      "stem_gloss_vi": "Phát sinh."
+    },
+    "cach-dung-tu-hq-q89": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hãy “tuyển” ở công viên lúc 10 giờ (dùng sai ý tập hợp)."
+        },
+        "2": {
+          "meaning_vi": "Cô ấy đi Hokkaido “tuyển” thực vật (dùng sai ý thu thập)."
+        },
+        "3": {
+          "meaning_vi": "Dân số “tuyển” vào Tokyo và vùng quanh (dùng sai ý tập trung)."
+        },
+        "4": {
+          "meaning_vi": "Chúng tôi đang tuyển thành viên mới."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "部員を募集する là tuyển thành viên. Tập hợp dùng 集合; thu mẫu thực vật dùng 採集; tập trung dùng 集中.",
+      "stem_gloss_vi": "Tuyển; kêu gọi tham gia."
+    },
+    "cach-dung-tu-hq-q90": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cô ấy mắng con “một cách nghèo” (dùng sai ý nghiêm khắc)."
+        },
+        "2": {
+          "meaning_vi": "Cô ấy sinh ra trong gia đình nghèo."
+        },
+        "3": {
+          "meaning_vi": "Món này dở nên tôi không muốn ăn (まずい là từ khác, không phải まずしい)."
+        },
+        "4": {
+          "meaning_vi": "Kim cương lấp lánh “đến mức nghèo” (dùng sai ý chói mắt)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "貧しい（まずしい） là nghèo, thiếu thốn; phân biệt まずい là dở và まぶしい là chói mắt.",
+      "stem_gloss_vi": "Nghèo."
+    }
+  }
+}

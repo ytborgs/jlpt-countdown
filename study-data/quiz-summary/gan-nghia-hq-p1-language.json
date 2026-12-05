@@ -1,0 +1,2043 @@
+{
+  "schema_version": 1,
+  "set_id": "gan-nghia-hq-p1",
+  "base_sha256": "2d5dfea25ee5b502a950b59b8bdc55cde08afb97fc856bd2f842d7e157533479",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "ganhq-p1-q001": {
+      "choices": {
+        "1": {
+          "meaning_vi": "bánh kẹo"
+        },
+        "2": {
+          "meaning_vi": "tiền"
+        },
+        "3": {
+          "meaning_vi": "đồ chơi"
+        },
+        "4": {
+          "meaning_vi": "quà mang về"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-055",
+        "linguistic_translation"
+      ],
+      "explanation": "おこづかい là khoản tiền để tiêu riêng, nên tương ứng với お金; các phương án khác là những đồ vật cụ thể.",
+      "stem_gloss_vi": "Tôi đã được bố cho tiền tiêu vặt."
+    },
+    "ganhq-p1-q002": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không nói gì"
+        },
+        "2": {
+          "meaning_vi": "không ăn gì"
+        },
+        "3": {
+          "meaning_vi": "không học"
+        },
+        "4": {
+          "meaning_vi": "không ngủ"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-060",
+        "linguistic_translation"
+      ],
+      "explanation": "黙る là im lặng, tức không nói gì; không diễn tả việc ăn, học hay ngủ.",
+      "stem_gloss_vi": "Anh/chị Abe đã im lặng."
+    },
+    "ganhq-p1-q003": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã tìm hiểu, kiểm tra"
+        },
+        "2": {
+          "meaning_vi": "đã mượn"
+        },
+        "3": {
+          "meaning_vi": "đã dọn dẹp, sắp xếp"
+        },
+        "4": {
+          "meaning_vi": "đã sửa chữa"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-061",
+        "linguistic_translation"
+      ],
+      "explanation": "整理する trong ngữ cảnh căn phòng là dọn và sắp xếp cho ngăn nắp, tương ứng với 片付ける.",
+      "stem_gloss_vi": "Tôi đã sắp xếp lại căn phòng."
+    },
+    "ganhq-p1-q004": {
+      "choices": {
+        "1": {
+          "meaning_vi": "liên lạc"
+        },
+        "2": {
+          "meaning_vi": "niềm vui"
+        },
+        "3": {
+          "meaning_vi": "cách làm"
+        },
+        "4": {
+          "meaning_vi": "lý do"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-068",
+        "synonym-day-3-quiz/synonym-day-3-q-035",
+        "linguistic_translation"
+      ],
+      "explanation": "「手段」 trong câu mang nghĩa thủ đoạn, cách thức. 「やり方」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Để đạt mục đích, anh ấy không từ bất cứ cách thức nào."
+    },
+    "ganhq-p1-q005": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã vui"
+        },
+        "2": {
+          "meaning_vi": "đã chán, không thú vị"
+        },
+        "3": {
+          "meaning_vi": "đã bận"
+        },
+        "4": {
+          "meaning_vi": "đã yên tĩnh"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-044",
+        "synonym-day-3-quiz/synonym-day-3-q-006",
+        "synonym-day-3-quiz/synonym-day-3-q-073",
+        "linguistic_translation"
+      ],
+      "explanation": "「退屈」 trong câu mang nghĩa chán, không thú vị. 「つまらなかった」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Bộ phim truyền hình đó thật chán."
+    },
+    "ganhq-p1-q006": {
+      "choices": {
+        "1": {
+          "meaning_vi": "khoảng 5.000 yên"
+        },
+        "2": {
+          "meaning_vi": "đúng 5.000 yên"
+        },
+        "3": {
+          "meaning_vi": "từ 5.000 yên trở lên"
+        },
+        "4": {
+          "meaning_vi": "từ 5.000 yên trở xuống"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "約 biểu thị số lượng ước chừng, không phải con số chính xác hay giới hạn trên/dưới.",
+      "stem_gloss_vi": "Tiền ăn hết khoảng 5.000 yên."
+    },
+    "ganhq-p1-q007": {
+      "choices": {
+        "1": {
+          "meaning_vi": "bất cứ lúc nào"
+        },
+        "2": {
+          "meaning_vi": "ngay lập tức"
+        },
+        "3": {
+          "meaning_vi": "lại, lần nữa"
+        },
+        "4": {
+          "meaning_vi": "nhất định"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-081",
+        "synonyms/synonym-q-05",
+        "connectors/connector-また",
+        "linguistic_translation"
+      ],
+      "explanation": "「絶対」 trong câu mang nghĩa tuyệt đối, nhất định. 「必ず」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Ngày mai nhất định hãy đến nhé."
+    },
+    "ganhq-p1-q008": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đang dừng lại"
+        },
+        "2": {
+          "meaning_vi": "đang rung, đung đưa"
+        },
+        "3": {
+          "meaning_vi": "đang bị bẩn"
+        },
+        "4": {
+          "meaning_vi": "đang phát sáng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-086",
+        "linguistic_translation"
+      ],
+      "explanation": "「かがやいて」 trong câu mang nghĩa tỏa sáng. 「光って」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Những ngôi sao đang tỏa sáng trên bầu trời đêm."
+    },
+    "ganhq-p1-q009": {
+      "choices": {
+        "1": {
+          "meaning_vi": "quá nhiều nên còn lại"
+        },
+        "2": {
+          "meaning_vi": "hơi thiếu một chút"
+        },
+        "3": {
+          "meaning_vi": "rất ngon"
+        },
+        "4": {
+          "meaning_vi": "không ngon lắm"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-089",
+        "linguistic_translation"
+      ],
+      "explanation": "「あまりました」 trong câu mang nghĩa dư thừa. 「多すぎて残りました」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Đồ ăn trong bữa tiệc bị thừa."
+    },
+    "ganhq-p1-q010": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không… lắm"
+        },
+        "2": {
+          "meaning_vi": "hoàn toàn không"
+        },
+        "3": {
+          "meaning_vi": "vẫn chưa"
+        },
+        "4": {
+          "meaning_vi": "đã, rồi"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-あまり",
+        "synonym-day-3-quiz/synonym-day-3-q-094",
+        "linguistic_translation"
+      ],
+      "explanation": "まったく và ぜんぜん đều đi với phủ định ở câu này để nhấn mạnh hoàn toàn không uống.",
+      "stem_gloss_vi": "Anh ấy hoàn toàn không uống rượu."
+    },
+    "ganhq-p1-q011": {
+      "choices": {
+        "1": {
+          "meaning_vi": "thu gom"
+        },
+        "2": {
+          "meaning_vi": "gửi đi"
+        },
+        "3": {
+          "meaning_vi": "trao, đưa"
+        },
+        "4": {
+          "meaning_vi": "vứt đi"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-053",
+        "linguistic_translation"
+      ],
+      "explanation": "「回収」 trong câu mang nghĩa thu hồi, thu thập. 「あつめます」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Chiều nay tôi sẽ thu lại phiếu khảo sát."
+    },
+    "ganhq-p1-q012": {
+      "choices": {
+        "2": {
+          "meaning_vi": "thanh lịch"
+        },
+        "4": {
+          "meaning_vi": "lo lắng"
+        },
+        "1": {
+          "meaning_vi": "tốt bụng"
+        },
+        "3": {
+          "meaning_vi": "nguy hiểm"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-273",
+        "synonym-day-3-quiz/synonym-day-3-q-034",
+        "linguistic_translation"
+      ],
+      "explanation": "「不安」 trong câu mang nghĩa lo lắng. 「心配」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Trước buổi biểu diễn, mọi người đều lo lắng."
+    },
+    "ganhq-p1-q013": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhờ vả"
+        },
+        "2": {
+          "meaning_vi": "báo cho biết"
+        },
+        "3": {
+          "meaning_vi": "hỏi, thăm"
+        },
+        "4": {
+          "meaning_vi": "tìm kiếm"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-047",
+        "linguistic_translation"
+      ],
+      "explanation": "「報告」 trong câu mang nghĩa báo cáo. 「知らせて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Nếu có chuyện gì xảy ra, hãy báo cáo sớm."
+    },
+    "ganhq-p1-q014": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chuẩn bị"
+        },
+        "2": {
+          "meaning_vi": "thi đua, cạnh tranh"
+        },
+        "3": {
+          "meaning_vi": "câu hỏi"
+        },
+        "4": {
+          "meaning_vi": "luyện tập"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-067",
+        "linguistic_translation"
+      ],
+      "explanation": "「トレーニング」 trong câu mang nghĩa luyện tập. 「練習」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Sáng nào tôi cũng tập luyện."
+    },
+    "ganhq-p1-q015": {
+      "choices": {
+        "1": {
+          "meaning_vi": "một mình"
+        },
+        "2": {
+          "meaning_vi": "theo nhóm"
+        },
+        "3": {
+          "meaning_vi": "đi bộ"
+        },
+        "4": {
+          "meaning_vi": "bằng taxi"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-071",
+        "linguistic_translation"
+      ],
+      "explanation": "「団体で」 trong câu mang nghĩa theo nhóm. 「グループで」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã đi hoạt động theo đoàn."
+    },
+    "ganhq-p1-q016": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vội lên"
+        },
+        "2": {
+          "meaning_vi": "quyết định"
+        },
+        "3": {
+          "meaning_vi": "giúp đỡ"
+        },
+        "4": {
+          "meaning_vi": "cố gắng"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-27",
+        "synonym-day-3-quiz/synonym-day-3-q-066",
+        "synonym-day-3-quiz/synonym-day-3-q-025",
+        "synonym-day-3-quiz/synonym-day-3-q-076",
+        "linguistic_translation"
+      ],
+      "explanation": "「協力」 trong câu mang nghĩa hợp tác, giúp đỡ. 「手伝って」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh/chị Kawamura cũng hãy hợp tác giúp đỡ nhé."
+    },
+    "ganhq-p1-q017": {
+      "choices": {
+        "1": {
+          "meaning_vi": "bị cười lớn tiếng"
+        },
+        "2": {
+          "meaning_vi": "bị cười nhỏ tiếng"
+        },
+        "3": {
+          "meaning_vi": "bị mắng lớn tiếng"
+        },
+        "4": {
+          "meaning_vi": "bị mắng nhỏ tiếng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-079",
+        "linguistic_translation"
+      ],
+      "explanation": "どなる là quát lớn; dạng bị động どなられる diễn tả việc bị người khác quát mắng.",
+      "stem_gloss_vi": "Tôi đã bị anh/chị Sato quát."
+    },
+    "ganhq-p1-q018": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì quá nhỏ"
+        },
+        "2": {
+          "meaning_vi": "vì quá tối"
+        },
+        "3": {
+          "meaning_vi": "vì quá nhạt"
+        },
+        "4": {
+          "meaning_vi": "vì quá sáng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-085",
+        "linguistic_translation"
+      ],
+      "explanation": "「まぶしくて」 trong câu mang nghĩa chói sáng. 「明るすぎて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Chói quá nên tôi không đọc được chữ trên biển hiệu."
+    },
+    "ganhq-p1-q019": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhiều thứ khác nhau"
+        },
+        "2": {
+          "meaning_vi": "một chút"
+        },
+        "3": {
+          "meaning_vi": "tất nhiên"
+        },
+        "4": {
+          "meaning_vi": "lúc nào cũng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-004",
+        "synonym-day-3-quiz/synonym-day-3-q-088",
+        "synonyms/synonym-q-30",
+        "linguistic_translation"
+      ],
+      "explanation": "「当然」 trong câu mang nghĩa đương nhiên. 「もちろん」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Đương nhiên tôi đã có những lo lắng về cuộc sống mới."
+    },
+    "ganhq-p1-q020": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đổi sang tổ chức vào một ngày khác sau đó"
+        },
+        "2": {
+          "meaning_vi": "bắt đầu sớm hơn dự định"
+        },
+        "3": {
+          "meaning_vi": "kết thúc muộn hơn dự định"
+        },
+        "4": {
+          "meaning_vi": "tiếp tục vào một ngày khác sau đó"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-095",
+        "linguistic_translation"
+      ],
+      "explanation": "延期 là lùi ngày tổ chức; không chỉ là kết thúc muộn hay nối tiếp một hoạt động đã bắt đầu.",
+      "stem_gloss_vi": "Bữa tiệc hôm nay đã bị hoãn."
+    },
+    "ganhq-p1-q021": {
+      "choices": {
+        "1": {
+          "meaning_vi": "kết quả"
+        },
+        "2": {
+          "meaning_vi": "câu trả lời"
+        },
+        "3": {
+          "meaning_vi": "sự thuận tiện, tình hình"
+        },
+        "4": {
+          "meaning_vi": "giá tiền"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-051",
+        "speed-master-n3/speed-0298",
+        "linguistic_translation"
+      ],
+      "explanation": "「価格」 trong câu mang nghĩa giá cả. 「値段」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Giá rau đã tăng."
+    },
+    "ganhq-p1-q022": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã bỏ hẳn lớp học thêm vì muốn đi chơi"
+        },
+        "2": {
+          "meaning_vi": "đã nghỉ buổi học thêm vì muốn đi chơi"
+        },
+        "3": {
+          "meaning_vi": "đã bỏ hẳn lớp học thêm vì bị bệnh"
+        },
+        "4": {
+          "meaning_vi": "đã nghỉ buổi học thêm vì bị bệnh"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "サボる là tự ý bỏ buổi học/làm vì lười hoặc muốn vui chơi; không đồng nghĩa với thôi học hẳn hay nghỉ vì bệnh.",
+      "stem_gloss_vi": "Tuần trước tôi đã trốn một buổi học thêm."
+    },
+    "ganhq-p1-q023": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đặc biệt"
+        },
+        "2": {
+          "meaning_vi": "tuyệt vời"
+        },
+        "3": {
+          "meaning_vi": "mới"
+        },
+        "4": {
+          "meaning_vi": "nhiều loại, đa dạng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-046",
+        "synonym-day-3-quiz/synonym-day-3-q-010",
+        "linguistic_translation"
+      ],
+      "explanation": "「さまざまな」 trong câu mang nghĩa đa dạng, nhiều loại. 「いろいろな」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Có táo, lê và nhiều loại trái cây khác nữa."
+    },
+    "ganhq-p1-q024": {
+      "choices": {
+        "1": {
+          "meaning_vi": "dạy, chỉ cho"
+        },
+        "2": {
+          "meaning_vi": "tìm kiếm"
+        },
+        "3": {
+          "meaning_vi": "tìm hiểu, kiểm tra"
+        },
+        "4": {
+          "meaning_vi": "quyết định"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-027",
+        "synonym-day-3-quiz/synonym-day-3-q-002",
+        "synonym-day-3-quiz/synonym-day-3-q-066",
+        "linguistic_translation"
+      ],
+      "explanation": "「指導して」 trong câu mang nghĩa hướng dẫn. 「教えて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã được anh/chị Harada hướng dẫn."
+    },
+    "ganhq-p1-q025": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không viết được nhiều"
+        },
+        "2": {
+          "meaning_vi": "viết giỏi"
+        },
+        "3": {
+          "meaning_vi": "không nói được nhiều"
+        },
+        "4": {
+          "meaning_vi": "nói giỏi"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-069",
+        "linguistic_translation"
+      ],
+      "explanation": "ぺらぺら ở đây mô tả khả năng nói lưu loát, không phải khả năng viết.",
+      "stem_gloss_vi": "Cô ấy nói tiếng Nhật rất lưu loát."
+    },
+    "ganhq-p1-q026": {
+      "choices": {
+        "3": {
+          "meaning_vi": "đi vào"
+        },
+        "1": {
+          "meaning_vi": "chạy"
+        },
+        "2": {
+          "meaning_vi": "leo lên"
+        },
+        "4": {
+          "meaning_vi": "tập trung lại"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-021",
+        "linguistic_translation"
+      ],
+      "explanation": "「駆けて」 trong câu mang nghĩa chạy. 「走って」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Con ngựa đó đã phi tới với hết tốc lực."
+    },
+    "ganhq-p1-q027": {
+      "choices": {
+        "1": {
+          "meaning_vi": "một"
+        },
+        "3": {
+          "meaning_vi": "khó"
+        },
+        "4": {
+          "meaning_vi": "dễ"
+        },
+        "2": {
+          "meaning_vi": "tất cả"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-080",
+        "synonym-day-3-quiz/synonym-day-3-q-001",
+        "synonyms/synonym-q-28",
+        "linguistic_translation"
+      ],
+      "explanation": "「あらゆる」 trong câu mang nghĩa mọi. 「すべての」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh ấy đã tận dụng mọi cơ hội."
+    },
+    "ganhq-p1-q028": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cho là thú vị"
+        },
+        "2": {
+          "meaning_vi": "cho là không thú vị"
+        },
+        "3": {
+          "meaning_vi": "cho là thật"
+        },
+        "4": {
+          "meaning_vi": "cho là không thật"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-083",
+        "linguistic_translation"
+      ],
+      "explanation": "「信じている」 trong câu mang nghĩa tin. 「本当だと思っている」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Mọi người đều tin lời anh ấy."
+    },
+    "ganhq-p1-q029": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cảm thấy đáng tiếc"
+        },
+        "2": {
+          "meaning_vi": "đã vui"
+        },
+        "3": {
+          "meaning_vi": "đã ngạc nhiên"
+        },
+        "4": {
+          "meaning_vi": "đã yên tâm"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-087",
+        "linguistic_translation"
+      ],
+      "explanation": "「がっかりした」 trong câu mang nghĩa thất vọng. 「残念だと思った」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã thất vọng khi biết đội đó thua."
+    },
+    "ganhq-p1-q030": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phí, tiền cước"
+        },
+        "2": {
+          "meaning_vi": "kỹ thuật"
+        },
+        "3": {
+          "meaning_vi": "kết quả"
+        },
+        "4": {
+          "meaning_vi": "quy tắc"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-091",
+        "synonym-day-3-quiz/synonym-day-3-q-051",
+        "synonym-day-3-quiz/synonym-day-3-q-077",
+        "linguistic_translation"
+      ],
+      "explanation": "「決まり」 trong câu mang nghĩa quy định. 「規則」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Ở đây đã có quy định như vậy."
+    },
+    "ganhq-p1-q031": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vất vả"
+        },
+        "3": {
+          "meaning_vi": "an toàn"
+        },
+        "4": {
+          "meaning_vi": "dễ, đơn giản"
+        },
+        "2": {
+          "meaning_vi": "nguy hiểm"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-034",
+        "vocab-day-2-quiz/vocab-day-2-q-177",
+        "synonym-day-3-quiz/synonym-day-3-q-084",
+        "linguistic_translation"
+      ],
+      "explanation": "「楽な」 trong câu mang nghĩa dễ dàng, nhàn. 「簡単」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Đây là một công việc nhẹ nhàng."
+    },
+    "ganhq-p1-q032": {
+      "choices": {
+        "1": {
+          "meaning_vi": "rất"
+        },
+        "2": {
+          "meaning_vi": "một chút"
+        },
+        "3": {
+          "meaning_vi": "thỉnh thoảng"
+        },
+        "4": {
+          "meaning_vi": "luôn luôn"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-004",
+        "synonyms/synonym-q-30",
+        "linguistic_translation"
+      ],
+      "explanation": "「多少」 trong câu mang nghĩa một chút. 「ちょっと」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Trong nồi vẫn còn một chút súp."
+    },
+    "ganhq-p1-q033": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không được băng qua"
+        },
+        "2": {
+          "meaning_vi": "không được ngồi"
+        },
+        "3": {
+          "meaning_vi": "không được đi vào"
+        },
+        "4": {
+          "meaning_vi": "không được chạy"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-090",
+        "linguistic_translation"
+      ],
+      "explanation": "「横断禁止」 trong câu mang nghĩa cấm sang đường. 「渡ってはいけません」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Chỗ đó cấm băng qua đường."
+    },
+    "ganhq-p1-q034": {
+      "choices": {
+        "1": {
+          "meaning_vi": "anh/em trai của bố mẹ"
+        },
+        "2": {
+          "meaning_vi": "chị/em gái của bố mẹ"
+        },
+        "3": {
+          "meaning_vi": "con trai của anh chị em"
+        },
+        "4": {
+          "meaning_vi": "con gái của anh chị em"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-054",
+        "linguistic_translation"
+      ],
+      "explanation": "めい là cháu gái gọi mình bằng cô/dì/chú/bác, tức con gái của anh chị em; khác với cháu nội/ngoại まご.",
+      "stem_gloss_vi": "Cháu gái tôi đang sống ở nước ngoài."
+    },
+    "ganhq-p1-q035": {
+      "choices": {
+        "1": {
+          "meaning_vi": "quả nhiên, đúng như nghĩ"
+        },
+        "2": {
+          "meaning_vi": "không hiểu sao"
+        },
+        "3": {
+          "meaning_vi": "cuối cùng cũng"
+        },
+        "4": {
+          "meaning_vi": "rất"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-15",
+        "synonym-day-3-quiz/synonym-day-3-q-070",
+        "synonym-day-3-quiz/synonym-day-3-q-015",
+        "synonym-day-3-quiz/synonym-day-3-q-004",
+        "linguistic_translation"
+      ],
+      "explanation": "「ようやく」 trong câu mang nghĩa cuối cùng thì. 「やっと」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Cuối cùng câu chuyện của anh ấy cũng kết thúc."
+    },
+    "ganhq-p1-q036": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phía đối diện, ngược lại"
+        },
+        "2": {
+          "meaning_vi": "bên ngoài"
+        },
+        "4": {
+          "meaning_vi": "phía trong cùng"
+        },
+        "3": {
+          "meaning_vi": "phía xa"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-034",
+        "synonym-day-3-quiz/synonym-day-3-q-082",
+        "linguistic_translation"
+      ],
+      "explanation": "「逆」 trong câu mang nghĩa ngược lại. 「反対」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Cô ấy đã đi về hướng ngược lại."
+    },
+    "ganhq-p1-q037": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đang giới thiệu"
+        },
+        "2": {
+          "meaning_vi": "đang trang trí nhiều"
+        },
+        "3": {
+          "meaning_vi": "đang học"
+        },
+        "4": {
+          "meaning_vi": "đang có nhiều"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-093",
+        "linguistic_translation"
+      ],
+      "explanation": "「まなんでいる」 trong câu mang nghĩa học. 「勉強している」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đang học tiếng Nhật qua tivi."
+    },
+    "ganhq-p1-q038": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lần đầu"
+        },
+        "2": {
+          "meaning_vi": "kết thúc"
+        },
+        "3": {
+          "meaning_vi": "thành công"
+        },
+        "4": {
+          "meaning_vi": "đơn giản"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-015",
+        "synonym-day-3-quiz/synonym-day-3-q-084",
+        "linguistic_translation"
+      ],
+      "explanation": "「おしまい」 trong câu mang nghĩa hết, kết thúc. 「終わり」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Câu chuyện đến đây là kết thúc."
+    },
+    "ganhq-p1-q039": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cho phép sử dụng"
+        },
+        "2": {
+          "meaning_vi": "làm cho kết thúc"
+        },
+        "3": {
+          "meaning_vi": "cho xem"
+        },
+        "4": {
+          "meaning_vi": "cho về"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-063",
+        "linguistic_translation"
+      ],
+      "explanation": "「済まして」 trong câu mang nghĩa xong việc. 「終わらせて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy nhanh chóng làm cho xong."
+    },
+    "ganhq-p1-q040": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không thay đổi gì"
+        },
+        "3": {
+          "meaning_vi": "một cách vội vàng"
+        },
+        "4": {
+          "meaning_vi": "sau đó một chút"
+        },
+        "2": {
+          "meaning_vi": "bằng lời của mình"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-065",
+        "synonyms/synonym-q-27",
+        "linguistic_translation"
+      ],
+      "explanation": "そのまま là giữ nguyên, không thay đổi nội dung; không nhất thiết là kể bằng lời của mình.",
+      "stem_gloss_vi": "Tôi đã kể lại nguyên như những gì mình nghe được từ người khác."
+    },
+    "ganhq-p1-q041": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chuyển, giao tới"
+        },
+        "2": {
+          "meaning_vi": "ném"
+        },
+        "3": {
+          "meaning_vi": "kéo dài"
+        },
+        "4": {
+          "meaning_vi": "nối lại"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-134",
+        "kanji-day-1-quiz/kanji-day-1-q-156",
+        "linguistic_translation"
+      ],
+      "explanation": "「配達」 trong câu mang nghĩa giao hàng. 「とどけて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã nhờ giao hàng đến nhà."
+    },
+    "ganhq-p1-q042": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đa dạng"
+        },
+        "2": {
+          "meaning_vi": "vất vả, nghiêm trọng"
+        },
+        "3": {
+          "meaning_vi": "nhẹ nhàng"
+        },
+        "4": {
+          "meaning_vi": "kỳ lạ"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-010",
+        "synonym-day-3-quiz/synonym-day-3-q-052",
+        "gan-nghia-hq-p1/ganhq-p1-q031",
+        "synonyms/synonym-q-01",
+        "linguistic_translation"
+      ],
+      "explanation": "「おかしな」 trong câu mang nghĩa kỳ lạ. 「変な」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã mơ một giấc mơ kỳ lạ."
+    },
+    "ganhq-p1-q043": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phòng khách"
+        },
+        "2": {
+          "meaning_vi": "sân thượng"
+        },
+        "3": {
+          "meaning_vi": "nhà bếp"
+        },
+        "4": {
+          "meaning_vi": "căn phòng"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0227",
+        "synonym-day-3-quiz/synonym-day-3-q-038",
+        "speed-master-n3/speed-0230",
+        "synonym-day-3-quiz/synonym-day-3-q-116",
+        "linguistic_translation"
+      ],
+      "explanation": "「キッチン」 trong câu mang nghĩa nhà bếp. 「台所」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Bây giờ mẹ tôi đang ở trong bếp."
+    },
+    "ganhq-p1-q044": {
+      "choices": {
+        "1": {
+          "meaning_vi": "độ mạnh"
+        },
+        "2": {
+          "meaning_vi": "độ lớn"
+        },
+        "3": {
+          "meaning_vi": "độ cao"
+        },
+        "4": {
+          "meaning_vi": "độ dài"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「サイズ」 trong câu mang nghĩa kích cỡ. 「おおきさ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Quý khách muốn cỡ lớn khoảng bao nhiêu?"
+    },
+    "ganhq-p1-q045": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhất định"
+        },
+        "2": {
+          "meaning_vi": "ngay, không chậm trễ"
+        },
+        "3": {
+          "meaning_vi": "bất thình lình"
+        },
+        "4": {
+          "meaning_vi": "tất nhiên"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-048",
+        "mondai3-vocab-p2/mondai3-p2-q027",
+        "gan-nghia-hq-p2/ganhq-p2-q003",
+        "synonym-day-3-quiz/synonym-day-3-q-088",
+        "linguistic_translation"
+      ],
+      "explanation": "「絶対に」 trong câu mang nghĩa nhất định. 「かならず」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Nhất định hãy viết bức thư đó."
+    },
+    "ganhq-p1-q046": {
+      "choices": {
+        "3": {
+          "meaning_vi": "bắt đầu"
+        },
+        "1": {
+          "meaning_vi": "thức dậy"
+        },
+        "2": {
+          "meaning_vi": "kết thúc"
+        },
+        "4": {
+          "meaning_vi": "dừng, bỏ"
+        }
+      },
+      "source_refs": [
+        "bi-kip/bikip-はじめる",
+        "linguistic_translation"
+      ],
+      "explanation": "「あきらめる」 trong câu mang nghĩa bỏ cuộc. 「やめる」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Bây giờ vẫn còn quá sớm để bỏ cuộc."
+    },
+    "ganhq-p1-q047": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cách đây một chút"
+        },
+        "3": {
+          "meaning_vi": "giữ bí mật"
+        },
+        "4": {
+          "meaning_vi": "nhẹ nhàng, lặng lẽ"
+        },
+        "2": {
+          "meaning_vi": "cách đây khá lâu"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-111",
+        "gan-nghia-hq-p1/ganhq-p1-q055",
+        "synonyms/synonym-q-12",
+        "linguistic_translation"
+      ],
+      "explanation": "「さっき」 trong câu mang nghĩa vừa nãy. 「少し前に」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi vừa mới nói chuyện với anh ấy lúc nãy."
+    },
+    "ganhq-p1-q048": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đi học"
+        },
+        "2": {
+          "meaning_vi": "đi làm"
+        },
+        "3": {
+          "meaning_vi": "đi dạo"
+        },
+        "4": {
+          "meaning_vi": "đi mua sắm"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-141",
+        "linguistic_translation"
+      ],
+      "explanation": "「通勤している」 trong câu mang nghĩa đi làm. 「仕事に行って」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đi làm cùng với vợ."
+    },
+    "ganhq-p1-q049": {
+      "choices": {
+        "3": {
+          "meaning_vi": "ghi nhớ, học thuộc"
+        },
+        "1": {
+          "meaning_vi": "quên"
+        },
+        "2": {
+          "meaning_vi": "viết"
+        },
+        "4": {
+          "meaning_vi": "đọc"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0759",
+        "linguistic_translation"
+      ],
+      "explanation": "「覚える」 trong câu mang nghĩa học thuộc. 「暗記する」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi vất vả học thuộc những chữ Kanji khó."
+    },
+    "ganhq-p1-q050": {
+      "choices": {
+        "1": {
+          "meaning_vi": "thú vị"
+        },
+        "2": {
+          "meaning_vi": "chán"
+        },
+        "3": {
+          "meaning_vi": "dễ"
+        },
+        "4": {
+          "meaning_vi": "vất vả"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-146",
+        "synonyms/synonym-q-01",
+        "synonyms/synonym-q-19",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Công việc lần này rất vất vả.",
+      "explanation": "「きつい」 trong câu mang nghĩa vất vả, khắc nghiệt. 「大変だ」 là cách diễn đạt tương ứng trong ngữ cảnh này."
+    },
+    "ganhq-p1-q051": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không nổi giận ngay"
+        },
+        "2": {
+          "meaning_vi": "không nói ngay"
+        },
+        "3": {
+          "meaning_vi": "không nói gì"
+        },
+        "4": {
+          "meaning_vi": "không uống gì"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「だまって」 trong câu mang nghĩa im lặng. 「何も言わずに」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy im lặng lắng nghe người khác nói."
+    },
+    "ganhq-p1-q052": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hạ xuống"
+        },
+        "2": {
+          "meaning_vi": "chạm vào"
+        },
+        "3": {
+          "meaning_vi": "rẽ, uốn cong"
+        },
+        "4": {
+          "meaning_vi": "quay vòng"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「カーブしている」 trong câu mang nghĩa cong, rẽ. 「まがって」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Con đường uốn cong nhẹ sang bên phải."
+    },
+    "ganhq-p1-q053": {
+      "choices": {
+        "2": {
+          "meaning_vi": "địa phương"
+        },
+        "3": {
+          "meaning_vi": "khu lân cận"
+        },
+        "4": {
+          "meaning_vi": "địa điểm, chỗ"
+        },
+        "1": {
+          "meaning_vi": "địa vị"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0484",
+        "vocab-day-2/vocab-day-2-510",
+        "synonym-day-3-quiz/synonym-day-3-q-117",
+        "linguistic_translation"
+      ],
+      "explanation": "「位置」 trong câu mang nghĩa vị trí. 「場所」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy cho tôi biết vị trí đặt tủ lạnh."
+    },
+    "ganhq-p1-q054": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã gọi, yêu cầu"
+        },
+        "2": {
+          "meaning_vi": "đã thêm"
+        },
+        "3": {
+          "meaning_vi": "đã ghi nhớ"
+        },
+        "4": {
+          "meaning_vi": "đã chồng lên"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「注文しました」 trong câu mang nghĩa gọi món / đặt. 「たのみました」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã gọi món cơm cà ri."
+    },
+    "ganhq-p1-q055": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đừng cho ai"
+        },
+        "2": {
+          "meaning_vi": "hãy cho ai đó"
+        },
+        "3": {
+          "meaning_vi": "đừng kể với ai"
+        },
+        "4": {
+          "meaning_vi": "hãy kể với ai đó"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「内緒にして」 trong câu mang nghĩa giữ bí mật. 「だれにも話さないで」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy giữ bí mật chuyện tôi đi xem hòa nhạc."
+    },
+    "ganhq-p1-q056": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã quát"
+        },
+        "2": {
+          "meaning_vi": "đã tích tụ"
+        },
+        "3": {
+          "meaning_vi": "đã lấy đi"
+        },
+        "4": {
+          "meaning_vi": "đã nắm chặt"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「うばった」 trong câu mang nghĩa cướp đi. 「取った」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tai nạn đã cướp đi mạng sống của con trai tôi."
+    },
+    "ganhq-p1-q057": {
+      "choices": {
+        "2": {
+          "meaning_vi": "năm kế tiếp"
+        },
+        "4": {
+          "meaning_vi": "năm trước"
+        },
+        "1": {
+          "meaning_vi": "năm sau nữa"
+        },
+        "3": {
+          "meaning_vi": "năm trước nữa"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-137",
+        "linguistic_translation"
+      ],
+      "explanation": "「翌年」 trong câu mang nghĩa năm sau. 「次の年」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Sản phẩm đã trở thành hiện tượng ăn khách ngay trong năm sau khi ra mắt."
+    },
+    "ganhq-p1-q058": {
+      "choices": {
+        "1": {
+          "meaning_vi": "xấu hổ"
+        },
+        "2": {
+          "meaning_vi": "vui vẻ"
+        },
+        "3": {
+          "meaning_vi": "vui mừng"
+        },
+        "4": {
+          "meaning_vi": "đáng sợ"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-142",
+        "synonyms/synonym-q-14",
+        "linguistic_translation"
+      ],
+      "explanation": "「おそろしい」 trong câu mang nghĩa đáng sợ. 「こわい」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã trải qua một chuyện rất đáng sợ."
+    },
+    "ganhq-p1-q059": {
+      "choices": {
+        "1": {
+          "meaning_vi": "quy định"
+        },
+        "2": {
+          "meaning_vi": "bí mật"
+        },
+        "3": {
+          "meaning_vi": "kế hoạch"
+        },
+        "4": {
+          "meaning_vi": "liên lạc"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-077",
+        "synonym-day-3-quiz/synonym-day-3-q-143",
+        "synonym-day-3-quiz/synonym-day-3-q-119",
+        "synonym-day-3-quiz/synonym-day-3-q-068",
+        "linguistic_translation"
+      ],
+      "explanation": "「きまり」 trong câu mang nghĩa quy định. 「規則」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Không có quy định đặc biệt nào về trang phục."
+    },
+    "ganhq-p1-q060": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã gặp khó khăn"
+        },
+        "2": {
+          "meaning_vi": "đã xấu hổ"
+        },
+        "3": {
+          "meaning_vi": "đã mệt"
+        },
+        "4": {
+          "meaning_vi": "đã bận"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-147",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hôm nay tôi mệt rã rời.",
+      "explanation": "「くたびれた」 trong câu mang nghĩa mệt mỏi. 「つかれた」 là cách diễn đạt tương ứng trong ngữ cảnh này."
+    },
+    "ganhq-p1-q061": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hầu hết"
+        },
+        "2": {
+          "meaning_vi": "một ít"
+        },
+        "3": {
+          "meaning_vi": "toàn bộ"
+        },
+        "4": {
+          "meaning_vi": "một nửa"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-16",
+        "synonym-day-3-quiz/synonym-day-3-q-088",
+        "synonym-day-3-quiz/synonym-day-3-q-101",
+        "linguistic_translation"
+      ],
+      "explanation": "「すべて」 trong câu mang nghĩa toàn bộ. 「全部」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Toàn bộ trách nhiệm này thuộc về tôi."
+    },
+    "ganhq-p1-q062": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ghi nhớ"
+        },
+        "2": {
+          "meaning_vi": "dạy, chỉ dẫn"
+        },
+        "4": {
+          "meaning_vi": "trôi, chảy"
+        },
+        "3": {
+          "meaning_vi": "lệch, rời khỏi"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-063",
+        "mondai3-vocab-p2/mondai3-p2-q088",
+        "linguistic_translation"
+      ],
+      "explanation": "「指導している」 trong câu mang nghĩa hướng dẫn. 「おしえて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Nhà trường hướng dẫn học sinh đọc sách nhiều hơn."
+    },
+    "ganhq-p1-q063": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã tập hợp, thu gom"
+        },
+        "2": {
+          "meaning_vi": "đã cất đi"
+        },
+        "3": {
+          "meaning_vi": "đã buộc lại"
+        },
+        "4": {
+          "meaning_vi": "đã thay đổi"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「回収しました」 trong câu mang nghĩa thu lại. 「あつめました」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã thu lại các phiếu khảo sát."
+    },
+    "ganhq-p1-q064": {
+      "choices": {
+        "4": {
+          "meaning_vi": "kiểm tra"
+        },
+        "1": {
+          "meaning_vi": "che phủ"
+        },
+        "2": {
+          "meaning_vi": "vượt quá"
+        },
+        "3": {
+          "meaning_vi": "gợi ý"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-123",
+        "linguistic_translation"
+      ],
+      "explanation": "「確かめて」 trong câu mang nghĩa xác nhận, kiểm tra. 「チェックして」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy kiểm tra lại câu trả lời rồi mới nộp."
+    },
+    "ganhq-p1-q065": {
+      "choices": {
+        "4": {
+          "meaning_vi": "dễ dàng"
+        },
+        "1": {
+          "meaning_vi": "đẹp đẽ, sạch sẽ"
+        },
+        "2": {
+          "meaning_vi": "yên lặng"
+        },
+        "3": {
+          "meaning_vi": "đơn thuần"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-040",
+        "linguistic_translation"
+      ],
+      "explanation": "「そっと」 trong câu mang nghĩa nhẹ nhàng, lặng lẽ. 「しずかに」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy đi nhẹ nhàng để em bé không tỉnh giấc."
+    },
+    "ganhq-p1-q066": {
+      "choices": {
+        "2": {
+          "meaning_vi": "đẹp"
+        },
+        "1": {
+          "meaning_vi": "sạch sẽ"
+        },
+        "3": {
+          "meaning_vi": "yêu thích"
+        },
+        "4": {
+          "meaning_vi": "ghét"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-010",
+        "linguistic_translation"
+      ],
+      "explanation": "「気に入っている」 trong câu mang nghĩa thích. 「すきな」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Bạn thích tình tiết nào nhất trong bộ phim này?"
+    },
+    "ganhq-p1-q067": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vui vẻ"
+        },
+        "2": {
+          "meaning_vi": "vui mừng"
+        },
+        "3": {
+          "meaning_vi": "dễ, đơn giản"
+        },
+        "4": {
+          "meaning_vi": "nóng tính"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-142",
+        "synonyms/synonym-q-14",
+        "synonym-day-3-quiz/synonym-day-3-q-146",
+        "linguistic_translation"
+      ],
+      "explanation": "「楽だ」 trong câu mang nghĩa dễ / nhàn. 「簡単だ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Liên lạc qua điện thoại dễ hơn viết thư."
+    },
+    "ganhq-p1-q068": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lý do"
+        },
+        "2": {
+          "meaning_vi": "bí mật"
+        },
+        "3": {
+          "meaning_vi": "quy tắc"
+        },
+        "4": {
+          "meaning_vi": "ý tưởng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-035",
+        "synonym-day-3-quiz/synonym-day-3-q-143",
+        "synonym-day-3-quiz/synonym-day-3-q-022",
+        "linguistic_translation"
+      ],
+      "explanation": "「わけ」 trong câu mang nghĩa lý do. 「理由」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã kể lý do với giáo viên."
+    },
+    "ganhq-p1-q069": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hầu như đã hết"
+        },
+        "2": {
+          "meaning_vi": "đã xử lý được khá nhiều"
+        },
+        "3": {
+          "meaning_vi": "đang tiến triển thuận lợi"
+        },
+        "4": {
+          "meaning_vi": "còn lại rất nhiều"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "仕事がたまる nghĩa là công việc chưa giải quyết dồn lại nhiều, không phải đã làm xong hay đang tiến triển thuận lợi.",
+      "stem_gloss_vi": "Công việc đang bị dồn lại."
+    },
+    "ganhq-p1-q070": {
+      "choices": {
+        "1": {
+          "meaning_vi": "khi đã quyết định"
+        },
+        "2": {
+          "meaning_vi": "khi đã kết thúc"
+        },
+        "3": {
+          "meaning_vi": "khi đã lấy được"
+        },
+        "4": {
+          "meaning_vi": "khi đã bắt đầu"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-148",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sau khi kỳ nghỉ kết thúc, tôi sẽ liên lạc lại.",
+      "explanation": "「明けたら」 trong câu mang nghĩa kết thúc / hết. 「おわったら」 là cách diễn đạt tương ứng trong ngữ cảnh này."
+    },
+    "ganhq-p1-q071": {
+      "choices": {
+        "4": {
+          "meaning_vi": "cách làm"
+        },
+        "1": {
+          "meaning_vi": "hứng thú, sẵn lòng"
+        },
+        "2": {
+          "meaning_vi": "phương tiện đi lại"
+        },
+        "3": {
+          "meaning_vi": "động lực"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-035",
+        "linguistic_translation"
+      ],
+      "explanation": "「手段」 trong câu mang nghĩa biện pháp, cách. 「やり方」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Biện pháp cuối cùng có thể là cắt giảm nhân sự."
+    },
+    "ganhq-p1-q072": {
+      "choices": {
+        "2": {
+          "meaning_vi": "chán"
+        },
+        "1": {
+          "meaning_vi": "trôi qua"
+        },
+        "3": {
+          "meaning_vi": "múc, lấy nước"
+        },
+        "4": {
+          "meaning_vi": "mọc lên"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-13",
+        "linguistic_translation"
+      ],
+      "explanation": "「たって」 trong câu mang nghĩa trôi qua. 「すぎて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Vẫn chưa trôi qua nhiều thời gian đến thế."
+    },
+    "ganhq-p1-q073": {
+      "choices": {
+        "2": {
+          "meaning_vi": "với vẻ vội vã"
+        },
+        "3": {
+          "meaning_vi": "với vẻ lúng túng"
+        },
+        "4": {
+          "meaning_vi": "với vẻ mệt mỏi"
+        },
+        "1": {
+          "meaning_vi": "với vẻ thất vọng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-114",
+        "linguistic_translation"
+      ],
+      "explanation": "「あわてて」 trong câu mang nghĩa hoảng hốt, vội. 「急いだようすで」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh Mori sắp muộn làm nên đã vội vàng ra khỏi nhà."
+    },
+    "ganhq-p1-q074": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đầu tiên"
+        },
+        "3": {
+          "meaning_vi": "gần đây"
+        },
+        "4": {
+          "meaning_vi": "mới nhất"
+        },
+        "2": {
+          "meaning_vi": "cuối cùng"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-039",
+        "synonyms/synonym-q-11",
+        "mondai3-vocab-p2/mondai3-p2-q050",
+        "linguistic_translation"
+      ],
+      "explanation": "「このごろ」 trong câu mang nghĩa gần đây. 「最近」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Dạo gần đây tôi không có cảm giác thèm ăn lắm."
+    },
+    "ganhq-p1-q075": {
+      "choices": {
+        "1": {
+          "meaning_vi": "thỉnh thoảng"
+        },
+        "2": {
+          "meaning_vi": "hầu hết"
+        },
+        "3": {
+          "meaning_vi": "đôi khi"
+        },
+        "4": {
+          "meaning_vi": "luôn luôn"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-30",
+        "synonyms/synonym-q-16",
+        "linguistic_translation"
+      ],
+      "explanation": "「年中」 trong câu mang nghĩa suốt năm / luôn. 「いつも」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh ấy quanh năm lúc nào cũng bận."
+    },
+    "ganhq-p1-q076": {
+      "choices": {
+        "3": {
+          "meaning_vi": "điểm xấu"
+        },
+        "1": {
+          "meaning_vi": "điểm khác nhau"
+        },
+        "2": {
+          "meaning_vi": "điểm giống nhau"
+        },
+        "4": {
+          "meaning_vi": "điểm tốt"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-136",
+        "linguistic_translation"
+      ],
+      "explanation": "「共通点」 trong câu mang nghĩa điểm chung. 「おなじところ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Chúng ta có nhiều điểm chung."
+    },
+    "ganhq-p1-q077": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hy vọng"
+        },
+        "2": {
+          "meaning_vi": "mục đích"
+        },
+        "3": {
+          "meaning_vi": "sự kỳ vọng"
+        },
+        "4": {
+          "meaning_vi": "dự định, lịch trình"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q059",
+        "mondai3-vocab-p1/mondai3-p1-q07",
+        "mondai3-vocab-p2/mondai3-p2-q096",
+        "synonym-day-3-quiz/synonym-day-3-q-035",
+        "linguistic_translation"
+      ],
+      "explanation": "「スケジュール」 trong câu mang nghĩa lịch trình. 「予定」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Mọi việc đều diễn ra đúng lịch trình."
+    },
+    "ganhq-p1-q078": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã nhiều lên"
+        },
+        "2": {
+          "meaning_vi": "đã sạch hơn"
+        },
+        "3": {
+          "meaning_vi": "đã ít đi"
+        },
+        "4": {
+          "meaning_vi": "đã bẩn hơn"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-144",
+        "linguistic_translation"
+      ],
+      "explanation": "「へった」 trong câu mang nghĩa giảm bớt. 「少なくなった」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Gần đây tôi có cảm giác nước con sông này đã ít đi."
+    },
+    "ganhq-p1-q079": {
+      "choices": {
+        "2": {
+          "meaning_vi": "dễ nổi giận"
+        },
+        "3": {
+          "meaning_vi": "dễ ngạc nhiên"
+        },
+        "1": {
+          "meaning_vi": "dễ khóc"
+        },
+        "4": {
+          "meaning_vi": "dễ cười"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-037",
+        "linguistic_translation"
+      ],
+      "explanation": "「短気」 trong câu mang nghĩa nóng tính. 「すぐ怒る」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh ấy nóng tính."
+    },
+    "ganhq-p1-q080": {
+      "choices": {
+        "1": {
+          "meaning_vi": "có nhiều khách"
+        },
+        "2": {
+          "meaning_vi": "có nhiều hàng hóa"
+        },
+        "3": {
+          "meaning_vi": "không có nhiều khách"
+        },
+        "4": {
+          "meaning_vi": "không có nhiều hàng hóa"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-149",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cửa hàng này lúc nào cũng đông đúc.",
+      "explanation": "「混雑して」 trong câu mang nghĩa đông đúc. 「客がたくさんいる」 là cách diễn đạt tương ứng trong ngữ cảnh này."
+    },
+    "ganhq-p1-q081": {
+      "choices": {
+        "2": {
+          "meaning_vi": "từng chút một"
+        },
+        "1": {
+          "meaning_vi": "dù chỉ một chút"
+        },
+        "3": {
+          "meaning_vi": "sau một lát"
+        },
+        "4": {
+          "meaning_vi": "trước một lát"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-105",
+        "linguistic_translation"
+      ],
+      "explanation": "「次第に」 trong câu mang nghĩa dần dần. 「少しずつ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Người ta cho rằng theo thời gian, cơn đau cũng sẽ dần thuyên giảm."
+    },
+    "ganhq-p1-q082": {
+      "choices": {
+        "1": {
+          "meaning_vi": "có lẽ"
+        },
+        "2": {
+          "meaning_vi": "tức là"
+        },
+        "4": {
+          "meaning_vi": "khoảng chừng"
+        },
+        "3": {
+          "meaning_vi": "rất, vất vả"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-048",
+        "connectors/connector-つまり",
+        "synonym-day-3-quiz/synonym-day-3-q-101",
+        "linguistic_translation"
+      ],
+      "explanation": "「約」 trong câu mang nghĩa khoảng. 「だいたい」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Đi bộ đến ga mất khoảng 10 phút."
+    },
+    "ganhq-p1-q083": {
+      "choices": {
+        "1": {
+          "meaning_vi": "dịch vụ"
+        },
+        "3": {
+          "meaning_vi": "ý tưởng"
+        },
+        "4": {
+          "meaning_vi": "hình ảnh, ấn tượng"
+        },
+        "2": {
+          "meaning_vi": "kế hoạch, gói"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-022",
+        "mondai3-vocab-p1/mondai3-p1-q14",
+        "linguistic_translation"
+      ],
+      "explanation": "「案」 trong câu mang nghĩa ý tưởng, phương án. 「アイデア」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Nếu muốn dùng Internet với giá rẻ thì tôi có một ý tưởng hay."
+    },
+    "ganhq-p1-q084": {
+      "choices": {
+        "2": {
+          "meaning_vi": "nói chuyện"
+        },
+        "1": {
+          "meaning_vi": "nghe"
+        },
+        "3": {
+          "meaning_vi": "quát"
+        },
+        "4": {
+          "meaning_vi": "nổi giận, mất bình tĩnh"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-002",
+        "linguistic_translation"
+      ],
+      "explanation": "「しゃべって」 trong câu mang nghĩa nói. 「話して」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi lỡ nói điều không hay trước mặt giáo viên."
+    },
+    "ganhq-p1-q085": {
+      "choices": {
+        "1": {
+          "meaning_vi": "quá sáng"
+        },
+        "2": {
+          "meaning_vi": "quá tối"
+        },
+        "3": {
+          "meaning_vi": "hơi sáng"
+        },
+        "4": {
+          "meaning_vi": "hơi tối"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「まぶしい」 trong câu mang nghĩa chói. 「明るすぎる」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Ánh nắng mặt trời chói mắt."
+    },
+    "ganhq-p1-q086": {
+      "choices": {
+        "2": {
+          "meaning_vi": "sắp xếp, dọn dẹp"
+        },
+        "1": {
+          "meaning_vi": "bỏ cuộc"
+        },
+        "3": {
+          "meaning_vi": "hỏi, thăm"
+        },
+        "4": {
+          "meaning_vi": "so sánh"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-134",
+        "linguistic_translation"
+      ],
+      "explanation": "「整理」 trong câu mang nghĩa sắp xếp. 「かたづけて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy sắp xếp tập hồ sơ này."
+    },
+    "ganhq-p1-q087": {
+      "choices": {
+        "1": {
+          "meaning_vi": "điểm xấu"
+        },
+        "2": {
+          "meaning_vi": "điểm khắc nghiệt"
+        },
+        "3": {
+          "meaning_vi": "điểm vất vả"
+        },
+        "4": {
+          "meaning_vi": "điểm đơn giản"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-136",
+        "linguistic_translation"
+      ],
+      "explanation": "「欠点」 trong câu mang nghĩa điểm yếu. 「わるいところ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Khuyết điểm lớn nhất của anh ấy là dễ bỏ cuộc."
+    },
+    "ganhq-p1-q088": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã tìm hiểu cách làm"
+        },
+        "2": {
+          "meaning_vi": "đã làm thêm một lần"
+        },
+        "3": {
+          "meaning_vi": "đã được chỉ cách làm"
+        },
+        "4": {
+          "meaning_vi": "đã dừng làm giữa chừng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-145",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Vì thí nghiệm không thành công nên tôi đã làm lại.",
+      "explanation": "「やりなおした」 trong câu mang nghĩa làm lại. 「もう一度やった」 là cách diễn đạt tương ứng trong ngữ cảnh này."
+    },
+    "ganhq-p1-q089": {
+      "choices": {
+        "1": {
+          "meaning_vi": "anh chị em họ của con gái"
+        },
+        "2": {
+          "meaning_vi": "anh trai của con mình"
+        },
+        "3": {
+          "meaning_vi": "con trai của con gái"
+        },
+        "4": {
+          "meaning_vi": "chị gái của con mình"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「まご」 trong câu mang nghĩa cháu (con của con). 「むすめのむすこ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hôm qua cháu tôi đã đến chơi."
+    },
+    "ganhq-p1-q090": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không được biết đến nhiều"
+        },
+        "2": {
+          "meaning_vi": "khó hiểu"
+        },
+        "3": {
+          "meaning_vi": "được biết đến rộng rãi"
+        },
+        "4": {
+          "meaning_vi": "dễ hiểu"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-150",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Luật của môn thể thao này rất đơn giản.",
+      "explanation": "「単純」 trong câu mang nghĩa đơn giản. 「わかりやすい」 là cách diễn đạt tương ứng trong ngữ cảnh này."
+    }
+  }
+}

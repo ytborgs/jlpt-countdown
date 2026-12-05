@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "set_id": "chuyen-kanji-p1",
+  "base_sha256": "94803a71a60e4c0d12508dc492f1edf445a522824554d8b5340f711990ef2dff",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "chuyen-kanji-p1-q001": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「調査」 trong câu nghĩa là điều tra, khảo sát; cách đọc theo key tài liệu là 「ちょうさ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi sẽ điều tra dân số của thị trấn đó.",
+      "target_meaning_vi": "điều tra, khảo sát"
+    },
+    "chuyen-kanji-p1-q003": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「裏」 trong câu nghĩa là phía sau; cách đọc theo key tài liệu là 「うら」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Phía sau nhà tôi là một trường mẫu giáo.",
+      "target_meaning_vi": "phía sau"
+    },
+    "chuyen-kanji-p1-q005": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「相談」 trong câu nghĩa là trao đổi, hỏi ý kiến; cách đọc theo key tài liệu là 「そうだん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi đã bàn bạc với bố mẹ về việc du học.",
+      "target_meaning_vi": "trao đổi, hỏi ý kiến"
+    },
+    "chuyen-kanji-p1-q006": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「命令」 trong câu nghĩa là mệnh lệnh, ra lệnh; cách đọc theo key tài liệu là 「めいれい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi muốn bạn đừng nói kiểu ra lệnh như vậy nữa.",
+      "target_meaning_vi": "mệnh lệnh, ra lệnh"
+    },
+    "chuyen-kanji-p1-q009": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「払って」 trong câu nghĩa là trả tiền; cách đọc theo key tài liệu là 「はらって」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Hãy trả hội phí cho bạn Yamashita.",
+      "target_meaning_vi": "trả tiền"
+    },
+    "chuyen-kanji-p1-q010": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「個人」 trong câu nghĩa là cá nhân; cách đọc theo key tài liệu là 「こじん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Đây không phải việc có thể làm bằng sức của một cá nhân.",
+      "target_meaning_vi": "cá nhân"
+    },
+    "chuyen-kanji-p1-q011": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「種類」 trong câu nghĩa là chủng loại, loại; cách đọc theo key tài liệu là 「しゅるい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Cửa hàng này có nhiều loại bánh ngọt.",
+      "target_meaning_vi": "chủng loại, loại"
+    },
+    "chuyen-kanji-p1-q014": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「助けて」 trong câu nghĩa là giúp đỡ; cách đọc theo key tài liệu là 「たすけて」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Ông ấy đã giúp đỡ người dân và xây dựng lại chính quyền thành phố.",
+      "target_meaning_vi": "giúp đỡ"
+    },
+    "chuyen-kanji-p1-q015": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「遊ぶ」 trong câu nghĩa là chơi, vui chơi; cách đọc theo key tài liệu là 「あそぶ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Bây giờ tôi không có tâm trạng vui chơi.",
+      "target_meaning_vi": "chơi, vui chơi"
+    },
+    "chuyen-kanji-p1-q016": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「休日」 trong câu nghĩa là ngày nghỉ; cách đọc theo key tài liệu là 「きゅうじつ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Thỉnh thoảng anh/chị Yamada phải đi làm vào ngày nghỉ.",
+      "target_meaning_vi": "ngày nghỉ"
+    },
+    "chuyen-kanji-p1-q017": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「計算」 trong câu nghĩa là tính toán; cách đọc theo key tài liệu là 「けいさん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Mẹ tôi đang tính doanh thu của cửa hàng.",
+      "target_meaning_vi": "tính toán"
+    },
+    "chuyen-kanji-p1-q018": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「冷えて」 trong câu nghĩa là lạnh đi, được làm lạnh; cách đọc theo key tài liệu là 「ひえて」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Bia này vẫn chưa lạnh đâu.",
+      "target_meaning_vi": "lạnh đi, được làm lạnh"
+    },
+    "chuyen-kanji-p1-q019": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「訓練」 trong câu nghĩa là huấn luyện; cách đọc theo key tài liệu là 「くんれん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Anh ấy đã trải qua huấn luyện để trở thành phi công.",
+      "target_meaning_vi": "huấn luyện"
+    },
+    "chuyen-kanji-p1-q020": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「申し込み」 trong câu nghĩa là việc đăng ký, nộp đơn; cách đọc theo key tài liệu là 「もうしこみ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi đã đăng ký mua vé qua Internet.",
+      "target_meaning_vi": "việc đăng ký, nộp đơn"
+    },
+    "chuyen-kanji-p1-q021": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「岩」 trong câu nghĩa là đá, tảng đá; cách đọc theo key tài liệu là 「いわ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi đã leo một ngọn núi có nhiều đá.",
+      "target_meaning_vi": "đá, tảng đá"
+    },
+    "chuyen-kanji-p1-q022": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「留守」 trong câu nghĩa là vắng nhà; cách đọc theo key tài liệu là 「るす」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi sẽ đi du lịch và vắng nhà một thời gian.",
+      "target_meaning_vi": "vắng nhà"
+    },
+    "chuyen-kanji-p1-q023": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「未来」 trong câu nghĩa là tương lai; cách đọc theo key tài liệu là 「みらい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Trong tương lai, có thể loài người sẽ sống trên Mặt Trăng.",
+      "target_meaning_vi": "tương lai"
+    },
+    "chuyen-kanji-p1-q024": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「各駅」 trong câu nghĩa là mỗi ga, tất cả các ga; cách đọc theo key tài liệu là 「かくえき」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Chuyến tàu này dừng ở mọi ga.",
+      "target_meaning_vi": "mỗi ga, tất cả các ga"
+    },
+    "chuyen-kanji-p1-q026": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「得意」 trong câu nghĩa là giỏi, sở trường; cách đọc theo key tài liệu là 「とくい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Anh/chị Yamamoto giỏi toán.",
+      "target_meaning_vi": "giỏi, sở trường"
+    },
+    "chuyen-kanji-p1-q027": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「結んで」 trong câu nghĩa là buộc, thắt; cách đọc theo key tài liệu là 「むすんで」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Hãy buộc cái này bằng ruy-băng.",
+      "target_meaning_vi": "buộc, thắt"
+    },
+    "chuyen-kanji-p1-q029": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「税金」 trong câu nghĩa là thuế; cách đọc theo key tài liệu là 「ぜいきん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Nước đó có mức thuế cao.",
+      "target_meaning_vi": "thuế"
+    },
+    "chuyen-kanji-p1-q030": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「独立」 trong câu nghĩa là độc lập, tự lập; cách đọc theo key tài liệu là 「どくりつ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Chị gái tôi đã sống tự lập, không còn phụ thuộc bố mẹ.",
+      "target_meaning_vi": "độc lập, tự lập"
+    },
+    "chuyen-kanji-p1-q031": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「印象」 trong câu nghĩa là ấn tượng; cách đọc theo key tài liệu là 「いんしょう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi có ấn tượng mạnh khi xem bức tranh này.",
+      "target_meaning_vi": "ấn tượng"
+    },
+    "chuyen-kanji-p1-q032": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「交流」 trong câu nghĩa là giao lưu, trao đổi; cách đọc theo key tài liệu là 「こうりゅう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi không có quan hệ giao lưu với những người đó.",
+      "target_meaning_vi": "giao lưu, trao đổi"
+    },
+    "chuyen-kanji-p1-q033": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「勝った」 trong câu nghĩa là thắng; cách đọc theo key tài liệu là 「かった」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi chưa từng thắng trong bất kỳ cuộc đánh nhau nào.",
+      "target_meaning_vi": "thắng"
+    },
+    "chuyen-kanji-p1-q034": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「駐車」 trong câu nghĩa là việc đỗ xe; cách đọc theo key tài liệu là 「ちゅうしゃ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Chỉ được đỗ xe trong vòng 30 phút.",
+      "target_meaning_vi": "việc đỗ xe"
+    },
+    "chuyen-kanji-p1-q035": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「制服」 trong câu nghĩa là đồng phục; cách đọc theo key tài liệu là 「せいふく」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tất cả nhân viên của nhà hàng đó đều mặc cùng một bộ đồng phục.",
+      "target_meaning_vi": "đồng phục"
+    },
+    "chuyen-kanji-p1-q036": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「改札」 trong câu nghĩa là cổng soát vé, soát vé; cách đọc theo key tài liệu là 「かいさつ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi đang đợi trước cổng soát vé nhé.",
+      "target_meaning_vi": "cổng soát vé, soát vé"
+    },
+    "chuyen-kanji-p1-q037": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「直接」 trong câu nghĩa là trực tiếp; cách đọc theo key tài liệu là 「ちょくせつ」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi muốn được trực tiếp gặp giám đốc.",
+      "target_meaning_vi": "trực tiếp"
+    },
+    "chuyen-kanji-p1-q038": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「早退」 trong câu nghĩa là rời chỗ làm hoặc trường sớm; cách đọc theo key tài liệu là 「そうたい」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tôi không khỏe nên xin về sớm.",
+      "target_meaning_vi": "rời chỗ làm hoặc trường sớm"
+    },
+    "chuyen-kanji-p1-q039": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「到着」 trong câu nghĩa là đến nơi; cách đọc theo key tài liệu là 「とうちゃく」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji.",
+      "stem_gloss_vi": "Tàu đã đến ga Tokyo lúc 8 giờ.",
+      "target_meaning_vi": "đến nơi"
+    },
+    "chuyen-kanji-p1-q002": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã gửi áo khoác ở cửa ra vào.",
+      "target_meaning_vi": "gửi, nhờ giữ đồ",
+      "explanation": "「預けた」 trong câu nghĩa là gửi, nhờ giữ đồ; cách đọc theo key tài liệu là 「あずけた」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p1-q004": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Được nhìn nhận là trẻ tuổi không phải lúc nào cũng chỉ có lợi.",
+      "target_meaning_vi": "trẻ",
+      "explanation": "「若く」 trong câu nghĩa là trẻ; cách đọc theo key tài liệu là 「わかく」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p1-q007": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Thứ này cháy rất dễ.",
+      "target_meaning_vi": "cháy",
+      "explanation": "「燃えます」 trong câu nghĩa là cháy; cách đọc theo key tài liệu là 「もえます」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p1-q008": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hãy dùng màu đỏ gạch dưới chỗ quan trọng.",
+      "target_meaning_vi": "đường gạch dưới",
+      "explanation": "「下線」 trong câu nghĩa là đường gạch dưới; cách đọc theo key tài liệu là 「かせん」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p1-q012": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi không tin nổi vào mắt mình.",
+      "target_meaning_vi": "nghi ngờ",
+      "explanation": "「疑った」 trong câu nghĩa là nghi ngờ; cách đọc theo key tài liệu là 「うたがった」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p1-q013": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Khi tôi nói mình sẽ chẳng kết hôn, mẹ có vẻ buồn.",
+      "target_meaning_vi": "có vẻ buồn",
+      "explanation": "「悲しそう」 trong câu nghĩa là có vẻ buồn; cách đọc theo key tài liệu là 「かなしそう」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p1-q025": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hãy mở cửa sổ để thay không khí trong phòng.",
+      "target_meaning_vi": "thay, đổi",
+      "explanation": "「換えて」 trong câu nghĩa là thay, đổi; cách đọc theo key tài liệu là 「かえて」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p1-q028": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nước sông đang bị bẩn vì rác.",
+      "target_meaning_vi": "bẩn",
+      "explanation": "「汚く」 trong câu nghĩa là bẩn; cách đọc theo key tài liệu là 「きたなく」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    },
+    "chuyen-kanji-p1-q040": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hôm qua tôi đã đo cân nặng.",
+      "target_meaning_vi": "đo, đo lường",
+      "explanation": "「測った」 trong câu nghĩa là đo, đo lường; cách đọc theo key tài liệu là 「はかった」. Đọc theo cả từ, không ghép tùy ý từng âm Kanji."
+    }
+  }
+}

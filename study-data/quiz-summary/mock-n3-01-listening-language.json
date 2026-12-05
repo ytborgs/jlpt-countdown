@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "set_id": "mock-n3-01-listening",
+  "base_sha256": "b6e553918f16ece5ac72fd3dcf35fbb41b3590354c14c1fae5b0ed255c2f8486",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "mock01-l2-01": {
+      "choices": {
+        "4": {
+          "meaning_vi": "đi làm"
+        },
+        "1": {
+          "meaning_vi": "có nhiều thứ phải ghi nhớ"
+        },
+        "2": {
+          "meaning_vi": "quan hệ với mọi người"
+        },
+        "3": {
+          "meaning_vi": "cách nói chuyện qua điện thoại"
+        }
+      },
+      "source_refs": [
+        "near-synonyms/nearsyn-p14-q26",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Người phụ nữ nói điều gì vất vả nhất trong công việc mới?"
+    },
+    "mock01-l1-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "gửi email cho thầy/cô"
+        },
+        "2": {
+          "meaning_vi": "sửa câu hỏi khảo sát"
+        },
+        "3": {
+          "meaning_vi": "viết lời nhờ trên bảng thông báo"
+        },
+        "4": {
+          "meaning_vi": "phát bảng khảo sát cho sinh viên"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sau đây nữ sinh sẽ làm gì trước tiên?"
+    },
+    "mock01-l1-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tra vé tàu"
+        },
+        "2": {
+          "meaning_vi": "gọi điện cho Grand"
+        },
+        "3": {
+          "meaning_vi": "gọi điện cho Midori"
+        },
+        "4": {
+          "meaning_vi": "tìm bữa sáng"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sau đây người đàn ông sẽ làm gì trước tiên?"
+    },
+    "mock01-l1-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phòng khách và nhà vệ sinh"
+        },
+        "2": {
+          "meaning_vi": "phòng khách và cửa sổ"
+        },
+        "3": {
+          "meaning_vi": "chỉ phòng khách"
+        },
+        "4": {
+          "meaning_vi": "cửa sổ và nhà vệ sinh"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ngày mai người con trai sẽ dọn những chỗ nào?"
+    },
+    "mock01-l2-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì con bị sốt"
+        },
+        "2": {
+          "meaning_vi": "vì bản thân bị cảm"
+        },
+        "3": {
+          "meaning_vi": "vì làm việc ở bệnh viện"
+        },
+        "4": {
+          "meaning_vi": "vì gia đình đi du lịch"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Vì sao hôm qua người đàn ông nghỉ làm?"
+    },
+    "mock01-l3-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nên đi siêu thị vào ngày giảm giá"
+        },
+        "2": {
+          "meaning_vi": "nên mang danh sách và mua sắm khi không đói"
+        },
+        "3": {
+          "meaning_vi": "nên mua nhiều hơn những món trông ngon"
+        },
+        "4": {
+          "meaning_vi": "không nên mua sắm một mình ở siêu thị"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Điều người phụ nữ muốn nói nhất là gì?"
+    },
+    "mock01-l5-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Vâng, được. Hãy viết vào tờ giấy này."
+        },
+        "2": {
+          "meaning_vi": "Vâng, tôi sẽ chỉ cho anh/chị (dạng khiêm nhường cho người nhận)."
+        },
+        "3": {
+          "meaning_vi": "Không, tôi không nhận việc được chỉ bảo."
+        },
+        "4": {
+          "meaning_vi": "Xin mời anh/chị đi trước."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nữ (học sinh): Thưa thầy, thầy chỉ cho em cách nộp báo cáo được không ạ?"
+    },
+    "mock01-l5-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Vâng, anh/chị vất vả rồi."
+        },
+        "2": {
+          "meaning_vi": "Vâng, được. Có chuyện gì à?"
+        },
+        "3": {
+          "meaning_vi": "Không, đã về rồi."
+        },
+        "4": {
+          "meaning_vi": "Vâng, tôi xin nhận/dùng ạ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nam: Hôm nay tôi về sớm được không ạ?"
+    },
+    "mock01-l5-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Xin lỗi, không nặng đâu."
+        },
+        "2": {
+          "meaning_vi": "Không, tôi không mang/có."
+        },
+        "3": {
+          "meaning_vi": "Không, tôi đã cầm rồi."
+        },
+        "4": {
+          "meaning_vi": "Cảm ơn, anh/chị giúp tôi nhiều quá."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nữ: Hành lý này trông nặng nhỉ, để tôi cầm giúp nhé?"
+    },
+    "mock01-l5-04": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Không có gì."
+        },
+        "2": {
+          "meaning_vi": "Không, tôi xin mượn."
+        },
+        "3": {
+          "meaning_vi": "Cảm ơn, hãy mượn đi."
+        },
+        "4": {
+          "meaning_vi": "À, hãy đặt sẵn ở đó."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nam: Quyển sách tuần trước tôi mượn, tôi xin trả lại."
+    }
+  }
+}

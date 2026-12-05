@@ -1,0 +1,623 @@
+{
+  "schema_version": 1,
+  "set_id": "final-review-quiz",
+  "base_sha256": "6f9e2ea1d93aa7cca4d97841b6859464232841b0ba404403fb54267db9a329dd",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "final-review-q-2015-T07-19": {
+      "choices": {
+        "2": {
+          "meaning_vi": "signature, sign"
+        },
+        "3": {
+          "meaning_vi": "hủy"
+        },
+        "4": {
+          "meaning_vi": "gõ cửa"
+        },
+        "1": {
+          "meaning_vi": "sao chép"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-045",
+        "mondai3-vocab-p2/mondai3-p2-q070",
+        "mondai3-vocab-p2/mondai3-p2-q019",
+        "linguistic_translation"
+      ]
+    },
+    "final-review-q-2015-T07-28": {
+      "choices": {
+        "1": {
+          "meaning_vi": "gặp khó"
+        },
+        "2": {
+          "meaning_vi": "mệt"
+        },
+        "3": {
+          "meaning_vi": "buồn ngủ"
+        },
+        "4": {
+          "meaning_vi": "xấu hổ"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-103"
+      ]
+    },
+    "final-review-q-2016-T12-19": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tin đồn"
+        },
+        "2": {
+          "meaning_vi": "Tuyên truyền"
+        },
+        "3": {
+          "meaning_vi": "lời nói dối"
+        },
+        "4": {
+          "meaning_vi": "nói đùa"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q10",
+        "vocab-day-2/vocab-day-2-075",
+        "vocab-day-2-quiz/vocab-day-2-q-116",
+        "mondai3-vocab-p2/mondai3-p2-q017"
+      ]
+    },
+    "final-review-q-2018-T07-16": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tưởng tượng"
+        },
+        "2": {
+          "meaning_vi": "Quan sát"
+        },
+        "3": {
+          "meaning_vi": "kỳ vọng"
+        },
+        "4": {
+          "meaning_vi": "xác nhận"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q076",
+        "vocab-day-2/vocab-day-2-032",
+        "mondai3-vocab-p2/mondai3-p2-q096",
+        "gan-nghia-hq-p2/ganhq-p2-q035"
+      ]
+    },
+    "final-review-q-2018-T07-24": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Rõ ràng; dứt khoát. ※ Thường đi với 言う・見える・聞こえる・分かる."
+        },
+        "2": {
+          "meaning_vi": "chắc chắn"
+        },
+        "3": {
+          "meaning_vi": "ngủ say, ngủ ngon lạch cạch, cộp cộp (tiếng vật cứng vaN3 chạm, tiếng bánh xe lăn...); khanh khách (tiếng cười);"
+        },
+        "4": {
+          "meaning_vi": "y hệt, y đúc (khi này そっくり là tính từ đuôi な, VD: 父にそっくりな顔) khẽ khàng (không gây ra tiếng động); lén lút, bí mật (làm gì đó không cho người khác biết); để mặc, để yên (không làm phiền ai đó)"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-096",
+        "mondai3-vocab-p2/mondai3-p2-q077",
+        "adverbs/adverb-ぐっすり",
+        "adverbs/adverb-そっくり"
+      ]
+    },
+    "final-review-q-2019-T07-15": {
+      "choices": {
+        "1": {
+          "meaning_vi": "start"
+        },
+        "2": {
+          "meaning_vi": "signature, sign"
+        },
+        "3": {
+          "meaning_vi": "gõ cửa"
+        },
+        "4": {
+          "meaning_vi": "cut"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-058",
+        "vocab-day-2-quiz/vocab-day-2-q-045",
+        "mondai3-vocab-p2/mondai3-p2-q019",
+        "vocab-day-2-quiz/vocab-day-2-q-043"
+      ]
+    },
+    "final-review-q-2019-T07-17": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cảm tưởng"
+        },
+        "2": {
+          "meaning_vi": "phàn nàn, kêu ca"
+        },
+        "3": {
+          "meaning_vi": "ý kiến"
+        },
+        "4": {
+          "meaning_vi": "nói đùa"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-386",
+        "mondai3-vocab-p2/mondai3-p2-q011",
+        "synonym-day-3-quiz/synonym-day-3-q-119",
+        "mondai3-vocab-p2/mondai3-p2-q017"
+      ]
+    },
+    "final-review-q-2019-T12-27": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hành lang"
+        },
+        "2": {
+          "meaning_vi": "phòng khách"
+        },
+        "3": {
+          "meaning_vi": "lối vào"
+        },
+        "4": {
+          "meaning_vi": "bếp"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0233",
+        "speed-master-n3/speed-0227",
+        "synonym-day-3-quiz/synonym-day-3-q-057",
+        "speed-master-n3/speed-0230"
+      ]
+    },
+    "final-review-q-2020-T12-22": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cạnh tranh"
+        },
+        "2": {
+          "meaning_vi": "Lựa chọn"
+        },
+        "3": {
+          "meaning_vi": "Phân biệt"
+        },
+        "4": {
+          "meaning_vi": "so sánh"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-067",
+        "vocab-day-2/vocab-day-2-224",
+        "vocab-day-2/vocab-day-2-069",
+        "mondai3-vocab-p1/mondai3-p1-q47"
+      ]
+    },
+    "final-review-q-2021-T07-13": {
+      "choices": {
+        "3": {
+          "meaning_vi": "sai dạng · 階: tầng, bậc"
+        },
+        "4": {
+          "meaning_vi": "xếp chồng"
+        },
+        "1": {
+          "meaning_vi": "chuỗi Kanji ghép sai, không phải cách viết かさねて"
+        },
+        "2": {
+          "meaning_vi": "chuỗi Kanji ghép sai, không phải cách viết かさねて"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-088",
+        "linguistic_translation"
+      ]
+    },
+    "final-review-q-2021-T07-18": {
+      "choices": {
+        "1": {
+          "meaning_vi": "start"
+        },
+        "2": {
+          "meaning_vi": "set, cài đặt"
+        },
+        "3": {
+          "meaning_vi": "stop"
+        },
+        "4": {
+          "meaning_vi": "mark"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-058",
+        "mondai3-vocab-p1/mondai3-p1-q24",
+        "vocab-day-2-quiz/vocab-day-2-q-049"
+      ]
+    },
+    "final-review-q-2021-T07-20": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tài nguyên"
+        },
+        "2": {
+          "meaning_vi": "nguyên liệu"
+        },
+        "3": {
+          "meaning_vi": "Linh kiện"
+        },
+        "4": {
+          "meaning_vi": "Nguyên nhân"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q063",
+        "mondai3-vocab-p2/mondai3-p2-q054",
+        "vocab-day-2/vocab-day-2-110",
+        "vocab-day-2/vocab-day-2-016"
+      ]
+    },
+    "final-review-q-2021-T07-38": {
+      "choices": {
+        "3": {
+          "meaning_vi": "lấy"
+        },
+        "1": {
+          "meaning_vi": "về; liên quan đến (trong について)"
+        },
+        "2": {
+          "meaning_vi": "do; tùy theo (trong によって)"
+        },
+        "4": {
+          "meaning_vi": "đối với; hướng tới (trong に対して)"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-02",
+        "linguistic_translation"
+      ]
+    },
+    "final-review-q-2021-T12-12": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sai dạng · → 借りる: mượn"
+        },
+        "2": {
+          "meaning_vi": "sai dạng · → 替える: thay, đổi"
+        },
+        "3": {
+          "meaning_vi": "gửi tiền"
+        },
+        "4": {
+          "meaning_vi": "sai dạng · → 貯める: tích lũy"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-173"
+      ]
+    },
+    "final-review-q-2021-T12-37": {
+      "choices": {
+        "1": {
+          "meaning_vi": "suốt"
+        },
+        "2": {
+          "meaning_vi": "sắp sửa"
+        },
+        "3": {
+          "meaning_vi": "dần dần"
+        },
+        "4": {
+          "meaning_vi": "Cuối cùng, rốt cuộc"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-124",
+        "synonyms/synonym-q-17",
+        "gan-nghia-hq-p1/ganhq-p1-q081",
+        "so-tay-pho-tu/sotaypt-018"
+      ]
+    },
+    "final-review-q-2023-T07-12": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sai dạng · → 確か: chắc chắn"
+        },
+        "2": {
+          "meaning_vi": "sai dạng · → 要る: cần"
+        },
+        "3": {
+          "meaning_vi": "nhất định"
+        },
+        "4": {
+          "meaning_vi": "sai dạng · → 直ぐ: ngay"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-010",
+        "synonym-day-3-quiz/synonym-day-3-q-081"
+      ]
+    },
+    "final-review-q-2023-T07-14": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sai chữ · 楽 là nhạc"
+        },
+        "2": {
+          "meaning_vi": "sai chữ · 曲 là khúc nhạc"
+        },
+        "3": {
+          "meaning_vi": "bản nhạc"
+        },
+        "4": {
+          "meaning_vi": "hiệu thuốc"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-161",
+        "speed-master-n3/speed-0245"
+      ]
+    },
+    "final-review-q-2023-T07-16": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phiền hà"
+        },
+        "2": {
+          "meaning_vi": "Lôi thôi, cẩu thả"
+        },
+        "3": {
+          "meaning_vi": "am hiểu, chi tiết"
+        },
+        "4": {
+          "meaning_vi": "đáng ghét"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q63",
+        "vocab-day-2/vocab-day-2-046",
+        "vocab-day-2-quiz/vocab-day-2-q-178",
+        "vocab-day-2-quiz/vocab-day-2-q-140"
+      ]
+    },
+    "final-review-q-2023-T07-17": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nấc cụt"
+        },
+        "2": {
+          "meaning_vi": "Hắt hơi"
+        },
+        "3": {
+          "meaning_vi": "Ho"
+        },
+        "4": {
+          "meaning_vi": "ngáp ngủ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-125",
+        "vocab-day-2/vocab-day-2-121",
+        "vocab-day-2/vocab-day-2-128",
+        "mondai3-vocab-p1/mondai3-p1-q02"
+      ]
+    },
+    "final-review-q-2023-T12-11": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chi tiết"
+        },
+        "2": {
+          "meaning_vi": "sai dạng · 角: góc"
+        },
+        "4": {
+          "meaning_vi": "sai dạng · → 丸く: tròn"
+        },
+        "3": {
+          "meaning_vi": "dạng viết sai của từ được hỏi, không phải こまかく"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-040",
+        "kanji-day-1-quiz/kanji-day-1-q-067",
+        "linguistic_translation"
+      ]
+    },
+    "final-review-q-2024-T07-17": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chịu đựng"
+        },
+        "2": {
+          "meaning_vi": "Ngại ngùng, khách sáo"
+        },
+        "3": {
+          "meaning_vi": "chuẩn bị"
+        },
+        "4": {
+          "meaning_vi": "tự kiểm điểm; suy ngẫm về lỗi"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q083",
+        "vocab-day-2/vocab-day-2-526",
+        "gan-nghia-hq-p2/ganhq-p2-q022",
+        "linguistic_translation"
+      ]
+    },
+    "final-review-q-2025-T07-18": {
+      "choices": {
+        "1": {
+          "meaning_vi": "dở, tồi tệ"
+        },
+        "2": {
+          "meaning_vi": "tiếc nuối, cay cú"
+        },
+        "3": {
+          "meaning_vi": "lỏng lẻo"
+        },
+        "4": {
+          "meaning_vi": "gian xảo"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-166",
+        "gan-nghia-hq-p2/ganhq-p2-q026"
+      ]
+    },
+    "final-review-q-2025-T07-24": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Dây đai, thắt lưng kimono"
+        },
+        "2": {
+          "meaning_vi": "Đường kẻ, tuyến"
+        },
+        "3": {
+          "meaning_vi": "xếp hàng dài"
+        },
+        "4": {
+          "meaning_vi": "tường"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-162",
+        "vocab-day-2/vocab-day-2-209",
+        "mondai3-vocab-p1/mondai3-p1-q27",
+        "speed-master-n3/speed-0235"
+      ]
+    },
+    "final-review-q-2025-T07-29": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã trôi qua"
+        },
+        "2": {
+          "meaning_vi": "đã chờ"
+        },
+        "3": {
+          "meaning_vi": "đã tiếp tục"
+        },
+        "4": {
+          "meaning_vi": "đã nghỉ"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-009"
+      ]
+    },
+    "final-review-q-2025-T12-18": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cảm tưởng"
+        },
+        "2": {
+          "meaning_vi": "phàn nàn, kêu ca"
+        },
+        "3": {
+          "meaning_vi": "nói đùa"
+        },
+        "4": {
+          "meaning_vi": "tự hào"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-386",
+        "mondai3-vocab-p2/mondai3-p2-q011",
+        "mondai3-vocab-p2/mondai3-p2-q017",
+        "mondai3-vocab-p2/mondai3-p2-q064"
+      ]
+    },
+    "final-review-q-2026-T07-12": {
+      "choices": {
+        "1": {
+          "meaning_vi": "gói, bọc"
+        },
+        "2": {
+          "meaning_vi": "mang, vận chuyển"
+        },
+        "3": {
+          "meaning_vi": "buộc, thắt"
+        },
+        "4": {
+          "meaning_vi": "chọn, lựa"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-020"
+      ]
+    },
+    "final-review-q-2026-T07-17": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tình trạng"
+        },
+        "2": {
+          "meaning_vi": "môi trường, hoàn cảnh"
+        },
+        "3": {
+          "meaning_vi": "Hoàn cảnh"
+        },
+        "4": {
+          "meaning_vi": "sự thuận tiện"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q084",
+        "speed-master-n3/speed-0540",
+        "vocab-day-2/vocab-day-2-055",
+        "synonym-day-3-quiz/synonym-day-3-q-051"
+      ]
+    },
+    "final-review-q-2026-T07-21": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vừa vặn"
+        },
+        "2": {
+          "meaning_vi": "Rõ ràng; dứt khoát. ※ Thường đi với 言う・見える・聞こえる・分かる."
+        },
+        "3": {
+          "meaning_vi": "lơ đễnh, sơ ý, lỡ cuối cùng thì (sự kiện được mong chờN3 いよいよ いよいよ nào đó cũng đến, cũng thành hiện thực); càng lúc càng (tăng) tha thẩn, quanh quẩn (không mục"
+        },
+        "4": {
+          "meaning_vi": "chắc chắn"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q31",
+        "so-tay-pho-tu/sotaypt-096",
+        "adverbs/adverb-うっかり",
+        "mondai3-vocab-p2/mondai3-p2-q077"
+      ]
+    },
+    "final-review-q-2026-T07-28": {
+      "choices": {
+        "1": {
+          "meaning_vi": "màu sắc"
+        },
+        "2": {
+          "meaning_vi": "trọng lượng"
+        },
+        "3": {
+          "meaning_vi": "độ lớn / quy mô"
+        },
+        "4": {
+          "meaning_vi": "hình dạng, dáng vẻ"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-003",
+        "synonyms/synonym-q-20",
+        "speed-master-n3/speed-0365"
+      ]
+    }
+  }
+}

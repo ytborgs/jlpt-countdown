@@ -1,0 +1,1288 @@
+{
+  "schema_version": 1,
+  "set_id": "mock-n3-01",
+  "base_sha256": "cb76a4bf68fc65a9d78d8d71adce1f909e250db0b1eb08acb0c1886a91aaa8e8",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "mock01-m2-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Ghi chép, kỷ lục"
+        },
+        "2": {
+          "meaning_vi": "ghép chữ sai cho きろく; đúng là 記録"
+        },
+        "3": {
+          "meaning_vi": "ghép chữ sai cho きろく; đúng là 記録"
+        },
+        "4": {
+          "meaning_vi": "ghép chữ sai cho きろく; đúng là 記録"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-491",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m2-02": {
+      "choices": {
+        "3": {
+          "meaning_vi": "gặp khó"
+        },
+        "1": {
+          "meaning_vi": "chữ ghép sai cho こまった; đúng là 困った"
+        },
+        "2": {
+          "meaning_vi": "chữ ghép sai cho こまった; đúng là 困った"
+        },
+        "4": {
+          "meaning_vi": "chữ ghép sai cho こまった; đúng là 困った"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-103",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m2-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "quảng cáo"
+        },
+        "2": {
+          "meaning_vi": "ghép chữ sai cho こうこく; đúng là 広告"
+        },
+        "3": {
+          "meaning_vi": "ghép chữ sai cho こうこく; đúng là 広告"
+        },
+        "4": {
+          "meaning_vi": "ghép chữ sai cho こうこく; đúng là 広告"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0270",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m2-04": {
+      "choices": {
+        "2": {
+          "meaning_vi": "hoàn thành"
+        },
+        "1": {
+          "meaning_vi": "ghép chữ sai cho かんせい; đúng là 完成"
+        },
+        "3": {
+          "meaning_vi": "ghép chữ sai cho かんせい; đúng là 完成"
+        },
+        "4": {
+          "meaning_vi": "ghép chữ sai cho かんせい; đúng là 完成"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q37",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m2-05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sai chữ · 祭 là lễ hội"
+        },
+        "3": {
+          "meaning_vi": "Quan sát"
+        },
+        "2": {
+          "meaning_vi": "ghép chữ sai cho かんさつ; đúng là 観察"
+        },
+        "4": {
+          "meaning_vi": "ghép chữ sai cho かんさつ; đúng là 観察"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-149",
+        "vocab-day-2/vocab-day-2-032",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m2-06": {
+      "choices": {
+        "2": {
+          "meaning_vi": "giá cả"
+        },
+        "1": {
+          "meaning_vi": "ghép chữ sai cho ねだん; đúng là 値段"
+        },
+        "3": {
+          "meaning_vi": "ghép chữ sai cho ねだん; đúng là 値段"
+        },
+        "4": {
+          "meaning_vi": "ghép chữ sai cho ねだん; đúng là 値段"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0298",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m3-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lơ đễnh, sơ ý, lỡ cuối cùng thì (sự kiện được mong chờN3 いよいよ いよいよ nào đó cũng đến, cũng thành hiện thực); càng lúc càng (tăng) tha thẩn, quanh quẩn (không mục"
+        },
+        "2": {
+          "meaning_vi": "loạng choạng"
+        },
+        "3": {
+          "meaning_vi": "ngủ say, ngủ ngon lạch cạch, cộp cộp (tiếng vật cứng vaN3 chạm, tiếng bánh xe lăn...); khanh khách (tiếng cười);"
+        },
+        "4": {
+          "meaning_vi": "chắc chắn"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-うっかり",
+        "mondai3-vocab-p2/mondai3-p2-q092",
+        "adverbs/adverb-ぐっすり",
+        "mondai3-vocab-p2/mondai3-p2-q077"
+      ]
+    },
+    "mock01-m3-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "y hệt, y đúc (khi này そっくり là tính từ đuôi な, VD: 父にそっくりな顔) khẽ khàng (không gây ra tiếng động); lén lút, bí mật (làm gì đó không cho người khác biết); để mặc, để yên (không làm phiền ai đó)"
+        },
+        "2": {
+          "meaning_vi": "rải rác, rời rạc, tản mát"
+        },
+        "3": {
+          "meaning_vi": "vừa vặn"
+        },
+        "4": {
+          "meaning_vi": "疲れてぐったりする：kiệt sức lực do mệt"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-そっくり",
+        "adverbs/adverb-ばらばら",
+        "mondai3-vocab-p1/mondai3-p1-q31",
+        "pho-tu-duoi-ri/photuri-004"
+      ]
+    },
+    "mock01-m3-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cuối cùng cũng"
+        },
+        "2": {
+          "meaning_vi": "ngay lập tức"
+        },
+        "3": {
+          "meaning_vi": "Cố gắng… càng… càng tốt."
+        },
+        "4": {
+          "meaning_vi": "ngay lập tức"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-015",
+        "mondai3-vocab-p2/mondai3-p2-q027",
+        "so-tay-pho-tu/sotaypt-143",
+        "synonyms/synonym-q-05"
+      ]
+    },
+    "mock01-m3-04": {
+      "choices": {
+        "2": {
+          "meaning_vi": "thật, cũng đạt được, cũng dần có chuyển biến tốt; khác やっと ở chỗ sẽ nhấn mạnh vào quá trình)"
+        },
+        "3": {
+          "meaning_vi": "Cố gắng… càng… càng tốt."
+        },
+        "4": {
+          "meaning_vi": "ngay lập tức"
+        },
+        "1": {
+          "meaning_vi": "hiếm khi (đi với phủ định)"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-ようやく",
+        "so-tay-pho-tu/sotaypt-143",
+        "mondai3-vocab-p2/mondai3-p2-q027",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m3-05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lưu loát, trôi chảyN3 (thở) phào;"
+        },
+        "2": {
+          "meaning_vi": "vắng tanh"
+        },
+        "3": {
+          "meaning_vi": "rải rác, rời rạc, tản mát"
+        },
+        "4": {
+          "meaning_vi": "loạng choạng"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-ぺらぺら",
+        "mondai3-vocab-p1/mondai3-p1-q39",
+        "adverbs/adverb-ばらばら",
+        "mondai3-vocab-p2/mondai3-p2-q092"
+      ]
+    },
+    "mock01-m3-06": {
+      "choices": {
+        "1": {
+          "meaning_vi": "y hệt, y đúc (khi này そっくり là tính từ đuôi な, VD: 父にそっくりな顔) khẽ khàng (không gây ra tiếng động); lén lút, bí mật (làm gì đó không cho người khác biết); để mặc, để yên (không làm phiền ai đó)"
+        },
+        "2": {
+          "meaning_vi": "vừa vặn"
+        },
+        "3": {
+          "meaning_vi": "chắc chắn"
+        },
+        "4": {
+          "meaning_vi": "lơ đễnh, sơ ý, lỡ cuối cùng thì (sự kiện được mong chờN3 いよいよ いよいよ nào đó cũng đến, cũng thành hiện thực); càng lúc càng (tăng) tha thẩn, quanh quẩn (không mục"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-そっくり",
+        "mondai3-vocab-p1/mondai3-p1-q31",
+        "mondai3-vocab-p2/mondai3-p2-q077",
+        "adverbs/adverb-うっかり"
+      ]
+    },
+    "mock01-m3-07": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hồi hộp, thình thịch khoan nói đến...; dù sao đi nữa (giống とにかく) dù... thế nào đi nữa, dù... đến mức nào (đi với mẫu câu nhượng bộ như ても...); biết bao (đi với mẫu câu thể hiện cảm xúc, tâm trạng như ことか) như là (nêu ví dụ); など などN3 mấy thứ như (thể hiện sự coi nhẹ không ưa); cái thứ như (thể hiện sự khiêm tốn VD: 私など ➔ thứ như tôi, kẻ như tôi) càng... càng tốt (cố gắng trong khả năng có thể) có gì đó (biến âm của なにか VD: なんか文句があるか。➔ Có gì đó không vừa lòng à?);"
+        },
+        "2": {
+          "meaning_vi": "ngủ say, ngủ ngon lạch cạch, cộp cộp (tiếng vật cứng vaN3 chạm, tiếng bánh xe lăn...); khanh khách (tiếng cười);"
+        },
+        "3": {
+          "meaning_vi": "rải rác, rời rạc, tản mát"
+        },
+        "4": {
+          "meaning_vi": "Rõ ràng; dứt khoát. ※ Thường đi với 言う・見える・聞こえる・分かる."
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-どきどき",
+        "adverbs/adverb-ぐっすり",
+        "adverbs/adverb-ばらばら",
+        "so-tay-pho-tu/sotaypt-096"
+      ]
+    },
+    "mock01-m3-08": {
+      "choices": {
+        "1": {
+          "meaning_vi": "kỳ vọng"
+        },
+        "2": {
+          "meaning_vi": "kỳ vọng, mong muốn"
+        },
+        "3": {
+          "meaning_vi": "tưởng tượng"
+        },
+        "4": {
+          "meaning_vi": "Hiểu và đồng tình"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q096",
+        "mondai3-vocab-p2/mondai3-p2-q059",
+        "mondai3-vocab-p2/mondai3-p2-q076",
+        "vocab-day-2/vocab-day-2-205"
+      ]
+    },
+    "mock01-m3-09": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tự động"
+        },
+        "3": {
+          "meaning_vi": "Phổ biến"
+        },
+        "4": {
+          "meaning_vi": "tích cực"
+        },
+        "2": {
+          "meaning_vi": "lý tưởng"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q045",
+        "kanji-day-1-list/kanji-day-1-list-002",
+        "mondai3-vocab-p2/mondai3-p2-q053",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m3-10": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ngân sách dự toán"
+        },
+        "3": {
+          "meaning_vi": "tài nguyên"
+        },
+        "4": {
+          "meaning_vi": "bằng cấp"
+        },
+        "2": {
+          "meaning_vi": "dụng cụ"
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m1-q18",
+        "mondai3-vocab-p2/mondai3-p2-q063",
+        "speed-master-n3/speed-0841",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m3-11": {
+      "choices": {
+        "1": {
+          "meaning_vi": "kiểm tra"
+        },
+        "2": {
+          "meaning_vi": "sắp xếp"
+        },
+        "3": {
+          "meaning_vi": "Sửa chữa"
+        },
+        "4": {
+          "meaning_vi": "Quan sát"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q53",
+        "mondai3-vocab-p2/mondai3-p2-q078",
+        "vocab-day-2/vocab-day-2-302",
+        "vocab-day-2/vocab-day-2-032"
+      ]
+    },
+    "mock01-m4-01": {
+      "choices": {
+        "3": {
+          "meaning_vi": "gặp khó"
+        },
+        "4": {
+          "meaning_vi": "mệt"
+        },
+        "1": {
+          "meaning_vi": "đã lạc; đã phân vân"
+        },
+        "2": {
+          "meaning_vi": "đã nổi giận"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-103",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m4-02": {
+      "choices": {
+        "3": {
+          "meaning_vi": "dễ nổi giận"
+        },
+        "1": {
+          "meaning_vi": "dễ khóc"
+        },
+        "4": {
+          "meaning_vi": "dễ cười"
+        },
+        "2": {
+          "meaning_vi": "quên ngay"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-037",
+        "quiz-summary/gan-nghia-hq-p1/ganhq-p1-q079",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m4-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã nhớ / nắm được"
+        },
+        "2": {
+          "meaning_vi": "đã kiểm tra"
+        },
+        "3": {
+          "meaning_vi": "đã viết"
+        },
+        "4": {
+          "meaning_vi": "đã đọc"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-10",
+        "synonym-day-3-quiz/synonym-day-3-q-061",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m4-04": {
+      "choices": {
+        "3": {
+          "meaning_vi": "một lát trước"
+        },
+        "4": {
+          "meaning_vi": "ngày mai"
+        },
+        "1": {
+          "meaning_vi": "hôm qua"
+        },
+        "2": {
+          "meaning_vi": "một lát sau"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-111",
+        "vocab-day-2-quiz/vocab-day-2-q-160",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m4-05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "độ lớn / quy mô"
+        },
+        "3": {
+          "meaning_vi": "màu sắc"
+        },
+        "4": {
+          "meaning_vi": "giá cả"
+        },
+        "2": {
+          "meaning_vi": "chiều dài"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-20",
+        "synonym-day-3-quiz/synonym-day-3-q-003",
+        "speed-master-n3/speed-0298",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-01": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Tuy nhiên/ mặc dù vậy"
+        },
+        "4": {
+          "meaning_vi": "từng / mỗi"
+        },
+        "3": {
+          "meaning_vi": "đến mức"
+        },
+        "1": {
+          "meaning_vi": "mỗi; cứ mỗi"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-でも",
+        "usage-quiz/usage-q-14",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-49",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-04": {
+      "choices": {
+        "2": {
+          "meaning_vi": "nâng lên"
+        },
+        "1": {
+          "meaning_vi": "thử"
+        },
+        "3": {
+          "meaning_vi": "làm giúp tôi"
+        },
+        "4": {
+          "meaning_vi": "làm sẵn"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-156",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-08"
+      ]
+    },
+    "mock01-g1-08": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sau đó"
+        },
+        "4": {
+          "meaning_vi": "trong khi còn"
+        },
+        "2": {
+          "meaning_vi": "đúng lúc; vào lúc"
+        },
+        "3": {
+          "meaning_vi": "trong khi; vừa… vừa"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-048",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-19",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-09": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Thế mà / mặc dù… nhưng"
+        },
+        "3": {
+          "meaning_vi": "Nhờ có…"
+        },
+        "1": {
+          "meaning_vi": "vì (kết quả xấu)"
+        },
+        "4": {
+          "meaning_vi": "chỉ vì (hậu quả xấu)"
+        }
+      },
+      "source_refs": [
+        "grammar-15-mau/grammar-15-mau-08",
+        "grammar-15-mau/grammar-15-mau-15",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-20",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-49"
+      ]
+    },
+    "mock01-g2-01": {
+      "choices": {
+        "3": {
+          "meaning_vi": "trò chơi"
+        },
+        "1": {
+          "meaning_vi": "vừa mới; chỉ"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q032",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-19"
+      ],
+      "stem_gloss_vi": "Dù kỳ thi sắp đến, em tôi chẳng học mà chỉ chơi game."
+    },
+    "mock01-g2-02": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Anh Tanaka không chỉ nói được tiếng Nhật mà còn nói được cả tiếng Trung."
+    },
+    "mock01-g2-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nhờ có…"
+        },
+        "2": {
+          "meaning_vi": "đã nhận"
+        },
+        "4": {
+          "meaning_vi": "chỉ cho"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "grammar-15-mau/grammar-15-mau-15",
+        "synonyms/synonym-q-10",
+        "synonym-day-3-quiz/synonym-day-3-q-027"
+      ],
+      "stem_gloss_vi": "Nhờ được anh Yamada chỉ cho mà tôi đã giải được bài toán."
+    },
+    "mock01-g2-04": {
+      "choices": {},
+      "source_refs": [
+        "same_item/completed_vi"
+      ],
+      "stem_gloss_vi": "Đúng là học từ nhỏ có khác, cô ấy chơi piano rất giỏi."
+    },
+    "mock01-g2-05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "một mình"
+        }
+      },
+      "source_refs": [
+        "same_item/completed_vi",
+        "synonym-day-3-quiz/synonym-day-3-q-071"
+      ],
+      "stem_gloss_vi": "Con đường này đến tối thì tối om, đi một mình rất nguy hiểm."
+    },
+    "mock01-g3-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì vậy, do vậy (dùng khi nói)"
+        },
+        "2": {
+          "meaning_vi": "Nói cách khác…/Tóm lại có nghĩa là=>văn nói dùng nghĩa rộng nhất"
+        },
+        "3": {
+          "meaning_vi": "ví dụ"
+        },
+        "4": {
+          "meaning_vi": "thay vào đó; bù lại"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-だから",
+        "connectors/connector-つまり",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-02",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g3-01-q3": {
+      "choices": {
+        "2": {
+          "meaning_vi": "xác nhận"
+        },
+        "1": {
+          "meaning_vi": "không kiểm tra/xác nhận"
+        },
+        "3": {
+          "meaning_vi": "kiểm tra/xác nhận rồi; dạng nối"
+        },
+        "4": {
+          "meaning_vi": "đã kiểm tra/xác nhận"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0940",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g3-01-q4": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Nếu thế/ nếu vậy thì…"
+        },
+        "2": {
+          "meaning_vi": "À này/ mà này/ nhân đây"
+        },
+        "3": {
+          "meaning_vi": "Tuy nhiên"
+        },
+        "4": {
+          "meaning_vi": "ngay cả bây giờ; đến nay vẫn"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-それなら",
+        "connectors/connector-ところで",
+        "connectors/connector-しかし",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-03": {
+      "choices": {
+        "3": {
+          "meaning_vi": "để sẵn"
+        },
+        "1": {
+          "meaning_vi": "người trên đã cho/làm giúp tôi (kính ngữ)"
+        },
+        "2": {
+          "meaning_vi": "đã cho/làm giúp người trên (khiêm nhường)"
+        },
+        "4": {
+          "meaning_vi": "đã nhận/được giúp từ người trên (khiêm nhường)"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-04",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-05": {
+      "choices": {
+        "3": {
+          "meaning_vi": "nghe nói"
+        },
+        "1": {
+          "meaning_vi": "việc; lời khuyên nên làm tùy cấu trúc"
+        },
+        "2": {
+          "meaning_vi": "lẽ thường; hồi tưởng tùy cấu trúc"
+        },
+        "4": {
+          "meaning_vi": "nên; phải"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-25",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-06": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đến mức"
+        },
+        "2": {
+          "meaning_vi": "chỉ"
+        },
+        "3": {
+          "meaning_vi": "khoảng; đến mức"
+        },
+        "4": {
+          "meaning_vi": "đến; ngay cả"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-49",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-07": {
+      "choices": {
+        "2": {
+          "meaning_vi": "quyết định việc"
+        },
+        "3": {
+          "meaning_vi": "nhằm mục đích"
+        },
+        "4": {
+          "meaning_vi": "đúng lúc"
+        },
+        "1": {
+          "meaning_vi": "như; dạng bổ nghĩa danh từ"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-16",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-29",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-10": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đối với; xét từ lập trường"
+        },
+        "2": {
+          "meaning_vi": "hướng tới; đối với"
+        },
+        "3": {
+          "meaning_vi": "bởi (tác nhân)"
+        },
+        "4": {
+          "meaning_vi": "về"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-17",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-22"
+      ]
+    },
+    "mock01-g1-11": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đối với; xét từ lập trường"
+        },
+        "2": {
+          "meaning_vi": "so với"
+        },
+        "3": {
+          "meaning_vi": "tại (trang trọng)"
+        },
+        "4": {
+          "meaning_vi": "bởi (tác nhân)"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-17",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-24",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-22"
+      ]
+    },
+    "mock01-g1-12": {
+      "choices": {
+        "1": {
+          "meaning_vi": "có vẻ"
+        },
+        "2": {
+          "meaning_vi": "biểu lộ cảm giác của người khác"
+        },
+        "3": {
+          "meaning_vi": "vẻ như; trạng thái biểu lộ (dạng nối)"
+        },
+        "4": {
+          "meaning_vi": "có vẻ; đúng phong cách (dạng nối)"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-21",
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g1-13": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đối với; xét từ lập trường"
+        },
+        "2": {
+          "meaning_vi": "bởi (tác nhân)"
+        },
+        "3": {
+          "meaning_vi": "với tư cách"
+        },
+        "4": {
+          "meaning_vi": "về"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-17",
+        "quiz-summary/grammar-day-4-quiz/grammar-day-4-q-22"
+      ]
+    },
+    "mock01-g1-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã cho/làm giúp người trên (khiêm nhường)"
+        },
+        "2": {
+          "meaning_vi": "người trên đã cho/làm giúp tôi (kính ngữ)"
+        },
+        "3": {
+          "meaning_vi": "đã cho/làm giúp người khác"
+        },
+        "4": {
+          "meaning_vi": "đã nhận/được giúp từ người trên (khiêm nhường)"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-g3-01-q2": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mỗi"
+        },
+        "2": {
+          "meaning_vi": "cái/người đó; ấy"
+        },
+        "3": {
+          "meaning_vi": "khác"
+        },
+        "4": {
+          "meaning_vi": "cái nào; người nào"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r7-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "6.000 yên"
+        },
+        "2": {
+          "meaning_vi": "5.000 yên"
+        },
+        "3": {
+          "meaning_vi": "5.200 yên"
+        },
+        "4": {
+          "meaning_vi": "6.200 yên"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r7-01-q2": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lớp A"
+        },
+        "2": {
+          "meaning_vi": "lớp B"
+        },
+        "3": {
+          "meaning_vi": "lớp C"
+        },
+        "4": {
+          "meaning_vi": "lớp D"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m5-01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Máy tính mới “phát sinh” tại cửa hàng hôm qua (sai ý ra mắt/bày bán)."
+        },
+        "2": {
+          "meaning_vi": "Tôi “làm phát sinh” trứng và đường để làm bánh (sai ý trộn)."
+        },
+        "3": {
+          "meaning_vi": "Tháng trước xảy ra hỏa hoạn lớn ở thị trấn này."
+        },
+        "4": {
+          "meaning_vi": "Mỗi sáng tôi “phát sinh khỏi nhà” lúc sáu giờ đi làm (sai ý xuất phát)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m5-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "“Giới hạn tâm trạng” anh ấy kém nên dễ giận (dùng sai)."
+        },
+        "2": {
+          "meaning_vi": "Đường này giới hạn tốc độ ở mức 40 km/giờ."
+        },
+        "3": {
+          "meaning_vi": "Tôi mua “giới hạn” cho chuyến đi ở quầy ga (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Nóng mất “giới hạn” nên ngủ cả ngày (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m5-03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Đường này đến ga “thân thiết” nên đi bộ được (sai ý gần)."
+        },
+        "2": {
+          "meaning_vi": "Cách dùng máy ảnh “thân thiết” nên ai cũng dùng được (sai ý đơn giản)."
+        },
+        "3": {
+          "meaning_vi": "Anh ấy là bạn thân từ thời thơ ấu."
+        },
+        "4": {
+          "meaning_vi": "Tàu đông khiến tôi có cảm giác “thân thiết” (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m5-04": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Số trẻ em giảm mỗi năm."
+        },
+        "2": {
+          "meaning_vi": "Cửa hàng “giảm về lượng” giá món ăn từ tháng này (sai kết hợp; dùng 値下げ)."
+        },
+        "3": {
+          "meaning_vi": "Trước thi tôi nhờ bạn “giảm” vở (dùng sai)."
+        },
+        "4": {
+          "meaning_vi": "Mỗi sáng tôi “giảm” vận động ở công viên (không hợp cách dùng trong bài)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-m5-05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tôi lưu trú khoảng một tuần ở New York để công tác."
+        },
+        "2": {
+          "meaning_vi": "Vì mưa nên tàu “lưu trú” (sai ý ngừng chạy)."
+        },
+        "3": {
+          "meaning_vi": "Hành lý nặng nên không “lưu trú” đến ga được (sai ý mang)."
+        },
+        "4": {
+          "meaning_vi": "Bệnh cảm “lưu trú” từ hôm qua (dùng sai)."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r4-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giờ họp đã thay đổi"
+        },
+        "2": {
+          "meaning_vi": "mong người nhận in và mang tài liệu đến"
+        },
+        "3": {
+          "meaning_vi": "gửi lại vì tài liệu thiếu trang cuối"
+        },
+        "4": {
+          "meaning_vi": "họp chuyển từ thứ Tư sang thứ Năm"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r4-02-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đem rác ra sáng thứ Hai"
+        },
+        "2": {
+          "meaning_vi": "đem rác ra từ tối hôm trước"
+        },
+        "3": {
+          "meaning_vi": "đem rác ra lúc bảy giờ sáng thứ Năm"
+        },
+        "4": {
+          "meaning_vi": "sử dụng điểm tập kết rác"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r4-03-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Quyết định dựa vào bìa đẹp hay không."
+        },
+        "2": {
+          "meaning_vi": "Nhờ bạn chọn giúp."
+        },
+        "3": {
+          "meaning_vi": "Chỉ dựa vào tiêu đề để chọn."
+        },
+        "4": {
+          "meaning_vi": "Đọc trang đầu rồi quyết định."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r4-04-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Chờ mẹ về rồi cùng ăn tối."
+        },
+        "2": {
+          "meaning_vi": "Tắm xong rồi đi đón mẹ lúc mười giờ."
+        },
+        "3": {
+          "meaning_vi": "Cho cà ri vào tủ lạnh."
+        },
+        "4": {
+          "meaning_vi": "Hâm cà ri rồi ăn trước."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r5-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Luôn tốt cho môi trường hơn túi cửa hàng nên cần mua nhiều."
+        },
+        "2": {
+          "meaning_vi": "Dùng một chiếc lâu dài thì sẽ thân thiện môi trường."
+        },
+        "3": {
+          "meaning_vi": "Tốn nhiều tài nguyên nên không nên sở hữu."
+        },
+        "4": {
+          "meaning_vi": "Nên chọn mẫu đẹp và mua thay mỗi năm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r5-01-q2": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đi mua sắm không mang túi tái sử dụng"
+        },
+        "2": {
+          "meaning_vi": "đã có mà vẫn mua thêm túi tái sử dụng mới"
+        },
+        "3": {
+          "meaning_vi": "túi cửa hàng bắt đầu thu phí"
+        },
+        "4": {
+          "meaning_vi": "để sẵn túi tái sử dụng trong cặp"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r5-02-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì tiếng Nhật chuẩn dễ nói hơn"
+        },
+        "2": {
+          "meaning_vi": "vì lo bị cười giọng địa phương"
+        },
+        "3": {
+          "meaning_vi": "vì mẹ bảo nói tiếng chuẩn"
+        },
+        "4": {
+          "meaning_vi": "vì muốn dạy bạn tiếng chuẩn"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r5-02-q2": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Bạn nghe giọng địa phương của tôi rồi cười."
+        },
+        "2": {
+          "meaning_vi": "Hiện tôi vẫn chỉ nói tiếng chuẩn."
+        },
+        "3": {
+          "meaning_vi": "Mẹ muốn tôi bỏ giọng địa phương."
+        },
+        "4": {
+          "meaning_vi": "Tôi ngạc nhiên vì bạn khen giọng địa phương."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r5-03-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì chữ trên bưu thiếp rất đẹp"
+        },
+        "2": {
+          "meaning_vi": "vì bưu thiếp ngắn"
+        },
+        "3": {
+          "meaning_vi": "vì bưu thiếp đến sớm hơn dự kiến"
+        },
+        "4": {
+          "meaning_vi": "vì nghĩ bạn đã viết cho mình dù bận"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r5-03-q2": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Tiện hơn email nên sau này sẽ tăng."
+        },
+        "2": {
+          "meaning_vi": "Nếu chữ xấu thì không nên gửi."
+        },
+        "3": {
+          "meaning_vi": "Không nên gửi cho người bận."
+        },
+        "4": {
+          "meaning_vi": "Dành thời gian viết sẽ truyền được tình cảm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r6-01-q1": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì số người tham gia giảm mỗi năm"
+        },
+        "2": {
+          "meaning_vi": "vì học sinh cấp ba nói muốn giúp"
+        },
+        "3": {
+          "meaning_vi": "vì cà ri ở quầy không bán được"
+        },
+        "4": {
+          "meaning_vi": "vì trưởng hội bị bệnh"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r6-01-q2": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì học sinh cấp ba làm tới khuya sẽ nguy hiểm"
+        },
+        "2": {
+          "meaning_vi": "vì chưa biết học sinh cấp ba có chuẩn bị lễ hội được không"
+        },
+        "3": {
+          "meaning_vi": "vì có thể có người từ tỉnh khác đến"
+        },
+        "4": {
+          "meaning_vi": "vì thiếu tiền làm áp phích"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r6-01-q3": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cà ri bán hết lúc ba giờ chiều."
+        },
+        "2": {
+          "meaning_vi": "Số người như mọi năm."
+        },
+        "3": {
+          "meaning_vi": "Không có người ngoài tỉnh đến."
+        },
+        "4": {
+          "meaning_vi": "Trưởng hội có vẻ tiếc nuối."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    },
+    "mock01-r6-01-q4": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Lễ hội không chi nhiều tiền thì không thành công."
+        },
+        "2": {
+          "meaning_vi": "Học sinh cấp ba có sức hơn người lớn."
+        },
+        "3": {
+          "meaning_vi": "Nếu muốn duy trì thì có thể hợp tác bất kể tuổi tác."
+        },
+        "4": {
+          "meaning_vi": "Nên tổ chức lễ hội cho người ngoài tỉnh."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ]
+    }
+  }
+}

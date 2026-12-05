@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "set_id": "synonyms",
+  "base_sha256": "c22758fc488adf619346528647b419ab8bc6ca3b24f0256a28b0444a42d9853d",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "synonym-q-10": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi thử đi thử lại nhiều lần rồi nắm được cách làm việc."
+    },
+    "synonym-q-23": {
+      "choices": {
+        "4": {
+          "meaning_vi": "đáng thương; tội nghiệp"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nhiều chuyện không hay liên tiếp xảy ra, thật tội nghiệp anh ấy."
+    }
+  }
+}
