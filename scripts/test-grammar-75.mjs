@@ -41,6 +41,10 @@ assert.equal(new Set(doc.items.filter(i => i.status === 'extra').map(i => i.exam
 const text = read('study-data/grammar-75-crosscheck.json') + read('grammar-75.js') + read('grammar-75.html');
 assert.ok(!/Vô Diện|Vo Dien|livestream|Trung tâm tiếng Nhật/i.test(text), 'source organisation must not be named');
 assert.ok(!/\/Users\//.test(text));
+const src = read('grammar-75.js');
+assert.ok(!/chưa có bằng chứng thi|Không có dòng tương ứng/.test(src), 'no placeholder text for missing statistics');
+assert.ok(!/href: '\.\/study\.html#grammar-day-4'/.test(src), 'covered items show Day 4 content inline, not a link');
+assert.ok(src.includes('grammar-day-4.json'));
 const prep = read('exam-prep.html');
 assert.ok(prep.includes('href="./grammar-75.html"'));
 assert.ok(prep.indexOf('grammar-day-4-quiz') < prep.indexOf('grammar-75.html'), 'Day 4b follows the Day 4 quiz');

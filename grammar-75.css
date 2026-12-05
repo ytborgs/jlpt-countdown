@@ -10,4 +10,4 @@
 .g75-mean { margin: 4px 0; font-size: 15px; }
 .g75-ex { font-size: 17px; line-height: 2; margin: 6px 0 2px; overflow-wrap: anywhere; }
 .g75-vi, .g75-note, .g75-evi { font-size: 13.5px; line-height: 1.6; color: var(--muted); margin: 2px 0; }
-.g75-link { display: inline-flex; align-items: center; min-height: 40px; color: var(--accent); font-size: 14px; }
+.g75-struc { font-size: 14px; line-height: 1.6; margin: 2px 0; color: var(--text); }
