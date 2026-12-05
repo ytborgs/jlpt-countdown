@@ -6,6 +6,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 const root=new URL('../',import.meta.url), read=p=>fs.readFileSync(new URL(p,root),'utf8'), json=p=>JSON.parse(read(p));
 execFileSync('python3',[new URL('build-quiz-summary-catalog.py',import.meta.url).pathname,'--check'],{stdio:'inherit'});
+execFileSync('python3',[new URL('enrich-quiz-summary-language.py',import.meta.url).pathname,'--check'],{stdio:'inherit'});
 // A small DOM implements real text/ruby/mark operations; no browser dependencies in CI.
 class Node {
   constructor(tag='',text=''){this.localName=tag;this.nodeType=tag==='#text'?3:tag==='#fragment'?11:1;this.childNodes=[];this.parentNode=null;this.dataset={};this.attributes={};this.className='';this._text=text;
