@@ -1,0 +1,80 @@
+/** Read-only entry point: fetch one selected set, no study selections/progress writes. */
+import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage } from './exam-quiz-summary-render.js?v=77';
+const VERSION='77-summary-quiz-1', DATA_VERSION='77', PAGE_SIZE=60;
+const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
+const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
+let catalog, selected, rows=[], facts={}, limit=PAGE_SIZE, requestId=0;
+const localUrl=(path,version=DATA_VERSION)=>{
+  if(typeof path!=='string' || !path.startsWith('./study-data/') || path.includes('..'))throw new Error('Đường dẫn dữ liệu không hợp lệ.');
+  return path+'?v='+version;
+};
+async function fetchJSON(path,version=DATA_VERSION) {
+  const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),20000);
+  try {
+    const response=await fetch(localUrl(path,version),{signal:controller.signal});
+    if(!response.ok)throw new Error('Không tải được dữ liệu (HTTP '+response.status+').');
+    return await response.json();
+  } finally {clearTimeout(timer);}
+}
+function setError(message){errorBox.hidden=false;document.getElementById('qs-error-text').textContent=message;status.textContent='Chưa tải được danh sách.';more.hidden=true;}
+function render(){
+  const matches=rows.filter(row=>matchesSummarySearch(row,search.value));list.replaceChildren();
+  let host=list,lastGroup='';
+  for(const row of matches.slice(0,limit)) {
+    if(row.passage && row.groupId!==lastGroup){host=document.createElement('section');host.className='qs-group';host.append(createSummaryPassage(row));list.append(host);lastGroup=row.groupId;}
+    else if(!row.passage){host=list;lastGroup='';}
+    host.append(createSummaryQuestion(row,{facts}));
+  }
+  const visible=Math.min(matches.length,limit);
+  const note=selected.unkeyed_count ? (selected.keyed_count ? selected.unkeyed_count+' câu chưa có đáp án' : 'Chưa có đáp án') : 'Đáp án hiện sẵn';
+  status.textContent=`Hiện ${visible}/${matches.length} câu${search.value.trim() ? ' phù hợp · Bộ có '+rows.length+' câu' : ''} · ${note}`;
+  if(!matches.length)status.textContent='Không có câu phù hợp.';
+  more.hidden=visible===matches.length;more.textContent='Xem thêm '+Math.min(PAGE_SIZE,matches.length-visible)+' câu';
+}
+const sourceNames={none:'Chưa có key',visual_annotation:'Đánh dấu trong tài liệu',provided_html_annotation:'Đánh dấu trong bản tài liệu',source_printed:'Đáp án in trong tài liệu',official_answer_key:'Key đáp án của tài liệu',ai_compiled:'Câu tự biên soạn, chưa có người duyệt',authored_selfchecked:'Câu mô phỏng, tự kiểm tra'};
+function updateHeader(){
+  document.getElementById('qs-title').textContent=selected.title;
+  document.title=selected.title+' · Danh sách tổng hợp · JLPT N3';
+  const practice=document.getElementById('qs-practice');practice.href=selected.practice_url;practice.hidden=false;
+  const info=document.getElementById('qs-source');info.replaceChildren();
+  for(const text of [`Danh sách tổng hợp · ${selected.count} câu · ${selected.keyed_count} có đáp án · ${selected.unkeyed_count} chưa có đáp án.`,
+    'Chế độ đọc ôn nhanh, không chấm điểm và không thay đổi tiến độ luyện tập.',
+    'Nguồn đáp án: '+selected.answer_sources.map(s=>sourceNames[s] || s).join('; '),
+    'Chỉ hiện cách đọc, Hán Việt, nghĩa và giải thích đã có trong tài liệu. Bài đọc và hội thoại mở riêng khi cần.']){const p=document.createElement('p');p.textContent=text;info.append(p);}
+}
+async function loadSet(id,updateURL=true){
+  const ticket=++requestId;selected=catalog.sets.find(s=>s.id===id);
+  if(!selected){rows=[];list.replaceChildren();document.getElementById('qs-practice').hidden=true;setError('Không tìm thấy bộ câu hỏi. Hãy chọn một bộ trong danh sách.');return;}
+  select.value=id;rows=[];facts={};limit=PAGE_SIZE;search.value='';list.replaceChildren();more.hidden=true;errorBox.hidden=true;
+  status.textContent='Đang tải câu hỏi…';updateHeader();
+  if(updateURL){const url=new URL(location.href);url.searchParams.set('set',id);url.hash='';history.pushState(null,'',url);}
+  try{
+    const doc=await fetchJSON(selected.path);if(ticket!==requestId)return;
+    rows=flattenSummaryDocument(doc);
+    if(rows.length!==selected.count)throw new Error('Danh mục và bộ câu hỏi chưa đồng bộ. Vui lòng tải lại trang.');
+    render();
+    if(selected.facts_path){
+      try{const data=await fetchJSON(selected.facts_path,VERSION);if(ticket===requestId){facts=data.items || {};render();}}
+      catch{if(ticket===requestId)status.textContent+=' · Một số furigana bổ sung chưa tải được.';}
+    }
+  }catch(error){if(ticket===requestId)setError(error.name==='AbortError'?'Kết nối quá lâu. Vui lòng thử lại.':error.message);}
+}
+async function start(){
+  errorBox.hidden=true;
+  try{
+    catalog=await fetchJSON('./study-data/quiz-summary-catalog.json',VERSION);
+    if(!Array.isArray(catalog.sets) || !catalog.sets.length)throw new Error('Danh mục chưa có bộ câu hỏi.');
+    select.replaceChildren();
+    for(const group of catalog.groups){const optgroup=document.createElement('optgroup');optgroup.label=group.title;for(const set of catalog.sets.filter(s=>s.group===group.id)){const option=new Option(set.title+' · '+set.count+' câu',set.id);optgroup.append(option);}select.append(optgroup);}
+    const id=new URL(location.href).searchParams.get('set') || catalog.sets[0].id;await loadSet(id,false);
+  }catch(error){setError(error.name==='AbortError'?'Kết nối quá lâu. Vui lòng thử lại.':error.message);}
+}
+select.addEventListener('change',()=>loadSet(select.value));
+search.addEventListener('input',()=>{limit=PAGE_SIZE;render();});
+more.addEventListener('click',()=>{limit+=PAGE_SIZE;render();});
+document.getElementById('qs-retry').addEventListener('click',()=>catalog?loadSet(select.value,false):start());
+window.addEventListener('popstate',()=>{if(catalog)loadSet(new URL(location.href).searchParams.get('set') || catalog.sets[0].id,false);});
+const header=document.querySelector('.qs-header');
+const measure=()=>document.documentElement.style.setProperty('--qs-header-height',header.offsetHeight+'px');measure();
+if('ResizeObserver' in window)new ResizeObserver(measure).observe(header);
+start();

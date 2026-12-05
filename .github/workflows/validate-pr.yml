@@ -19,6 +19,8 @@ jobs:
         run: node scripts/validate-study-data.mjs
       - name: Syntax-check study modules
         run: |
+          node --check exam-quiz-summary.js
+          node --check exam-quiz-summary-render.js
           node --check study.js
           node --check study-storage.js
           node --check study-session.js
@@ -64,6 +66,8 @@ jobs:
         run: node scripts/test-exam-stats-day-1-3.mjs
       - name: Exam summary view toggle
         run: node scripts/test-exam-summary-view.mjs
+      - name: Read-only quiz summary catalog
+        run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-quiz-summary.mjs
       - name: Public data hygiene
         run: node scripts/test-public-data-hygiene.mjs
 
