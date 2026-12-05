@@ -1,8 +1,8 @@
 /** Read-only quiz summary. Source objects, answer keys and study progress are never mutated. */
-import { createRubyText } from './grammar.js?v=80';
-import { answerKeys } from './study-session.js?v=80';
-import { el, createPracticeStem, createStarStem, sentenceGloss, quickExplanation, learningExplanation, learningReason } from './study-render.js?v=80';
-import { inline } from './mock-render.js?v=80';
+import { createRubyText } from './grammar.js?v=81';
+import { answerKeys } from './study-session.js?v=81';
+import { el, createPracticeStem, createStarStem, sentenceGloss, quickExplanation, learningExplanation, learningReason } from './study-render.js?v=81';
+import { inline } from './mock-render.js?v=81';
 
 export function summaryAnswerKeys(item) {
   if (!Array.isArray(item.accepted_answers)) return answerKeys(item);

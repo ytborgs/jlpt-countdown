@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v109-grammar-75-null-fix';
-const RELEASE = '80';
+const CACHE = 'jlpt-n3-v110-scope-labels';
+const RELEASE = '81';
 const ASSETS = [
   `./study-data/katakana-n3-121.json?v=${RELEASE}`, './exam-quiz-summary.html', `./exam-quiz-summary.js?v=${RELEASE}-summary-quiz-6`,
   `./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-6`, `./exam-quiz-summary.css?v=${RELEASE}-summary-quiz-6`,

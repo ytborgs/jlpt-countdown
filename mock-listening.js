@@ -1,7 +1,7 @@
 /** Luyện nghe mô phỏng — separate from the written mock: audio is synthetic and the structure is simplified.
  *  Audio starts only from a tap on the native player (required by Safari iOS). */
-import { LISTENING_SETS, MONDAI_NAMES, loadState, saveState } from './mock-core.js?v=80';
-import { h, inline } from './mock-render.js?v=80';
+import { LISTENING_SETS, MONDAI_NAMES, loadState, saveState } from './mock-core.js?v=81';
+import { h, inline } from './mock-render.js?v=81';
 
 const V = new URL(import.meta.url).searchParams.get('v');
 const dataUrl = file => `./study-data/mock/${file}${V ? `?v=${V}` : ''}`;
