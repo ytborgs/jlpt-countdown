@@ -101,7 +101,7 @@
   if (!spec) return;
   const version = (document.currentScript?.src.match(/[?&]v=(\d+)/) || [])[1] || '';
   const format = exams => {
-    const parts = (exams || []).map(e => { const m = /^(\d{4})-T(07|12)$/.exec(e); return m ? 'T' + Number(m[2]) + '/' + m[1] : ''; }).filter(Boolean);
+    const parts = [...(exams || [])].sort().reverse().map(e => { const m = /^(\d{4})-T(07|12)$/.exec(e); return m ? 'T' + Number(m[2]) + '/' + m[1] : ''; }).filter(Boolean);
     return parts.length ? 'N3: ' + parts.join(', ') : '';
   };
   fetch('./study-data/exam-sources.json' + (version ? '?v=' + version : '')).then(r => r.ok ? r.json() : Promise.reject()).then(doc => {

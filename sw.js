@@ -1,13 +1,13 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v112-compiled-summary-solutions';
-const RELEASE = '83';
+const CACHE = 'jlpt-n3-v113-exam-order';
+const RELEASE = '84';
 const ASSETS = [
   `./settings.css?v=${RELEASE}-copyright-1`,
   `./study-data/katakana-n3-121.json?v=${RELEASE}`, './exam-quiz-summary.html', `./exam-quiz-summary.js?v=${RELEASE}-summary-quiz-7`,
   `./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-7`, `./exam-quiz-summary.css?v=${RELEASE}-summary-quiz-7`,
   `./exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-7`, `./study-data/quiz-summary-catalog.json?v=${RELEASE}-summary-quiz-7`,
   `./exam-summary-view.css?v=${RELEASE}-summary-4`, `./exam-summary-view.js?v=${RELEASE}-summary-4`,
-  `./exam-review-header.css?v=${RELEASE}-compact-1`, `./exam-review-header.js?v=${RELEASE}-compact-1`,
+  `./exam-order-core.js?v=${RELEASE}`, `./exam-order.js?v=${RELEASE}`, `./exam-review-header.css?v=${RELEASE}-compact-1`, `./exam-review-header.js?v=${RELEASE}-compact-1`,
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',
   './settings.html', './exam-prep.html', './profile.html', './exam-kanji-day-1.html', './exam-kanji-day-1-list.html', './exam-kanji-day-1-list.css', './exam-kanji-day-1-list.js', `./exam-kanji-day-1-list.css?v=${RELEASE}`, `./exam-kanji-day-1-list.js?v=${RELEASE}`, './exam-vocab-day-2.html', `./exam-vocab-day-2.css?v=${RELEASE}-plain-2`, './exam-vocab-day-2.js', './exam-vocab-day-2-quiz.html', './exam-final-review.html', './exam-final-review.css', './exam-final-review.js', `./exam-final-review.css?v=${RELEASE}-tips-9`, `./exam-final-review.js?v=${RELEASE}-sections-3`, './exam-final-review-sync.js', `./exam-final-review-sync.js?v=${RELEASE}`, './exam-prep-list-stats.css', './exam-prep-list-stats.js', `./exam-prep-list-stats.css?v=${RELEASE}`, `./exam-prep-list-stats.js?v=${RELEASE}`, './exam-synonym-day-3.html', `./exam-synonym-day-3.css?v=${RELEASE}-plain-2`, './exam-synonym-day-3.js', './exam-usage-day-3.html', './exam-synonym-day-3-quiz.html', `./settings.css?v=${RELEASE}`, './settings.js',

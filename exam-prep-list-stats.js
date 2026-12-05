@@ -2,6 +2,8 @@
 const releaseMatch = import.meta.url.match(/[?&]v=(\d+)/);
 const DATA_V = releaseMatch?.[1] || '76';
 
+import { formatExamSources } from './exam-order-core.js?v=84';
+
 export const matchesExamFilter = (mode, priority, known) =>
   mode === 'trong-diem' ? priority : mode === 'unknown' ? !known :
   mode === 'known' ? known : true;
@@ -12,14 +14,7 @@ const node = (tag, text, cls) => {
   if (cls) n.className = cls;
   return n;
 };
-/** ["2018-T07","2020-T12"] -> "N3: T7/2018, T12/2020"; '' when empty. */
-export function formatExamSources(exams) {
-  const parts = (Array.isArray(exams) ? exams : []).map(e => {
-    const m = /^(\d{4})-T(07|12)$/.exec(String(e));
-    return m ? 'T' + Number(m[2]) + '/' + m[1] : '';
-  }).filter(Boolean);
-  return parts.length ? 'N3: ' + parts.join(', ') : '';
-}
+export { formatExamSources };
 export function examListStatsText(meta) {
   const lines = [];
   const count = (key, label) => {
@@ -81,7 +76,7 @@ export async function attachExamPrepStats() {
   for (const chip of chips) chip.addEventListener('click', () => {
     active = chip.dataset.filter || 'all';
     apply();
-    const first = entries.find(e => !e.hidden);
+    const first = [...document.querySelectorAll('main .entry[data-item-id]')].find(e => !e.hidden);
     if (first && first.getBoundingClientRect().top < 0) first.scrollIntoView({block:'start'});
   });
   document.addEventListener('change', e => {

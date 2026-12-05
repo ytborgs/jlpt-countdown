@@ -1,5 +1,5 @@
 /** Mock JLPT N3 — DOM rendering shared by the written and listening pages. Text only (no innerHTML). */
-import { MONDAI_NAMES, stemPieces } from './mock-core.js?v=83';
+import { MONDAI_NAMES, stemPieces } from './mock-core.js?v=84';
 
 export function h(tag, attrs, ...kids) {
   const el = document.createElement(tag);

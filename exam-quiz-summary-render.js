@@ -1,8 +1,8 @@
 /** Read-only quiz summary. Source objects, answer keys and study progress are never mutated. */
-import { createRubyText } from './grammar.js?v=83';
-import { answerKeys } from './study-session.js?v=83';
-import { el, createPracticeStem, createStarStem, sentenceGloss, quickExplanation, learningExplanation, learningReason } from './study-render.js?v=83';
-import { inline } from './mock-render.js?v=83';
+import { createRubyText } from './grammar.js?v=84';
+import { answerKeys } from './study-session.js?v=84';
+import { el, createPracticeStem, createStarStem, sentenceGloss, quickExplanation, learningExplanation, learningReason } from './study-render.js?v=84';
+import { inline } from './mock-render.js?v=84';
 
 export function summaryAnswerKeys(item) {
   if (!Array.isArray(item.accepted_answers)) return answerKeys(item);
@@ -22,14 +22,8 @@ export function applySummarySolution(row, supplement) {
 }
 
 /** Preserve source sequence, including nested mock passages and repeated source numbering. */
-/** ["2018-T07","2020-T12"] -> "N3: T7/2018, T12/2020"; '' when nothing is verified. */
-export function formatExamSources(exams) {
-  const parts = (Array.isArray(exams) ? exams : []).map(e => {
-    const m = /^(\d{4})-T(07|12)$/.exec(String(e));
-    return m ? 'T' + Number(m[2]) + '/' + m[1] : '';
-  }).filter(Boolean);
-  return parts.length ? 'N3: ' + parts.join(', ') : '';
-}
+import { formatExamSources, orderIndexes } from './exam-order-core.js?v=84';
+export { formatExamSources, orderIndexes };
 /** "2015-T07#19" -> "2015-T07"; null when malformed. */
 const examRefKey = ref => { const m = /^(20\d\d-T(?:07|12))#\d+$/.exec(String(ref || '')); return m ? m[1] : null; };
 /**
@@ -40,7 +34,7 @@ export function examSourceLine(rows, sources = {}) {
   const refs = new Set();
   for (const { item } of rows) for (const r of Array.isArray(item.exam_refs) ? item.exam_refs : []) { const k = examRefKey(r); if (k) refs.add(k); }
   if (refs.size) {
-    const list = [...refs].sort().map(k => formatExamSources([k]).replace('N3: ', ''));
+    const list = [...refs].sort().reverse().map(k => formatExamSources([k]).replace('N3: ', ''));
     return 'Câu biên soạn, không phải đề gốc; kiến thức tham chiếu từ các kỳ thi JLPT N3 thật: ' + list.join(', ') + '.';
   }
   const hit = rows.filter(({ item }) => formatExamSources(sources[item.id])).length;
@@ -129,6 +123,7 @@ export function createSummaryQuestion(row, options = {}) {
   const keys = summaryDisplayKeys(item), keyed=keys.length>0, solution=item.summary_solution;
   const card = el('article', '', 'qs-question');
   card.id='question-'+(index+1); card.dataset.questionId=item.id || '';
+  if(row.sourceIndex!==undefined)card.dataset.sourceNo=String(row.sourceIndex+1);
   const head=el('div','','qs-question-head');
   head.append(el('span',String(index+1)+'.','qs-number'));
   if (row.label) head.append(el('small',row.label,'qs-label'));

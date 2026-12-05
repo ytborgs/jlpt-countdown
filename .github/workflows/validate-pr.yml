@@ -23,6 +23,8 @@ jobs:
         run: |
           node --check exam-quiz-summary.js
           node --check exam-quiz-summary-render.js
+          node --check exam-order-core.js
+          node --check exam-order.js
           node --check study.js
           node --check study-storage.js
           node --check study-session.js
@@ -73,6 +75,8 @@ jobs:
         run: node scripts/test-exam-summary-view.mjs
       - name: Exam sources test
         run: node scripts/test-exam-sources.mjs
+      - name: Exam order test
+        run: node scripts/test-exam-order.mjs
       - name: Read-only quiz summary catalog
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-quiz-summary.mjs
       - name: Public data hygiene
