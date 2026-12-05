@@ -71,6 +71,8 @@ jobs:
         run: node scripts/test-exam-stats-day-1-3.mjs
       - name: Exam summary view toggle
         run: node scripts/test-exam-summary-view.mjs
+      - name: Exam source line test
+        run: node scripts/test-exam-source-line.mjs
       - name: Read-only quiz summary catalog
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-quiz-summary.mjs
       - name: Public data hygiene

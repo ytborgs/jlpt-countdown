@@ -1,8 +1,8 @@
 /** Read-only quiz summary. Source objects, answer keys and study progress are never mutated. */
-import { createRubyText } from './grammar.js?v=81';
-import { answerKeys } from './study-session.js?v=81';
-import { el, createPracticeStem, createStarStem, sentenceGloss, quickExplanation, learningExplanation, learningReason } from './study-render.js?v=81';
-import { inline } from './mock-render.js?v=81';
+import { createRubyText } from './grammar.js?v=82';
+import { answerKeys } from './study-session.js?v=82';
+import { el, createPracticeStem, createStarStem, sentenceGloss, quickExplanation, learningExplanation, learningReason } from './study-render.js?v=82';
+import { inline } from './mock-render.js?v=82';
 
 export function summaryAnswerKeys(item) {
   if (!Array.isArray(item.accepted_answers)) return answerKeys(item);
@@ -11,6 +11,37 @@ export function summaryAnswerKeys(item) {
 }
 
 /** Preserve source sequence, including nested mock passages and repeated source numbering. */
+/** "N3-07/2018" -> "tháng 7/2018"; only verified exam labels are shown, anything else yields ''. */
+export function examLabelText(label) {
+  const m = /^N3-(0[17]|12)\/(20\d\d)$/.exec(String(label || ''));
+  return m ? 'tháng ' + Number(m[1]) + '/' + m[2] : '';
+}
+/** "2015-T07#19" -> { when: "tháng 7/2015", q: 19 }. */
+export function examRefText(ref) {
+  const m = /^(20\d\d)-T(07|12)#(\d+)$/.exec(String(ref || ''));
+  return m ? { when: 'tháng ' + Number(m[2]) + '/' + m[1], key: m[1] + '-' + m[2] } : null;
+}
+/** One short line naming the real JLPT N3 sittings a set is verifiably drawn from; '' when unknown. */
+export function examSourceLine(rows) {
+  const counts = new Map();
+  let compiled = false;
+  for (const { item } of rows) {
+    const direct = examLabelText(item.exam_label);
+    if (direct) { counts.set(item.exam_label, (counts.get(item.exam_label) || 0) + 1); continue; }
+    const refs = (Array.isArray(item.exam_refs) ? item.exam_refs : []).map(examRefText).filter(Boolean);
+    if (refs.length) { compiled = true; for (const r of refs) counts.set(r.key, (counts.get(r.key) || 0) + 1); }
+  }
+  if (!counts.size) return '';
+  const sorted = [...counts.keys()].map(k => {
+    const m = /^N3-(\d\d)\/(\d{4})$/.exec(k) || /^(\d{4})-(\d\d)$/.exec(k);
+    const [y, mo] = m[0].startsWith('N3') ? [m[2], m[1]] : [m[1], m[2]];
+    return { y: Number(y), mo: Number(mo), n: counts.get(k) };
+  }).sort((x, y) => x.y - y.y || x.mo - y.mo);
+  const list = sorted.map(e => (e.mo === 12 ? '12/' : '7/') + e.y).join(', ');
+  return compiled
+    ? 'Câu biên soạn, không phải đề gốc; kiến thức tham chiếu từ các kỳ thi JLPT N3 thật: ' + list + '.'
+    : 'Câu lấy từ đề JLPT N3 các kỳ: ' + list + '.';
+}
 export function flattenSummaryDocument(doc) {
   if (doc.summary_kind==='vocabulary') return (doc.items || []).map((item,index)=>({item,index,passage:null,groupId:'',label:''}));
   const rows = [];
@@ -23,7 +54,7 @@ export function flattenSummaryDocument(doc) {
         const ownPassage = item.passage_jp ? item : passage;
         rows.push({ item, index: rows.length, passage: ownPassage,
           groupId: ownPassage ? (groupId || ownPassage.passage_jp) : '',
-          label: [item.section, item.exam_label, item.mondai != null ? 'Mondai ' + item.mondai : ''].filter(Boolean).join(' · ') });
+          label: [item.section, examLabelText(item.exam_label) ? 'Đề JLPT N3 ' + examLabelText(item.exam_label) : item.exam_label, item.mondai != null ? 'Mondai ' + item.mondai : ''].filter(Boolean).join(' · ') });
       }
     }
   };
