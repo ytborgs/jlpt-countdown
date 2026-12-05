@@ -117,9 +117,9 @@ for (const pageName of ['exam-kanji-day-1-list', 'exam-kanji-day-1', 'exam-vocab
 
 for (const page of ['exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam-synonym-day-3.html', 'study.html']) {
   for (const ext of ['js', 'css']) {
-    const asset = `exam-summary-view.${ext}?v=${RELEASE}-summary-3`;
+    const asset = `exam-summary-view.${ext}?v=${RELEASE}-summary-4`;
     if (!read(page).includes(asset)) errors.push(`${page}: missing summary view ${ext}`);
-    if (!sw.includes(`exam-summary-view.${ext}?v=\${RELEASE}-summary-3`)) errors.push(`sw.js missing summary view ${ext}`);
+    if (!sw.includes(`exam-summary-view.${ext}?v=\${RELEASE}-summary-4`)) errors.push(`sw.js missing summary view ${ext}`);
   }
 }
 
