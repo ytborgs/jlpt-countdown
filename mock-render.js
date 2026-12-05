@@ -1,5 +1,5 @@
 /** Mock JLPT N3 — DOM rendering shared by the written and listening pages. Text only (no innerHTML). */
-import { MONDAI_NAMES, stemPieces } from './mock-core.js?v=79';
+import { MONDAI_NAMES, stemPieces } from './mock-core.js?v=80';
 
 export function h(tag, attrs, ...kids) {
   const el = document.createElement(tag);
@@ -74,7 +74,7 @@ export function questionCard(q, opts) {
     bits.push(h('p', { class: 'verdict', 'data-ok': given === undefined ? '0' : ok ? '1' : '0' },
       given === undefined ? `Chưa trả lời · Đáp án đúng: ${q.correct_answer}` : ok ? '✓ Đúng' : `✗ Sai · Đáp án đúng: ${q.correct_answer}`));
     const ex = h('div', { class: 'explain' });
-    if (q.completed_jp) ex.append(h('span', { class: 'lbl' }, 'Câu hoàn chỉnh'), h('p', { lang: 'ja' }, q.completed_jp), q.completed_vi ? h('p', {}, q.completed_vi) : null);
+    if (q.completed_jp) ex.append(...[h('span', { class: 'lbl' }, 'Câu hoàn chỉnh'), h('p', { lang: 'ja' }, q.completed_jp), q.completed_vi ? h('p', {}, q.completed_vi) : null].filter(Boolean));
     if (q.translation_vi) ex.append(h('span', { class: 'lbl' }, 'Dịch'), h('p', {}, q.translation_vi));
     if (q.knowledge_points) ex.append(h('span', { class: 'lbl' }, 'Kiến thức'), h('p', { lang: 'ja' }, q.knowledge_points));
     if (q.tip_vi) ex.append(h('span', { class: 'lbl' }, 'Mẹo'), h('p', {}, q.tip_vi));
