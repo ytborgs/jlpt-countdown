@@ -90,3 +90,29 @@
     }
   });
 })();
+
+/** Adds "N3: T7/2018, T12/2020" to questions verified against the 32 real exams (data: study-data/exam-sources.json). */
+(() => {
+  const page = location.pathname.split('/').pop();
+  const spec = {
+    'exam-kanji-day-1.html': 'main section.question', 'exam-vocab-day-2-quiz.html': 'main section.question',
+    'exam-synonym-day-3-quiz.html': 'main article[id^="s"]', 'exam-usage-day-3.html': 'main article[id^="u"]'
+  }[page];
+  if (!spec) return;
+  const version = (document.currentScript?.src.match(/[?&]v=(\d+)/) || [])[1] || '';
+  const format = exams => {
+    const parts = (exams || []).map(e => { const m = /^(\d{4})-T(07|12)$/.exec(e); return m ? 'T' + Number(m[2]) + '/' + m[1] : ''; }).filter(Boolean);
+    return parts.length ? 'N3: ' + parts.join(', ') : '';
+  };
+  fetch('./study-data/exam-sources.json' + (version ? '?v=' + version : '')).then(r => r.ok ? r.json() : Promise.reject()).then(doc => {
+    const byNo = (doc.pages || {})[page] || {};
+    for (const el of document.querySelectorAll(spec)) {
+      const text = format(byNo[(el.id.match(/(\d+)$/) || [])[1]]);
+      if (!text) continue;
+      const tag = document.createElement('small');
+      tag.className = 'exam-source';
+      tag.textContent = text;
+      (el.querySelector(':scope > .body') || el).prepend(tag);
+    }
+  }).catch(() => {});
+})();

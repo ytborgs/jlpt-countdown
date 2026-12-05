@@ -72,7 +72,28 @@
         "n_exams_tested_strict": 19,
         "n_exams_tested": 27,
         "n_distractor": 56,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2012-T07",
+          "2013-T07",
+          "2013-T12",
+          "2014-T12",
+          "2016-T07",
+          "2016-T12",
+          "2017-T07",
+          "2017-T12",
+          "2019-T07",
+          "2020-T12",
+          "2021-T07",
+          "2021-T12",
+          "2022-T07",
+          "2022-T12",
+          "2023-T07",
+          "2024-T12",
+          "2025-T07",
+          "2025-T12",
+          "2026-T07"
+        ]
       },
       "confusable_with": [
         "それで/そこで/すると",
@@ -150,7 +171,20 @@
         "n_exams_tested_strict": 11,
         "n_exams_tested": 13,
         "n_distractor": 6,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2012-T07",
+          "2013-T12",
+          "2014-T12",
+          "2016-T12",
+          "2017-T12",
+          "2020-T12",
+          "2021-T12",
+          "2022-T07",
+          "2023-T07",
+          "2024-T12",
+          "2025-T12"
+        ]
       },
       "confusable_with": [
         "それで/そこで/すると",
@@ -211,7 +245,17 @@
         "n_exams_tested_strict": 8,
         "n_exams_tested": 14,
         "n_distractor": 14,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2013-T12",
+          "2014-T07",
+          "2014-T12",
+          "2015-T07",
+          "2016-T07",
+          "2019-T07",
+          "2022-T07",
+          "2024-T07"
+        ]
       },
       "confusable_with": [
         "てもらう/ていただく"
@@ -279,7 +323,16 @@
         "n_exams_tested_strict": 7,
         "n_exams_tested": 15,
         "n_distractor": 9,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2014-T12",
+          "2016-T12",
+          "2017-T07",
+          "2018-T07",
+          "2019-T07",
+          "2021-T07",
+          "2025-T07"
+        ]
       },
       "confusable_with": [
         "ておく/とく"
@@ -358,7 +411,16 @@
         "n_exams_tested_strict": 7,
         "n_exams_tested": 14,
         "n_distractor": 24,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2010-T12",
+          "2017-T07",
+          "2019-T07",
+          "2022-T12",
+          "2023-T07",
+          "2023-T12",
+          "2026-T07"
+        ]
       },
       "confusable_with": [
         "ても/でも",
@@ -435,7 +497,16 @@
         "n_exams_tested_strict": 7,
         "n_exams_tested": 14,
         "n_distractor": 22,
-        "last_tested": "2023-T12"
+        "last_tested": "2023-T12",
+        "tested_exams": [
+          "2010-T12",
+          "2011-T12",
+          "2013-T07",
+          "2013-T12",
+          "2015-T07",
+          "2016-T07",
+          "2020-T12"
+        ]
       },
       "confusable_with": [
         "させられる 使役受身"
@@ -507,7 +578,16 @@
         "n_exams_tested_strict": 7,
         "n_exams_tested": 14,
         "n_distractor": 17,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2010-T12",
+          "2012-T12",
+          "2013-T07",
+          "2016-T12",
+          "2018-T07",
+          "2021-T12",
+          "2024-T12"
+        ]
       },
       "confusable_with": [
         "ても/でも"
@@ -572,7 +652,16 @@
         "n_exams_tested_strict": 7,
         "n_exams_tested": 13,
         "n_distractor": 12,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2015-T12",
+          "2017-T12",
+          "2018-T12",
+          "2022-T12",
+          "2024-T07",
+          "2024-T12",
+          "2026-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -636,7 +725,16 @@
         "n_exams_tested_strict": 7,
         "n_exams_tested": 11,
         "n_distractor": 13,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2010-T12",
+          "2012-T12",
+          "2013-T07",
+          "2016-T07",
+          "2018-T07",
+          "2018-T12",
+          "2024-T12"
+        ]
       },
       "confusable_with": [
         "てあげる/てさしあげる"
@@ -706,7 +804,15 @@
         "n_exams_tested_strict": 6,
         "n_exams_tested": 22,
         "n_distractor": 26,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2011-T12",
+          "2014-T07",
+          "2014-T12",
+          "2016-T07",
+          "2019-T07",
+          "2024-T07"
+        ]
       },
       "confusable_with": [
         "そうだ 様態",
@@ -763,7 +869,15 @@
         "n_exams_tested_strict": 6,
         "n_exams_tested": 8,
         "n_distractor": 15,
-        "last_tested": "2025-T07"
+        "last_tested": "2025-T07",
+        "tested_exams": [
+          "2014-T12",
+          "2016-T07",
+          "2017-T07",
+          "2017-T12",
+          "2018-T07",
+          "2025-T07"
+        ]
       },
       "confusable_with": [
         "たとえば"
@@ -843,7 +957,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 10,
         "n_distractor": 18,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2010-T07",
+          "2013-T07",
+          "2017-T07",
+          "2023-T07",
+          "2025-T12"
+        ]
       },
       "confusable_with": [
         "のに 逆接"
@@ -911,7 +1032,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 10,
         "n_distractor": 15,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2010-T12",
+          "2011-T12",
+          "2015-T07",
+          "2017-T07",
+          "2020-T12"
+        ]
       },
       "confusable_with": [
         "ても/でも"
@@ -992,7 +1120,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 9,
         "n_distractor": 19,
-        "last_tested": "2024-T07"
+        "last_tested": "2024-T07",
+        "tested_exams": [
+          "2012-T12",
+          "2015-T07",
+          "2018-T07",
+          "2019-T12",
+          "2020-T12"
+        ]
       },
       "confusable_with": [
         "謙譲動詞"
@@ -1062,7 +1197,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 9,
         "n_distractor": 5,
-        "last_tested": "2025-T07"
+        "last_tested": "2025-T07",
+        "tested_exams": [
+          "2010-T12",
+          "2011-T12",
+          "2013-T07",
+          "2016-T07",
+          "2025-T07"
+        ]
       },
       "confusable_with": [
         "ようにする"
@@ -1120,7 +1262,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 7,
         "n_distractor": 4,
-        "last_tested": "2022-T07"
+        "last_tested": "2022-T07",
+        "tested_exams": [
+          "2010-T12",
+          "2013-T12",
+          "2015-T12",
+          "2018-T07",
+          "2022-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1190,7 +1339,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 7,
         "n_distractor": 2,
-        "last_tested": "2025-T07"
+        "last_tested": "2025-T07",
+        "tested_exams": [
+          "2011-T12",
+          "2012-T07",
+          "2016-T12",
+          "2020-T12",
+          "2024-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1261,7 +1417,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 6,
         "n_distractor": 9,
-        "last_tested": "2023-T12"
+        "last_tested": "2023-T12",
+        "tested_exams": [
+          "2010-T07",
+          "2012-T12",
+          "2013-T07",
+          "2014-T07",
+          "2015-T12"
+        ]
       },
       "confusable_with": [
         "たとえ〜ても",
@@ -1320,7 +1483,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 6,
         "n_distractor": 5,
-        "last_tested": "2025-T07"
+        "last_tested": "2025-T07",
+        "tested_exams": [
+          "2013-T12",
+          "2015-T07",
+          "2019-T07",
+          "2023-T12",
+          "2025-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1390,7 +1560,14 @@
         "n_exams_tested_strict": 5,
         "n_exams_tested": 6,
         "n_distractor": 4,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2018-T07",
+          "2018-T12",
+          "2020-T12",
+          "2022-T07",
+          "2026-T07"
+        ]
       },
       "confusable_with": [
         "はずだ"
@@ -1449,7 +1626,13 @@
         "n_exams_tested_strict": 4,
         "n_exams_tested": 7,
         "n_distractor": 11,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2017-T07",
+          "2023-T07",
+          "2023-T12",
+          "2025-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1507,7 +1690,13 @@
         "n_exams_tested_strict": 4,
         "n_exams_tested": 7,
         "n_distractor": 7,
-        "last_tested": "2025-T07"
+        "last_tested": "2025-T07",
+        "tested_exams": [
+          "2014-T07",
+          "2015-T07",
+          "2023-T12",
+          "2025-T07"
+        ]
       },
       "confusable_with": [
         "において/における"
@@ -1565,7 +1754,13 @@
         "n_exams_tested_strict": 4,
         "n_exams_tested": 7,
         "n_distractor": 4,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2014-T12",
+          "2018-T12",
+          "2021-T12",
+          "2025-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1663,7 +1858,13 @@
         "n_exams_tested_strict": 4,
         "n_exams_tested": 5,
         "n_distractor": 11,
-        "last_tested": "2018-T12"
+        "last_tested": "2018-T12",
+        "tested_exams": [
+          "2011-T12",
+          "2013-T07",
+          "2014-T12",
+          "2018-T12"
+        ]
       },
       "confusable_with": [
         "たがる/がる",
@@ -1716,7 +1917,13 @@
         "n_exams_tested_strict": 4,
         "n_exams_tested": 5,
         "n_distractor": 5,
-        "last_tested": "2024-T12"
+        "last_tested": "2024-T12",
+        "tested_exams": [
+          "2017-T12",
+          "2019-T12",
+          "2022-T07",
+          "2024-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1789,7 +1996,13 @@
         "n_exams_tested_strict": 4,
         "n_exams_tested": 5,
         "n_distractor": 4,
-        "last_tested": "2024-T07"
+        "last_tested": "2024-T07",
+        "tested_exams": [
+          "2013-T12",
+          "2016-T12",
+          "2018-T07",
+          "2024-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1861,7 +2074,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 14,
         "n_distractor": 2,
-        "last_tested": "2025-T07"
+        "last_tested": "2025-T07",
+        "tested_exams": [
+          "2010-T12",
+          "2013-T07",
+          "2025-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1939,7 +2157,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 11,
         "n_distractor": 5,
-        "last_tested": "2022-T12"
+        "last_tested": "2022-T12",
+        "tested_exams": [
+          "2010-T07",
+          "2021-T12",
+          "2022-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -1988,7 +2211,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 10,
         "n_distractor": 11,
-        "last_tested": "2025-T07"
+        "last_tested": "2025-T07",
+        "tested_exams": [
+          "2014-T12",
+          "2017-T07",
+          "2025-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2066,7 +2294,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 7,
         "n_distractor": 9,
-        "last_tested": "2023-T07"
+        "last_tested": "2023-T07",
+        "tested_exams": [
+          "2011-T12",
+          "2019-T07",
+          "2022-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2129,7 +2362,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 7,
         "n_distractor": 7,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2010-T12",
+          "2012-T12",
+          "2022-T12"
+        ]
       },
       "confusable_with": [
         "ように(目的)"
@@ -2198,7 +2436,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 6,
         "n_distractor": 5,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2010-T12",
+          "2012-T12",
+          "2022-T12"
+        ]
       },
       "confusable_with": [
         "ように(目的)"
@@ -2256,7 +2499,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 5,
         "n_distractor": 10,
-        "last_tested": "2022-T07"
+        "last_tested": "2022-T07",
+        "tested_exams": [
+          "2013-T12",
+          "2015-T12",
+          "2022-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2322,7 +2570,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 5,
         "n_distractor": 3,
-        "last_tested": "2023-T07"
+        "last_tested": "2023-T07",
+        "tested_exams": [
+          "2013-T12",
+          "2014-T12",
+          "2021-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2399,7 +2652,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 4,
         "n_distractor": 22,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2010-T12",
+          "2019-T07",
+          "2025-T12"
+        ]
       },
       "confusable_with": [
         "に違いない"
@@ -2465,7 +2723,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 3,
         "n_distractor": 5,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2017-T07",
+          "2023-T07",
+          "2025-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2535,7 +2798,12 @@
         "n_exams_tested_strict": 3,
         "n_exams_tested": 3,
         "n_distractor": 2,
-        "last_tested": "2018-T07"
+        "last_tested": "2018-T07",
+        "tested_exams": [
+          "2013-T07",
+          "2015-T07",
+          "2018-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2626,7 +2894,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 11,
         "n_distractor": 12,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2011-T07",
+          "2015-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2689,7 +2961,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 8,
         "n_distractor": 14,
-        "last_tested": "2025-T12"
+        "last_tested": "2025-T12",
+        "tested_exams": [
+          "2018-T07",
+          "2023-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2745,7 +3021,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 8,
         "n_distractor": 2,
-        "last_tested": "2024-T12"
+        "last_tested": "2024-T12",
+        "tested_exams": [
+          "2013-T07",
+          "2017-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2798,7 +3078,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 7,
         "n_distractor": 5,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2016-T07",
+          "2017-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -2883,7 +3167,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 6,
         "n_distractor": 17,
-        "last_tested": "2022-T12"
+        "last_tested": "2022-T12",
+        "tested_exams": [
+          "2013-T12",
+          "2018-T12"
+        ]
       },
       "confusable_with": [
         "尊敬動詞"
@@ -2948,7 +3236,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 5,
         "n_distractor": 9,
-        "last_tested": "2021-T07"
+        "last_tested": "2021-T07",
+        "tested_exams": [
+          "2016-T12",
+          "2019-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -3013,7 +3305,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 4,
         "n_distractor": 1,
-        "last_tested": "2023-T12"
+        "last_tested": "2023-T12",
+        "tested_exams": [
+          "2015-T12",
+          "2019-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -3071,7 +3367,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 3,
         "n_distractor": 17,
-        "last_tested": "2022-T12"
+        "last_tested": "2022-T12",
+        "tested_exams": [
+          "2013-T07",
+          "2022-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -3136,7 +3436,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 3,
         "n_distractor": 7,
-        "last_tested": "2026-T07"
+        "last_tested": "2026-T07",
+        "tested_exams": [
+          "2014-T07",
+          "2026-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -3193,7 +3497,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 3,
         "n_distractor": 7,
-        "last_tested": "2024-T07"
+        "last_tested": "2024-T07",
+        "tested_exams": [
+          "2021-T12",
+          "2022-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -3271,7 +3579,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 3,
         "n_distractor": 6,
-        "last_tested": "2024-T12"
+        "last_tested": "2024-T12",
+        "tested_exams": [
+          "2016-T07",
+          "2018-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -3344,7 +3656,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 3,
         "n_distractor": 5,
-        "last_tested": "2024-T12"
+        "last_tested": "2024-T12",
+        "tested_exams": [
+          "2010-T07",
+          "2021-T12"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false
@@ -3401,7 +3717,11 @@
         "n_exams_tested_strict": 2,
         "n_exams_tested": 3,
         "n_distractor": 5,
-        "last_tested": "2023-T07"
+        "last_tested": "2023-T07",
+        "tested_exams": [
+          "2015-T12",
+          "2023-T07"
+        ]
       },
       "confusable_with": [],
       "needs_verify": false

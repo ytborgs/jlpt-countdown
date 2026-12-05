@@ -17,7 +17,7 @@ select { width:min(450px,38vw); } .qs-search { flex:1; } .qs-info { margin-left:
 .qs-info p { margin:6px 0; } #qs-status { color:var(--muted); font-size:13px; margin:6px 0 0; }
 #qs-list { display:grid; gap:10px; } .qs-question { position:relative; padding:10px 14px; border:1px solid var(--line); background:var(--card); border-radius:10px; min-width:0; scroll-margin-top:calc(var(--qs-header-height,145px) + 10px); }
 .qs-question-head { display:flex; align-items:baseline; gap:10px; margin-bottom:4px; color:var(--muted); }
-.qs-number { font-weight:650; } .qs-label { font-size:12px; }
+.qs-number { font-weight:650; } .qs-label { font-size:12px; } .qs-exam { font-weight:650; } .qs-exam-source { font-weight:600; }
 .qs-stem { font-size:21px; line-height:1.9; margin:0 0 4px; overflow-wrap:anywhere; }
 ruby { ruby-align:center; } rt { font-size:.5em; font-weight:400; }
 mark, u { color:var(--accent); background:transparent; text-underline-offset:3px; } mark { font-weight:650; text-decoration:underline; }

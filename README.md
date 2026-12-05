@@ -487,3 +487,6 @@ Release 80: sửa lỗi hiện chữ "null" ở các mục Ngày 4b không có s
 Release 81: ghi rõ phạm vi từng danh sách ở màn Ôn tủ để tránh hiểu nhầm N3 chỉ có chừng đó: Ngày 1–3 đánh dấu "trọng điểm / chọn lọc, không phải toàn bộ N3"; Ngày 4 đổi tên thành "50 mẫu ngữ pháp hay ra trong JLPT" (xác định qua các năm); Ngày 4b đổi thành "75 cấu trúc chủ yếu của N3".
 
 Release 82: trang Danh sách tổng hợp trắc nghiệm có thêm một dòng ghi rõ kỳ thi JLPT N3 (tháng 7 / tháng 12 của năm nào) mà bộ câu lấy ra, chỉ khi dữ liệu có nhãn kỳ thi xác thực (hiện là "Câu hỏi khó dễ lừa"; "Tổng ôn" ghi là câu biên soạn tham chiếu từ các kỳ thi). Bộ nào không có dữ liệu kỳ thi thì không ghi gì.
+
+Release 83: rà soát toàn bộ trang con của Ôn tủ và ghi **kỳ thi JLPT N3 thật** (`N3: T7/2018`, lặp lại thì `N3: T7/2018, T12/2020`) theo đối chiếu với dữ liệu 32 kỳ. Dữ liệu nằm ở `study-data/exam-sources.json`, sinh bởi `scripts/build-exam-sources.py` (cần `N3_CLAUDE_ANALYSIS_DIR`): câu trắc nghiệm chỉ được ghi khi trùng thân câu và phương án/đích với một câu trong đề; từ, kanji, đồng nghĩa và mẫu ngữ pháp ghi các kỳ mà mục đó được hỏi trực tiếp. Không khớp thì không ghi gì (bộ Mock, Tổng ôn, đọc hiểu, dấu sao, Hán tự… không có câu trùng đề). Nhãn kỳ thi in sẵn trong PDF nguồn ("Câu hỏi khó dễ lừa") không còn được coi là bằng chứng vì 7/30 nhãn lệch so với đề thật.
+
