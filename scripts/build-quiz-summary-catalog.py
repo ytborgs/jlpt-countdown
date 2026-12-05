@@ -134,6 +134,13 @@ def build():
             facts,skipped=sheet_facts(sid,qs);fp=f'study-data/quiz-summary/{sid}-facts.json';supplements[fp]=facts
             entry['facts_path']='./'+fp;entry['facts_count']=sum(len(rows) for rows in facts['items'].values());entry['facts_skipped']=skipped
         sets.append(entry)
+    reference_lists=[]
+    for rel in ['study-data/katakana-n3-121.json']:
+        p=ROOT/rel;doc=json.loads(p.read_text())
+        assert doc.get('summary_kind')=='vocabulary' and len(doc['items'])==doc['item_count']
+        reference_lists.append({'id':doc['document_id'],'title':doc['title'],'group':'vocab','kind':'vocabulary',
+            'path':'./'+rel,'count':len(doc['items']),'unit':'từ','notice':doc['notice'],
+            'source_sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
     order={g[0]:i for i,g in enumerate(GROUPS)}
     topic_order={t['id']:i for i,t in enumerate(topics)}
     sets.sort(key=lambda s:(order[s['group']],0 if s['id'] in SHEETS else 1,topic_order.get(s['id'],999),s['id']))
@@ -144,27 +151,27 @@ def build():
         if n:extra.append({'path':p.relative_to(ROOT).as_posix(),'choice_blocks':n,'classification':'inline_theory_example' if p.name=='final-review-tips.json' else 'build_input_already_exported'})
     return {'schema_version':1,'title':'Danh sách tổng hợp trắc nghiệm','groups':[{'id':i,'title':t} for i,t in GROUPS],
             'set_count':len(sets),'question_count':sum(s['count'] for s in sets),'unkeyed_count':sum(s['unkeyed_count'] for s in sets),
-            'sets':sets,'audit':{'scope':'All study-data JSON recursively, plus build-input question blocks and static day-sheet display facts. Static sheets reuse canonical quiz sets.','excluded_inputs':extra}},supplements
+            'sets':sets,'reference_lists':reference_lists,'audit':{'scope':'All study-data JSON recursively, plus build-input question blocks and static day-sheet display facts. Static sheets reuse canonical quiz sets.','excluded_inputs':extra}},supplements
 
 def prep_html(catalog):
     page=(ROOT/'exam-prep.html').read_text()
     groups=[]
     for group in catalog['groups']:
-        sets=[s for s in catalog['sets'] if s['group']==group['id']]
+        sets=[s for s in [*catalog['sets'],*catalog.get('reference_lists',[])] if s['group']==group['id']]
         links=[]
         for item in sets:
-            note=f"{item['count']} câu"
-            if item['unkeyed_count']:note+=f" · {item['unkeyed_count']} chưa có đáp án"
+            note=f"{item['count']} {item.get('unit','câu')}"
+            if item.get('unkeyed_count'):note+=f" · {item['unkeyed_count']} chưa có đáp án"
             links.append(f'<a class="row" href="./exam-quiz-summary.html?set={item["id"]}"><span class="row-text"><strong>{html.escape(item["title"])}</strong><small>{note}</small></span><span class="arrow" aria-hidden="true">›</span></a>')
-        groups.append(f'<details class="qs-catalog-group"><summary>{html.escape(group["title"])} <small>· {len(sets)} bộ</small></summary><div>{"".join(links)}</div></details>')
-    section=f'<section id="prep-quiz-summaries" class="section qs-catalog" aria-labelledby="prep-quiz-summaries-title"><h2 id="prep-quiz-summaries-title">Danh sách tổng hợp trắc nghiệm</h2><p class="qs-catalog-intro">{catalog["set_count"]} bộ · {catalog["question_count"]:,} câu · Xem nhanh câu hỏi và đáp án có sẵn.</p>{"".join(groups)}</section>'
+        groups.append(f'<details class="qs-catalog-group"><summary>{html.escape(group["title"])} <small>· {len(sets)} tài liệu</small></summary><div>{"".join(links)}</div></details>')
+    section=f'<section id="prep-quiz-summaries" class="section qs-catalog" aria-labelledby="prep-quiz-summaries-title"><h2 id="prep-quiz-summaries-title">Danh sách tổng hợp trắc nghiệm</h2><p class="qs-catalog-intro">{catalog["set_count"]} bộ · {catalog["question_count"]:,} câu · {len(catalog.get("reference_lists",[]))} bảng từ vựng · Xem nhanh nội dung và đáp án có sẵn.</p>{"".join(groups)}</section>'
     start='<!-- QUIZ_SUMMARIES:START -->';end='<!-- QUIZ_SUMMARIES:END -->'
     block=start+'\n'+section+'\n'+end
     if start in page:
         a=page.index(start);b=page.index(end,a)+len(end);page=page[:a]+block+page[b:]
     else:
         at=page.index('<section class="section"');page=page[:at]+block+'\n'+page[at:]
-    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=77-summary-quiz-1">'
+    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=77-summary-quiz-2">'
     if asset not in page:page=page.replace('</head>',asset+'</head>')
     return page
 

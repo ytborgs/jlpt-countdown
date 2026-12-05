@@ -91,8 +91,9 @@ Các trang tài liệu tĩnh dùng header gọn: tiêu đề và nút luyện t�
 
 ### Danh sách tổng hợp trắc nghiệm
 
-Trong [Ôn tủ trước thi](https://ytborgs.github.io/jlpt-countdown/exam-prep.html#prep-quiz-summaries), mở nhóm rồi chọn bộ để xem **Danh sách tổng hợp**: câu hỏi, dịch câu (nếu có), đủ phương án và đáp án hiện sẵn với dấu ✓ màu xanh. Có 28 bộ / 2.269 câu trong 7 nhóm, bao gồm bộ practice nằm trong các topic Từ vựng, các trang Ngày 1–4 và mock/nghe. Không liệt kê lại bản HTML như một bộ khác khi dùng cùng JSON.
+Trong [Ôn tủ trước thi](https://ytborgs.github.io/jlpt-countdown/exam-prep.html#prep-quiz-summaries), mở nhóm rồi chọn bộ để xem **Danh sách tổng hợp**: câu hỏi, dịch câu (nếu có), đủ phương án và đáp án hiện sẵn với dấu ✓ màu xanh. Có 28 bộ / 2.269 câu trong 7 nhóm, kèm bảng **Katakana N3 · 121 từ trọng điểm** trong nhóm Từ vựng, bao gồm bộ practice nằm trong các topic Từ vựng, các trang Ngày 1–4 và mock/nghe. Không liệt kê lại bản HTML như một bộ khác khi dùng cùng JSON.
 
+- Bảng Katakana giữ thứ tự 1–121, cột nghĩa/ghi chú và English từ PDF 10 trang. Hai dòng vắt trang #46/#75 đã ghép lại; English trống của パン/コップ được giữ nguyên. Đây là bảng từ vựng, không sinh trắc nghiệm hay key đáp án. Script nhập: `N3_KATAKANA_PDF=/path/to/source.pdf python3 scripts/build-katakana-summary.py` (PyMuPDF chỉ cần khi nhập PDF); sau đó dựng lại danh mục.
 - Đây là chế độ đọc ôn nhanh; không chấm và không ghi vào các khóa lưu tiến độ hiện có. Nút **Luyện tập** mở chế độ làm bài cũ.
 - Desktop chia phương án thành 2–4 cột tùy độ dài; mobile một cột, tự xuống dòng. Có đổi bộ, tìm tiếng Nhật/nghĩa/Hán Việt, và **Xem thêm** theo 60 câu để giữ trang gọn, nhẹ.
 - Hán Việt, nghĩa, furigana và giải thích lấy từ trường nguồn có sẵn. Furigana của các phương án Ngày 1–3 được trích lại từ bản HTML đang dùng; các file `*-facts.json` chỉ chứa chữ/ruby hiển thị, không chứa key đáp án.

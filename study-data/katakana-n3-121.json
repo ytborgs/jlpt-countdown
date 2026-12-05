@@ -1,0 +1,1598 @@
+{
+  "schema_version": 1,
+  "document_id": "katakana-n3-121",
+  "title": "Katakana N3 · 121 từ trọng điểm",
+  "type": "vocabulary",
+  "level": "N3",
+  "item_count": 121,
+  "content_source": "pdf_extract",
+  "source_document": {
+    "title": "121 Katakana trọng điểm N3 (2010–2025)",
+    "page_count": 10,
+    "sha256": "2ff4b3aec39d32b051f5601ea3fab33f7f1f0be4bb8c56bf37180ff5adcc7fb1",
+    "file_published": false
+  },
+  "notice": "Bảng từ vựng, không phải bộ trắc nghiệm. Cột nghĩa giữ cả các ghi chú/cụm đi kèm của nguồn; English trống được giữ nguyên. Nhận định trọng điểm là của tài liệu, không đảm bảo xuất hiện trong đề thi.",
+  "continuation_rows": [
+    46,
+    75
+  ],
+  "items": [
+    {
+      "id": "katakana-n3-121-001",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 1,
+      "lemma_jp": "ヒント",
+      "meaning_vi": "Gợi ý (để trả lời)",
+      "meaning_en": "hint",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-002",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 2,
+      "lemma_jp": "マナー",
+      "meaning_vi": "＝礼儀＝エチケット:\nphép lịch sự, cách cư xử",
+      "meaning_en": "manner",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-003",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 3,
+      "lemma_jp": "アドレス",
+      "meaning_vi": "アドバイス：lời khuyên\nアドレス： địa chỉ email",
+      "meaning_en": "address",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-004",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 4,
+      "lemma_jp": "チェック",
+      "meaning_vi": "＝確認する＝確かめる\nKiểm tra",
+      "meaning_en": "check",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-005",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 5,
+      "lemma_jp": "ルール",
+      "meaning_vi": "＝規則: luật, quy tắc, nội quy",
+      "meaning_en": "rule",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-006",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 6,
+      "lemma_jp": "アイデア",
+      "meaning_vi": "アイディア ý tưởng＝考え\n～が浮かぶ: nổi lên\nを思いつく: nghĩ ra",
+      "meaning_en": "idea",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-007",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 7,
+      "lemma_jp": "メニュー",
+      "meaning_vi": "Thực đơn",
+      "meaning_en": "menu",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-008",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 8,
+      "lemma_jp": "サービス",
+      "meaning_vi": "Dịch vụ, phục vụ miễn phí,\nkhuyến mãi",
+      "meaning_en": "service",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-009",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 9,
+      "lemma_jp": "レストラン",
+      "meaning_vi": "Nhà hàng",
+      "meaning_en": "restaurant",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-010",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 10,
+      "lemma_jp": "シャワー",
+      "meaning_vi": "Vòi sen",
+      "meaning_en": "shower",
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-011",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 11,
+      "lemma_jp": "パン",
+      "meaning_vi": "Bánh mỳ",
+      "meaning_en": null,
+      "source_pages": [
+        1
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-012",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 12,
+      "lemma_jp": "スーツケース",
+      "meaning_vi": "Cái va li",
+      "meaning_en": "suitcase",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-013",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 13,
+      "lemma_jp": "スープ",
+      "meaning_vi": "Món canh, súp",
+      "meaning_en": "soup",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-014",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 14,
+      "lemma_jp": "コップ",
+      "meaning_vi": "Cái cốc, ly",
+      "meaning_en": null,
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-015",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 15,
+      "lemma_jp": "ガイダンス",
+      "meaning_vi": "Hướng dẫn, định hướng",
+      "meaning_en": "guidance",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-016",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 16,
+      "lemma_jp": "アナウンス",
+      "meaning_vi": "Thông báo trên loa đài\n(tttm, tàu, xe, nhà ga)\nアナウンサー: ng, phát thanh\nviên, ng thông báo",
+      "meaning_en": "announce",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-017",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 17,
+      "lemma_jp": "コマーシャル",
+      "meaning_vi": "Quảng cáo trên TV\n広告 こうこく",
+      "meaning_en": "commercial",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-018",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 18,
+      "lemma_jp": "スピーチ",
+      "meaning_vi": "Bài phát biểu, diễn thuyết,\nthuyết trình\nスピーチコンテスト\nスピーカー: loa",
+      "meaning_en": "speech",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-019",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 19,
+      "lemma_jp": "インターネット",
+      "meaning_vi": "Mạng internet",
+      "meaning_en": "internet",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-020",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 20,
+      "lemma_jp": "スケジュール",
+      "meaning_vi": "予定\nLịch trình, thời gian biểu",
+      "meaning_en": "schedule",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-021",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 21,
+      "lemma_jp": "リスト",
+      "meaning_vi": "Danh sách",
+      "meaning_en": "list",
+      "source_pages": [
+        2
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-022",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 22,
+      "lemma_jp": "カタログ",
+      "meaning_vi": "Catalo, danh mục sản phẩm",
+      "meaning_en": "catalog",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-023",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 23,
+      "lemma_jp": "プログラム",
+      "meaning_vi": "Chương trình",
+      "meaning_en": "program",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-024",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 24,
+      "lemma_jp": "パソコン",
+      "meaning_vi": "Máy tính cá nhân PC/laptop",
+      "meaning_en": "personal computer",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-025",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 25,
+      "lemma_jp": "テキスト",
+      "meaning_vi": "Giáo trình sgk, văn bản text",
+      "meaning_en": "text / textbook",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-026",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 26,
+      "lemma_jp": "アイスクリーム",
+      "meaning_vi": "Kem",
+      "meaning_en": "ice cream",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-027",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 27,
+      "lemma_jp": "ジュース",
+      "meaning_vi": "Nước ép hoa quả",
+      "meaning_en": "juice",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-028",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 28,
+      "lemma_jp": "オーダー",
+      "meaning_vi": "リーダー leader\nGọi món/ đặt hàng",
+      "meaning_en": "order",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-029",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 29,
+      "lemma_jp": "ページ",
+      "meaning_vi": "Trang (sách/web)\nホームページ: home page",
+      "meaning_en": "page",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-030",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 30,
+      "lemma_jp": "ポケット",
+      "meaning_vi": "Túi quần/ áo (đính, gắn)\n袋 ふくろ túi xách",
+      "meaning_en": "pocket",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-031",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 31,
+      "lemma_jp": "サイレン",
+      "meaning_vi": "ベル: chuông (điện thoại, cửa)\nサイレン： còi báo động, còi hú",
+      "meaning_en": "siren",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-032",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 32,
+      "lemma_jp": "エンジン",
+      "meaning_vi": "Động cơ máy móc",
+      "meaning_en": "engine",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-033",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 33,
+      "lemma_jp": "ノック",
+      "meaning_vi": "Gõ cửa",
+      "meaning_en": "knock",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-034",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 34,
+      "lemma_jp": "マイク",
+      "meaning_vi": "Mic, micro\n司会者：しかいしゃ MC",
+      "meaning_en": "mic / microphone",
+      "source_pages": [
+        3
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-035",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 35,
+      "lemma_jp": "メール",
+      "meaning_vi": "メールアドレス địa chỉ email",
+      "meaning_en": "mail / email",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-036",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 36,
+      "lemma_jp": "シャツ",
+      "meaning_vi": "Áo sơ mi",
+      "meaning_en": "shirt",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-037",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 37,
+      "lemma_jp": "プレゼント",
+      "meaning_vi": "Món quà tặng\nお土産 おみやげ quà lưu niệm",
+      "meaning_en": "present",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-038",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 38,
+      "lemma_jp": "パーティー",
+      "meaning_vi": "Bữa tiệc",
+      "meaning_en": "party",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-039",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 39,
+      "lemma_jp": "バック",
+      "meaning_vi": "後ろに下がる\nLùi lại",
+      "meaning_en": "back",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-040",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 40,
+      "lemma_jp": "ゴール",
+      "meaning_vi": "Mục tiêu, vạch đích, khung thành",
+      "meaning_en": "goal",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-041",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 41,
+      "lemma_jp": "ストップ",
+      "meaning_vi": "Dừng lại",
+      "meaning_en": "stop",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-042",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 42,
+      "lemma_jp": "セット",
+      "meaning_vi": "N: combo, theo set, theo bộ\nV:セットする cài đặt, thiết lập",
+      "meaning_en": "set",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-043",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 43,
+      "lemma_jp": "テイクアウト",
+      "meaning_vi": "Mua mang về",
+      "meaning_en": "takeout",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-044",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 44,
+      "lemma_jp": "アクセス",
+      "meaning_vi": "Truy cập (mạng)\nアクセスがいい⇔悪い\nVị trí thuận tiện",
+      "meaning_en": "access",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-045",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 45,
+      "lemma_jp": "デパート",
+      "meaning_vi": "アパート căn hộ\nデパート: TTTM, cửa hàng bách hóa",
+      "meaning_en": "department store",
+      "source_pages": [
+        4
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-046",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 46,
+      "lemma_jp": "クレジットカード",
+      "meaning_vi": "Thẻ tín dụng\n暗証番号 あんしょうばんごう",
+      "meaning_en": "credit card",
+      "source_pages": [
+        4,
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-047",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 47,
+      "lemma_jp": "デザイン",
+      "meaning_vi": "Thiết kế\nデザイナー nhà thiết kế",
+      "meaning_en": "design",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-048",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 48,
+      "lemma_jp": "テーマ",
+      "meaning_vi": "Chủ đề",
+      "meaning_en": "theme",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-049",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 49,
+      "lemma_jp": "サイン",
+      "meaning_vi": "Chữ ký, ký tên",
+      "meaning_en": "sign / signature",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-050",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 50,
+      "lemma_jp": "アパート",
+      "meaning_vi": "Căn hộ, chung cư nhỏ",
+      "meaning_en": "apartment",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-051",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 51,
+      "lemma_jp": "ドレッシング",
+      "meaning_vi": "Nước sốt trộn salad",
+      "meaning_en": "dressing",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-052",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 52,
+      "lemma_jp": "ガソリン",
+      "meaning_vi": "Xăng",
+      "meaning_en": "gasoline",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-053",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 53,
+      "lemma_jp": "バイト",
+      "meaning_vi": "Việc làm thêm",
+      "meaning_en": "part-time job",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-054",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 54,
+      "lemma_jp": "ホテル",
+      "meaning_vi": "Khách sạn",
+      "meaning_en": "hotel",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-055",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 55,
+      "lemma_jp": "テレビ",
+      "meaning_vi": "Ti vi",
+      "meaning_en": "television (TV)",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-056",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 56,
+      "lemma_jp": "ジョギング",
+      "meaning_vi": "Chạy bộ",
+      "meaning_en": "jogging",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-057",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 57,
+      "lemma_jp": "ドラマ",
+      "meaning_vi": "Phim truyền hình",
+      "meaning_en": "drama",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-058",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 58,
+      "lemma_jp": "チーズ",
+      "meaning_vi": "Phô mai",
+      "meaning_en": "cheese",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-059",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 59,
+      "lemma_jp": "バター",
+      "meaning_vi": "Bơ",
+      "meaning_en": "butter",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-060",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 60,
+      "lemma_jp": "サイズ",
+      "meaning_vi": "Kích cỡ",
+      "meaning_en": "size",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-061",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 61,
+      "lemma_jp": "コンビニ",
+      "meaning_vi": "Cửa hàng tiện lợi",
+      "meaning_en": "convenience store",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-062",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 62,
+      "lemma_jp": "ピックアップ",
+      "meaning_vi": "đón, chọn lọc, lấy hàng",
+      "meaning_en": "pickup",
+      "source_pages": [
+        5
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-063",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 63,
+      "lemma_jp": "キャンセル",
+      "meaning_vi": "＝取り消す\n予約・約束を～hủy bỏ",
+      "meaning_en": "cancel",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-064",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 64,
+      "lemma_jp": "ディスカウント",
+      "meaning_vi": "Giảm giá, chiết khấu",
+      "meaning_en": "discount",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-065",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 65,
+      "lemma_jp": "チェックアウト",
+      "meaning_vi": "Trả phòng thanh toán\n⇔チェックイン: check in",
+      "meaning_en": "checkout",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-066",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 66,
+      "lemma_jp": "グラフ",
+      "meaning_vi": "Biểu đồ, đồ thị",
+      "meaning_en": "graph",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-067",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 67,
+      "lemma_jp": "テニスボール",
+      "meaning_vi": "Bóng quần vợt (tennis)",
+      "meaning_en": "tennis ball",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-068",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 68,
+      "lemma_jp": "チャンス",
+      "meaning_vi": "＝機会: cơ hội\nチャンスをつかむ: nắm bắt cơ hội",
+      "meaning_en": "chance",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-069",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 69,
+      "lemma_jp": "カメラ",
+      "meaning_vi": "Máy ảnh",
+      "meaning_en": "camera",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-070",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 70,
+      "lemma_jp": "アルバイト",
+      "meaning_vi": "Việc làm thêm",
+      "meaning_en": "part-time job",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-071",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 71,
+      "lemma_jp": "ギター",
+      "meaning_vi": "Đàn ghi-ta",
+      "meaning_en": "guitar",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-072",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 72,
+      "lemma_jp": "ダイエット",
+      "meaning_vi": "Ăn kiêng, giảm cân",
+      "meaning_en": "diet",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-073",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 73,
+      "lemma_jp": "スタート",
+      "meaning_vi": "Bắt đầu, xuất phát",
+      "meaning_en": "start",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-074",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 74,
+      "lemma_jp": "マーク",
+      "meaning_vi": "Dấu hiệu, ký hiệu\n巻く：まく quấn, cuộn",
+      "meaning_en": "mark",
+      "source_pages": [
+        6
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-075",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 75,
+      "lemma_jp": "オーバー",
+      "meaning_vi": "オーダー: order\nオーバー: vượt quá, quá mức\ngiới hạn",
+      "meaning_en": "over",
+      "source_pages": [
+        6,
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-076",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 76,
+      "lemma_jp": "ガードレール",
+      "meaning_vi": "rào chắn đường",
+      "meaning_en": "guardrail",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-077",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 77,
+      "lemma_jp": "メールアドレス",
+      "meaning_vi": "Địa chỉ email",
+      "meaning_en": "email address",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-078",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 78,
+      "lemma_jp": "ジャケット",
+      "meaning_vi": "Áo khoác",
+      "meaning_en": "jacket",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-079",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 79,
+      "lemma_jp": "カロリー",
+      "meaning_vi": "Ca lo, năng lượng",
+      "meaning_en": "calorie",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-080",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 80,
+      "lemma_jp": "アップ",
+      "meaning_vi": "Tăng lên",
+      "meaning_en": "up",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-081",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 81,
+      "lemma_jp": "ユーモア",
+      "meaning_vi": "ユーモアな\nユーモアがある",
+      "meaning_en": "humor",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-082",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 82,
+      "lemma_jp": "レジャー",
+      "meaning_vi": "Giải trí",
+      "meaning_en": "leisure",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-083",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 83,
+      "lemma_jp": "ホーム",
+      "meaning_vi": "Nhà, trang chủ, sân ga",
+      "meaning_en": "home",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-084",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 84,
+      "lemma_jp": "レシピ",
+      "meaning_vi": "Công thức nấu ăn",
+      "meaning_en": "recipe",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-085",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 85,
+      "lemma_jp": "ミックス",
+      "meaning_vi": "Mix, trộn lẫn",
+      "meaning_en": "mix",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-086",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 86,
+      "lemma_jp": "セミナー",
+      "meaning_vi": "Hội thảo chuyên đề",
+      "meaning_en": "seminar",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-087",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 87,
+      "lemma_jp": "タクシー",
+      "meaning_vi": "Taxi",
+      "meaning_en": "taxi",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-088",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 88,
+      "lemma_jp": "クラス",
+      "meaning_vi": "Lớp học, hạng...",
+      "meaning_en": "class",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-089",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 89,
+      "lemma_jp": "アンケート",
+      "meaning_vi": "Bản khảo sát, phiếu điều tra\nthăm dò ý kiến",
+      "meaning_en": "questionnaire",
+      "source_pages": [
+        7
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-090",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 90,
+      "lemma_jp": "エレベーター",
+      "meaning_vi": "Thang máy\nエスカレーター thang cuốn",
+      "meaning_en": "elevator",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-091",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 91,
+      "lemma_jp": "ロッカー",
+      "meaning_vi": "Tủ khóa",
+      "meaning_en": "locker",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-092",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 92,
+      "lemma_jp": "バケツ",
+      "meaning_vi": "T12/2018\nCái xô",
+      "meaning_en": "bucket",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-093",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 93,
+      "lemma_jp": "ブラシ",
+      "meaning_vi": "Bàn chải, lược chải",
+      "meaning_en": "brush",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-094",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 94,
+      "lemma_jp": "タオル",
+      "meaning_vi": "Khăn tắm",
+      "meaning_en": "towel",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-095",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 95,
+      "lemma_jp": "ニュース",
+      "meaning_vi": "Tin tức thời sự",
+      "meaning_en": "news",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-096",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 96,
+      "lemma_jp": "ストーリー",
+      "meaning_vi": "Câu chuyện, cốt truyện",
+      "meaning_en": "story",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-097",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 97,
+      "lemma_jp": "エネルギー",
+      "meaning_vi": "Năng lượng (mặt trời)\nカロリー năng lượng calo",
+      "meaning_en": "energy",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-098",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 98,
+      "lemma_jp": "オリンピック",
+      "meaning_vi": "Thế vận hội",
+      "meaning_en": "Olympic",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-099",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 99,
+      "lemma_jp": "インタビュー",
+      "meaning_vi": "Phỏng vấn\n面接 めんせつ\n面接試験",
+      "meaning_en": "interview",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-100",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 100,
+      "lemma_jp": "スピード",
+      "meaning_vi": "Tốc độ\n～が上がる⇔落ちる・落とす",
+      "meaning_en": "speed",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-101",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 101,
+      "lemma_jp": "アドバイス",
+      "meaning_vi": "Lời khuyên",
+      "meaning_en": "advice",
+      "source_pages": [
+        8
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-102",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 102,
+      "lemma_jp": "タイトル",
+      "meaning_vi": "Tiêu đề=題名（だいめい）",
+      "meaning_en": "title",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-103",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 103,
+      "lemma_jp": "イメージ",
+      "meaning_vi": "＝印象 いんしょう\nấn tượng hình ảnh",
+      "meaning_en": "image",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-104",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 104,
+      "lemma_jp": "ストーブ",
+      "meaning_vi": "ストップ: stop\nLò sưởi",
+      "meaning_en": "stove / heater",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-105",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 105,
+      "lemma_jp": "チャレンジ",
+      "meaning_vi": "Thử thách, thách thức\n挑戦する ちょうせんする＝やってみる",
+      "meaning_en": "challenge",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-106",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 106,
+      "lemma_jp": "リサイクル",
+      "meaning_vi": "Tái chế",
+      "meaning_en": "recycle",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-107",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 107,
+      "lemma_jp": "カット",
+      "meaning_vi": "Cắt, cắt giảm",
+      "meaning_en": "cut",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-108",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 108,
+      "lemma_jp": "オープン",
+      "meaning_vi": "Open, mở ra, khai trương",
+      "meaning_en": "open",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-109",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 109,
+      "lemma_jp": "インフォメーション",
+      "meaning_vi": "Thông tin, quầy thông tin",
+      "meaning_en": "information",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-110",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 110,
+      "lemma_jp": "パンフレット",
+      "meaning_vi": "Tờ rơi quảng cáo, sách giới\nthiệu mỏng\nチラシ tờ rơi",
+      "meaning_en": "pamphlet",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-111",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 111,
+      "lemma_jp": "クリップ",
+      "meaning_vi": "Cái kẹp giấy",
+      "meaning_en": "clip",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-112",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 112,
+      "lemma_jp": "トラック",
+      "meaning_vi": "Xe tải",
+      "meaning_en": "truck / track",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-113",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 113,
+      "lemma_jp": "ケース",
+      "meaning_vi": "Trường hợp, vỏ hộp đựng",
+      "meaning_en": "case",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-114",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 114,
+      "lemma_jp": "カバー",
+      "meaning_vi": "Bọc, che phủ, bìa bọc",
+      "meaning_en": "cover",
+      "source_pages": [
+        9
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-115",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 115,
+      "lemma_jp": "マスク",
+      "meaning_vi": "Khẩu trang",
+      "meaning_en": "mask",
+      "source_pages": [
+        10
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-116",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 116,
+      "lemma_jp": "ラップ",
+      "meaning_vi": "Gói, màng bọc thực phẩm",
+      "meaning_en": "wrap",
+      "source_pages": [
+        10
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-117",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 117,
+      "lemma_jp": "コース",
+      "meaning_vi": "Khóa học, lộ trình",
+      "meaning_en": "course",
+      "source_pages": [
+        10
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-118",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 118,
+      "lemma_jp": "カーブ",
+      "meaning_vi": "曲がる\nĐường cong, khúc cua",
+      "meaning_en": "curve",
+      "source_pages": [
+        10
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-119",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 119,
+      "lemma_jp": "ブレーキ",
+      "meaning_vi": "Phanh (thắng) xe",
+      "meaning_en": "brake",
+      "source_pages": [
+        10
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-120",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 120,
+      "lemma_jp": "レシート",
+      "meaning_vi": "＝領収書：りょうしゅうしょ\nHóa đơn biên lai",
+      "meaning_en": "receipt",
+      "source_pages": [
+        10
+      ],
+      "content_source": "pdf_extract"
+    },
+    {
+      "id": "katakana-n3-121-121",
+      "type": "vocabulary",
+      "subtype": "katakana",
+      "no": 121,
+      "lemma_jp": "セール",
+      "meaning_vi": "Khuyến mãi, bán giảm giá",
+      "meaning_en": "sale",
+      "source_pages": [
+        10
+      ],
+      "content_source": "pdf_extract"
+    }
+  ],
+  "summary_kind": "vocabulary"
+}

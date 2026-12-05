@@ -123,11 +123,11 @@ for (const page of ['exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam
 }
 
 for (const asset of ['exam-quiz-summary.js','exam-quiz-summary.css']) {
-  if (!read('exam-quiz-summary.html').includes(`${asset}?v=${RELEASE}-summary-quiz-1`)) errors.push('quiz summary asset mismatch: '+asset);
-  if (!sw.includes(`${asset}?v=\${RELEASE}-summary-quiz-1`)) errors.push('quiz summary precache missing: '+asset);
+  if (!read('exam-quiz-summary.html').includes(`${asset}?v=${RELEASE}-summary-quiz-2`)) errors.push('quiz summary asset mismatch: '+asset);
+  if (!sw.includes(`${asset}?v=\${RELEASE}-summary-quiz-2`)) errors.push('quiz summary precache missing: '+asset);
 }
 if (!sw.includes('exam-quiz-summary-render.js?v=\${RELEASE}')) errors.push('quiz summary renderer missing in precache');
-if (!read('exam-prep.html').includes(`exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-1`)) errors.push('quiz summary catalog CSS missing');
+if (!read('exam-prep.html').includes(`exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-2`)) errors.push('quiz summary catalog CSS missing');
 
 if (errors.length) {
   console.error('check-asset-versions FAIL:', errors.length);

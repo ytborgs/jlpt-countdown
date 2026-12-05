@@ -28,7 +28,7 @@ const catalog=json('study-data/quiz-summary-catalog.json');
 assert.equal(catalog.set_count,catalog.sets.length);
 assert.equal(new Set(catalog.sets.map(s=>s.path)).size,catalog.set_count);
 const independent=[];
-const scan=dir=>{for(const e of fs.readdirSync(new URL(dir,root),{withFileTypes:true})){const name=dir+'/'+e.name;if(e.isDirectory())scan(name);else if(name.endsWith('.json')&&!name.includes('/quiz-summary/')&&!name.endsWith('/quiz-summary-catalog.json')){const d=json(name);if(flattenSummaryDocument(d).length)independent.push('./'+name);}}};scan('study-data');
+const scan=dir=>{for(const e of fs.readdirSync(new URL(dir,root),{withFileTypes:true})){const name=dir+'/'+e.name;if(e.isDirectory())scan(name);else if(name.endsWith('.json')&&!name.includes('/quiz-summary/')&&!name.endsWith('/quiz-summary-catalog.json')){const d=json(name);if(d.summary_kind!=='vocabulary' && flattenSummaryDocument(d).length)independent.push('./'+name);}}};scan('study-data');
 assert.deepEqual([...catalog.sets.map(s=>s.path)].sort(),independent.sort(),'every canonical quiz file, including nested mock files, must be listed exactly once');
 let count=0,unkeyed=0,rendered=0;
 for(const set of catalog.sets){
@@ -86,3 +86,13 @@ assert(!read('exam-quiz-summary-render.js').includes('innerHTML'));
 assert(read('exam-quiz-summary.js').includes('AbortController'));
 assert(read('exam-quiz-summary.css').includes('grid-template-columns:minmax(0,1fr)'));
 console.log(`test-quiz-summary PASS: ${catalog.set_count} sets, ${count} questions rendered, ${unkeyed} unkeyed, canonical answers, display ruby, nested passages, readonly DOM`);
+
+const reference=catalog.reference_lists.find(r=>r.id==='katakana-n3-121');assert(reference && reference.unit==='từ');
+const words=json(reference.path.slice(2));assert.equal(words.items.length,121);assert.deepEqual(words.items.map(w=>w.no),Array.from({length:121},(_,i)=>i+1));
+assert.deepEqual(words.items[45].source_pages,[4,5]);assert(words.items[45].meaning_vi.includes('暗証番号'));
+assert.deepEqual(words.items[74].source_pages,[6,7]);assert(words.items[74].meaning_vi.includes('vượt quá'));
+assert.equal(words.items[10].meaning_en,null);assert.equal(words.items[13].meaning_en,null);
+for(const row of flattenSummaryDocument(words)){assert.equal(summaryAnswerKeys(row.item).length,0);const card=createSummaryQuestion(row);assert.equal(all(card,n=>n.classList.contains('qs-choice')).length,0);assert(card.textContent.includes(row.item.lemma_jp));}
+assert(matchesSummarySearch(flattenSummaryDocument(words)[0],'hint'));
+assert(read('exam-prep.html').includes('exam-quiz-summary.html?set=katakana-n3-121'));
+console.log('katakana-reference PASS: 121 ordered words, English blanks preserved, rows 46/75 continued, no quizzes invented');
