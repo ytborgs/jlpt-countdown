@@ -32,7 +32,6 @@ body.exam-summary-view main .entry .lemma ruby { font-size:21px; font-weight:500
 body.exam-summary-view main .entry .lemma:has(ruby rt) > .reading { display:none; }
 body.exam-summary-view main .entry .meaning { grid-column:3; grid-row:1; margin:0; font-size:16px; overflow-wrap:anywhere; }
 body.exam-summary-view main .entry .review-known-toggle { grid-column:4; grid-row:1; font-size:12px; min-height:40px; }
-body.exam-summary-view main .entry .lemma .lemma-plain,
 body.exam-summary-view main .entry .xh,
 body.exam-summary-view main .entry .body > :not(.lemma):not(.meaning):not(.review-known-toggle) { display:none; }
 
@@ -84,3 +83,8 @@ body.exam-summary-grammar .grammar-card > .grammar-exam-stats { display:none; }
 }
 
 body.exam-summary-view main .entry.is-known, body.exam-summary-grammar .grammar-card[data-known="true"] { background:var(--green-bg); }
+
+/* The exam-style copy remains visible in compact rows, without ruby. */
+body.exam-summary-view main .entry .lemma .lemma-plain {
+  display:inline; font-weight:400; color:var(--muted);
+}

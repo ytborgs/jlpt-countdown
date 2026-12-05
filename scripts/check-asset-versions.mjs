@@ -41,7 +41,7 @@ for (const file of studyFiles) {
       errors.push(`${file}: unversioned import ${spec}`);
       continue;
     }
-    const dedicatedSummaryRenderer=file==='exam-quiz-summary.js' && spec===`./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-5`;
+    const dedicatedSummaryRenderer=file==='exam-quiz-summary.js' && spec===`./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-6`;
     if (!dedicatedSummaryRenderer && !spec.endsWith(`?v=${RELEASE}`)) {
       errors.push(`${file}: import ${spec} does not use RELEASE=${RELEASE}`);
     }
@@ -117,19 +117,19 @@ for (const pageName of ['exam-kanji-day-1-list', 'exam-kanji-day-1', 'exam-vocab
 
 for (const page of ['exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam-synonym-day-3.html', 'study.html']) {
   for (const ext of ['js', 'css']) {
-    const asset = `exam-summary-view.${ext}?v=${RELEASE}-summary-2`;
+    const asset = `exam-summary-view.${ext}?v=${RELEASE}-summary-3`;
     if (!read(page).includes(asset)) errors.push(`${page}: missing summary view ${ext}`);
-    if (!sw.includes(`exam-summary-view.${ext}?v=\${RELEASE}-summary-2`)) errors.push(`sw.js missing summary view ${ext}`);
+    if (!sw.includes(`exam-summary-view.${ext}?v=\${RELEASE}-summary-3`)) errors.push(`sw.js missing summary view ${ext}`);
   }
 }
 
 for (const asset of ['exam-quiz-summary.js','exam-quiz-summary.css']) {
-  if (!read('exam-quiz-summary.html').includes(`${asset}?v=${RELEASE}-summary-quiz-5`)) errors.push('quiz summary asset mismatch: '+asset);
-  if (!sw.includes(`${asset}?v=\${RELEASE}-summary-quiz-5`)) errors.push('quiz summary precache missing: '+asset);
+  if (!read('exam-quiz-summary.html').includes(`${asset}?v=${RELEASE}-summary-quiz-6`)) errors.push('quiz summary asset mismatch: '+asset);
+  if (!sw.includes(`${asset}?v=\${RELEASE}-summary-quiz-6`)) errors.push('quiz summary precache missing: '+asset);
 }
-if (!read('exam-quiz-summary.js').includes(`exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-5`)) errors.push('quiz summary renderer must use fresh dedicated module URL');
-if (!sw.includes('exam-quiz-summary-render.js?v=\${RELEASE}-summary-quiz-5')) errors.push('quiz summary renderer missing in precache');
-if (!read('exam-prep.html').includes(`exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-5`)) errors.push('quiz summary catalog CSS missing');
+if (!read('exam-quiz-summary.js').includes(`exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-6`)) errors.push('quiz summary renderer must use fresh dedicated module URL');
+if (!sw.includes('exam-quiz-summary-render.js?v=\${RELEASE}-summary-quiz-6')) errors.push('quiz summary renderer missing in precache');
+if (!read('exam-prep.html').includes(`exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-6`)) errors.push('quiz summary catalog CSS missing');
 
 if (errors.length) {
   console.error('check-asset-versions FAIL:', errors.length);

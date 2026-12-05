@@ -199,7 +199,10 @@ export function createSummaryVocabulary({item,index}) {
 export function applySummaryLanguage(row, supplement) {
   const source=row.item, extra=supplement?.items?.[source.id];
   const passageExtra=row.passage && Object.values(supplement?.passages || {}).find(p=>p.question_ids.includes(row.passage.id));
-  const passage=passageExtra && !row.passage.passage_vi ? {...row.passage,passage_vi:passageExtra.text_vi} : row.passage;
+  const passage=passageExtra ? {...row.passage,
+    passage_vi:row.passage.passage_vi || passageExtra.text_vi,
+    passage_ruby:row.passage.passage_ruby || passageExtra.ruby
+  } : row.passage;
   if(!extra)return passage===row.passage?row:{...row,passage};
   const item={...source,summary_language_added:true};
   if(!sentenceGloss(source) && !source.translation_vi && extra.stem_gloss_vi)item.stem_gloss_vi=extra.stem_gloss_vi;
