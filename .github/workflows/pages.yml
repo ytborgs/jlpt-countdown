@@ -44,6 +44,7 @@ jobs:
           node --check mock-render.js
           node --check mock.js
           node --check mock-listening.js
+          node --check grammar-75.js
       - name: Check asset version consistency
         run: node scripts/check-asset-versions.mjs
       - name: Theme preference regression
@@ -72,6 +73,8 @@ jobs:
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-grammar-day-4.mjs
       - name: Test mock N3 (schema, audio, timer, restore)
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-mock-n3.mjs
+      - name: Grammar 75 cross-check
+        run: node scripts/test-grammar-75.mjs
       - name: Exam stats Day 1–3 lists
         run: node scripts/test-exam-stats-day-1-3.mjs
       - name: Exam summary view toggle

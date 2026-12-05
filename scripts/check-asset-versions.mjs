@@ -32,6 +32,7 @@ const studyFiles = [
   'mock-core.js',
   'mock-render.js',
   'mock-listening.js',
+  'grammar-75.js',
 ];
 for (const file of studyFiles) {
   const text = read(file);
@@ -58,7 +59,7 @@ if (!html.includes(`study.css?v=${RELEASE}`)) errors.push(`study.html missing st
 if (!html.includes(`release: '${RELEASE}'`)) errors.push('study.html boot release mismatch');
 
 const sw = read('sw.js');
-for (const file of ['index.html', 'settings.html', 'profile.html', 'grammar.html', 'study.html', 'exam-kanji-day-1.html', 'exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam-vocab-day-2-quiz.html', 'exam-synonym-day-3.html', 'exam-usage-day-3.html', 'exam-synonym-day-3-quiz.html', 'mock.html', 'mock-listening.html']) {
+for (const file of ['index.html', 'settings.html', 'profile.html', 'grammar.html', 'study.html', 'exam-kanji-day-1.html', 'exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam-vocab-day-2-quiz.html', 'exam-synonym-day-3.html', 'exam-usage-day-3.html', 'exam-synonym-day-3-quiz.html', 'mock.html', 'mock-listening.html', 'grammar-75.html']) {
   const page = read(file);
   for (const asset of ['theme.js', 'theme.css']) {
     if (!page.includes(`${asset}?v=${RELEASE}`)) errors.push(`${file}: theme release mismatch for ${asset}`);
@@ -72,6 +73,15 @@ for (const page of ['mock.html', 'mock-listening.html']) {
   const text = read(page);
   for (const asset of ['mock.css', page === 'mock.html' ? 'mock.js' : 'mock-listening.js']) {
     if (!text.includes(`${asset}?v=${RELEASE}`)) errors.push(`${page}: ${asset} release mismatch`);
+    if (!sw.includes(`${asset}?v=\${RELEASE}`)) errors.push(`sw.js missing versioned ${asset}`);
+  }
+}
+{
+  const page = read('grammar-75.html');
+  for (const asset of ['grammar-75.css', 'grammar-75.js', 'mock.css']) {
+    if (!page.includes(`${asset}?v=${RELEASE}`)) errors.push(`grammar-75.html: ${asset} release mismatch`);
+  }
+  for (const asset of ['grammar-75.css', 'grammar-75.js', 'study-data/grammar-75-crosscheck.json']) {
     if (!sw.includes(`${asset}?v=\${RELEASE}`)) errors.push(`sw.js missing versioned ${asset}`);
   }
 }

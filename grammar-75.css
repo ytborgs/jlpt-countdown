@@ -1,0 +1,13 @@
+/* Ngày 4b — đối chiếu 75 cấu trúc. Dùng chung token và lớp của mock.css. */
+.g75-item { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+.g75-item[data-st="covered"] { border-left: 4px solid var(--green); }
+.g75-item[data-st="extra"] { border-left: 4px solid var(--accent); }
+.g75-head { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.g75-no { font-weight: 750; color: var(--accent); font-size: 14px; min-width: 2em; }
+.g75-pat { font-size: 19px; line-height: 1.9; font-weight: 650; overflow-wrap: anywhere; }
+.g75-tag { margin-left: auto; font-size: 12px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+.g75-item[data-st="covered"] .g75-tag { color: var(--green); border-color: var(--green); }
+.g75-mean { margin: 4px 0; font-size: 15px; }
+.g75-ex { font-size: 17px; line-height: 2; margin: 6px 0 2px; overflow-wrap: anywhere; }
+.g75-vi, .g75-note, .g75-evi { font-size: 13.5px; line-height: 1.6; color: var(--muted); margin: 2px 0; }
+.g75-link { display: inline-flex; align-items: center; min-height: 40px; color: var(--accent); font-size: 14px; }

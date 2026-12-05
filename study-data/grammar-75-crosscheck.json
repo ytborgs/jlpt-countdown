@@ -1,0 +1,2448 @@
+{
+ "schema_version": "1.0",
+ "document_id": "grammar-75-crosscheck",
+ "type": "grammar_crosscheck",
+ "level": "N3",
+ "title": "Ngày 4b - Đối chiếu 75 cấu trúc ôn tủ",
+ "item_count": 75,
+ "covered_count": 32,
+ "extra_count": 43,
+ "review_status": "ai_compiled_pending_human",
+ "notes": "Danh sách 75 cấu trúc do người dùng cung cấp được đối chiếu với Ngày 4 (Top 50 theo thống kê 32 kỳ). Ví dụ ở mục bổ sung do tự biên soạn; chưa có người bản ngữ duyệt. Số kỳ lấy từ bảng thống kê mẫu ngữ pháp của phân tích 32 kỳ; mục không có số liệu nghĩa là không có dòng tương ứng trong bảng đó.",
+ "items": [
+  {
+   "no": 1,
+   "status": "covered",
+   "pattern": "〜てみる",
+   "pattern_ruby": [
+    {
+     "t": "〜てみる"
+    }
+   ],
+   "day4_id": "grammar-day-4-08",
+   "day4_pattern": "～てみる"
+  },
+  {
+   "no": 2,
+   "status": "covered",
+   "pattern": "〜ように（目的）",
+   "pattern_ruby": [
+    {
+     "t": "〜ように（"
+    },
+    {
+     "t": "目的",
+     "r": "もくてき"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "day4_id": "grammar-day-4-38",
+   "day4_pattern": "～ように（目的）"
+  },
+  {
+   "no": 3,
+   "status": "covered",
+   "pattern": "〜ために（目的）",
+   "pattern_ruby": [
+    {
+     "t": "〜ために（"
+    },
+    {
+     "t": "目的",
+     "r": "もくてき"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "day4_id": "grammar-day-4-32",
+   "day4_pattern": "～ために（目的）"
+  },
+  {
+   "no": 4,
+   "status": "extra",
+   "pattern": "N に ＋ V てほしい／V てもらいたい",
+   "pattern_ruby": [
+    {
+     "t": "N に ＋ V てほしい／V てもらいたい"
+    }
+   ],
+   "meaning_vi": "Muốn ai đó làm V (mong muốn của người nói)",
+   "example_jp": "姉に部屋の掃除を手伝ってほしい。",
+   "example_ruby": [
+    {
+     "t": "姉",
+     "r": "あね"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "部屋",
+     "r": "へや"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "掃除",
+     "r": "そうじ"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "手伝",
+     "r": "てつだ"
+    },
+    {
+     "t": "ってほしい。"
+    }
+   ],
+   "example_vi": "Tôi muốn chị giúp dọn phòng.",
+   "note_vi": "Chủ ngữ là người nói; người làm việc đi với に. Không dùng cho hành động của chính mình.",
+   "evidence": null
+  },
+  {
+   "no": 5,
+   "status": "extra",
+   "pattern": "N にとって、〜",
+   "pattern_ruby": [
+    {
+     "t": "N にとって、〜"
+    }
+   ],
+   "meaning_vi": "Đối với N (xét từ quan điểm của N)",
+   "example_jp": "学生にとって、睡眠は大切だ。",
+   "example_ruby": [
+    {
+     "t": "学生",
+     "r": "がくせい"
+    },
+    {
+     "t": "にとって、"
+    },
+    {
+     "t": "睡眠",
+     "r": "すいみん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大切",
+     "r": "たいせつ"
+    },
+    {
+     "t": "だ。"
+    }
+   ],
+   "example_vi": "Đối với sinh viên, giấc ngủ rất quan trọng.",
+   "note_vi": "Vế sau là đánh giá/cảm nhận. Phân biệt với に対して (thái độ, hành động hướng tới đối tượng).",
+   "evidence": {
+    "n_exams_answer": 1,
+    "n_exams_answer_or_distractor": 8,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 6,
+   "status": "extra",
+   "pattern": "N によると",
+   "pattern_ruby": [
+    {
+     "t": "N によると"
+    }
+   ],
+   "meaning_vi": "Theo N (nguồn thông tin)",
+   "example_jp": "ニュースによると、明日は台風が来るそうだ。",
+   "example_ruby": [
+    {
+     "t": "ニュースによると、"
+    },
+    {
+     "t": "明日",
+     "r": "あした"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "台風",
+     "r": "たいふう"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "来",
+     "r": "く"
+    },
+    {
+     "t": "るそうだ。"
+    }
+   ],
+   "example_vi": "Theo bản tin, ngày mai bão sẽ đến.",
+   "note_vi": "Hay đi cùng そうだ／らしい／ということだ ở cuối câu; không đi với ý kiến của chính mình.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 1,
+    "pattern_label": "によると／によれば"
+   }
+  },
+  {
+   "no": 7,
+   "status": "extra",
+   "pattern": "N のことで、〜",
+   "pattern_ruby": [
+    {
+     "t": "N のことで、〜"
+    }
+   ],
+   "meaning_vi": "Về chuyện N (mở đầu lời bàn, nhờ vả, xin ý kiến)",
+   "example_jp": "宿題のことで、先生に質問があります。",
+   "example_ruby": [
+    {
+     "t": "宿題",
+     "r": "しゅくだい"
+    },
+    {
+     "t": "のことで、"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "質問",
+     "r": "しつもん"
+    },
+    {
+     "t": "があります。"
+    }
+   ],
+   "example_vi": "Về bài tập, em có câu hỏi muốn hỏi thầy.",
+   "note_vi": "Thường dùng khi nói về một sự việc/vấn đề cụ thể, nhẹ hơn について.",
+   "evidence": null
+  },
+  {
+   "no": 8,
+   "status": "extra",
+   "pattern": "N のほか（に）／V ほか（に）",
+   "pattern_ruby": [
+    {
+     "t": "N のほか（に）／V ほか（に）"
+    }
+   ],
+   "meaning_vi": "Ngoài N ra (còn)",
+   "example_jp": "この店には、コーヒーのほかに、紅茶もある。",
+   "example_ruby": [
+    {
+     "t": "この"
+    },
+    {
+     "t": "店",
+     "r": "みせ"
+    },
+    {
+     "t": "には、コーヒーのほかに、"
+    },
+    {
+     "t": "紅茶",
+     "r": "こうちゃ"
+    },
+    {
+     "t": "もある。"
+    }
+   ],
+   "example_vi": "Quán này ngoài cà phê còn có cả trà đen.",
+   "note_vi": "ほかに + khẳng định = thêm vào; ほか(に)〜ない = ngoài ra không có.",
+   "evidence": null
+  },
+  {
+   "no": 9,
+   "status": "covered",
+   "pattern": "V た ＋ ばかりだ",
+   "pattern_ruby": [
+    {
+     "t": "V た ＋ ばかりだ"
+    }
+   ],
+   "day4_id": "grammar-day-4-29",
+   "day4_pattern": "～ばかり（～てばかりいる／～たばかり）"
+  },
+  {
+   "no": 10,
+   "status": "covered",
+   "pattern": "〜のに",
+   "pattern_ruby": [
+    {
+     "t": "〜のに"
+    }
+   ],
+   "day4_id": "grammar-day-4-39",
+   "day4_pattern": "～のに（逆接）"
+  },
+  {
+   "no": 11,
+   "status": "extra",
+   "pattern": "V た／V ない ＋ まま",
+   "pattern_ruby": [
+    {
+     "t": "V た／V ない ＋ まま"
+    }
+   ],
+   "meaning_vi": "Giữ nguyên trạng thái, cứ thế",
+   "example_jp": "窓を開けたまま、寝てしまった。",
+   "example_ruby": [
+    {
+     "t": "窓",
+     "r": "まど"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "開",
+     "r": "あ"
+    },
+    {
+     "t": "けたまま、"
+    },
+    {
+     "t": "寝",
+     "r": "ね"
+    },
+    {
+     "t": "てしまった。"
+    }
+   ],
+   "example_vi": "Tôi ngủ quên mà để nguyên cửa sổ mở.",
+   "note_vi": "Trạng thái giữ nguyên thường là điều không mong muốn.",
+   "evidence": null
+  },
+  {
+   "no": 12,
+   "status": "extra",
+   "pattern": "〜間に",
+   "pattern_ruby": [
+    {
+     "t": "〜"
+    },
+    {
+     "t": "間",
+     "r": "ま"
+    },
+    {
+     "t": "に"
+    }
+   ],
+   "meaning_vi": "Trong lúc (làm xong việc trong khoảng thời gian đó)",
+   "example_jp": "子どもが寝ている間に、買い物に行った。",
+   "example_ruby": [
+    {
+     "t": "子",
+     "r": "こ"
+    },
+    {
+     "t": "どもが"
+    },
+    {
+     "t": "寝",
+     "r": "ね"
+    },
+    {
+     "t": "ている"
+    },
+    {
+     "t": "間",
+     "r": "あいだ"
+    },
+    {
+     "t": "に、"
+    },
+    {
+     "t": "買",
+     "r": "か"
+    },
+    {
+     "t": "い"
+    },
+    {
+     "t": "物",
+     "r": "もの"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行",
+     "r": "い"
+    },
+    {
+     "t": "った。"
+    }
+   ],
+   "example_vi": "Trong lúc con ngủ, tôi đã đi mua đồ.",
+   "note_vi": "Hành động sau xảy ra một lần trong khoảng đó; gần với うちに, khác với 間 (kéo dài suốt).",
+   "evidence": {
+    "n_exams_answer": 1,
+    "n_exams_answer_or_distractor": 4,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 13,
+   "status": "covered",
+   "pattern": "V てくる",
+   "pattern_ruby": [
+    {
+     "t": "V てくる"
+    }
+   ],
+   "day4_id": "grammar-day-4-10",
+   "day4_pattern": "～ていく／～てくる"
+  },
+  {
+   "no": 14,
+   "status": "covered",
+   "pattern": "〜（の）に対して",
+   "pattern_ruby": [
+    {
+     "t": "〜（の）に"
+    },
+    {
+     "t": "対",
+     "r": "たい"
+    },
+    {
+     "t": "して"
+    }
+   ],
+   "day4_id": "grammar-day-4-48",
+   "day4_pattern": "～に対して／～に対する"
+  },
+  {
+   "no": 15,
+   "status": "extra",
+   "pattern": "N について",
+   "pattern_ruby": [
+    {
+     "t": "N について"
+    }
+   ],
+   "meaning_vi": "Về N (chủ đề của suy nghĩ, nói, tìm hiểu)",
+   "example_jp": "日本の文化について、レポートを書く。",
+   "example_ruby": [
+    {
+     "t": "日本",
+     "r": "にっぽん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "文化",
+     "r": "ぶんか"
+    },
+    {
+     "t": "について、レポートを"
+    },
+    {
+     "t": "書",
+     "r": "か"
+    },
+    {
+     "t": "く。"
+    }
+   ],
+   "example_vi": "Tôi viết báo cáo về văn hóa Nhật Bản.",
+   "note_vi": "Thường đi với 話す／考える／調べる／書く. Dạng bổ nghĩa: Nについての＋N.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 12,
+    "pattern_label": "について／に関して"
+   }
+  },
+  {
+   "no": 16,
+   "status": "covered",
+   "pattern": "V る／ない ＋ ようにする",
+   "pattern_ruby": [
+    {
+     "t": "V る／ない ＋ ようにする"
+    }
+   ],
+   "day4_id": "grammar-day-4-16",
+   "day4_pattern": "～ようにする（～ようにしている）"
+  },
+  {
+   "no": 17,
+   "status": "extra",
+   "pattern": "〜だけでなく、〜も",
+   "pattern_ruby": [
+    {
+     "t": "〜だけでなく、〜も"
+    }
+   ],
+   "meaning_vi": "Không chỉ A mà còn B",
+   "example_jp": "このアプリは、無料なだけでなく、使いやすい。",
+   "example_ruby": [
+    {
+     "t": "このアプリは、"
+    },
+    {
+     "t": "無料",
+     "r": "むりょう"
+    },
+    {
+     "t": "なだけでなく、"
+    },
+    {
+     "t": "使",
+     "r": "つか"
+    },
+    {
+     "t": "いやすい。"
+    }
+   ],
+   "example_vi": "Ứng dụng này không chỉ miễn phí mà còn dễ dùng.",
+   "note_vi": "B luôn đi với も/まで để nhấn mạnh phần thêm vào. Tương đương ばかりでなく.",
+   "evidence": null
+  },
+  {
+   "no": 18,
+   "status": "covered",
+   "pattern": "V る／ない ＋ ことにする",
+   "pattern_ruby": [
+    {
+     "t": "V る／ない ＋ ことにする"
+    }
+   ],
+   "day4_id": "grammar-day-4-25",
+   "day4_pattern": "～ことにする（～ことにした）"
+  },
+  {
+   "no": 19,
+   "status": "extra",
+   "pattern": "V（よう）とする",
+   "pattern_ruby": [
+    {
+     "t": "V（よう）とする"
+    }
+   ],
+   "meaning_vi": "Định/cố làm V; sắp sửa V",
+   "example_jp": "電話をかけようとしたとき、友達から連絡が来た。",
+   "example_ruby": [
+    {
+     "t": "電話",
+     "r": "でんわ"
+    },
+    {
+     "t": "をかけようとしたとき、"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "連絡",
+     "r": "れんらく"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "来",
+     "r": "き"
+    },
+    {
+     "t": "た。"
+    }
+   ],
+   "example_vi": "Đúng lúc tôi định gọi điện thì bạn nhắn tới.",
+   "note_vi": "Dạng ý chí + とする. ようとしたら／ようとしたとき hay đi với một sự việc xảy ra chen vào.",
+   "evidence": null
+  },
+  {
+   "no": 20,
+   "status": "covered",
+   "pattern": "N1 という N2／って",
+   "pattern_ruby": [
+    {
+     "t": "N1 という N2／って"
+    }
+   ],
+   "day4_id": "grammar-day-4-27",
+   "day4_pattern": "～という／～ということだ／～って（伝聞）"
+  },
+  {
+   "no": 21,
+   "status": "extra",
+   "pattern": "V る／V ない ＋ ことになる",
+   "pattern_ruby": [
+    {
+     "t": "V る／V ない ＋ ことになる"
+    }
+   ],
+   "meaning_vi": "Được quyết định là, (theo quy định/hoàn cảnh) sẽ",
+   "example_jp": "来年から、この会社で働くことになった。",
+   "example_ruby": [
+    {
+     "t": "来年",
+     "r": "らいねん"
+    },
+    {
+     "t": "から、この"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "働",
+     "r": "はたら"
+    },
+    {
+     "t": "くことになった。"
+    }
+   ],
+   "example_vi": "Từ năm sau, tôi sẽ làm ở công ty này (theo sắp xếp).",
+   "note_vi": "Quyết định khách quan/do người khác. Phân biệt với ことにする (chính mình quyết định).",
+   "evidence": {
+    "n_exams_answer": 1,
+    "n_exams_answer_or_distractor": 6,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 22,
+   "status": "covered",
+   "pattern": "普通形 ＋ ため（に）（原因）",
+   "pattern_ruby": [
+    {
+     "t": "普通",
+     "r": "ふつう"
+    },
+    {
+     "t": "形",
+     "r": "けい"
+    },
+    {
+     "t": " ＋ ため（に）（"
+    },
+    {
+     "t": "原因",
+     "r": "げんいん"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "day4_id": "grammar-day-4-31",
+   "day4_pattern": "～ため（に）（原因）"
+  },
+  {
+   "no": 23,
+   "status": "extra",
+   "pattern": "〜ようだ／ような／ように",
+   "pattern_ruby": [
+    {
+     "t": "〜ようだ／ような／ように"
+    }
+   ],
+   "meaning_vi": "Có vẻ như, hình như; giống như",
+   "example_jp": "顔が赤いね。熱があるようだ。",
+   "example_ruby": [
+    {
+     "t": "顔",
+     "r": "かお"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "赤",
+     "r": "あか"
+    },
+    {
+     "t": "いね。"
+    },
+    {
+     "t": "熱",
+     "r": "ねつ"
+    },
+    {
+     "t": "があるようだ。"
+    }
+   ],
+   "example_vi": "Mặt bạn đỏ nhỉ. Hình như bạn bị sốt.",
+   "note_vi": "Phán đoán dựa trên điều mình nhìn/nghe/cảm nhận. Ngoài ra còn nghĩa ví dụ: 夢のような話.",
+   "evidence": {
+    "n_exams_answer": 1,
+    "n_exams_answer_or_distractor": 16,
+    "pattern_label": "ようだ／ような"
+   }
+  },
+  {
+   "no": 24,
+   "status": "covered",
+   "pattern": "V ない ＋ ずに",
+   "pattern_ruby": [
+    {
+     "t": "V ない ＋ ずに"
+    }
+   ],
+   "day4_id": "grammar-day-4-28",
+   "day4_pattern": "～ず（に）／～ないで"
+  },
+  {
+   "no": 25,
+   "status": "covered",
+   "pattern": "〜だけで",
+   "pattern_ruby": [
+    {
+     "t": "〜だけで"
+    }
+   ],
+   "day4_id": "grammar-day-4-07",
+   "day4_pattern": "～だけ／～だけで"
+  },
+  {
+   "no": 26,
+   "status": "covered",
+   "pattern": "N ＋ として",
+   "pattern_ruby": [
+    {
+     "t": "N ＋ として"
+    }
+   ],
+   "day4_id": "grammar-day-4-17",
+   "day4_pattern": "～として"
+  },
+  {
+   "no": 27,
+   "status": "covered",
+   "pattern": "〜たびに",
+   "pattern_ruby": [
+    {
+     "t": "〜たびに"
+    }
+   ],
+   "day4_id": "grammar-day-4-49",
+   "day4_pattern": "～たびに"
+  },
+  {
+   "no": 28,
+   "status": "covered",
+   "pattern": "〜はずだ",
+   "pattern_ruby": [
+    {
+     "t": "〜はずだ"
+    }
+   ],
+   "day4_id": "grammar-day-4-35",
+   "day4_pattern": "～はずだ（～はずがない）"
+  },
+  {
+   "no": 29,
+   "status": "extra",
+   "pattern": "〜だって",
+   "pattern_ruby": [
+    {
+     "t": "〜だって"
+    }
+   ],
+   "meaning_vi": "Nghe nói là (văn nói, truyền đạt)",
+   "example_jp": "田中さん、来月結婚するんだって。",
+   "example_ruby": [
+    {
+     "t": "田中",
+     "r": "たなか"
+    },
+    {
+     "t": "さん、"
+    },
+    {
+     "t": "来月",
+     "r": "らいげつ"
+    },
+    {
+     "t": "結婚",
+     "r": "けっこん"
+    },
+    {
+     "t": "するんだって。"
+    }
+   ],
+   "example_vi": "Nghe nói anh Tanaka tháng sau sẽ cưới đấy.",
+   "note_vi": "Văn nói thân mật của そうだ／ということだ. Còn nghĩa 'ngay cả' (子どもだって知っている).",
+   "evidence": null
+  },
+  {
+   "no": 30,
+   "status": "extra",
+   "pattern": "N に人気がある",
+   "pattern_ruby": [
+    {
+     "t": "N に"
+    },
+    {
+     "t": "人気",
+     "r": "にんき"
+    },
+    {
+     "t": "がある"
+    }
+   ],
+   "meaning_vi": "Được N yêu thích",
+   "example_jp": "このキャラクターは、若い人に人気がある。",
+   "example_ruby": [
+    {
+     "t": "このキャラクターは、"
+    },
+    {
+     "t": "若",
+     "r": "わか"
+    },
+    {
+     "t": "い"
+    },
+    {
+     "t": "人",
+     "r": "ひと"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "人気",
+     "r": "にんき"
+    },
+    {
+     "t": "がある。"
+    }
+   ],
+   "example_vi": "Nhân vật này được giới trẻ yêu thích.",
+   "note_vi": "Chủ ngữ là vật được yêu thích; người yêu thích đi với に.",
+   "evidence": null
+  },
+  {
+   "no": 31,
+   "status": "covered",
+   "pattern": "N ＋ によって",
+   "pattern_ruby": [
+    {
+     "t": "N ＋ によって"
+    }
+   ],
+   "day4_id": "grammar-day-4-22",
+   "day4_pattern": "～によって／～により／～による"
+  },
+  {
+   "no": 32,
+   "status": "covered",
+   "pattern": "N ＋ において",
+   "pattern_ruby": [
+    {
+     "t": "N ＋ において"
+    }
+   ],
+   "day4_id": "grammar-day-4-47",
+   "day4_pattern": "～において／～における"
+  },
+  {
+   "no": 33,
+   "status": "covered",
+   "pattern": "N ＋ に比べて",
+   "pattern_ruby": [
+    {
+     "t": "N ＋ に"
+    },
+    {
+     "t": "比",
+     "r": "くら"
+    },
+    {
+     "t": "べて"
+    }
+   ],
+   "day4_id": "grammar-day-4-24",
+   "day4_pattern": "～に比べて（～に比べ／～と比べて）"
+  },
+  {
+   "no": 34,
+   "status": "extra",
+   "pattern": "V る／V そうに ＋ ところだった",
+   "pattern_ruby": [
+    {
+     "t": "V る／V そうに ＋ ところだった"
+    }
+   ],
+   "meaning_vi": "Suýt nữa thì V",
+   "example_jp": "階段で、もう少しで転ぶところだった。",
+   "example_ruby": [
+    {
+     "t": "階段",
+     "r": "かいだん"
+    },
+    {
+     "t": "で、もう"
+    },
+    {
+     "t": "少",
+     "r": "すこ"
+    },
+    {
+     "t": "しで"
+    },
+    {
+     "t": "転",
+     "r": "ころ"
+    },
+    {
+     "t": "ぶところだった。"
+    }
+   ],
+   "example_vi": "Trên cầu thang, tôi suýt nữa thì ngã.",
+   "note_vi": "Việc thực tế chưa xảy ra. Hay đi với もう少しで／あやうく.",
+   "evidence": null
+  },
+  {
+   "no": 35,
+   "status": "covered",
+   "pattern": "〜うちに",
+   "pattern_ruby": [
+    {
+     "t": "〜うちに"
+    }
+   ],
+   "day4_id": "grammar-day-4-19",
+   "day4_pattern": "～うちに"
+  },
+  {
+   "no": 36,
+   "status": "covered",
+   "pattern": "V ます ＋ そうだ（様態）",
+   "pattern_ruby": [
+    {
+     "t": "V ます ＋ そうだ（"
+    },
+    {
+     "t": "様態",
+     "r": "ようたい"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "day4_id": "grammar-day-4-05",
+   "day4_pattern": "～そうだ（様態）"
+  },
+  {
+   "no": 37,
+   "status": "extra",
+   "pattern": "N ほど〜ない（いない）",
+   "pattern_ruby": [
+    {
+     "t": "N ほど〜ない（いない）"
+    }
+   ],
+   "meaning_vi": "Không có gì/ai ~ bằng N",
+   "example_jp": "母の料理ほどおいしいものはない。",
+   "example_ruby": [
+    {
+     "t": "母",
+     "r": "はは"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "料理",
+     "r": "りょうり"
+    },
+    {
+     "t": "ほどおいしいものはない。"
+    }
+   ],
+   "example_vi": "Không có món nào ngon bằng đồ mẹ nấu.",
+   "note_vi": "Nhấn mạnh N là nhất theo cảm nhận của người nói.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 1,
+    "pattern_label": "ほど〜ない"
+   }
+  },
+  {
+   "no": 38,
+   "status": "extra",
+   "pattern": "N を中心に（して）",
+   "pattern_ruby": [
+    {
+     "t": "N を"
+    },
+    {
+     "t": "中心",
+     "r": "ちゅうしん"
+    },
+    {
+     "t": "に（して）"
+    }
+   ],
+   "meaning_vi": "Lấy N làm trung tâm; chủ yếu là N",
+   "example_jp": "駅を中心に、新しい店が増えている。",
+   "example_ruby": [
+    {
+     "t": "駅",
+     "r": "えき"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "中心",
+     "r": "ちゅうしん"
+    },
+    {
+     "t": "に、"
+    },
+    {
+     "t": "新",
+     "r": "あたら"
+    },
+    {
+     "t": "しい"
+    },
+    {
+     "t": "店",
+     "r": "みせ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "増",
+     "r": "ふ"
+    },
+    {
+     "t": "えている。"
+    }
+   ],
+   "example_vi": "Các cửa hàng mới đang tăng lên, tập trung quanh nhà ga.",
+   "note_vi": "Dùng cho sự việc lan ra từ một trung tâm (địa điểm, nhóm người).",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 0,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 39,
+   "status": "extra",
+   "pattern": "〜ことから",
+   "pattern_ruby": [
+    {
+     "t": "〜ことから"
+    }
+   ],
+   "meaning_vi": "Vì (căn cứ/lý do dẫn đến suy đoán hoặc tên gọi)",
+   "example_jp": "足跡が残っていることから、犯人は男だとわかった。",
+   "example_ruby": [
+    {
+     "t": "足跡",
+     "r": "あしあと"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "残",
+     "r": "のこ"
+    },
+    {
+     "t": "っていることから、"
+    },
+    {
+     "t": "犯人",
+     "r": "はんにん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "男",
+     "r": "おとこ"
+    },
+    {
+     "t": "だとわかった。"
+    }
+   ],
+   "example_vi": "Từ việc còn lại dấu chân, người ta biết thủ phạm là đàn ông.",
+   "note_vi": "Vế trước là căn cứ, vế sau là kết luận/nguồn gốc.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 5,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 40,
+   "status": "extra",
+   "pattern": "〜としたら／とすれば",
+   "pattern_ruby": [
+    {
+     "t": "〜としたら／とすれば"
+    }
+   ],
+   "meaning_vi": "Giả sử là, nếu cho rằng",
+   "example_jp": "もし宝くじが当たるとしたら、何を買いたいですか。",
+   "example_ruby": [
+    {
+     "t": "もし"
+    },
+    {
+     "t": "宝",
+     "r": "たから"
+    },
+    {
+     "t": "くじが"
+    },
+    {
+     "t": "当",
+     "r": "あ"
+    },
+    {
+     "t": "たるとしたら、"
+    },
+    {
+     "t": "何",
+     "r": "なん"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "買",
+     "r": "か"
+    },
+    {
+     "t": "いたいですか。"
+    }
+   ],
+   "example_vi": "Giả sử trúng xổ số thì bạn muốn mua gì?",
+   "note_vi": "Điều kiện giả định, thường không chắc xảy ra. Đứng trước là thể thường.",
+   "evidence": {
+    "n_exams_answer": 1,
+    "n_exams_answer_or_distractor": 5,
+    "pattern_label": "としたら／とすれば"
+   }
+  },
+  {
+   "no": 41,
+   "status": "covered",
+   "pattern": "〜に従って",
+   "pattern_ruby": [
+    {
+     "t": "〜に"
+    },
+    {
+     "t": "従",
+     "r": "したが"
+    },
+    {
+     "t": "って"
+    }
+   ],
+   "day4_id": "grammar-day-4-36",
+   "day4_pattern": "～に従って／～につれて"
+  },
+  {
+   "no": 42,
+   "status": "extra",
+   "pattern": "V ます ＋ 出す",
+   "pattern_ruby": [
+    {
+     "t": "V ます ＋ "
+    },
+    {
+     "t": "出",
+     "r": "だ"
+    },
+    {
+     "t": "す"
+    }
+   ],
+   "meaning_vi": "Bắt đầu V (đột ngột)",
+   "example_jp": "急に子どもが泣き出した。",
+   "example_ruby": [
+    {
+     "t": "急",
+     "r": "きゅう"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "子",
+     "r": "こ"
+    },
+    {
+     "t": "どもが"
+    },
+    {
+     "t": "泣",
+     "r": "な"
+    },
+    {
+     "t": "き"
+    },
+    {
+     "t": "出",
+     "r": "だ"
+    },
+    {
+     "t": "した。"
+    }
+   ],
+   "example_vi": "Đứa trẻ đột nhiên bật khóc.",
+   "note_vi": "Chỉ sự bắt đầu bất ngờ; không dùng cho hành động có ý chí.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 14,
+    "pattern_label": "出す／始める／続ける／終わる"
+   }
+  },
+  {
+   "no": 43,
+   "status": "covered",
+   "pattern": "〜せいで",
+   "pattern_ruby": [
+    {
+     "t": "〜せいで"
+    }
+   ],
+   "day4_id": "grammar-day-4-50",
+   "day4_pattern": "～せいで／～せいか"
+  },
+  {
+   "no": 44,
+   "status": "covered",
+   "pattern": "〜はずがない",
+   "pattern_ruby": [
+    {
+     "t": "〜はずがない"
+    }
+   ],
+   "day4_id": "grammar-day-4-35",
+   "day4_pattern": "～はずだ（～はずがない）"
+  },
+  {
+   "no": 45,
+   "status": "extra",
+   "pattern": "〜に違いない",
+   "pattern_ruby": [
+    {
+     "t": "〜に"
+    },
+    {
+     "t": "違",
+     "r": "ちが"
+    },
+    {
+     "t": "いない"
+    }
+   ],
+   "meaning_vi": "Chắc chắn là ~ (suy đoán mạnh)",
+   "example_jp": "あの店はいつも並んでいる。おいしいに違いない。",
+   "example_ruby": [
+    {
+     "t": "あの"
+    },
+    {
+     "t": "店",
+     "r": "みせ"
+    },
+    {
+     "t": "はいつも"
+    },
+    {
+     "t": "並",
+     "r": "なら"
+    },
+    {
+     "t": "んでいる。おいしいに"
+    },
+    {
+     "t": "違",
+     "r": "ちが"
+    },
+    {
+     "t": "いない。"
+    }
+   ],
+   "example_vi": "Quán đó lúc nào cũng xếp hàng. Chắc chắn là ngon.",
+   "note_vi": "Suy đoán dựa trên căn cứ, mạnh hơn かもしれない.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 9,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 46,
+   "status": "extra",
+   "pattern": "〜らしい",
+   "pattern_ruby": [
+    {
+     "t": "〜らしい"
+    }
+   ],
+   "meaning_vi": "Nghe nói là; có vẻ là; đúng kiểu",
+   "example_jp": "隣の人は、来月引っ越すらしい。",
+   "example_ruby": [
+    {
+     "t": "隣",
+     "r": "となり"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "人",
+     "r": "ひと"
+    },
+    {
+     "t": "は、"
+    },
+    {
+     "t": "来月",
+     "r": "らいげつ"
+    },
+    {
+     "t": "引",
+     "r": "ひ"
+    },
+    {
+     "t": "っ"
+    },
+    {
+     "t": "越",
+     "r": "こ"
+    },
+    {
+     "t": "すらしい。"
+    }
+   ],
+   "example_vi": "Nghe nói người hàng xóm tháng sau chuyển nhà.",
+   "note_vi": "らしい còn dùng như hậu tố: 男らしい (đúng kiểu đàn ông).",
+   "evidence": {
+    "n_exams_answer": 2,
+    "n_exams_answer_or_distractor": 8,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 47,
+   "status": "extra",
+   "pattern": "V る／N の ＋ 途中で",
+   "pattern_ruby": [
+    {
+     "t": "V る／N の ＋ "
+    },
+    {
+     "t": "途中",
+     "r": "とちゅう"
+    },
+    {
+     "t": "で"
+    }
+   ],
+   "meaning_vi": "Trên đường, giữa chừng",
+   "example_jp": "学校へ行く途中で、友達に会った。",
+   "example_ruby": [
+    {
+     "t": "学校",
+     "r": "がっこう"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行",
+     "r": "い"
+    },
+    {
+     "t": "く"
+    },
+    {
+     "t": "途中",
+     "r": "とちゅう"
+    },
+    {
+     "t": "で、"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "会",
+     "r": "あ"
+    },
+    {
+     "t": "った。"
+    }
+   ],
+   "example_vi": "Trên đường đến trường, tôi đã gặp bạn.",
+   "note_vi": "Dùng cho hành động đang diễn ra giữa chừng; có thể là V る hoặc N の.",
+   "evidence": null
+  },
+  {
+   "no": 48,
+   "status": "extra",
+   "pattern": "〜一方（で）",
+   "pattern_ruby": [
+    {
+     "t": "〜"
+    },
+    {
+     "t": "一方",
+     "r": "いっぽう"
+    },
+    {
+     "t": "（で）"
+    }
+   ],
+   "meaning_vi": "Mặt khác, trong khi đó",
+   "example_jp": "この町は便利な一方で、家賃が高い。",
+   "example_ruby": [
+    {
+     "t": "この"
+    },
+    {
+     "t": "町",
+     "r": "まち"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "便利",
+     "r": "べんり"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "一方",
+     "r": "いっぽう"
+    },
+    {
+     "t": "で、"
+    },
+    {
+     "t": "家賃",
+     "r": "やちん"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "高",
+     "r": "たか"
+    },
+    {
+     "t": "い。"
+    }
+   ],
+   "example_vi": "Thị trấn này tiện lợi, nhưng mặt khác tiền thuê lại cao.",
+   "note_vi": "Nối hai mặt đối lập hoặc hai việc song song của cùng một chủ thể.",
+   "evidence": {
+    "n_exams_answer": 2,
+    "n_exams_answer_or_distractor": 10,
+    "pattern_label": "一方（で）"
+   }
+  },
+  {
+   "no": 49,
+   "status": "extra",
+   "pattern": "〜ながらも",
+   "pattern_ruby": [
+    {
+     "t": "〜ながらも"
+    }
+   ],
+   "meaning_vi": "Dù (vẫn)",
+   "example_jp": "小さいながらも、この会社は世界で有名だ。",
+   "example_ruby": [
+    {
+     "t": "小",
+     "r": "ちい"
+    },
+    {
+     "t": "さいながらも、この"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "世界",
+     "r": "せかい"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "有名",
+     "r": "ゆうめい"
+    },
+    {
+     "t": "だ。"
+    }
+   ],
+   "example_vi": "Dù nhỏ, công ty này vẫn nổi tiếng thế giới.",
+   "note_vi": "Văn viết; nối hai vế trái ngược của cùng một chủ ngữ.",
+   "evidence": null
+  },
+  {
+   "no": 50,
+   "status": "extra",
+   "pattern": "V ば／A ければ ＋ 〜ほど",
+   "pattern_ruby": [
+    {
+     "t": "V ば／A ければ ＋ 〜ほど"
+    }
+   ],
+   "meaning_vi": "Càng ... càng ...",
+   "example_jp": "練習すればするほど、上手になる。",
+   "example_ruby": [
+    {
+     "t": "練習",
+     "r": "れんしゅう"
+    },
+    {
+     "t": "すればするほど、"
+    },
+    {
+     "t": "上手",
+     "r": "じょうず"
+    },
+    {
+     "t": "になる。"
+    }
+   ],
+   "example_vi": "Càng luyện tập càng giỏi lên.",
+   "note_vi": "Lặp lại cùng một từ ở dạng ば và る (する → すれば〜するほど).",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 1,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 51,
+   "status": "extra",
+   "pattern": "〜のではないでしょうか",
+   "pattern_ruby": [
+    {
+     "t": "〜のではないでしょうか"
+    }
+   ],
+   "meaning_vi": "Chẳng phải là ~ hay sao (nêu ý kiến nhẹ nhàng)",
+   "example_jp": "この問題は、少し難しすぎるのではないでしょうか。",
+   "example_ruby": [
+    {
+     "t": "この"
+    },
+    {
+     "t": "問題",
+     "r": "もんだい"
+    },
+    {
+     "t": "は、"
+    },
+    {
+     "t": "少",
+     "r": "すこ"
+    },
+    {
+     "t": "し"
+    },
+    {
+     "t": "難",
+     "r": "むずか"
+    },
+    {
+     "t": "しすぎるのではないでしょうか。"
+    }
+   ],
+   "example_vi": "Chẳng phải bài này hơi khó quá hay sao?",
+   "note_vi": "Cách nêu nhận định lịch sự, giữ khoảng cách.",
+   "evidence": null
+  },
+  {
+   "no": 52,
+   "status": "covered",
+   "pattern": "〜って",
+   "pattern_ruby": [
+    {
+     "t": "〜って"
+    }
+   ],
+   "day4_id": "grammar-day-4-27",
+   "day4_pattern": "～という／～ということだ／～って（伝聞）"
+  },
+  {
+   "no": 53,
+   "status": "covered",
+   "pattern": "〜おかげで",
+   "pattern_ruby": [
+    {
+     "t": "〜おかげで"
+    }
+   ],
+   "day4_id": "grammar-day-4-20",
+   "day4_pattern": "～おかげで"
+  },
+  {
+   "no": 54,
+   "status": "extra",
+   "pattern": "V ます ＋ 直す",
+   "pattern_ruby": [
+    {
+     "t": "V ます ＋ "
+    },
+    {
+     "t": "直",
+     "r": "なお"
+    },
+    {
+     "t": "す"
+    }
+   ],
+   "meaning_vi": "Làm lại V",
+   "example_jp": "書き直してから、先生に出します。",
+   "example_ruby": [
+    {
+     "t": "書",
+     "r": "か"
+    },
+    {
+     "t": "き"
+    },
+    {
+     "t": "直",
+     "r": "なお"
+    },
+    {
+     "t": "してから、"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "出",
+     "r": "だ"
+    },
+    {
+     "t": "します。"
+    }
+   ],
+   "example_vi": "Tôi viết lại rồi mới nộp cho thầy.",
+   "note_vi": "Làm lại từ đầu để sửa cho tốt. Ví dụ: 見直す, やり直す.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 14,
+    "pattern_label": "出す／始める／続ける／終わる"
+   }
+  },
+  {
+   "no": 55,
+   "status": "extra",
+   "pattern": "V ます ＋ かけ（る／の）",
+   "pattern_ruby": [
+    {
+     "t": "V ます ＋ かけ（る／の）"
+    }
+   ],
+   "meaning_vi": "V dở, đang làm giữa chừng",
+   "example_jp": "食べかけのパンが、机の上にある。",
+   "example_ruby": [
+    {
+     "t": "食",
+     "r": "た"
+    },
+    {
+     "t": "べかけのパンが、"
+    },
+    {
+     "t": "机",
+     "r": "つくえ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "上",
+     "r": "うえ"
+    },
+    {
+     "t": "にある。"
+    }
+   ],
+   "example_vi": "Cái bánh mì ăn dở đang nằm trên bàn.",
+   "note_vi": "かけの＋N: vật đang dở dang; かけた: bắt đầu nhưng chưa xong.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 6,
+    "pattern_label": "かける／かけ"
+   }
+  },
+  {
+   "no": 56,
+   "status": "extra",
+   "pattern": "V る／V ない ＋ ようにしてください",
+   "pattern_ruby": [
+    {
+     "t": "V る／V ない ＋ ようにしてください"
+    }
+   ],
+   "meaning_vi": "Hãy cố gắng (nhớ) V / đừng V",
+   "example_jp": "夜は、遅くまでスマホを見ないようにしてください。",
+   "example_ruby": [
+    {
+     "t": "夜",
+     "r": "よる"
+    },
+    {
+     "t": "は、"
+    },
+    {
+     "t": "遅",
+     "r": "おそ"
+    },
+    {
+     "t": "くまでスマホを"
+    },
+    {
+     "t": "見",
+     "r": "み"
+    },
+    {
+     "t": "ないようにしてください。"
+    }
+   ],
+   "example_vi": "Buổi tối hãy cố đừng xem điện thoại đến khuya.",
+   "note_vi": "Lời nhắc nhở mềm hơn ～てください; khác ように (mục đích).",
+   "evidence": null
+  },
+  {
+   "no": 57,
+   "status": "extra",
+   "pattern": "〜間、〜",
+   "pattern_ruby": [
+    {
+     "t": "〜"
+    },
+    {
+     "t": "間",
+     "r": "ま"
+    },
+    {
+     "t": "、〜"
+    }
+   ],
+   "meaning_vi": "Suốt trong lúc",
+   "example_jp": "留守の間、猫の世話をお願いします。",
+   "example_ruby": [
+    {
+     "t": "留守",
+     "r": "るす"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "間",
+     "r": "あいだ"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "世話",
+     "r": "せわ"
+    },
+    {
+     "t": "をお"
+    },
+    {
+     "t": "願",
+     "r": "ねが"
+    },
+    {
+     "t": "いします。"
+    }
+   ],
+   "example_vi": "Trong thời gian tôi vắng nhà, xin nhờ bạn chăm sóc con mèo.",
+   "note_vi": "Hành động ở vế sau kéo dài suốt khoảng đó; khác 間に (xảy ra một lần).",
+   "evidence": null
+  },
+  {
+   "no": 58,
+   "status": "extra",
+   "pattern": "V ます ＋ 続ける",
+   "pattern_ruby": [
+    {
+     "t": "V ます ＋ "
+    },
+    {
+     "t": "続",
+     "r": "つづ"
+    },
+    {
+     "t": "ける"
+    }
+   ],
+   "meaning_vi": "Tiếp tục V (liên tục)",
+   "example_jp": "三時間、歩き続けた。",
+   "example_ruby": [
+    {
+     "t": "三",
+     "r": "さん"
+    },
+    {
+     "t": "時間",
+     "r": "じかん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "歩",
+     "r": "ある"
+    },
+    {
+     "t": "き"
+    },
+    {
+     "t": "続",
+     "r": "つづ"
+    },
+    {
+     "t": "けた。"
+    }
+   ],
+   "example_vi": "Tôi đã đi bộ liên tục ba tiếng.",
+   "note_vi": "Hành động kéo dài hoặc lặp lại không ngừng.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 14,
+    "pattern_label": "出す／始める／続ける／終わる"
+   }
+  },
+  {
+   "no": 59,
+   "status": "covered",
+   "pattern": "〜ばかり（〜てばかりいる）",
+   "pattern_ruby": [
+    {
+     "t": "〜ばかり（〜てばかりいる）"
+    }
+   ],
+   "day4_id": "grammar-day-4-29",
+   "day4_pattern": "～ばかり（～てばかりいる／～たばかり）"
+  },
+  {
+   "no": 60,
+   "status": "extra",
+   "pattern": "〜と／ば／たら ＋ いい（のに）",
+   "pattern_ruby": [
+    {
+     "t": "〜と／ば／たら ＋ いい（のに）"
+    }
+   ],
+   "meaning_vi": "Ước gì, giá mà",
+   "example_jp": "早く春になるといいなあ。",
+   "example_ruby": [
+    {
+     "t": "早",
+     "r": "はや"
+    },
+    {
+     "t": "く"
+    },
+    {
+     "t": "春",
+     "r": "はる"
+    },
+    {
+     "t": "になるといいなあ。"
+    }
+   ],
+   "example_vi": "Ước gì mùa xuân đến sớm.",
+   "note_vi": "ばいい／たらいい／といい: hy vọng; ～のに: tiếc nuối vì điều không xảy ra.",
+   "evidence": null
+  },
+  {
+   "no": 61,
+   "status": "covered",
+   "pattern": "〜なきゃ（＝なければ）",
+   "pattern_ruby": [
+    {
+     "t": "〜なきゃ（＝なければ）"
+    }
+   ],
+   "day4_id": "grammar-day-4-26",
+   "day4_pattern": "～ないと（いけない／だめだ）"
+  },
+  {
+   "no": 62,
+   "status": "covered",
+   "pattern": "〜なければならない",
+   "pattern_ruby": [
+    {
+     "t": "〜なければならない"
+    }
+   ],
+   "day4_id": "grammar-day-4-26",
+   "day4_pattern": "～ないと（いけない／だめだ）"
+  },
+  {
+   "no": 63,
+   "status": "extra",
+   "pattern": "〜としても",
+   "pattern_ruby": [
+    {
+     "t": "〜としても"
+    }
+   ],
+   "meaning_vi": "Dù giả sử là ~ đi nữa",
+   "example_jp": "雨が降ったとしても、試合は行われる。",
+   "example_ruby": [
+    {
+     "t": "雨",
+     "r": "あめ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "降",
+     "r": "ふ"
+    },
+    {
+     "t": "ったとしても、"
+    },
+    {
+     "t": "試合",
+     "r": "しあい"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "行",
+     "r": "おこな"
+    },
+    {
+     "t": "われる。"
+    }
+   ],
+   "example_vi": "Dù có mưa đi nữa thì trận đấu vẫn được tổ chức.",
+   "note_vi": "Giả định mạnh hơn ても; vế sau thường là ý ngược với kỳ vọng.",
+   "evidence": null
+  },
+  {
+   "no": 64,
+   "status": "extra",
+   "pattern": "V る ＋ しかたがない／ほかない／よりほかない",
+   "pattern_ruby": [
+    {
+     "t": "V る ＋ しかたがない／ほかない／よりほかない"
+    }
+   ],
+   "meaning_vi": "Chỉ còn cách V",
+   "example_jp": "電車が止まったので、歩いて帰るしかない。",
+   "example_ruby": [
+    {
+     "t": "電車",
+     "r": "でんしゃ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "止",
+     "r": "と"
+    },
+    {
+     "t": "まったので、"
+    },
+    {
+     "t": "歩",
+     "r": "ある"
+    },
+    {
+     "t": "いて"
+    },
+    {
+     "t": "帰",
+     "r": "かえ"
+    },
+    {
+     "t": "るしかない。"
+    }
+   ],
+   "example_vi": "Tàu dừng chạy rồi nên chỉ còn cách đi bộ về.",
+   "note_vi": "Không còn lựa chọn khác; gần với しかない.",
+   "evidence": null
+  },
+  {
+   "no": 65,
+   "status": "extra",
+   "pattern": "V ては／V ちゃ ＋ いけない",
+   "pattern_ruby": [
+    {
+     "t": "V ては／V ちゃ ＋ いけない"
+    }
+   ],
+   "meaning_vi": "Không được V",
+   "example_jp": "ここで写真を撮ってはいけません。",
+   "example_ruby": [
+    {
+     "t": "ここで"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "撮",
+     "r": "と"
+    },
+    {
+     "t": "ってはいけません。"
+    }
+   ],
+   "example_vi": "Không được chụp ảnh ở đây.",
+   "note_vi": "Văn nói rút gọn: ちゃいけない／じゃいけない. Cấm đoán.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 10,
+    "pattern_label": "てはいけない"
+   }
+  },
+  {
+   "no": 66,
+   "status": "extra",
+   "pattern": "N ＋ だけでなく／ばかりでなく",
+   "pattern_ruby": [
+    {
+     "t": "N ＋ だけでなく／ばかりでなく"
+    }
+   ],
+   "meaning_vi": "Không chỉ N mà còn",
+   "example_jp": "彼は英語だけでなく、中国語も話せる。",
+   "example_ruby": [
+    {
+     "t": "彼",
+     "r": "かれ"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "英語",
+     "r": "えいご"
+    },
+    {
+     "t": "だけでなく、"
+    },
+    {
+     "t": "中国",
+     "r": "ちゅうごく"
+    },
+    {
+     "t": "語",
+     "r": "ご"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "話",
+     "r": "はな"
+    },
+    {
+     "t": "せる。"
+    }
+   ],
+   "example_vi": "Anh ấy không chỉ nói được tiếng Anh mà còn nói được tiếng Trung.",
+   "note_vi": "Đi với も ở vế sau. Xem thêm mục だけでなく (số 17).",
+   "evidence": null
+  },
+  {
+   "no": 67,
+   "status": "extra",
+   "pattern": "V ます ＋ 終わる",
+   "pattern_ruby": [
+    {
+     "t": "V ます ＋ "
+    },
+    {
+     "t": "終",
+     "r": "お"
+    },
+    {
+     "t": "わる"
+    }
+   ],
+   "meaning_vi": "V xong, kết thúc",
+   "example_jp": "本を読み終わったら、返してください。",
+   "example_ruby": [
+    {
+     "t": "本",
+     "r": "ほん"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "読",
+     "r": "よ"
+    },
+    {
+     "t": "み"
+    },
+    {
+     "t": "終",
+     "r": "お"
+    },
+    {
+     "t": "わったら、"
+    },
+    {
+     "t": "返",
+     "r": "かえ"
+    },
+    {
+     "t": "してください。"
+    }
+   ],
+   "example_vi": "Đọc xong sách thì hãy trả lại.",
+   "note_vi": "Chỉ sự kết thúc của hành động; khác 終える (có ý chí).",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 14,
+    "pattern_label": "出す／始める／続ける／終わる"
+   }
+  },
+  {
+   "no": 68,
+   "status": "extra",
+   "pattern": "N／V る ＋ までに",
+   "pattern_ruby": [
+    {
+     "t": "N／V る ＋ までに"
+    }
+   ],
+   "meaning_vi": "Trước (hạn chót)",
+   "example_jp": "金曜日までに、レポートを出してください。",
+   "example_ruby": [
+    {
+     "t": "金曜",
+     "r": "きんよう"
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "までに、レポートを"
+    },
+    {
+     "t": "出",
+     "r": "だ"
+    },
+    {
+     "t": "してください。"
+    }
+   ],
+   "example_vi": "Hãy nộp báo cáo trước thứ Sáu.",
+   "note_vi": "Hạn chót cho một hành động. Khác まで (kéo dài liên tục đến thời điểm đó).",
+   "evidence": null
+  },
+  {
+   "no": 69,
+   "status": "covered",
+   "pattern": "N ＋ による ＋ N",
+   "pattern_ruby": [
+    {
+     "t": "N ＋ による ＋ N"
+    }
+   ],
+   "day4_id": "grammar-day-4-22",
+   "day4_pattern": "～によって／～により／～による"
+  },
+  {
+   "no": 70,
+   "status": "covered",
+   "pattern": "〜みたいだ",
+   "pattern_ruby": [
+    {
+     "t": "〜みたいだ"
+    }
+   ],
+   "day4_id": "grammar-day-4-23",
+   "day4_pattern": "～みたいだ／～みたいな／～みたいに"
+  },
+  {
+   "no": 71,
+   "status": "covered",
+   "pattern": "V させていただけませんか",
+   "pattern_ruby": [
+    {
+     "t": "V させていただけませんか"
+    }
+   ],
+   "day4_id": "grammar-day-4-37",
+   "day4_pattern": "～させていただく"
+  },
+  {
+   "no": 72,
+   "status": "extra",
+   "pattern": "N ＋ というのは",
+   "pattern_ruby": [
+    {
+     "t": "N ＋ というのは"
+    }
+   ],
+   "meaning_vi": "N là (giải thích, định nghĩa)",
+   "example_jp": "「ワイファイ」というのは、無線でネットにつなぐことです。",
+   "example_ruby": [
+    {
+     "t": "「ワイファイ」というのは、"
+    },
+    {
+     "t": "無線",
+     "r": "むせん"
+    },
+    {
+     "t": "でネットにつなぐことです。"
+    }
+   ],
+   "example_vi": "Wi-Fi nghĩa là kết nối mạng không dây.",
+   "note_vi": "Đi cùng ことだ／のことだ ở cuối để giải thích từ.",
+   "evidence": null
+  },
+  {
+   "no": 73,
+   "status": "extra",
+   "pattern": "V る／N の ＋ 代わりに",
+   "pattern_ruby": [
+    {
+     "t": "V る／N の ＋ "
+    },
+    {
+     "t": "代",
+     "r": "か"
+    },
+    {
+     "t": "わりに"
+    }
+   ],
+   "meaning_vi": "Thay vì, thay cho; bù lại",
+   "example_jp": "電話する代わりに、メールを送った。",
+   "example_ruby": [
+    {
+     "t": "電話",
+     "r": "でんわ"
+    },
+    {
+     "t": "する"
+    },
+    {
+     "t": "代",
+     "r": "か"
+    },
+    {
+     "t": "わりに、メールを"
+    },
+    {
+     "t": "送",
+     "r": "おく"
+    },
+    {
+     "t": "った。"
+    }
+   ],
+   "example_vi": "Thay vì gọi điện, tôi đã gửi mail.",
+   "note_vi": "Có hai nghĩa: 'thay thế' và 'đổi lại/bù lại' (安い代わりに、遠い).",
+   "evidence": null
+  },
+  {
+   "no": 74,
+   "status": "extra",
+   "pattern": "〜場合（は）",
+   "pattern_ruby": [
+    {
+     "t": "〜"
+    },
+    {
+     "t": "場合",
+     "r": "ばあい"
+    },
+    {
+     "t": "（は）"
+    }
+   ],
+   "meaning_vi": "Trường hợp ~",
+   "example_jp": "道に迷った場合は、この番号に電話してください。",
+   "example_ruby": [
+    {
+     "t": "道",
+     "r": "みち"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "迷",
+     "r": "まよ"
+    },
+    {
+     "t": "った"
+    },
+    {
+     "t": "場合",
+     "r": "ばあい"
+    },
+    {
+     "t": "は、この"
+    },
+    {
+     "t": "番号",
+     "r": "ばんごう"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "電話",
+     "r": "でんわ"
+    },
+    {
+     "t": "してください。"
+    }
+   ],
+   "example_vi": "Nếu bị lạc đường, xin gọi số này.",
+   "note_vi": "Điều kiện cho tình huống giả định; vế sau thường là hướng dẫn/quy định.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 2,
+    "pattern_label": ""
+   }
+  },
+  {
+   "no": 75,
+   "status": "extra",
+   "pattern": "N に関して／に関する",
+   "pattern_ruby": [
+    {
+     "t": "N に"
+    },
+    {
+     "t": "関",
+     "r": "かん"
+    },
+    {
+     "t": "して／に"
+    },
+    {
+     "t": "関",
+     "r": "かん"
+    },
+    {
+     "t": "する"
+    }
+   ],
+   "meaning_vi": "Liên quan đến N, về N",
+   "example_jp": "環境問題に関して、意見を聞かせてください。",
+   "example_ruby": [
+    {
+     "t": "環境",
+     "r": "かんきょう"
+    },
+    {
+     "t": "問題",
+     "r": "もんだい"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "関",
+     "r": "かん"
+    },
+    {
+     "t": "して、"
+    },
+    {
+     "t": "意見",
+     "r": "いけん"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "聞",
+     "r": "き"
+    },
+    {
+     "t": "かせてください。"
+    }
+   ],
+   "example_vi": "Xin cho tôi nghe ý kiến về vấn đề môi trường.",
+   "note_vi": "Trang trọng hơn について. Dạng bổ nghĩa: Nに関するN.",
+   "evidence": {
+    "n_exams_answer": 0,
+    "n_exams_answer_or_distractor": 12,
+    "pattern_label": "について／に関して"
+   }
+  }
+ ]
+}

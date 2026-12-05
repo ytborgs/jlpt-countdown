@@ -1,5 +1,5 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=77';
-import { attachExamPrepStats } from './exam-prep-list-stats.js?v=77';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=78';
+import { attachExamPrepStats } from './exam-prep-list-stats.js?v=78';
 
 const topicId = 'exam-vocab-day-2';
 const entries = [...document.querySelectorAll('main .entry')];

@@ -2,7 +2,7 @@
   "schema_version":1,
   "set_id":"vocab-day-2-quiz",
   "source_html":"exam-vocab-day-2-quiz.html",
-  "source_sha256":"d88017216843ca77ee2273e8b4cdb378fe961789dcf4e0bc3de84b34e67fee18",
+  "source_sha256":"6d0d6165eef1173cb10a198772329f503eeda77ff8a399de4e27b32c6ec8f36b",
   "note":"Display text and ruby only; answer keys always come from the canonical quiz JSON.",
   "items":{
     "vocab-day-2-q-001":{"1":{"text_jp":"ぴったり","ruby":[{"text":"ぴったり"}]},"2":{"text_jp":"ぐっすり","ruby":[{"text":"ぐっすり"}]},"3":{"text_jp":"うっかり","ruby":[{"text":"うっかり"}]},"4":{"text_jp":"がっかり","ruby":[{"text":"がっかり"}]}},

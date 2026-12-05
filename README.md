@@ -130,6 +130,7 @@ Các trang sau nằm trong section **Ôn tủ trước thi** của danh mục; d
 | [Ngày 3 - Đồng nghĩa: làm bài](https://ytborgs.github.io/jlpt-countdown/study.html#synonym-day-3-quiz) | 150 câu practice chung. | Giống các phiên ôn nhanh khác; câu không có đáp án không chấm. |
 | [Ngày 4 - Ngữ pháp trọng điểm](https://ytborgs.github.io/jlpt-countdown/study.html#grammar-day-4) | 50 mẫu xếp hạng từ thống kê 32 kỳ. Mỗi mẫu: nghĩa, cấu trúc, cách dùng, ví dụ (furigana + dịch), phân biệt mẫu dễ nhầm, nguồn nội dung; thống kê kỳ giữ nguyên số liệu phân tích đề. | Nội dung biên soạn theo mapping rank → mẫu explicit trong `scripts/data/grammar-day-4-curated.json`, ví dụ tự viết; AI biên soạn, **chưa có người review**. |
 | [Ngày 4 - Luyện mẫu ngữ pháp](https://ytborgs.github.io/jlpt-countdown/study.html#grammar-day-4-quiz) | 50 câu, mỗi câu kiểm tra đúng một mẫu tương ứng; 4 phương án, một đáp án, giải thích từng phương án, dịch tiếng Việt. | `answer_source=ai_compiled`; vị trí đáp án phân bố đều; không có câu fallback/placeholder. |
+| [Ngày 4b - Đối chiếu 75 cấu trúc](https://ytborgs.github.io/jlpt-countdown/grammar-75.html) | Đối chiếu danh sách 75 cấu trúc ôn tủ với Ngày 4: 32 cấu trúc đã có (liên kết sang Ngày 4) và 43 cấu trúc bổ sung với nghĩa, ví dụ tự biên soạn (furigana, dịch), ghi chú phân biệt và số kỳ trong thống kê 32 kỳ nếu có. | Chỉ đọc, lọc Đã có / Bổ sung, bật tắt furigana; không ghi tiến độ và không nằm trong `topics.json`. Ngày 4 giữ nguyên Top 50. |
 
 **Đã nhớ** trên hai trang danh sách được lưu riêng theo từng trang, không tự chuyển thành điểm trắc nghiệm. Nhãn **XH** được giữ theo tài liệu nguồn, không phải số lần người dùng đã ôn.
 
@@ -327,6 +328,7 @@ Kiểm tra dữ liệu ôn tủ và vệ sinh dữ liệu công khai:
 node scripts/test-exam-stats-day-1-3.mjs
 node scripts/test-public-data-hygiene.mjs
 node --import ./scripts/strip-asset-query-hook.mjs scripts/test-mock-n3.mjs
+node scripts/test-grammar-75.mjs
 ```
 
 `test-mock-n3` kiểm tra schema và số câu (73 / 40 / 10 / 6), đáp án và phân tích từng phương án, ruby khớp văn bản, đường dẫn và số file âm thanh, đồng hồ (hết giờ, nộp, khôi phục sau tải lại), không lộ đáp án ở chế độ thi, và dữ liệu không chứa đường dẫn máy cá nhân.
@@ -425,3 +427,4 @@ Release 76: thêm nhóm **Thi mô phỏng JLPT N3** (Mock Test 01, Mini Mock 01,
 
 Release 77: hiệu chỉnh ngữ pháp, cách dùng từ, phương án nhiễu và furigana trong đề mô phỏng. Hai câu nghe chấp nhận phản hồi tự nhiên thay thế; giữ audio, ID, dữ liệu tiến độ, và trạng thái self_checked.
 
+Release 78: thêm **Ngày 4b – Đối chiếu 75 cấu trúc** (`grammar-75.html`, dữ liệu `study-data/grammar-75-crosscheck.json`); Ngày 4 và tiến độ học không đổi. Ví dụ mục bổ sung `ai_compiled`, chưa có người bản ngữ duyệt.
