@@ -70,7 +70,27 @@ def main():
             for c in e.get('choices',{}).values():assert set(c)<={'meaning_vi','reason_vi'},qid
             for k,v in e.items():
                 if k not in ('choices','source_refs'):assert isinstance(v,str) and v.strip(),(qid,k)
-        miss={'translation':[],'explanation':[],'choice_meaning':[]}
+        # Every full source passage needs its own translation, shared by identical passages.
+        def passages(items):
+            for item in items:
+                if item.get('passage_jp'):yield item
+                if item.get('questions'):yield from passages(item['questions'])
+        originals=list(passages(docs[st['id']].get('items',[])))
+        original_byid={p['id']:p for p in originals}
+        translated=set()
+        for pid,entry in data.get('passages',{}).items():
+            assert set(entry)=={'question_ids','source_text_sha256','text_vi'},pid
+            assert entry['question_ids'] and pid==entry['question_ids'][0],pid
+            assert len(set(entry['question_ids']))==len(entry['question_ids']),pid
+            source=original_byid[pid]['passage_jp']
+            assert set(entry['question_ids'])=={p['id'] for p in originals if p['passage_jp']==source},pid
+            assert entry['source_text_sha256']==hashlib.sha256(source.encode()).hexdigest(),pid
+            assert isinstance(entry['text_vi'],str) and len(entry['text_vi'].strip())>=len(source)*.6,(pid,'incomplete passage translation')
+            assert re.search('[À-ỹ]',entry['text_vi']),pid
+            translated.add(source)
+        miss={'translation':[],'explanation':[],'choice_meaning':[],'passage_translation':[]}
+        for source in dict.fromkeys(p['passage_jp'] for p in originals):
+            if source not in translated and not any(p.get('passage_vi') for p in originals if p['passage_jp']==source):miss['passage_translation'].append(next(p['id'] for p in originals if p['passage_jp']==source))
         for q in qs:
             e=data['items'].setdefault(q['id'],{'choices':{},'source_refs':[]})
             e.setdefault('choices',{});e.setdefault('source_refs',[])

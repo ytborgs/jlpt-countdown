@@ -1,7 +1,7 @@
 /** Read-only entry point: fetch one selected set, no study selections/progress writes. */
-import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=77-summary-quiz-4';
+import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=77-summary-quiz-5';
 const allSets=()=>[...catalog.sets,...(catalog.reference_lists || [])];
-const VERSION='77-summary-quiz-4', DATA_VERSION='77', PAGE_SIZE=60;
+const VERSION='77-summary-quiz-5', DATA_VERSION='77', PAGE_SIZE=60;
 const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
 const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
 let catalog, selected, rows=[], facts={}, limit=PAGE_SIZE, requestId=0;
@@ -44,7 +44,7 @@ function updateHeader(){
   for(const text of [`Danh sách tổng hợp · ${selected.count} câu · ${selected.keyed_count} có đáp án · ${selected.unkeyed_count} chưa có đáp án.`,
     'Chế độ đọc ôn nhanh, không chấm điểm và không thay đổi tiến độ luyện tập.',
     'Nguồn đáp án: '+selected.answer_sources.map(s=>sourceNames[s] || s).join('; '),
-    'Cách đọc/Hán Việt có theo nguồn; bản dịch và giải thích còn thiếu được bổ sung riêng. Bài đọc, hội thoại và giải thích mở khi cần.']){const p=document.createElement('p');p.textContent=text;info.append(p);}
+    'Cách đọc/Hán Việt có theo nguồn; bản dịch và giải thích còn thiếu được bổ sung riêng. Bài đọc mở khi cần, có tab 日本語 / Tiếng Việt để xem bản dịch toàn văn. Hội thoại và giải thích mở riêng.']){const p=document.createElement('p');p.textContent=text;info.append(p);}
 }
 async function loadSet(id,updateURL=true){
   const ticket=++requestId;selected=allSets().find(s=>s.id===id);

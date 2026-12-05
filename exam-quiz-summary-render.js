@@ -157,8 +157,32 @@ export function createSummaryQuestion(row, options = {}) {
 export function createSummaryPassage(row) {
   const p=row.passage;if(!p)return null;
   const details=el('details','','qs-passage');details.append(el('summary',p.title_jp || 'Mở bài đọc / đoạn văn'));
-  details.append(sourceText('div',p.passage_jp,p.passage_ruby,!!p.item_kind));
-  if(p.passage_vi)details.append(el('p',p.passage_vi,'qs-translation'));
+  const japanese=sourceText('div',p.passage_jp,p.passage_ruby,!!p.item_kind);
+  if(!p.passage_vi){details.append(japanese);return details;}
+  const uid='qs-passage-'+row.index, tabs=el('div','','qs-passage-tabs');
+  tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Ngôn ngữ bài đọc');
+  const languages=[['ja','日本語'],['vi','Tiếng Việt']];
+  const panels=[el('div','','qs-passage-panel'),el('div','','qs-passage-panel')];
+  panels[0].append(japanese);panels[1].append(el('div',p.passage_vi,'qs-passage-vi','vi'));
+  const buttons=languages.map(([lang,label],i)=>{
+    const button=el('button',label,'qs-passage-tab',lang);button.type='button';button.id=uid+'-tab-'+lang;
+    button.setAttribute('role','tab');button.setAttribute('aria-controls',uid+'-panel-'+lang);
+    panels[i].id=uid+'-panel-'+lang;panels[i].setAttribute('role','tabpanel');
+    panels[i].setAttribute('aria-labelledby',button.id);panels[i].tabIndex=0;
+    return button;
+  });
+  const activate=(index,focus=false)=>{
+    buttons.forEach((button,i)=>{button.setAttribute('aria-selected',String(i===index));button.tabIndex=i===index?0:-1;panels[i].hidden=i!==index;});
+    if(focus)buttons[index].focus();
+  };
+  buttons.forEach((button,i)=>{
+    button.addEventListener('click',()=>activate(i));
+    button.addEventListener('keydown',event=>{
+      const target=event.key==='Home'?0:event.key==='End'?1:event.key==='ArrowLeft'||event.key==='ArrowRight'?1-i:null;
+      if(target!==null){event.preventDefault();activate(target,true);}
+    });
+  });
+  activate(0);tabs.append(...buttons);details.append(tabs,...panels);
   return details;
 }
 
@@ -174,7 +198,9 @@ export function createSummaryVocabulary({item,index}) {
 /** Add language fields only; keys/choices/provenance and the original objects stay intact. */
 export function applySummaryLanguage(row, supplement) {
   const source=row.item, extra=supplement?.items?.[source.id];
-  if(!extra)return row;
+  const passageExtra=row.passage && Object.values(supplement?.passages || {}).find(p=>p.question_ids.includes(row.passage.id));
+  const passage=passageExtra && !row.passage.passage_vi ? {...row.passage,passage_vi:passageExtra.text_vi} : row.passage;
+  if(!extra)return passage===row.passage?row:{...row,passage};
   const item={...source,summary_language_added:true};
   if(!sentenceGloss(source) && !source.translation_vi && extra.stem_gloss_vi)item.stem_gloss_vi=extra.stem_gloss_vi;
   if(!source.explanation && extra.explanation)item.explanation=extra.explanation;
@@ -187,5 +213,5 @@ export function applySummaryLanguage(row, supplement) {
     return {...original,key:String(choice.key),text_jp:original.text_jp || choice.text_jp,
       meaning_vi:original.meaning_vi || fill.meaning_vi || '', reason_vi:original.reason_vi || fill.reason_vi || ''};
   });
-  return {...row,item};
+  return {...row,item,passage};
 }

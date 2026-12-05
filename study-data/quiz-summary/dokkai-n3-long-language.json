@@ -1700,5 +1700,207 @@
       ],
       "explanation": "Marie từ Mỹ, nói Pháp/Đức và đọc ít Nhật. Người ở ngoại ô là bạn Trung Quốc tổ chức tiệc, không phải Marie."
     }
+  },
+  "passages": {
+    "dokkai-long-001": {
+      "question_ids": [
+        "dokkai-long-001",
+        "dokkai-long-002",
+        "dokkai-long-003",
+        "dokkai-long-004"
+      ],
+      "source_text_sha256": "089eaf9af28e279b6283a8128f4699a4c877af95d292904e99773b8cd5426da7",
+      "text_vi": "Tiếng Nhật thông thường sử dụng ba loại chữ: Kanji, hiragana và katakana. Kanji sinh ra ở Trung Quốc để ghi tiếng Trung. Nghe nói khoảng ba nghìn năm trước đã có hình dạng ban đầu của Kanji. Những chữ gần dạng ngày nay truyền đến Nhật khoảng một nghìn sáu trăm năm trước. Khi ấy Nhật chưa có chữ viết.\n\nBan đầu, người Nhật xếp toàn Kanji để thể hiện tiếng Nhật. Không liên quan nghĩa gốc của chữ, họ dùng âm on hoặc kun để ghi âm thanh tiếng Nhật. Nhưng cách này mất nhiều thời gian nhớ lẫn viết, nên bất tiện. Vì vậy, người Nhật dựa Kanji phát minh những chữ chỉ biểu âm là katakana và hiragana.\n\nKatakana phần lớn được tạo bằng lấy một phần Kanji: chẳng hạn カ từ 加, リ từ 利. Hiragana được tạo bằng biến dạng cách viết toàn chữ: せ từ 世, れ từ 礼. Kana bắt đầu được sử dụng phổ biến từ thời Heian. Nhờ phát minh kana, văn hóa Nhật phát triển mạnh.\n\nTheo cách trình bày trong nguồn, chữ Roman bắt nguồn từ chữ Ai Cập. Chữ Roman đến Nhật vào thế kỷ 16, nhưng phải đến thời Meiji mới dùng nó ghi tiếng Nhật.\nChú thích: Thời Heian bắt đầu năm 794, kéo dài khoảng 400 năm; thời Meiji là 1868–1912."
+    },
+    "dokkai-long-005": {
+      "question_ids": [
+        "dokkai-long-005",
+        "dokkai-long-006",
+        "dokkai-long-007",
+        "dokkai-long-008"
+      ],
+      "source_text_sha256": "3f288ee3f008ad450dc40badd2402295835df267d930211e0abc788e4a6b8f7a",
+      "text_vi": "Những lời chào như “Ohayo”, “Konnichiwa”, nghĩ kỹ có vẻ cũng là từ không có nghĩa. Gần trưa mà vẫn buổi sáng thì chào “sớm tốt lành” hơi khó hiểu. “Konnichiwa” cũng không có nghĩa hỏi “hôm nay làm sao”, nên có ý kiến cho đó là từ hoàn toàn vô nghĩa. Nhưng có lẽ không nên ①nghĩ như vậy về lời chào.\n\nKhi gọi nhau bằng gương mặt tươi, giọng sáng “Chào buổi sáng”, “Xin chào”, ta có thể truyền cảm giác thân thiện; chính đó là ②ý nghĩa lời chào. Thật ra không chỉ lời chào, ③ngôn ngữ vốn là thứ để truyền suy nghĩ của mình đến đối phương. Khi dùng lời, ta truyền suy nghĩ, cảm xúc; hoặc qua lời mà biết ý nghĩ, tình cảm người kia. Có thể nói đời sống xã hội cũng hình thành nhờ ngôn ngữ.\n\nMuốn sống suôn sẻ mỗi ngày, ④phải chú ý cách dùng lời. Vì lời có thể làm người vui và cũng có thể làm người buồn. Tôi mong chúng ta tránh lời/cách nói gây khó chịu, hiểu nhầm; dùng lời khiến người khác và mình tươi sáng hơn, tức làm đời sống xã hội tươi sáng."
+    },
+    "dokkai-long-009": {
+      "question_ids": [
+        "dokkai-long-009",
+        "dokkai-long-010",
+        "dokkai-long-011",
+        "dokkai-long-012"
+      ],
+      "source_text_sha256": "961c79abca15007fa1ade6aba0cab50a7ca412bae2b2a9bbf485a0aebc90ef0e",
+      "text_vi": "Ở Nhật, khi vào nhà phải cởi giày. Đây là thói quen từ xưa nhằm không đem bẩn vào nhà, vì khí hậu ẩm cao khiến giày dép dễ bẩn. Hiện đường đã lát, không cần lo như xưa, nhưng thói quen vẫn tiếp tục.\n\nỞ ký túc sinh viên, phần lớn cởi giày tại lối vào, nhưng tại phòng ăn, hành lang và không gian chung thì dùng giày/dép trong nhà như dép lê. Mỗi người tự chuẩn bị riêng với giày ngoài. Giày đã cởi được cất trong tủ giày riêng. Khi vào phòng tatami truyền thống Nhật, nhất định phải cởi vật đi chân. Tuy nhiên gần đây ít nhà chỉ toàn phòng Nhật thuần túy; kiểu kết hợp cả phòng phương Tây phổ biến hơn. Bếp, phòng khách thường đi dép trong nhà.\n\nVấn đề nhà ở tại đô thị quanh Tokyo nghiêm trọng cả với người Nhật. Đặc biệt nhà tập thể thường chật, tiền thuê cao; thông thường không có chức năng cách âm nên mọi người chấp nhận một mức tiếng sinh hoạt. Ký túc cũng vậy, chút âm thanh thì khó tránh, nhưng tiếng ồn là chuyện khác. Trước hết cần tự chú ý; khi quá bận tâm tiếng ồn hoặc có rắc rối thì nên hỏi chủ nhà, trưởng ký túc hoặc người quản lý.\nChú thích: “Tiếng sinh hoạt” là các âm phát ra trong đời sống hằng ngày."
+    },
+    "dokkai-long-013": {
+      "question_ids": [
+        "dokkai-long-013",
+        "dokkai-long-014",
+        "dokkai-long-015",
+        "dokkai-long-016"
+      ],
+      "source_text_sha256": "3e5dbe63e20a6976045e399e946398927dc156961bea983bbcd3b1613216e3ca",
+      "text_vi": "Nóng lên toàn cầu là hiện tượng khí nhà kính như CO₂ gia tăng khiến nhiệt độ Trái Đất tăng, gây nhiều ảnh hưởng xấu tới thiên nhiên và môi trường sống. Người ta cho rằng nóng lên và CO₂ liên hệ sâu; nhìn quan hệ giữa mức tăng nhiệt độ trung bình và nồng độ CO₂ khí quyển những năm gần đây sẽ thấy.\n\nNhiệt độ Trái Đất được quyết định bởi lượng năng lượng bề mặt nhận, lượng từ bề mặt bức xạ ra vũ trụ, và cách các dòng năng lượng ấy lưu chuyển. Năng lượng từ Mặt Trời chiếm phần áp đảo, khoảng 99,8% tổng năng lượng nhận. Trong khi đó, năng lượng phát trực tiếp khi đốt nhiên liệu hóa thạch như dầu, than, khí tự nhiên chỉ bằng một phần hai mươi nghìn đến ba mươi nghìn năng lượng Mặt Trời, nên theo bài gần như không ảnh hưởng trực tiếp tới nhiệt độ trung bình.\n\nNếu năng lượng tới bề mặt lập tức thoát hết ra vũ trụ, nhiệt độ trung bình sẽ khoảng âm 18 độ. Nhưng thực tế khí quyển có các khí gọi là khí nhà kính, giữ lại một phần năng lượng Mặt Trời bề mặt đã nhận. Trong đó, CO₂ không chỉ phát ra khi sinh vật hô hấp mà còn sinh nhiều khi đốt nhiên liệu hóa thạch. Vấn đề là con người đang tạo quá nhiều CO₂ và khí nhà kính vượt mức cần thiết.\n\nCần phân biệt nhiệt trực tiếp của việc đốt với tác động giữ nhiệt qua CO₂; xem thêm ghi chú ở câu hỏi khi key nguồn chưa rõ."
+    },
+    "dokkai-long-017": {
+      "question_ids": [
+        "dokkai-long-017",
+        "dokkai-long-018",
+        "dokkai-long-019",
+        "dokkai-long-020"
+      ],
+      "source_text_sha256": "e443b05b80c9c0adbe428434af42d0d864362265b12b7bfe391adb0de3e22208",
+      "text_vi": "Chúng ta nhìn bằng mắt để biết hình dáng, kích thước, màu sắc của vật. Ngoài ra, nhờ hai mắt trái/phải, ta phân biệt được vật xa hay gần. Hai mắt nằm cách nhau còn giúp nhìn phạm vi rộng.\n\nDùng tay, ta có thể nắm và di chuyển đồ. Dù không nhìn, sờ bằng tay cũng biết đại khái hình, cỡ, mềm hay cứng. Tay dường như không chỉ để cầm mà có nhiều chức năng. Trong cơ thể có xương cứng và cơ mềm; nhờ xương và cơ xung quanh hoạt động, ta cử động được.\n\nMắt, tai của động vật khác khác con người thế nào? Mắt cá, chim ở hai bên mặt nên nhìn được phạm vi rộng cùng lúc. Diều hâu có thể phát hiện chuột và thỏ nhỏ từ độ cao tới một nghìn mét. Trái lại, chó không giỏi nhìn vật xa lắm, nhưng khả năng ngửi và nghe rất tốt. Chó cảnh sát phân biệt mùi rất nhẹ để giúp giải quyết vụ án. Ngựa vằn nghe tiếng chân sư tử từ xa để bảo vệ mình. Như vậy, động vật có chức năng mắt, tai… phù hợp nơi sống và cách sống của chúng."
+    },
+    "dokkai-long-021": {
+      "question_ids": [
+        "dokkai-long-021",
+        "dokkai-long-022",
+        "dokkai-long-023",
+        "dokkai-long-024"
+      ],
+      "source_text_sha256": "6e530b7189191cc5e85d45f7f7eafcc76360169e1945b616d851e8a44b04679b",
+      "text_vi": "Gần đây người ta hay dùng những từ như giao lưu quốc tế, giao lưu khác văn hóa. Khó khăn và tầm quan trọng của giao lưu giữa những người khác nước, văn hóa, ngôn ngữ thường trở thành chủ đề. Quả thật, để các nước trên thế giới chung sống hòa bình, dù khác lời và văn hóa cũng phải hiểu nhau, nói chuyện với nhau. Dù khó đến đâu, mọi người đều phải cố gắng.\n\nNgay ở động vật quanh ta cũng có nhiều ví dụ giao lưu khác văn hóa. Hãy xem thú cưng sống như thành viên gia đình: chó, mèo, khỉ, chim nhỏ và nhiều loài khác. Giữa chúng và người nuôi có quan hệ gắn bằng tình yêu sâu như giữa người với người.\n\nThế còn giao lưu động vật với nhau? ①Có nhiều chuyện hiếm lạ. Chẳng hạn thành ngữ “quan hệ chó và khỉ” vốn ví quan hệ rất xấu, nhưng nghe nói có chó và khỉ hằng ngày sống thân như anh em. Cũng có chó dịu dàng nuôi mèo con mất mẹ. Tivi còn giới thiệu cảnh đáng mỉm cười: một con chó đậu chim nhỏ trên lưng, mèo và gà đi sau cùng dạo. Chúng ta cũng muốn không thua động vật, dùng tấm lòng rộng và ấm để giao lưu với mọi người trên thế giới."
+    },
+    "dokkai-long-025": {
+      "question_ids": [
+        "dokkai-long-025",
+        "dokkai-long-026",
+        "dokkai-long-027",
+        "dokkai-long-028"
+      ],
+      "source_text_sha256": "48691e66da62753a547f4865889b3a6f46af4e0f7c4ff02d366649a066a37694",
+      "text_vi": "Hôm nay tôi xin nói về ẩm thực Nhật nói chung, gồm cả cá mà người Nhật yêu thích. Nói đến cá, điều nghĩ ngay là sashimi. Với người không hợp đồ sống, tôi khuyên dùng ①món gia nhiệt. Chỉ nói gia nhiệt thôi nhưng có rất nhiều cách: ninh, hấp, luộc, nướng, xào, hơ…\n\nTôi nghĩ có thể chia cách áp nhiệt thành hai nhóm lớn. Đun nước để ninh, luộc như khoai, trứng; dùng hơi nước để hấp như bánh manju; thay nước bằng dầu, bọc bột rồi chiên như tempura, croquette. Rau mà trẻ ít muốn ăn, đem xào cùng dầu trong chảo thì trẻ cũng ăn khá. ②Có thể gọi đây là phương pháp gián tiếp.\n\nNgược lại, phương pháp trực tiếp là đặt thịt gà hoặc cá lên vỉ, đưa tới lửa than để làm nóng; đó là nướng. Cùng là cá nhưng đồ đã phơi khô thì gọi là hơ. Khi nướng cần chú ý, không xa lửa quá mà cũng không sát quá. Làm thế nào không xa không gần? Khoảng cách tinh tế chính là chìa khóa. Với thịt, thích chín kỹ hay ít chín ngon hơn thì hoàn toàn tùy người.\n\nCuối cùng, mì ăn liền “nước sôi ba phút” tuy chưa đến mức tôi nói là nỗi hổ thẹn của ẩm thực Nhật, nhưng tôi tự hỏi có thể gọi thứ đó là nấu ăn không.\nChú thích: Mì ăn liền là mì cho nước nóng vào có thể ăn nhanh, chẳng hạn instant ramen."
+    },
+    "dokkai-long-029": {
+      "question_ids": [
+        "dokkai-long-029",
+        "dokkai-long-030",
+        "dokkai-long-031",
+        "dokkai-long-032"
+      ],
+      "source_text_sha256": "3cf7d87a6c00476847d00420685573fd62f1dff6450fe7728c653c1b281917da",
+      "text_vi": "Có một bài báo đến nay tôi vẫn không quên. Cuối năm hai mươi năm trước, vào đêm lạnh như đông cứng, một phụ nữ trán đầy nếp nhăn cùng một cậu bé, một cô bé có vẻ đang tuổi ăn bước vào quán soba không đông khách lúc sắp đóng. Ba mẹ con chỉ gọi một bát. Vợ chồng chủ thương, lặng lẽ cho nhiều mì hơn.\n\nBa người chia nhau ăn hết, nhưng thực ra mẹ chỉ uống nước còn lại, lặng nhìn con ăn. Bà có vẻ áy náy, lấy tiền lẻ từ ví trả. Khi họ ra, chủ quán khẽ nắm vào tay cậu bé vài tờ một nghìn yên, nói nhỏ gần như không nghe: “Cháu ơi, cầm tiền này rồi lại đến ăn nhé”. Nhà báo viết vợ chồng trung niên bán soba ①không khỏi nhìn mặt nhau.\n\nThời gian thật nhanh, đã hai mươi năm. Nghe nói ba người ấy lại ghé quán. Cậu bé thành nghị viên quốc hội, cô bé thành nhân viên ngân hàng. Không chỉ thế, mỗi người còn đưa vợ/chồng và con nhỏ đi cùng. Người mẹ nay thành bà lão tóc bạc rất hợp dáng. Cả nhà quây quần ngồi quanh bà, lần này gọi đủ số bát cho mọi người. Với đôi vợ chồng chủ quán đã già, đó là ②khoảnh khắc ấm áp, hạnh phúc bất ngờ. Một lần nữa họ không khỏi thấm thía nhìn nhau. Nguồn kể rằng đây không phải chuyện hư cấu mà là việc có thật.\nChú thích: 食べ盛り là tuổi ăn khỏe; 坊や là cách gọi thân mật cậu bé; 早いもので cảm thán thời gian trôi nhanh."
+    },
+    "dokkai-long-033": {
+      "question_ids": [
+        "dokkai-long-033",
+        "dokkai-long-034",
+        "dokkai-long-035",
+        "dokkai-long-036"
+      ],
+      "source_text_sha256": "9f5e786df524e73051a48a0d9f3a6f2b588b54f74807727d377fed43bfa596b1",
+      "text_vi": "Chuyện hai năm trước. Tôi dẫn con trai bốn tuổi và con gái ba tháng chưa cứng cổ đi mua sắm ở thị trấn vừa chuyển tới. Đường về chờ xe buýt mỗi giờ chỉ hai, ba chuyến, đến lúc lên thì xe đẩy em bé không qua được cửa. Tài xế lạnh lùng nói: “Gấp xe đẩy lại”. Hai đứa trẻ, túi mua sắm, chiếc xe đẩy to. Trên xe chỉ có hai khách. Tôi bỏ chuyến, đành đi taxi về, nhưng ①một thời gian sau tôi không còn muốn ra ngoài.\n\nMột tháng sau, có việc đến cửa hàng điện phải đổi xe buýt, đi gần một giờ. Dù sợ, tôi vẫn lên. Chuyến về buổi chiều đông khách. Khi ②gần nửa bỏ cuộc, tài xế nói: “Vất vả nhỉ, chị vòng cửa sau nhé”. Rồi ông nói qua micro: “Có khách đi cùng con nhỏ và xe đẩy lên; ai rảnh xin giúp”. Người đàn ông giống nhân viên công ty nhấc xe, người phụ nữ dắt tay con trai. Lòng tôi ấm lên, suýt khóc. Đến giờ tôi vẫn ước lúc đó xem tên và cảm ơn tài xế.\nChú thích: “Chưa cứng cổ” chỉ em bé còn nhỏ, chưa giữ vững đầu; 手すき là lúc đang rảnh tay."
+    },
+    "dokkai-long-037": {
+      "question_ids": [
+        "dokkai-long-037",
+        "dokkai-long-038",
+        "dokkai-long-039",
+        "dokkai-long-040"
+      ],
+      "source_text_sha256": "f6cccfaa3cca6c31fc94018d11fa46b713f85ced03ef127b6fe8a33a20252272",
+      "text_vi": "Tháng trước bạn tôi từ Mỹ tới. Tôi ra sân bay Narita đón, nhưng bạn có nhiều hành lý nặng nên khá vất vả. Từ tháng sau, cô ấy làm tại trường quốc tế ở Tokyo. Hiện bạn tìm chỗ ở. Hôm trước tôi cùng xem căn hộ nhưng khó có căn tốt. Căn rộng, nắng tốt thì thuê cao; căn rẻ lại không có bồn tắm, không có vệ sinh xả nước.\n\nCô tôi giới thiệu một căn tốt, cuối tuần trước tôi đi xem cùng bạn. Phòng sáng, thoáng, sạch; còn có vườn nhỏ. Bếp trông hơi cũ, nhưng chủ nói sẽ làm mới nên không phải lo. Gần ga, tiện; chủ cũng có vẻ hiền. Nhưng thuê hơi cao nên bạn chưa quyết.\n\nGiờ bạn đang tìm người ở chung để giảm tiền thuê. Vì bạn muốn người Mỹ, tôi nghĩ Lynn, bạn của anh tôi, thì sao. Lynn tóc dài, xinh và hiền. Chắc sẽ là bạn cùng phòng tốt.\nChú thích: インターナショナルスクール là trường quốc tế; ルームメート/ルームメイト là người ở chung phòng."
+    },
+    "dokkai-long-041": {
+      "question_ids": [
+        "dokkai-long-041",
+        "dokkai-long-042",
+        "dokkai-long-043",
+        "dokkai-long-044"
+      ],
+      "source_text_sha256": "a499284d176750c0ddb1ea03cb707cd454e87fbe073c7dbd685b959e7f4dba25",
+      "text_vi": "Năm nay cũng vậy, sáng mùng Một tháng Một, hòm thư nhà tôi có nhiều thiệp năm mới. Mọi năm, một niềm vui đầu năm là chậm rãi xem từng tấm: năm nay ai gửi, người lâu chưa gặp còn khỏe không… Nhưng ①năm nay có chút khác. Vừa thấy chồng thiệp, tôi bỗng cảm giác bị thúc: “Ôi, phải viết trả lời nhanh, đem bỏ bưu điện ngay hôm nay”.\n\nTôi nghĩ thiệp năm mới là phong tục rất tốt: gửi lòng cảm ơn người đã giúp trong năm trước, hoặc mỗi năm một lần báo cho nhau vẫn khỏe với bạn cũ ít dịp gặp, họ hàng ở xa. Nhưng giữa tháng Mười Hai bận nhất, viết và gửi hàng trăm thiệp cho kịp tới sáng mùng Một thật vất vả.\n\nVì thế lần này tôi quyết không viết tháng Mười Hai; đợi đầu năm rồi chỉ hồi âm người đã gửi. Khi quyết, tôi nghĩ đó là cách khá hay. Nhưng thực sự đến đầu năm, nhìn nhiều thiệp, tôi lại nghĩ (②).\nChú thích: 郵便受け là hộp nhận thư."
+    },
+    "dokkai-long-045": {
+      "question_ids": [
+        "dokkai-long-045",
+        "dokkai-long-046",
+        "dokkai-long-047",
+        "dokkai-long-048"
+      ],
+      "source_text_sha256": "c8d3ef02d16258a08dd552ea93547256c6b4593b627e9b44bd74a68a5c86a1a2",
+      "text_vi": "Tôi nhặt được chìa khóa ô tô. Vì nó rơi ở lối vào bãi xe khu chung cư cạnh nhà, chắc là của cư dân ở đó. Có thể họ đang khó khăn, tôi muốn đưa lại sớm. Đang nghĩ ngợi, tôi nhớ thời tiểu học từng ①làm mất chìa khóa nhà.\n\nNhận ra mất khóa, tôi tưởng tượng kẻ trộm nhặt được. Hắn sẽ đêm khuya đi từng nhà gần đó, tìm cửa hợp chìa, cuối cùng đến nhà tôi, tra khóa mở cửa xông vào. Tôi hoảng sợ, năn nỉ bố mẹ và cuối cùng được thay khóa mới.\n\nCòn chìa ô tô này, hay tôi ra bãi ban đêm thử lần lượt từng cửa xe? Như vậy ②rồi có lẽ sẽ biết chủ, nhưng tất nhiên không thể làm ③việc ấy. Tôi mang chìa về, viết to “Tôi nhặt được chìa khóa ô tô”, kẹp cùng chìa trong bìa trong rồi treo ở lối giữa bãi xe và chung cư.\n\nHai ngày sau, giấy và chìa trong bìa đã biến mất. Thay vào đó có mẩu nhắn: “Cảm ơn. Bạn giúp tôi nhiều quá. ④Tôi đã hết hy vọng rồi”.\nChú thích: 思案する là cân nhắc nhiều cách; おびえる là sợ hãi."
+    },
+    "dokkai-long-049": {
+      "question_ids": [
+        "dokkai-long-049",
+        "dokkai-long-050",
+        "dokkai-long-051",
+        "dokkai-long-052"
+      ],
+      "source_text_sha256": "19019422911f4e4b8c0ecd1a448701b703f19eaf790373bf2fec9b31e1f597e3",
+      "text_vi": "Hiện tôi đang ở Hokkaido. Khác Tokyo, nơi này không khí trong lành, cảnh đẹp tuyệt vời. Tôi không ghét Tokyo, nhưng ở đây có cảm giác thiên nhiên thực sự. Thiên nhiên Tokyo đều nhân tạo, ít biến đổi.\n\nSáng nay, lần đầu trong đời tôi uống sữa tươi như mô tả trong bài. Nó ngon đặc biệt như kem tươi. Nghĩ lại, sữa từng uống Tokyo như nước. Người chưa uống loại này khi uống sữa bán Tokyo dễ ①hiểu nhầm “Đây chính là sữa”.\n\nHôm qua tôi được đưa tới Furano. Nơi đó rất rộng, hoa tím nở như tấm thảm. Cảnh đẹp chưa từng thấy khiến tôi bật kêu “Oa, đẹp quá!”. Tôi chụp rất nhiều ảnh.\n\nHokkaido không chỉ có cảnh đẹp mà còn nổi tiếng đồ ngon. Cá biển, hồ, sông đều nhiều loại. Rau ở đây không phải loại trồng nhà kính nhựa mà nông dân trồng ruộng mình rồi đem vào phố. Rất tươi, vị khác hẳn rau tôi ăn Tokyo. Chắc tất cả nhờ thiên nhiên giàu có. Đồ ngon nhiều nên vô tình ăn quá; tôi lo lúc về Tokyo sẽ tăng hai, ba ký.\n\nTôi định ở thêm một tuần. Đến khi ấy, ②có lẽ tôi sẽ không còn muốn về Tokyo nữa."
+    },
+    "dokkai-long-053": {
+      "question_ids": [
+        "dokkai-long-053",
+        "dokkai-long-054",
+        "dokkai-long-055",
+        "dokkai-long-056"
+      ],
+      "source_text_sha256": "b9e870d4f483a0885cfdeeb0c45aa691a809bbd811db27811a94c80c86671b1f",
+      "text_vi": "Tôi sống ở thị trấn “Sagamigaoka”. Phía bên kia đường là nơi tên Sagamidai. Một ngày, định làm thủ tục đăng ký người nước ngoài, tôi vào đồn cảnh sát ngay bên kia để hỏi địa chỉ tòa thị chính.\n\n“Xin lỗi, tôi muốn đến tòa thị chính, nên đi thế nào ạ?”. Một cảnh sát nghe rồi tận tình giải thích: “Trước tiên đến ga Odakyu-Sagamihara gần đây, lên tàu hướng Sagamihara. Xuống ga Sagamihara rồi lên xe buýt đi tòa thị chính. Đây, tòa thị chính ở đây”. Ông lấy bản đồ chỉ tay cho tôi.\n\n“Vâng, tôi hiểu. Cảm ơn ông giúp đỡ”.\n\nKhoảng một giờ sau tới nơi, tôi vội ghi họ tên, quốc tịch, địa chỉ hiện tại… vào đơn. Đưa nhân viên thì được bảo: “Xin lỗi, thủ tục của anh không làm ở đây được. Nơi anh ở không thuộc thành phố Sagamihara. Xin đến thành phố Zama”.\n\n“Không, đúng là tên Sagami mà”.\n“Xin lỗi đã để chờ. Người tiếp theo, mời người tiếp theo”.\n“…”\n\nTôi chỉ muốn nói: “Mình ngốc thật”."
+    },
+    "dokkai-long-057": {
+      "question_ids": [
+        "dokkai-long-057",
+        "dokkai-long-058",
+        "dokkai-long-059",
+        "dokkai-long-060"
+      ],
+      "source_text_sha256": "a3d9a9f4cc1020b948fa0e910acef55749200d40166b1aaf6e3fe9599ecd9b0a",
+      "text_vi": "Yamakawa Keiko 28 tuổi, chưa kết hôn. Một tháng trước cô chụp ảnh ở hiệu ảnh; trước đó đi tiệm làm tóc và mặc kimono. Rồi cô gửi ảnh cho người cô. Người cô đưa ảnh cho Ito, người đàn ông 39 tuổi.\n\nTuần trước, cô gọi Keiko: “A lô, cháu đã xem ảnh Ito chưa? Cô nghĩ anh ấy rất tốt. Chủ nhật tuần sau lúc 11 giờ, gặp ở khách sạn Princess nhé?”.\n\nHôm nay Keiko mặc váy trắng đến khách sạn để gặp mai mối. Cô ăn món Pháp cùng người cô và Ito. Sau khi người cô về, Keiko nói riêng với Ito, hỏi “Anh có sở thích gì?”, “Công việc thế nào?”…\n\nỞ Nhật hiện nhiều người trẻ kết hôn do tự yêu, nhưng mai mối vẫn còn. Người bận công việc không có dịp tự yêu, hoặc lớn tuổi khó tự tìm quan hệ, thường có trường hợp gặp mai mối rồi cưới.\n\nGần đây dường như hình thức mai mối bằng máy tính thịnh hành; có thể nói cách làm đã thay đổi."
+    },
+    "dokkai-long-061": {
+      "question_ids": [
+        "dokkai-long-061",
+        "dokkai-long-062",
+        "dokkai-long-063",
+        "dokkai-long-064"
+      ],
+      "source_text_sha256": "4b752592a3290c49fab9d0093ac9fc26ece9d51c0dc8036c3df4baf84050265a",
+      "text_vi": "Sáng nay, như mọi ngày, tôi lái xe đến văn phòng bên kia sông. Muốn qua sông phải trả phí cầu ở trạm. Từ khi mua xe ba năm, tôi đã trả đến 200.000 yên, sáng nào cũng phải xếp hàng dài ở lối vào. Nhưng sáng nay không thấy một chiếc xe nào chờ. Đến gần, tôi thấy tờ giấy “Từ hôm nay miễn phí qua đường”. Tôi nghĩ: “Hay quá, phí thật vất vả. Nhưng lạ, đột nhiên miễn phí chẳng thông báo gì”.\n\nTới văn phòng đọc báo sáng, tôi biết việc đó liên quan vụ trộm vé qua cầu tối qua. Báo nói kẻ trộm vào phòng làm việc của trạm, lấy toàn bộ số vé giá trị 50 triệu yên vừa chở từ nhà máy in tiền tới. Vé ấy dùng được cho mọi cầu trong thành phố, liên quan khoản thu khoảng một triệu yên mỗi ngày. Cảnh sát điều tra nhiều nhưng chưa tìm ra. Tòa thị chính họp cả đêm, cuối cùng quyết định từ 0 giờ sáng nay ngừng thu phí qua cầu toàn thành phố.\n\nMột nhân viên nói: “Thu cũng hơn chục năm rồi, ngừng chắc người xây đường chẳng lỗ đâu”.\n“Lần này người tiếc nhất hẳn là tên trộm”.\nNghe đến đó, tôi gật đầu, trong lòng vui: “Tên trộm ơi, nhờ anh đấy”."
+    },
+    "dokkai-long-065": {
+      "question_ids": [
+        "dokkai-long-065",
+        "dokkai-long-066",
+        "dokkai-long-067",
+        "dokkai-long-068"
+      ],
+      "source_text_sha256": "a4b95f9007d339c095cacc6c4dc8df66e6f3485d96bbfea52e593159f685b586",
+      "text_vi": "Kính gửi thầy Tanaka,\nĐã lâu không gặp, thầy vẫn khỏe chứ ạ? Hôm nay em có việc muốn xin ý kiến nên viết thư.\n\nHai năm trước em bắt đầu làm ở công ty nhỏ Tokyo, nhưng gần đây chán việc. Ngày nào cũng bị giao sắp xếp giấy tờ tẻ nhạt, không làm được việc mình muốn. Người cùng làm cũng chẳng hấp dẫn. Đồng nghiệp Yamada lúc nào cũng nghĩ nịnh cấp trên, còn sếp vắng thì chỉ ngủ gật. Sếp hiện tại lại thích bắt bẻ công việc em, có lúc làm em bực. Sếp trước là người tin cậy, rất tốt.\n\nTuy nhiên lương công ty không tệ. Tất nhiên em không định làm lâu, nhưng muốn ở thêm nửa năm để dành học phí học trường kinh doanh tại Mỹ trong tương lai.\n\nTrước mùa hè phải nộp đơn trường. Xin lỗi làm phiền, thầy có thể viết thư giới thiệu trước tháng Bảy không ạ? Em rất mong được giúp đỡ.\n\nNgày 12/6/2004\nKimura Hiroshi, gửi thầy Tanaka.\nChú thích: ごまをする là nịnh để được lợi; 願書 là hồ sơ xin vào trường."
+    },
+    "dokkai-long-069": {
+      "question_ids": [
+        "dokkai-long-069",
+        "dokkai-long-070",
+        "dokkai-long-071",
+        "dokkai-long-072"
+      ],
+      "source_text_sha256": "a40b8e77ef1d15ae08b9bf45f06495ea47722a0fa2743b3c12fe8f61c5230ab2",
+      "text_vi": "Kính gửi Blanc,\nTrời vẫn còn lạnh, bạn có khỏe không?\n\nTôi tới New York ngày 10/12, lúc ấy có chút tuyết. Máy bay đến tối muộn nên hôm đó tôi đi thẳng khách sạn Manhattan, không đi đâu, rồi ngủ say.\n\nHôm sau khoảng trưa mới dậy. Tuyết ngoài trời đã ngừng; qua cửa sổ thấy các tòa nhà cao, taxi vàng, người đi vội. Phòng rất nhiều nắng, trần cao, cửa sổ lớn trên tường trắng nên dễ chịu.\n\nChiều tôi ra phố mua sắm. Trang trí Giáng sinh đẹp, tôi ghé nhiều cửa hàng. New York thật sự có đồ từ nhiều nước. Tôi quyết mua đồng hồ đôi tặng cha mẹ.\n\nĐường về, bốn năm người tụ ở lối hẹp một tòa nhà. Một phụ nữ ngã nằm, cảnh sát đang hỏi tình hình. Cô mang túi xách và hành lý lớn, nhưng túi xách mở và trống không. Tôi hơi sợ. Tuy vậy, người đi sau tôi không nhìn cô, chỉ vội bước trong đêm lạnh.\n\nVừa đến Mỹ, tôi nghĩ còn nhiều điều chưa hiểu. Nhưng tôi muốn nhìn, nghe nhiều để trải nghiệm xã hội Mỹ. Sắp lạnh hơn nữa, bạn nhớ giữ sức khỏe.\n\nNgày 15/12\nKoizumi Junjiro."
+    },
+    "dokkai-long-073": {
+      "question_ids": [
+        "dokkai-long-073",
+        "dokkai-long-074",
+        "dokkai-long-075",
+        "dokkai-long-076"
+      ],
+      "source_text_sha256": "90c8e331dde9f2b597c3cb73cdd73e21b34506d04d20cb591484aa29a217fa87",
+      "text_vi": "Kyoko thân,\nHôm nay có tin lớn. Mình quyết định cưới tháng sau. Ngạc nhiên không? Anh ấy tên Hiroshi, nhân viên công ty, 29 tuổi.\n\nMình thấy quảng cáo trên báo rằng hãng thương mại Ueda Boeki cần người dịch Nhật sang Anh, nên ngay hôm đó đến phỏng vấn. Tại đó gặp anh Maeda đang phụ trách dịch. Lúc đầu nghĩ anh chỉ nói quy định công ty, nghiêm và chán; nhưng thân hơn lại thấy rất thú vị. Biết anh cũng từng du học Mỹ, thích đọc và quan tâm những điều giống mình, bọn mình bắt đầu hay nói chuyện.\n\nMùa hè năm ngoái mình gặp cha mẹ anh. Bố không tiện nên mình đi cùng mẹ, ăn với Maeda và cha mẹ anh. Thật ra gần hạn luận văn tốt nghiệp, ngày nào mình cũng thiếu ngủ, hôm đó còn ngủ gật lúc ăn. Xấu hổ thật. Nhưng hai bác đều rất hiền, bữa tối rất vui. Sau ăn, mình được tặng nhẫn cưới và cầu hôn.\n\nSau cưới mình vẫn định đi làm, anh cũng khuyên vậy. Bạn nhất định dự cưới nhé. Chi tiết mình sẽ báo thư sau.\nGiữ sức khỏe,\nMichiko.\nChú thích: ビッグニュース là tin lớn/quan trọng; プロポーズする là cầu hôn."
+    },
+    "dokkai-long-077": {
+      "question_ids": [
+        "dokkai-long-077",
+        "dokkai-long-078",
+        "dokkai-long-079",
+        "dokkai-long-080"
+      ],
+      "source_text_sha256": "1a876d3b3384f7d19fb1e7da160c1cbcdcc9e7648cd281445fbc9120df0d7cf6",
+      "text_vi": "Yuko thân,\nBạn khỏe không? Ngày mai là đúng nửa năm từ lúc mình đến cao học ở Bắc Kinh. Mỗi ngày lạnh dần, hôm qua có tuyết. Năm nay ít ngày nóng đúng kiểu hè, cả mùa hè cứ mát.\n\nNghỉ hè mình còn tham gia tình nguyện địa phương nên gần như không có ngày nghỉ thực sự. Hiện học lớp tiếng Trung cao cấp, nhưng đọc viết còn chậm nên bài tập mất thời gian. Đặc biệt văn học cổ Trung Quốc rất khó. Giá đọc sách không cần từ điển thì tốt, nhưng mình chưa làm được. Khi thi không được mang từ điển nên đôi khi lúng túng.\n\nÀ, mình chưa kể bạn cùng phòng. Cô ấy từ Mỹ, tên Marie, nói được Pháp và Đức, đọc được chút Nhật. Nấu ăn cũng rất giỏi. Chủ nhật trước có tiệc vườn ở nhà người bạn Trung Quốc ngoại ô, mình đã đi. Mỗi người làm một món sở trường nên mình khổ; đành nhờ Chen làm giúp. Được gặp nhiều người, tiệc rất vui.\n\nTrong lúc mình còn Bắc Kinh, bạn nhất định đến chơi. Mình muốn cho xem khuôn viên đại học đẹp. Dịp nghỉ năm mới tới cũng được, cho mình biết lúc nào bạn tiện.\nCuối thư gửi lời thăm cả nhà bạn.\nNgày 10/11\nKumi."
+    }
   }
 }

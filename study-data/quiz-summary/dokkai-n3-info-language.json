@@ -641,5 +641,127 @@
       ],
       "explanation": "Bài nói giấy chứng nhận kết quả/điểm cấp cho người có yêu cầu và làm thủ tục. Hỗ trợ đã có trước, nơi đăng ký và cơ quan thông báo khác theo khu vực."
     }
+  },
+  "passages": {
+    "dokkai-info-001": {
+      "question_ids": [
+        "dokkai-info-001",
+        "dokkai-info-002"
+      ],
+      "source_text_sha256": "5569315a8c8a452841235804c31379f2e16f97e59983930f12d77bd9ea44c133",
+      "text_vi": "MỜI GỬI BÀI VIẾT VÀ TRANH MINH HỌA\n\n• Tuần lễ Báo chí lần thứ 63 bắt đầu từ 15/10.\n• Khẩu hiệu năm nay: “Khởi đầu là một dòng trong bài báo nhỏ”.\n• Nhân Tuần lễ Báo chí, báo Yomiuri nhận bài viết, tranh minh họa từ bạn đọc.\n• Xin gửi ý kiến về vai trò mong đợi ở báo trong thời Internet, thông tin muốn được đề cập thêm, cách làm trang báo gần gũi… Chúng tôi cũng chờ tranh lấy đề tài báo chí.\n\nBài dài khoảng 360 chữ, ghi rõ “Mong muốn đối với báo chí”. Ghi mã bưu chính, địa chỉ, họ tên, tuổi, nghề nghiệp, số điện thoại.\nHạn chót: 5/10. Bài được chọn có khoản nhuận bút nhỏ.\nĐịa chỉ gửi giống bộ phận Kiryu. Nếu gửi email, không đính kèm tệp mà đưa bài vào nội dung email.\nCũng nhận qua mục “Gửi bài cho Kiryu” trên website Yomiuri Online: www.yomiuri.co.jp."
+    },
+    "dokkai-info-003": {
+      "question_ids": [
+        "dokkai-info-003",
+        "dokkai-info-004"
+      ],
+      "source_text_sha256": "a4a7f5cf24c9ae8fb52d04e2db64ddd8a5550ed5774769ac3f3933e710a83c60",
+      "text_vi": "TRUNG TÂM THỂ THAO THÀNH PHỐ TSUKUBA — HƯỚNG DẪN BỂ BƠI TRONG NHÀ\n\nGiờ dùng: 10:00–17:00. Nếu đặt trước, có thể dùng buổi tối 19:00–21:00, nhưng học sinh tiểu học không được.\nPhí: người lớn 500 yên; trẻ em từ tiểu học trở xuống 200 yên.\nĐối tượng: người cư trú trong thành phố.\nĐăng ký: ghi ngày giờ sử dụng, số người vào bưu thiếp khứ hồi rồi gửi trung tâm.\n\nLưu ý:\n① Học sinh tiểu học cần người giám hộ đi cùng.\n② Tự chuẩn bị đồ bơi, mũ, khăn…\n③ Nam và nữ tóc dài phải đội mũ.\n④ Nhất định tắm tráng trước khi xuống bể.\n⑤ Cấm uống rượu và hút thuốc trong khu vực.\n⑥ Không ăn uống bên bể; xin dùng khu nghỉ.\n⑦ Không gây phiền người xung quanh, đặc biệt đối với trẻ nhỏ."
+    },
+    "dokkai-info-005": {
+      "question_ids": [
+        "dokkai-info-005",
+        "dokkai-info-006"
+      ],
+      "source_text_sha256": "d4a1a7467a0165f921614e1da48ac2ee212f7f2722f5034e70c2d70a81fac661",
+      "text_vi": "TRIỂN LÃM TRANH THIẾU NHI QUẬN CHIYODA LẦN THỨ 5 — NHẬN TÁC PHẨM\n\nChủ đề: “Người đang làm việc”.\nThời gian nhận: 1/8–15/10/2011.\nĐiều kiện: học sinh đang học tiểu học tại quận Chiyoda.\nNơi gửi: Ban Văn hóa, Ủy ban Giáo dục quận Chiyoda.\n\nLưu ý tác phẩm:\n• Do chính mình làm.\n• Chưa từng công bố.\n• Mỗi người chỉ một tác phẩm.\n• Ra phố vẽ trực tiếp người mình không quen.\n• Dùng bút chì màu hoặc sáp màu.\n• Kích cỡ tối đa số 20 theo hệ cỡ tranh trong nguồn.\n\nGiải: Nhất một người, phiếu mua sách 10.000 yên; Nhì hai người, mỗi giải 7.000 yên; Ba ba người, mỗi giải 5.000 yên; mọi người tham gia nhận nhãn kỷ niệm.\nLiên hệ Ban tổ chức triển lãm lần 5: 03-3545-1122; www.tdt5.jp."
+    },
+    "dokkai-info-007": {
+      "question_ids": [
+        "dokkai-info-007",
+        "dokkai-info-008"
+      ],
+      "source_text_sha256": "5dc9569216af8b287eeacc2286ca1b9612c4d14db188820c9bb22356efc1927e",
+      "text_vi": "THÔNG TIN DU LỊCH “THĂM HOA ANH ĐÀO TOHOKU” — HAI NGÀY MỘT ĐÊM BẰNG SHINKANSEN\n\nMùa xuân đã đến Tohoku. Đây là mùa anh đào nở, cá ngon. Mời bạn tới vùng nay gần hơn nhờ shinkansen; suối nóng dồi dào và tình người ấm sẽ đón bạn. Chúng tôi chuẩn bị bốn tour giới hạn ngày với giá đặc biệt.\n\nA — Khởi hành thứ Sáu 10/4, ga Tokyo 19:00, Hayabusa số 10. Đặc điểm: suối nóng, hàng anh đào, cảnh đêm. Giá 48.300 yên. Một người đi cũng cùng giá.\nB — Khởi hành thứ Sáu 17/4, ga Tokyo 10:00, Hayabusa số 4. Đặc điểm: phố mua sắm, chùa/đền, cây anh đào nổi tiếng. Giá 45.200 yên. Xin đăng ký sớm.\nC — Khởi hành thứ Sáu 24/4, ga Tokyo 19:00, Hayabusa số 10. Đặc điểm: khách sạn năm sao, hải sản, cây anh đào 800 tuổi. Giá 51.500 yên. Có khăn và yukata tại chỗ ở.\nD — Khởi hành thứ Sáu 1/5, ga Tokyo 10:00, Hayabusa số 4. Đặc điểm: công viên quanh thành, 3.000 cây anh đào, trung tâm mua sắm hàng đầu Nhật theo quảng bá. Giá 44.900 yên. Vé xe buýt nội thành miễn phí, được phụ nữ ưa thích."
+    },
+    "dokkai-info-009": {
+      "question_ids": [
+        "dokkai-info-009",
+        "dokkai-info-010"
+      ],
+      "source_text_sha256": "88b756e70cb36314d545afa6f5dbc3d5019e7f79cb1277b44233d6049cd15937",
+      "text_vi": "HỌC VIỆN NGÔN NGỮ KYOTO CHU-NICHI — TRƯỜNG ĐƯỢC HIỆP HỘI CHẤN HƯNG GIÁO DỤC TIẾNG NHẬT CÔNG NHẬN\nTHÔNG BÁO TUYỂN SINH MÙA XUÂN 2012\n\nKhóa/sĩ số: học lên hai năm 90 người; một năm rưỡi 75; một năm 15; tổng 180.\n\nĐặc điểm:\n1. Lớp nhỏ tối đa 15 người, chú trọng phát biểu.\n2. Lớp đa quốc tịch để giao lưu khác văn hóa.\n3. Không khí gia đình giữa giảng viên, nhân viên và sinh viên.\n4. Lớp ôn kỳ thi du học Nhật, toán… cho người muốn vào đại học.\n5. Lớp ôn JLPT cho người dự thi.\n6. Giảm gánh nặng y tế bằng tham gia bảo hiểm sức khỏe quốc dân và tai nạn, trừ nha khoa theo nguồn.\n7. Hoạt động ngoại khóa và du lịch tốt nghiệp.\n8. Có trường đại học/trường nghề nhận tiến cử và hướng dẫn chọn đường học.\n\nKý túc có sẵn, hai người/phòng. Bảo đảm 30.000 yên; thuê 30.000 yên/tháng.\nChi phí: xét tuyển 20.000; nhập học 50.000; học 600.000; tài liệu 20.000; cơ sở 20.000; khác 30.000 yên. Tổng nguồn ghi: 738.000 yên (giữ nguyên số tổng, không tự sửa phép cộng).\nNhập học: tháng Tư, nhận hồ sơ từ 1/9; tháng Mười, từ 1/3.\nĐiều kiện: tiếng Nhật cấp 4 trở lên theo hệ ghi trong tài liệu hoặc đã học ít nhất 150 giờ."
+    },
+    "dokkai-info-011": {
+      "question_ids": [
+        "dokkai-info-011",
+        "dokkai-info-012"
+      ],
+      "source_text_sha256": "a8ba22c50cb0894a0b0d305a7baeae25a3a8ac2a20a15fb81f506903dd7a994c",
+      "text_vi": "I. XIN GIA HẠN THỜI GIAN LƯU TRÚ\n\nTheo thủ tục được nguồn cũ mô tả, có thể nộp từ hai tháng trước ngày hết hạn đến chính ngày hết hạn. Ngày nộp chỉ được tiếp nhận; kết quả xét duyệt sẽ thông báo sau.\nGiấy tờ cần: ① đơn xin phép gia hạn, có ở quầy xuất nhập cảnh; ② hộ chiếu; ③ thẻ đăng ký người nước ngoài; ④ chứng nhận đang học; ⑤ bảng điểm, với tư cách “đi học” thì bảng phải ghi tình trạng chuyên cần; ⑥ chứng minh khả năng chi trả học/sinh hoạt phí tại Nhật; ⑦ lệ phí.\nSau khi được phép gia hạn, mang hộ chiếu và thẻ đăng ký đến báo cơ quan quận/thành phố nơi ở trong 14 ngày.\n\nII. XIN ĐỔI TƯ CÁCH LƯU TRÚ\n\nĐang học trường Nhật ngữ với tư cách “đi học”, khi đã quyết định vào đại học/trường chuyên tu thì xin đổi sang “du học”.\nGiấy tờ cần: ① đơn xin đổi tư cách ở quầy xuất nhập cảnh; ② hộ chiếu; ③ thẻ đăng ký người nước ngoài; ④ bản sao giấy phép nhập học; ⑤ chứng minh khả năng trả học/sinh hoạt phí tại Nhật; ⑥ lệ phí.\nSau khi được phép, mang hộ chiếu và thẻ đăng ký đến báo cơ quan quận/thành phố trong 14 ngày.\n\nBản dịch giữ thuật ngữ và thủ tục của bài đọc cũ, không thay bằng quy định hiện hành."
+    },
+    "dokkai-info-013": {
+      "question_ids": [
+        "dokkai-info-013",
+        "dokkai-info-014"
+      ],
+      "source_text_sha256": "25a6acf683994bccd1ab809dbe70e6e1d2fc832166f0f34a5dd027fb5e06e737",
+      "text_vi": "HƯỚNG DẪN HỌC BỔNG CHO DU HỌC SINH\nThứ tự mỗi dòng: Tên — số tiền mỗi tháng — thời gian — vùng xuất thân — đối tượng.\n\nHiệp hội Giáo dục Tanaka — 50.000 yên — một năm — du học sinh tự túc từ các nước châu Á — đang học bậc đại học.\nHội Học bổng Suzuki — 30.000 yên — một năm — du học sinh tự túc từ Đông Nam Á — đang học đại học hoặc cao học thạc sĩ.\nQuỹ Học bổng Quốc tế Yamada — 40.000 yên — hai năm — du học sinh tự túc từ châu Phi hoặc Trung Đông — thạc sĩ, tiến sĩ.\nHọc bổng Ngân hàng Higashi-Nihon — 150.000 yên — cột nguồn ghi “bốn năm (đại học bốn năm/cao học hai năm)” — du học sinh tự túc từ các nước — cột đối tượng ghi thạc sĩ, tiến sĩ.\nHọc bổng Hỗ trợ Ngân hàng Shin-Osaka — 100.000 yên — “bốn năm (đại học bốn năm/cao học hai năm)” theo nguồn — du học sinh tự túc từ châu Phi, Nam Mỹ, Tây Á — đại học, thạc sĩ.\nHọc bổng Hội Phụ nữ — 60.000 yên — bốn năm — du học sinh tự túc từ Nam Mỹ — đang học chuyên ngành y, điều dưỡng, giáo dục.\nQuỹ Học bổng Quốc tế Thế kỷ 21 — 50.000 yên — hai năm — người Thái Lan, Việt Nam, Indonesia — đang học đại học.\n\nNhững chỗ thời gian/đối tượng chưa thống nhất được giữ theo bảng nguồn để đối chiếu câu hỏi."
+    },
+    "dokkai-info-015": {
+      "question_ids": [
+        "dokkai-info-015",
+        "dokkai-info-016"
+      ],
+      "source_text_sha256": "fb89ed1056559aafff2385559aa9a237c15ee82d86ab7433124a20449b954399",
+      "text_vi": "CÁCH BỎ RÁC\n\nTheo bài, rác gia đình ở Nhật phải phân loại đúng cách, đặt đúng ngày giờ và địa điểm, nếu không xe thu gom không nhận. Cách phân loại và lịch thu khác nhau đôi chút theo địa phương nên cần xác nhận.\n\nRác cháy được: vụn bếp như cá, rau; giấy; đầu lọc thuốc lá; sản phẩm vệ sinh; quần áo… Cách bỏ: cho vào túi nhựa được khuyến nghị, buộc miệng để mùi không thoát.\n\nRác không cháy: nhựa vinyl, nhựa, kim loại, kính, gốm, bóng đèn, bình xịt… Cách bỏ: túi trong thấy được bên trong. Kim cho vào chai/lon có nắp; mảnh bóng đèn/kính bọc giấy, ghi “Nguy hiểm”. Nguồn cũ nói bình xịt phải dùng hết trước khi bỏ, nếu không dùng hết thì đục lỗ xả khí.\n\nRác cồng kềnh: đồ nội thất, đồ điện trừ loại thuộc luật tái chế thiết bị, kích thước từ 30 cm đến 1,8 m. Có phí và phải đăng ký: ví dụ chăn đệm khoảng 200 yên, xe đạp khoảng 500 yên. Điều hòa, tivi, tủ lạnh, máy giặt liên hệ cửa hàng mua hoặc trung tâm tiếp nhận tái chế thiết bị.\n\nMột số vùng thu riêng giấy cũ như báo, tạp chí, thùng carton; lon, chai, chai PET, hộp giấy, pin khô… để tái dùng làm tài nguyên.\n\nĐây là bản dịch tài liệu cũ. Đặc biệt không áp dụng hướng dẫn đục bình xịt của nguồn như chỉ dẫn an toàn thực tế; việc xử lý phải theo địa phương và sản phẩm."
+    },
+    "dokkai-info-017": {
+      "question_ids": [
+        "dokkai-info-017",
+        "dokkai-info-018"
+      ],
+      "source_text_sha256": "fefc4bb5aa9935d572e61c9217f8c998c020b62876fd4a6b5f2c6991592be018",
+      "text_vi": "THƯ VIỆN TRUNG TÂM TOKYO — THAM QUAN BÊN TRONG\n\nTrong học tập, quan trọng là biết tận dụng thư viện để giúp việc học. Kính mong các bạn tham gia chuyến tham quan lần này, học được cách tìm nhanh thông tin cần. Nhân viên sẽ tận tình hướng dẫn. — Giám đốc Thư viện Trung tâm Tokyo.\n\nNgày: thứ Bảy 3/11.\nNội dung:\nA. Sách tranh/truyện cổ tích: có từ truyện dân gian Nhật đến cổ tích phương Tây; còn chỉ cách đọc sáng tạo.\nB. Kiệt tác: hàng trăm nghìn tác phẩm từ cổ điển cần đọc đến văn học hiện đại; có giới thiệu sách điện tử.\nC. Tra cứu: thời máy tính biết nhiều điều chỉ bằng nút bấm; hướng dẫn kỹ thuật tìm nhanh, chính xác hơn.\nD. Hình ảnh: có nhiều DVD đáng ngạc nhiên; cho mượn phục vụ luận văn, báo cáo.\n\nTập hợp: sảnh thư viện ít nhất mười phút trước giờ tour mong muốn.\nSố người: 200/ngày. Đối tượng: học sinh cấp ba, sinh viên đại học, gồm du học sinh.\nHạn: thứ Hai 15/10. Đăng ký bằng bưu thiếp khứ hồi.\nMỗi ngày hướng dẫn một lượt sáng 10:00 và một lượt chiều 14:00; mỗi lượt khoảng 90 phút.\nHôm đó nhất định mang thẻ học sinh/sinh viên. Người hướng dẫn nói Nhật, nhưng có phiên dịch tiếng Anh, nên du học sinh chưa giỏi Nhật cũng cứ thoải mái tham gia."
+    },
+    "dokkai-info-019": {
+      "question_ids": [
+        "dokkai-info-019",
+        "dokkai-info-020"
+      ],
+      "source_text_sha256": "fe4e6af91c2dd44da2f07bcc5cf60fa0b82930b1a7e57ad17d4bfaf6a2b29379",
+      "text_vi": "HƯỚNG DẪN THAM GIA CHỢ ĐỒ CŨ TSUKUBA LẦN THỨ 10\n\n1. Mục đích: Nhân kỷ niệm lần thứ mười, hỗ trợ phục hồi sau Đại động đất Đông Nhật Bản. Xin đóng góp quần áo, đồ điện, bát đĩa và đồ cần hằng ngày cho người gặp khó. Tấm lòng của từng người mang đồ và người mua sẽ thành sức mạnh lớn.\n2. Người tham gia: bất cứ ai sống tại thành phố Tsukuba, từ trẻ em đến người già.\n3. Phí: người lớn 100 yên; trẻ em 10 yên.\n4. Đăng ký: gửi bưu thiếp khứ hồi đến Ban Công dân Tsukuba, ghi tên, tuổi, địa chỉ, mã bưu chính, liên hệ điện thoại nhà hoặc di động. Nếu là trẻ, ghi cả người giám hộ đi cùng. Ghi tên, số món đồ mang đến ở mục ghi chú mặt sau.\n5. Hạn: thứ Bảy 30/4 năm Heisei 23 (2011).\n6. Không được mang bán: rượu, thuốc lá và đồ hưởng thụ tương tự; cá/thịt sống chưa chế biến; các thực phẩm có vấn đề vệ sinh khác.\n7. Khác: Tiền thu hỗ trợ cuộc sống khoảng 600 người Tohoku đang sơ tán tại Tsukuba. Đồ không bán hết gửi trực tiếp nơi sơ tán. Món có nhiều người muốn mua sẽ bốc thăm.\n8. Liên hệ: Ban Công dân Tsukuba; 〒000-0000, Ibaraki, Tsukuba, 〇〇0-0-0; điện thoại 00-000-0000 (giữ địa chỉ/số giả định trong nguồn)."
+    },
+    "dokkai-info-021": {
+      "question_ids": [
+        "dokkai-info-021",
+        "dokkai-info-022"
+      ],
+      "source_text_sha256": "0dcbd53f1218fba557b4cf0f8577b83bcb082972f74e4ecd56649c8ea0ba71e5",
+      "text_vi": "THÔNG BÁO TIỆC MỪNG HOÀN THÀNH\n\nDự án 2011 của chúng ta cuối cùng cũng kết thúc vào hết tuần tới. Vì vậy, chúng tôi dự định tổ chức bữa ăn “tiệc kết thúc” vào ngày cuối. Hiện có bốn phương án như dưới đây; trong các kế hoạch 1–3, mọi người thấy phương án nào tốt? Chúng tôi sẽ nghe ý kiến, điều chỉnh rồi quyết định, nên xin mọi người cho biết. Điện thoại hoặc email đều được, chúng tôi chờ hồi âm.\nBan chuẩn bị tiệc — phụ trách Suzuki Keiko.\n\nNomugi — mì soba Nhật, Shibuya. Bột soba nội địa 100%; tempura rau và tôm nổi tiếng. Giá soba lạnh 300 yên, tempura 700. Đồ uống: sake, bia, nước ép. Giờ ăn phải xếp hàng.\n\nSushihiro — sushi, Shinjuku. Hải sản gửi thẳng từ Hokkaido, gạo Koshihikari Niigata. Suất Matsu 7.000, Take 5.000, Ume 3.000 yên. Sake, bia, shochu. Giá thay đổi theo mùa, có giới hạn thời gian.\n\nIshin — thịt nướng, Ikebukuro. Bò Kobe, rau không thuốc trừ sâu. Từ 4.000 yên/người. Nhiều loại đồ uống; có uống thoải mái và karaoke.\n\nLa Seine — món Pháp, Ueno. Món sáng tạo của đầu bếp Pháp, món theo mùa được đánh giá tốt. Thực đơn từ 8.000 yên; rượu vang, nhiều bia. Được phụ nữ ưa thích, dùng thẻ được."
+    },
+    "dokkai-info-023": {
+      "question_ids": [
+        "dokkai-info-023",
+        "dokkai-info-024"
+      ],
+      "source_text_sha256": "52a9ca088e73c6a5d4799afb746bcfc2017e1b2f02872b7e97f5aecf754e43cb",
+      "text_vi": "NTT TÂY NHẬT BẢN — HƯỚNG DẪN DỊCH VỤ TRONG TÀI LIỆU\n\nĐăng ký/hỏi dịch vụ điện thoại: gọi 116, không mã vùng. Từ di động/PHS: nguồn ghi 1800-2000116. Nhận 9:00–17:00, cả thứ Bảy, Chủ nhật, ngày lễ, trừ 29/12–3/1.\n\nBáo hỏng: 113, không mã vùng; từ di động/PHS 0120-444113. Nhận 24 giờ, nhưng 17:00–9:00 hôm sau là nhận bằng ghi âm. Việc sửa các lỗi dưới đây chỉ xử lý 9:00–17:00: ① không có âm báo khi nhấc ống nghe; ② không nhận/gọi được; ③ có tạp âm trong cuộc gọi.\n\nKiểm tra máy có đang bận: 114, không mã vùng; 24 giờ, máy tính tự trả lời. Dùng di động/PHS cũng được.\n\nÝ kiến, yêu cầu, hỏi NTT Tây Nhật: Trung tâm Tư vấn khách hàng, 0120-019000; 9:00–17:00; nghỉ thứ Bảy, Chủ nhật, ngày lễ, 29/12–3/1. Di động/PHS dùng được.\n\nÝ kiến về thi công thiết bị liên lạc: 0120-928449; 9:00–17:00; cùng lịch nghỉ trên. Di động/PHS dùng được.\n\nSố liên hệ và giờ phục vụ được giữ theo bài đọc cũ để giải câu hỏi, chưa xác nhận còn dùng hiện nay."
+    },
+    "dokkai-info-025": {
+      "question_ids": [
+        "dokkai-info-025",
+        "dokkai-info-026"
+      ],
+      "source_text_sha256": "4d76ed8eaa11ab55039f6f0319f1a7ef76a3090ddaf275ffc4b06bf135a8f51c",
+      "text_vi": "THỂ LỆ TOKYO MARATHON TRONG TÀI LIỆU NĂM 2009\n\nTổ chức: Liên đoàn Điền kinh Nhật Bản, Chính quyền Tokyo.\nNội dung: marathon và 10 km. Ngày thi: Chủ nhật 22/3/2009 (Heisei 21).\n\nTuyến marathon: Tòa thị chính Tokyo → Iidabashi → trước Hoàng cung → Hibiya → Shinagawa → Ginza → Nihonbashi → cổng Kaminarimon Asakusa → Tsukiji → Toyosu → Tokyo Big Sight; được Liên đoàn/AIMS công nhận.\nTuyến 10 km: Tòa thị chính → Iidabashi → trước Hoàng cung → Hibiya Park; không đáp ứng điều kiện nên kỷ lục không được công nhận.\nSĩ số: marathon 30.000; 10 km 5.000 người.\nTuổi đủ vào ngày thi: marathon từ 19, 10 km từ 16.\nTiền thưởng: quy định riêng theo thành tích marathon.\nPhí: marathon trong nước 10.000, ngoài nước 12.000 yên; 10 km trong nước 5.000, ngoài nước 6.000 yên.\n\nĐăng ký qua Internet hoặc bưu thiếp, từ thứ Ba 22/7 đến thứ Hai 22/9/2008, hồ sơ phải tới nơi trong hạn. Nếu vượt sĩ số thì bốc thăm. Người trúng chuyển phí vào tài khoản chỉ định trước hạn.\nTiếp nhận người tham gia vào 19/3 (thứ Năm), 20/3 (thứ Sáu, lễ), 21/3 (thứ Bảy) tại Tokyo Marathon EXPO2009, Tokyo Big Sight. Không tiếp nhận vào ngày thi.\n\nKhác: thực hiện hoạt động từ thiện gắn vấn đề môi trường. Nếu hủy do nguyên nhân không thuộc trách nhiệm ban tổ chức, không hoàn phí. Sự kiện tuân thủ các luật liên quan trong nước. Dự kiến phát thể lệ/đơn từ 7/7."
+    },
+    "dokkai-info-027": {
+      "question_ids": [
+        "dokkai-info-027",
+        "dokkai-info-028"
+      ],
+      "source_text_sha256": "c06a67ddf48689d74f910b6ea0f6a2319a894f061295a14e51b97053155a10a7",
+      "text_vi": "NỘI DUNG HOẠT ĐỘNG “CHU-NICHI YUKOSHA”\n\nI. Xuất bản báo\n• Tin tức, truyền thông hướng người Trung Quốc tại Nhật và toàn Trung Quốc.\n• Dịch vụ quảng cáo trên báo/Internet, tờ rơi và xuất bản.\n\nII. Du lịch\n• Vé máy bay giá rẻ: có vé đến các thành phố Trung Quốc và nhiều nước trên thế giới.\n• Visa đi Trung Quốc: hãy giao thủ tục phiền phức cho doanh nghiệp có kinh nghiệm xin visa Trung Quốc.\n\nIII. Sự kiện\n• Tổ chức, lên kế hoạch, vận hành, thực hiện hội tư vấn học lên cho du học sinh.\n• Tư vấn xin học bổng.\n• Tư vấn tìm việc cho du học sinh.\n\nIV. Làm và in tờ rơi\nNhận trọn gói từ thiết kế đến in, chất lượng cao, giá thấp.\n\nV. Lớp tiếng Trung thương mại\nDành người học tiếng Trung dùng trong kinh doanh, đặc trưng lớp ít người; xin cứ liên hệ.\n\nVI. Biên dịch Trung–Nhật, Nhật–Trung\nNhận mọi nhu cầu từ văn bản kinh doanh đến khách cá nhân.\n\nChu-Nichi Yukosha; điện thoại 00-0000-0000; website http://www.tnyks-art.or.jp/; địa chỉ Tokyo, Ikebukuro, 〇〇0-0-0 — thông tin giữ theo tài liệu."
+    },
+    "dokkai-info-029": {
+      "question_ids": [
+        "dokkai-info-029",
+        "dokkai-info-030"
+      ],
+      "source_text_sha256": "fe35b32faacf59938586c5463ad9e80551dfde75a593052f06b4a4483b5e4e52",
+      "text_vi": "ĐĂNG KÝ VÀ THÔNG BÁO KẾT QUẢ — TRÍCH HƯỚNG DẪN KỲ THI NĂM 2010\n\n1. Đăng ký\nNgười thi tại Nhật nộp đơn cho Hiệp hội Hỗ trợ Giáo dục Quốc tế Nhật Bản. Người thi ở nước ngoài nộp cho cơ quan tổ chức tại quốc gia/khu vực dự thi. Phải đăng ký ở quốc gia/khu vực định thi; không đăng ký tại nơi khác được. Cách đăng ký, mẫu đơn khác theo vùng nên hãy tham khảo website dưới đây trong tài liệu:\n• Thi tại Nhật: Hiệp hội Hỗ trợ Giáo dục Quốc tế Nhật Bản.\n• Thi ở nước ngoài: Quỹ Giao lưu Quốc tế Nhật Bản.\n• Thi tại Đài Loan: Hiệp hội Giao lưu.\n\n2. Thí sinh có khuyết tật thể chất hoặc hoàn cảnh tương tự\nKỳ thi mới cũng như kỳ thi trước thực hiện hỗ trợ đặc biệt, chẳng hạn đề chữ nổi, đề phóng to hoặc miễn nghe. Hãy hỏi cơ quan tổ chức ở quốc gia/khu vực muốn thi. Cần nộp “Đơn xin hỗ trợ đặc biệt” cùng hồ sơ đăng ký.\n\n3. Thông báo kết quả\nThí sinh trong Nhật nhận thông báo từ Hiệp hội Hỗ trợ Giáo dục Quốc tế Nhật Bản; người thi nước ngoài được Quỹ Giao lưu Quốc tế thông báo qua cơ quan tổ chức địa phương.\nGiấy tờ gồm:\n• “Thông báo đỗ/trượt”: cấp mọi thí sinh.\n• “Giấy chứng nhận năng lực tiếng Nhật”: cấp người đỗ.\n• “Giấy chứng nhận kết quả công nhận và điểm”: cấp thí sinh có yêu cầu và hoàn thành thủ tục quy định.\n\nTháng 7/2010\nQuỹ Giao lưu Quốc tế Nhật Bản và Hiệp hội Hỗ trợ Giáo dục Quốc tế Nhật Bản.\nTheo “Sách hướng dẫn Kỳ thi năng lực tiếng Nhật mới”. Bản dịch giữ quy định của văn bản năm 2010, không thay bằng hướng dẫn đăng ký hiện hành."
+    }
   }
 }
