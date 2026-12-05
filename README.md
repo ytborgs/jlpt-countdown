@@ -13,6 +13,7 @@ Web app hỗ trợ ôn JLPT N3: đếm ngược đến ngày thi, tra cứu ng�
 - [Ôn tủ trước thi](#on-tu)
 - [Danh mục tài liệu](#danh-muc)
 - [Dữ liệu và nguồn đáp án](#du-lieu)
+- [Nguồn tài liệu và bản quyền](#ban-quyen)
 - [Lưu tiến độ, giao diện và offline](#luu-tru)
 - [Chạy trên máy cá nhân và kiểm thử](#chay-local)
 - [Cấu trúc source](#cau-truc)
@@ -259,6 +260,19 @@ Route collection: `#pack/tong-hop`; thư mục: `#pack/tong-hop/<folder-id>`; b�
 - Bộ còn OCR, bản trích một phần hoặc `needs_verify` cần đối chiếu tiếp; số lượng hợp lệ không chứng minh toàn bộ nội dung đã được kiểm chứng ngôn ngữ.
 
 Không đưa `_work`, PDF nguồn hoặc thư mục runtime vào bản website. Các script tạo dữ liệu cần nguồn và dependency riêng; việc chạy website không cần trích xuất lại PDF.
+
+<a id="ban-quyen"></a>
+## Nguồn tài liệu và bản quyền
+
+Tài liệu được tổng hợp từ các nguồn chia sẻ công khai để ôn tập JLPT, miễn phí và không kinh doanh. Quyền đối với tài liệu gốc thuộc tác giả hoặc chủ sở hữu tương ứng.
+
+Việc tài liệu được chia sẻ công khai hoặc sử dụng phi thương mại không đồng nghĩa với việc được tự do sao chép, sửa đổi hay phân phối lại. Việc sử dụng cần tuân thủ giấy phép, sự cho phép của chủ sở hữu hoặc ngoại lệ pháp luật áp dụng.
+
+Dự án không nhận quyền sở hữu đối với tài liệu bên thứ ba; thông báo này không cấp lại giấy phép cho các tài liệu đó. Các bản dịch, furigana và giải thích bổ sung phục vụ việc học, có thể có sai sót và không đại diện cho tác giả gốc.
+
+Nếu bạn là tác giả/chủ sở hữu hoặc phát hiện vấn đề về nguồn, vui lòng gửi URL trang, nội dung liên quan và thông tin nguồn để đề nghị ghi nhận tác giả, chỉnh sửa hoặc gỡ tài liệu. Dự án sẽ xem xét và xử lý sau khi xác minh. [Mở yêu cầu trên GitHub](https://github.com/ytborgs/jlpt-countdown/issues/new).
+
+Thông báo cũng có tại **[Cài đặt → Nguồn tài liệu & bản quyền](https://ytborgs.github.io/jlpt-countdown/settings.html#copyright)**; mở phần chi tiết để xem hướng dẫn gửi yêu cầu. Khi thêm tài liệu, ghi nguồn và điều kiện sử dụng nếu xác định được; không mặc định một bản chia sẻ công khai đã có quyền tái phân phối. Tham khảo [hướng dẫn bản quyền của WIPO](https://www.wipo.int/en/web/copyright/faq-copyright).
 
 <a id="luu-tru"></a>
 ## Lưu tiến độ, giao diện và offline

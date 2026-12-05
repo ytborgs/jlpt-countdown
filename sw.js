@@ -1,7 +1,8 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v110-scope-labels';
+const CACHE = 'jlpt-n3-v111-copyright-notice';
 const RELEASE = '81';
 const ASSETS = [
+  `./settings.css?v=${RELEASE}-copyright-1`,
   `./study-data/katakana-n3-121.json?v=${RELEASE}`, './exam-quiz-summary.html', `./exam-quiz-summary.js?v=${RELEASE}-summary-quiz-6`,
   `./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-6`, `./exam-quiz-summary.css?v=${RELEASE}-summary-quiz-6`,
   `./exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-6`, `./study-data/quiz-summary-catalog.json?v=${RELEASE}-summary-quiz-6`,
