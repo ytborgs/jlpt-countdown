@@ -1,0 +1,41 @@
+name: Cleanup merged branches
+on:
+  pull_request:
+    types: [closed]
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cleanup-merged-branches.yml'
+      - '.github/scripts/cleanup-merged-branches.cjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: cleanup-merged-branches
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    if: >-
+      github.event_name != 'pull_request' ||
+      (github.event.pull_request.merged == true &&
+       github.event.pull_request.head.repo.full_name == github.repository &&
+       github.event.pull_request.base.ref == github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Always run trusted default-branch code, never code from a pull request/fork.
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Check branch cleanup guards
+        run: node scripts/test-branch-cleanup.mjs
+      - name: Remove unchanged merged branches
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const cleanup = require('./.github/scripts/cleanup-merged-branches.cjs');
+            await cleanup({ github, context, core });

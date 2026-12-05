@@ -329,6 +329,7 @@ node scripts/validate-study-data.mjs
 node scripts/check-asset-versions.mjs
 node scripts/test-theme.mjs
 node scripts/test-module-upgrade.mjs
+node scripts/test-branch-cleanup.mjs
 ```
 
 Các test có import module kèm `?v=` dùng hook có sẵn:
@@ -401,6 +402,7 @@ Workflow [`pages.yml`](.github/workflows/pages.yml) kiểm tra và deploy từ m
 | `manifest.webmanifest`, `icon.svg`, `apple-touch-icon.png` | Metadata và biểu tượng web app. |
 | `scripts/` | Tạo dữ liệu/trang, validator và kiểm tra hồi quy. |
 | `.github/workflows/pages.yml` | Kiểm tra và triển khai Pages từ `main`. |
+| `.github/workflows/cleanup-merged-branches.yml`, `.github/scripts/cleanup-merged-branches.cjs` | Tự dọn branch feature đã merge, giữ các branch chưa đủ điều kiện. |
 | `AGENTS.md` | Hướng dẫn bảo trì source và cập nhật tài liệu. |
 
 <a id="cap-nhat"></a>
@@ -435,6 +437,14 @@ Co-authored-by: Codex <noreply@openai.com>
 ```
 
 Giữ nguyên dòng này khi gộp commit hoặc squash. Không sửa lại lịch sử commit cũ chỉ để thêm ghi nhận.
+
+### Dọn branch sau khi merge
+
+Sau khi PR vào branch mặc định đã merge, workflow **Cleanup merged branches** tự dọn branch feature trên GitHub. Workflow cũng rà các branch cũ khi cài đặt/cập nhật phần cleanup; có thể chạy lại qua **Actions → Cleanup merged branches → Run workflow**.
+
+Chỉ xóa khi HEAD hiện tại trùng HEAD của PR đã merge; hỗ trợ cả merge commit và squash. Giữ branch mặc định, branch được bảo vệ, branch có PR đang mở hoặc đã nhận thêm commit chưa merge. Trước khi xóa, đọc lại HEAD/trạng thái bảo vệ để tránh xóa branch vừa thay đổi. Workflow chỉ chạy mã từ branch mặc định, không chạy mã của PR/fork; đóng PR chưa merge không kích hoạt dọn.
+
+Sau khi merge, kiểm tra Actions và danh sách branch để xác nhận kết quả. Việc này chỉ dọn **branch remote**; branch local và dữ liệu học không bị thay đổi. Quy tắc áp dụng cho các lần làm việc sau được ghi trong `AGENTS.md` và `.cursor/rules/git-author-ytb997.mdc`.
 
 ### Phiên bản tài nguyên
 

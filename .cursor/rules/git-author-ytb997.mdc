@@ -17,6 +17,7 @@ ytb997 <ytb.997.main@gmail.com>
 - **Không** dựa vào `git config` local máy (có thể là identity khác).
 - Trước khi push/PR: kiểm tra `git log -1 --format='%an <%ae>'` — nếu sai author thì sửa (amend chỉ khi commit chưa push và đủ điều kiện amend; nếu không thì commit mới đúng author).
 - Không dùng `--no-verify` để bỏ qua kiểm tra author.
+- Commit có Codex hỗ trợ phải thêm dòng `Co-authored-by: Codex <noreply@openai.com>` sau một dòng trống trong thông điệp commit.
 
 ## Ship sau khi làm xong (được phép)
 
@@ -26,6 +27,7 @@ Khi hoàn thành một thay đổi trên branch feature (trừ khi user bảo d�
 2. `git push -u origin HEAD`
 3. Tạo PR bằng `gh pr create` (base `main`).
 4. Merge PR (`gh pr merge --merge` hoặc squash nếu repo đang dùng squash — ưu tiên cùng kiểu PR gần đây).
-5. Trả URL PR / merge cho user.
+5. Xóa branch feature remote sau khi merge; theo dõi workflow `Cleanup merged branches` và xác minh branch đã biến mất. Chỉ xóa nếu HEAD vẫn khớp PR đã merge vào branch mặc định; giữ branch mặc định, branch được bảo vệ, branch có PR đang mở hoặc commit mới chưa merge.
+6. Trả URL PR / merge và trạng thái dọn branch cho user.
 
 Không force-push `main` **trừ khi** user yêu cầu rõ (vd. scrub history / gỡ path cá nhân đã lọt). Không merge nếu CI/check bắt buộc đang fail (trừ khi user yêu cầu rõ).
