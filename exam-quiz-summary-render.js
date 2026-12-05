@@ -1,8 +1,8 @@
 /** Read-only quiz summary. Source objects, answer keys and study progress are never mutated. */
-import { createRubyText } from './grammar.js?v=84';
-import { answerKeys } from './study-session.js?v=84';
-import { el, createPracticeStem, createStarStem, sentenceGloss, quickExplanation, learningExplanation, learningReason } from './study-render.js?v=84';
-import { inline } from './mock-render.js?v=84';
+import { createRubyText } from './grammar.js?v=85';
+import { answerKeys } from './study-session.js?v=85';
+import { el, createPracticeStem, createStarStem, sentenceGloss, quickExplanation, learningExplanation, learningReason } from './study-render.js?v=85';
+import { inline } from './mock-render.js?v=85';
 
 export function summaryAnswerKeys(item) {
   if (!Array.isArray(item.accepted_answers)) return answerKeys(item);
@@ -22,7 +22,7 @@ export function applySummarySolution(row, supplement) {
 }
 
 /** Preserve source sequence, including nested mock passages and repeated source numbering. */
-import { formatExamSources, orderIndexes } from './exam-order-core.js?v=84';
+import { formatExamSources, orderIndexes } from './exam-order-core.js?v=85';
 export { formatExamSources, orderIndexes };
 /** "2015-T07#19" -> "2015-T07"; null when malformed. */
 const examRefKey = ref => { const m = /^(20\d\d-T(?:07|12))#\d+$/.exec(String(ref || '')); return m ? m[1] : null; };

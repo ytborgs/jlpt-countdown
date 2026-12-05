@@ -1,2 +1,2 @@
 /** Single release id for study module graph + data query params. */
-export const RELEASE = '84';
+export const RELEASE = '85';

@@ -5,23 +5,24 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=84';
+} from './study-storage.js?v=85';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=84';
+} from './study-render.js?v=85';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=84';
+} from './study-session.js?v=85';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=84';
+} from './study-flash.js?v=85';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
+const AUTO_NEXT_MS = 5000; // exam-prep sessions: correct answer -> next question after 5s
 
 export {
   listRouteKey, loadListState, saveListState,
@@ -536,11 +537,22 @@ async function startStudy() {
     syncFilterDrawer();
     updateSessionNav();
   };
+  let autoNextTimer = null;
+  const clearAutoNext = () => { clearTimeout(autoNextTimer); autoNextTimer = null; };
   const onSelect = (item, key) => {
     if (hasAnswer(item)) results.set(item.id, isCorrectAnswer(item, key) ? 'ok' : 'wrong');
     persist(); updateProgress();
     if (viewMode === 'session') {
       updateSessionNav();
+      clearAutoNext();
+      if (topic && EXAM_PREP_TOPIC_IDS.has(topic.id) && results.get(item.id) === 'ok' && session.getIndex() < session.getQueue().length - 1) {
+        sessionText.textContent += ' · tự sang câu sau sau 5 giây';
+        autoNextTimer = setTimeout(() => {
+          autoNextTimer = null;
+          // Only if the learner is still on this answered question in session mode.
+          if (viewMode === 'session' && session.getQueue()[session.getIndex()]?.id === item.id) goSession(1);
+        }, AUTO_NEXT_MS);
+      }
       if (session.getIndex() < session.getQueue().length - 1) sessionNext.focus({ preventScroll: true });
       return;
     }
@@ -873,6 +885,7 @@ async function startStudy() {
     list.replaceChildren(panel);
   };
   const render = () => {
+    clearAutoNext();
     if (!ready) return;
     if (flashCtl.isActive()) {
       updateGroupFilters();
