@@ -2,7 +2,7 @@
 const releaseMatch = import.meta.url.match(/[?&]v=(\d+)/);
 const DATA_V = releaseMatch?.[1] || '76';
 
-import { formatExamSources } from './exam-order-core.js?v=85';
+import { formatExamSources } from './exam-order-core.js?v=86';
 
 export const matchesExamFilter = (mode, priority, known) =>
   mode === 'trong-diem' ? priority : mode === 'unknown' ? !known :

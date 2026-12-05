@@ -77,6 +77,8 @@ jobs:
         run: node scripts/test-exam-sources.mjs
       - name: Exam order test
         run: node scripts/test-exam-order.mjs
+      - name: Auto-next topics test
+        run: node scripts/test-auto-next-topics.mjs
       - name: Read-only quiz summary catalog
         run: node --import ./scripts/strip-asset-query-hook.mjs scripts/test-quiz-summary.mjs
       - name: Public data hygiene

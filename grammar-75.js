@@ -1,6 +1,6 @@
 /** Ngày 4b — đối chiếu danh sách 75 cấu trúc ôn tủ với Ngày 4 (Top 50). Chỉ đọc; không ghi tiến độ. */
-import { h, inline } from './mock-render.js?v=85';
-import { formatExamSources } from './exam-prep-list-stats.js?v=85';
+import { h, inline } from './mock-render.js?v=86';
+import { formatExamSources } from './exam-prep-list-stats.js?v=86';
 
 const V = new URL(import.meta.url).searchParams.get('v');
 const dataUrl = name => `./study-data/${name}${V ? `?v=${V}` : ''}`;
