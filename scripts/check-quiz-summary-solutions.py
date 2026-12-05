@@ -25,12 +25,13 @@ for st in catalog['sets']:
     for qid in need:
         if qid not in solutions:missing.append(qid);continue
         a=solutions[qid];q=byid[qid];keys=a['answer_keys']
-        allowed={'answer_keys','answer_jp','reading','han_viet','meaning_vi','explanation_vi','note_vi','resolution','evidence_refs'}
+        allowed={'answer_keys','answer_ruby','answer_jp','reading','han_viet','meaning_vi','explanation_vi','note_vi','resolution','evidence_refs'}
         assert set(a)<=allowed and not set(a)&{'correct_answer','answer_source','status'},qid
         assert isinstance(keys,list) and len(set(keys))==len(keys)
         assert all(isinstance(k,str) and any(str(c['key'])==k and c['text_jp'].strip() for c in q['choices']) for k in keys),qid
         for name in ['answer_jp','meaning_vi','explanation_vi']:assert isinstance(a.get(name),str) and a[name].strip(),(qid,name)
         assert len(a['explanation_vi'])>=20,qid
+        if a.get('answer_ruby'):assert ''.join(s['text'] for s in a['answer_ruby'])==a['answer_jp'],qid
         if a.get('han_viet'):assert a['han_viet']==a['han_viet'].upper(),qid
         if a.get('reading'):assert re.fullmatch(r'[ぁ-ゖァ-ヶー]+',a['reading']),qid
         if not keys:

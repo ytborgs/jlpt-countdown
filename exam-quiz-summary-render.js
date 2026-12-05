@@ -116,7 +116,7 @@ export function choiceFacts(item, choice, facts = {}) {
   if(solution && shortWord(choice.text_jp) && shortWord(solution.answer_jp)) {
     // Keep each distinct dictionary variant as printed rather than replacing it with the preferred one.
     jp=solution.answer_keys[0]===key ? solution.answer_jp : choice.text_jp;
-    if(solution.reading && solution.reading!==jp && solution.answer_keys[0]===key)ruby=[{text:jp,reading:solution.reading}];
+    if(solution.reading && solution.reading!==jp && solution.answer_keys[0]===key)ruby=solution.answer_ruby || [{text:jp,reading:solution.reading}];
   }
   const encoded = glossParts(analysis.meaning_vi);
   return { jp, ruby, reading, hanViet: String(solution?.han_viet || detail.han_viet || (correct && (kanjiReading || kanjiWriting) ? item.han_viet : '') || encoded.hv).toLocaleUpperCase('vi'),
@@ -176,7 +176,7 @@ export function createSummaryQuestion(row, options = {}) {
   if(solution) {
     const answer=el('div','','qs-solution');
     answer.append(el('small',solution.resolution==='source_error'?'Cách diễn đạt đúng để nhớ':'Đáp án tự giải · Ghi nhớ'));
-    answer.append(sourceText('strong',solution.answer_jp,solution.reading && solution.reading!==solution.answer_jp ? [{text:solution.answer_jp,reading:solution.reading}] : null));
+    answer.append(sourceText('strong',solution.answer_jp,solution.answer_ruby || (solution.reading && solution.reading!==solution.answer_jp ? [{text:solution.answer_jp,reading:solution.reading}] : null)));
     if(solution.han_viet)answer.append(el('span',solution.han_viet,'qs-hv'));
     if(solution.meaning_vi)answer.append(el('span',solution.meaning_vi));
     answer.append(el('p',solution.explanation_vi,'qs-solution-reason'));

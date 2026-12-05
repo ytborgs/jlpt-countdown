@@ -294,7 +294,16 @@
       "reading": "のまないといけないでしょうか",
       "han_viet": "",
       "meaning_vi": "có bắt buộc phải uống không?",
-      "explanation_vi": "Người bệnh hỏi cả khi không đau có bắt buộc uống không: 飲まないといけないでしょうか. Câu trả lời 必ず飲んでください xác nhận nghĩa vụ uống."
+      "explanation_vi": "Người bệnh hỏi cả khi không đau có bắt buộc uống không: 飲まないといけないでしょうか. Câu trả lời 必ず飲んでください xác nhận nghĩa vụ uống.",
+      "answer_ruby": [
+        {
+          "text": "飲",
+          "reading": "の"
+        },
+        {
+          "text": "まないといけないでしょうか"
+        }
+      ]
     },
     "hard-q-030": {
       "answer_keys": [
