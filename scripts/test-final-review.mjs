@@ -168,7 +168,7 @@ assert.ok(presentation.includes('learningExplanation'));
 assert.ok(presentation.includes('item.content_source_label && !examPrepItem(item)'));
 
 const prepPage = read('exam-prep.html');
-assert.equal((prepPage.match(/class="row" href=/g)||[]).length,11+3+JSON.parse(read('study-data/quiz-summary-catalog.json')).sets.length+(JSON.parse(read('study-data/quiz-summary-catalog.json')).reference_lists || []).length); // Existing practice links + read-only catalog
+assert.equal((prepPage.match(/class="row" href=/g)||[]).length,11+3+1+JSON.parse(read('study-data/quiz-summary-catalog.json')).sets.length+(JSON.parse(read('study-data/quiz-summary-catalog.json')).reference_lists || []).length); // Existing practice links + read-only catalog
 assert.ok(prepPage.indexOf('Thi mô phỏng JLPT N3') < prepPage.indexOf('Tổng ôn</h2>'), 'mock group comes first');
 for (const href of ['./mock.html?set=mock-n3-01','./mock.html?set=mini-mock-n3-01','./mock-listening.html']) assert.ok(prepPage.includes(`href="${href}"`), href);
 for(const m of prepBlock.matchAll(/href: '([^']+)'/g)) assert.ok(prepPage.includes(`href="${m[1]}"`));

@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v106-synonym-summary-plain';
-const RELEASE = '77';
+const CACHE = 'jlpt-n3-v107-grammar-75';
+const RELEASE = '78';
 const ASSETS = [
   `./study-data/katakana-n3-121.json?v=${RELEASE}`, './exam-quiz-summary.html', `./exam-quiz-summary.js?v=${RELEASE}-summary-quiz-6`,
   `./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-6`, `./exam-quiz-summary.css?v=${RELEASE}-summary-quiz-6`,
@@ -26,6 +26,7 @@ const ASSETS = [
   `./study-data/so-tay-idioms.json?v=${RELEASE}`,
   './mock.html', './mock-listening.html', `./mock.css?v=${RELEASE}`, `./mock.js?v=${RELEASE}`, `./mock-core.js?v=${RELEASE}`, `./mock-render.js?v=${RELEASE}`, `./mock-listening.js?v=${RELEASE}`,
   `./study-data/mock/mock-n3-01.json?v=${RELEASE}`, `./study-data/mock/mini-mock-n3-01.json?v=${RELEASE}`,
+  './grammar-75.html', `./grammar-75.css?v=${RELEASE}`, `./grammar-75.js?v=${RELEASE}`, `./study-data/grammar-75-crosscheck.json?v=${RELEASE}`,
   `./study-data/mock/mock-n3-01-listening.json?v=${RELEASE}`, `./study-data/mock/mini-mock-n3-01-listening.json?v=${RELEASE}`,
 ];
 
@@ -51,6 +52,7 @@ const htmlFallback = url => {
   if (path.endsWith('/exam-synonym-day-3-quiz.html')) return './exam-synonym-day-3-quiz.html';
   if (path.endsWith('/exam-usage-day-3.html')) return './exam-usage-day-3.html';
   if (path.endsWith('/exam-quiz-summary.html')) return './exam-quiz-summary.html';
+  if (path.endsWith('/grammar-75.html')) return './grammar-75.html';
   if (path.endsWith('/mock.html')) return './mock.html';
   if (path.endsWith('/mock-listening.html')) return './mock-listening.html';
   return './index.html';

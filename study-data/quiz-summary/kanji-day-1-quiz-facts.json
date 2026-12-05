@@ -2,7 +2,7 @@
   "schema_version":1,
   "set_id":"kanji-day-1-quiz",
   "source_html":"exam-kanji-day-1.html",
-  "source_sha256":"1b08701a943779b67cc2382b8855d920ae72253ad93f307fdc6b34df53c2d37e",
+  "source_sha256":"293c8fd1f9a7ddef4650257132bca8707bc457aac00239dff9f3674cb8a094f2",
   "note":"Display text and ruby only; answer keys always come from the canonical quiz JSON.",
   "items":{
     "kanji-day-1-q-001":{"1":{"text_jp":"涙","ruby":[{"text":"涙","reading":"なみだ"}]},"2":{"text_jp":"汗","ruby":[{"text":"汗","reading":"あせ"}]},"3":{"text_jp":"咳","ruby":[{"text":"咳","reading":"せき"}]},"4":{"text_jp":"嚏","ruby":[{"text":"嚏","reading":"くしゃみ"}]}},
