@@ -61,18 +61,24 @@ export function choiceFacts(item, choice, facts = {}) {
   const key = String(choice.key);
   const detail = (item.answer_details || []).find(d=>String(d.key)===key) || {};
   const analysis = (item.choice_analyses || []).find(d=>String(d.key)===key) || {};
+  const correct=summaryAnswerKeys(item).includes(key);
+  const kanjiReading=/^kanji_reading/.test(item.subtype || '');
+  const kanjiWriting=/^kanji_writing/.test(item.subtype || '');
+  const targetWord=correct && kanjiReading && /[\u3400-\u9fff々]/.test(item.target || '') ? item.target : '';
+  const targetReading=correct && kanjiWriting && !/[\u3400-\u9fff々]/.test(item.target || '') ? item.target : '';
+  const reading=detail.reading || (targetWord ? choice.text_jp : targetReading) || '';
   const display = facts[item.id]?.[key];
   const source = display?.text_jp ? display : null;
   let jp = choice.text_jp || '';
   let ruby = choice.text_ruby || choice.ruby;
   if (source) { jp=source.text_jp; ruby=source.ruby; }
-  else if (shortWord(detail.kanji_jp)) {
-    jp=detail.kanji_jp;
-    if (detail.reading && detail.reading!==jp) ruby=[{text:jp,reading:detail.reading}];
+  else if (shortWord(detail.kanji_jp || targetWord)) {
+    jp=detail.kanji_jp || targetWord;
+    if (reading && reading!==jp) ruby=[{text:jp,reading}];
   }
   const encoded = glossParts(analysis.meaning_vi);
-  return { jp, ruby, reading: detail.reading || '', hanViet: String(detail.han_viet || encoded.hv).toLocaleUpperCase('vi'),
-    meaning: detail.example_vi || detail.meaning_vi || encoded.meaning || '', english: detail.meaning_en || '', analysis };
+  return { jp, ruby, reading, hanViet: String(detail.han_viet || (correct && (kanjiReading || kanjiWriting) ? item.han_viet : '') || encoded.hv).toLocaleUpperCase('vi'),
+    meaning: detail.example_vi || detail.meaning_vi || (correct && (kanjiReading || kanjiWriting) ? item.meaning_vi : '') || encoded.meaning || '', english: detail.meaning_en || '', analysis };
 }
 
 export function createSummaryQuestion(row, options = {}) {

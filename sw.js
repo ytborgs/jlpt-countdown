@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v99-quiz-summary-catalog';
+const CACHE = 'jlpt-n3-v100-quiz-summary-kanji-facts';
 const RELEASE = '77';
 const ASSETS = [
   './exam-quiz-summary.html', `./exam-quiz-summary.js?v=${RELEASE}-summary-quiz-1`,
