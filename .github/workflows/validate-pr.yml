@@ -15,6 +15,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - name: Branch cleanup guard regression
+        run: node scripts/test-branch-cleanup.mjs
       - name: Validate study-data
         run: node scripts/validate-study-data.mjs
       - name: Syntax-check study modules
