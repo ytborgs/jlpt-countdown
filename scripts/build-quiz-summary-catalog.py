@@ -168,12 +168,21 @@ def prep_html(catalog):
     if asset not in page:page=page.replace('</head>',asset+'</head>')
     return page
 
+def output_text(data):
+    if isinstance(data.get('items'),dict) and data.get('set_id'):
+        # Generated display facts: one question per line keeps diffs and payloads small.
+        dump=lambda value:json.dumps(value,ensure_ascii=False,separators=(',',':'))
+        lines=['{']+[f'  {dump(k)}:{dump(v)},' for k,v in data.items() if k!='items']+['  "items":{']
+        rows=[f'    {dump(k)}:{dump(v)}' for k,v in data['items'].items()]
+        return '\n'.join(lines)+('\n'+',\n'.join(rows) if rows else '')+'\n  }\n}\n'
+    return json.dumps(data,ensure_ascii=False,indent=2)+'\n'
+
 def main():
     import argparse
     parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args()
     catalog,supplements=build();outputs={'study-data/quiz-summary-catalog.json':catalog,**supplements}
     for rel,data in outputs.items():
-        text=json.dumps(data,ensure_ascii=False,indent=2)+'\n';path=ROOT/rel
+        text=output_text(data);path=ROOT/rel
         if args.check:assert path.read_text()==text, f'{rel} is stale; run {Path(__file__).name}'
         else:path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
     page=prep_html(catalog)
