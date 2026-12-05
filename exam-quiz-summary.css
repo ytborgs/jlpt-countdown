@@ -52,3 +52,13 @@ mark, u { color:var(--accent); background:transparent; text-underline-offset:3px
 .qs-vocab-word { display:flex; align-items:baseline; gap:10px; min-width:0; }.qs-vocab-word h2 { font-size:24px; margin:0; overflow-wrap:anywhere; }
 .qs-vocab-english { color:var(--accent); margin:0; overflow-wrap:anywhere; }.qs-vocab-notes { margin:0; white-space:pre-line; overflow-wrap:anywhere; }
 @media (max-width:600px) { .qs-vocab { grid-template-columns:minmax(0,1fr) minmax(0,.8fr); padding:10px; }.qs-vocab-notes { grid-column:1 / -1; font-size:16px; }.qs-vocab-word h2 { font-size:25px; }.qs-vocab-english { font-size:14px; text-align:right; } }
+
+/* Full passage translations share one compact panel and never alter the source text/ruby. */
+.qs-passage-tabs { display:flex; gap:0; border-bottom:1px solid var(--line); margin:7px 0 10px; }
+.qs-passage-tab { border:0; border-radius:0; border-bottom:3px solid transparent; background:transparent; color:var(--muted); min-height:40px; padding:7px 14px; font-size:14px; }
+.qs-passage-tab[aria-selected="true"] { border-bottom-color:var(--accent); color:var(--accent); font-weight:700; }
+.qs-passage-tab:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+.qs-passage-panel { min-width:0; }
+.qs-passage-panel[hidden] { display:none; }
+.qs-passage-panel > div[lang="ja"] { white-space:pre-wrap; font-size:19px; line-height:1.9; overflow-wrap:anywhere; }
+.qs-passage-vi { white-space:pre-wrap; font-size:16px; line-height:1.75; overflow-wrap:anywhere; }

@@ -9,14 +9,15 @@ execFileSync('python3',[new URL('build-quiz-summary-catalog.py',import.meta.url)
 execFileSync('python3',[new URL('enrich-quiz-summary-language.py',import.meta.url).pathname,'--check'],{stdio:'inherit'});
 // A small DOM implements real text/ruby/mark operations; no browser dependencies in CI.
 class Node {
-  constructor(tag='',text=''){this.localName=tag;this.nodeType=tag==='#text'?3:tag==='#fragment'?11:1;this.childNodes=[];this.parentNode=null;this.dataset={};this.attributes={};this.className='';this._text=text;
+  constructor(tag='',text=''){this.localName=tag;this.nodeType=tag==='#text'?3:tag==='#fragment'?11:1;this.childNodes=[];this.parentNode=null;this.dataset={};this.attributes={};this.className='';this._text=text;this.events={};
     this.classList={add:(...names)=>this.className=[...new Set([...this.className.split(' ').filter(Boolean),...names])].join(' '),contains:n=>this.className.split(' ').includes(n)};}
   append(...nodes){for(let node of nodes){if(typeof node==='string')node=new Node('#text',node);if(node.nodeType===11){this.append(...node.childNodes);continue;}node.parentNode=this;this.childNodes.push(node);}}
   set textContent(value){this.childNodes=[];this._text=String(value);}
   get textContent(){return this._text+this.childNodes.map(c=>c.textContent).join('');}
   get children(){return this.childNodes.filter(c=>c.nodeType===1);}
   setAttribute(k,v){this.attributes[k]=String(v);}
-  addEventListener(){}
+  addEventListener(name,handler){(this.events[name] ||= []).push(handler);}
+  focus(){this.focused=true;}
   replaceWith(...nodes){const parent=this.parentNode,index=parent.childNodes.indexOf(this);for(const n of nodes)n.parentNode=parent;parent.childNodes.splice(index,1,...nodes);}
 }
 globalThis.document={createElement:tag=>new Node(tag),createTextNode:s=>new Node('#text',s),createDocumentFragment:()=>new Node('#fragment'),getElementById:()=>null};
@@ -129,3 +130,36 @@ const review=json('study-data/quiz-summary/dokkai-n3-info-language.json');
 const flagged=applySummaryLanguage(flattenSummaryDocument(json('study-data/dokkai-n3-info.json'))[6],review);
 assert(createSummaryQuestion(flagged).textContent.includes('Cần đối chiếu'));
 console.log(`language supplements PASS: ${languageCount} rows; translations, choice glosses, explanations, immutable keys and uncertain-source notes`);
+
+// Full passage translations share one copy per passage and are tabs, not answer controls.
+let translatedPassages=0,sourcePassages=0;
+for(const sid of ['dokkai-n3-pilot','dokkai-n3-medium','dokkai-n3-long','dokkai-n3-info','mini-mock-n3-01','mock-n3-01']){
+  const set=catalog.sets.find(s=>s.id===sid),doc=freeze(json(set.path.slice(2))),before=JSON.stringify(doc);
+  const language=set.language_path?freeze(json(set.language_path.slice(2))):null;
+  translatedPassages+=Object.keys(language?.passages || {}).length;
+  const rows=flattenSummaryDocument(doc).map(row=>applySummaryLanguage(row,language));
+  const seen=new Set();
+  for(const row of rows){
+    if(!row.passage || seen.has(row.groupId))continue;
+    seen.add(row.groupId);sourcePassages++;
+    assert(row.passage.passage_vi,'full passage translated: '+row.item.id);
+    const view=createSummaryPassage(row),tabs=all(view,n=>n.attributes.role==='tab'),panels=all(view,n=>n.attributes.role==='tabpanel');
+    assert.equal(tabs.length,2);assert.equal(panels.length,2);
+    assert.equal(tabs[0].textContent,'日本語');assert.equal(tabs[1].textContent,'Tiếng Việt');
+    assert.equal(tabs[0].attributes['aria-selected'],'true');assert.equal(panels[0].hidden,false);assert.equal(panels[1].hidden,true);
+    assert(baseText(panels[0]).includes(row.passage.passage_jp.replace(/＿/g,'')));
+    assert.equal(panels[1].textContent,row.passage.passage_vi);
+    tabs[1].events.click[0]();
+    assert.equal(panels[0].hidden,true);assert.equal(panels[1].hidden,false);assert.equal(tabs[1].tabIndex,0);
+    assert.equal(tabs[1].attributes['aria-selected'],'true');
+    let prevented=false;tabs[1].events.keydown[0]({key:'ArrowLeft',preventDefault(){prevented=true;}});
+    assert(prevented && !panels[0].hidden && panels[1].hidden && tabs[0].focused);
+    assert.deepEqual(summaryAnswerKeys(row.item),summaryAnswerKeys(flattenSummaryDocument(doc).find(r=>r.item.id===row.item.id).item));
+  }
+  assert.equal(JSON.stringify(doc),before,'passage translation and toggling preserve original source');
+}
+assert.equal(translatedPassages,115);assert.equal(sourcePassages,130);
+assert(read('exam-quiz-summary.css').includes('.qs-passage-panel[hidden] { display:none; }'));
+console.log('full-passage tabs PASS: 115 new + 15 existing translations; Japanese default, click/keyboard, hidden panels, untouched source/keys');
+
+assert.equal([...read('exam-prep.html').matchAll(/<link[^>]*exam-quiz-summary-catalog\.css/g)].length,1,'generator replaces old stylesheet URLs');
