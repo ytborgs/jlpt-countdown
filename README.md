@@ -432,3 +432,5 @@ Release 78: thêm **Ngày 4b – Đối chiếu 75 cấu trúc** (`grammar-75.ht
 Release 79: Ngày 4b hiện trực tiếp nội dung của cấu trúc đã có ở Ngày 4 và ẩn dòng thống kê khi không có dữ liệu.
 
 Release 80: sửa lỗi hiện chữ "null" ở các mục Ngày 4b không có số liệu thống kê (và một nhánh tương tự trong đáp án câu ★).
+
+Release 81: ghi rõ phạm vi từng danh sách ở màn Ôn tủ để tránh hiểu nhầm N3 chỉ có chừng đó: Ngày 1–3 đánh dấu "trọng điểm / chọn lọc, không phải toàn bộ N3"; Ngày 4 đổi tên thành "50 mẫu ngữ pháp hay ra trong JLPT" (xác định qua các năm); Ngày 4b đổi thành "75 cấu trúc chủ yếu của N3".

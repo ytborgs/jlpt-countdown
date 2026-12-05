@@ -51,7 +51,7 @@ for(const study of [false,true]){
     s.body.classes.delete('study-flash-active');s.observers.find(o=>o.target===s.body).fn();assert(!s.button.hidden);assert(s.body.classes.has('exam-summary-view'));
   }
 }
-for(const name of ['exam-kanji-day-1-list','exam-vocab-day-2','exam-synonym-day-3','study'])for(const ext of ['js','css'])assert(read(name+'.html').includes('exam-summary-view.'+ext+'?v=80-summary-4'));
+for(const name of ['exam-kanji-day-1-list','exam-vocab-day-2','exam-synonym-day-3','study'])for(const ext of ['js','css'])assert(read(name+'.html').includes('exam-summary-view.'+ext+'?v=81-summary-4'));
 for(const script of ['build-kanji-day-1-list.py','build-vocab-day-2.py','build-synonym-day-3.py'])assert(read('scripts/'+script).includes('exam-summary-view.js?v={release}-summary-4'));
 assert(!/localStorage|sessionStorage|fetch\(/.test(read('exam-summary-view.js')), 'presentation must not duplicate data or storage');
 assert(read('sw.js').includes('exam-summary-view.css?v=${RELEASE}-summary-4'));

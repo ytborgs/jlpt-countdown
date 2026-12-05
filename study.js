@@ -5,20 +5,20 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=80';
+} from './study-storage.js?v=81';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=80';
+} from './study-render.js?v=81';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=80';
+} from './study-session.js?v=81';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=80';
+} from './study-flash.js?v=81';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
@@ -139,11 +139,11 @@ export const EXAM_PREP_MATERIALS = [{
   href: './study.html#final-review-quiz',
 }, {
   id: 'kanji-day-1-list',
-  title: 'Ngày 1 – Kanji',
+  title: 'Ngày 1 – Kanji trọng điểm',
   count: 282,
   unit: 'mục',
   badge: 'Danh sách',
-  description: 'Cách đọc, Hán Việt, nghĩa Việt và lọc trọng điểm.',
+  description: 'Danh sách chọn lọc, không phải toàn bộ Kanji N3. Cách đọc, Hán Việt, nghĩa Việt và lọc trọng điểm.',
   section: 'Ôn tủ trước thi',
   href: './exam-kanji-day-1-list.html',
 }, {
@@ -157,11 +157,11 @@ export const EXAM_PREP_MATERIALS = [{
   href: './exam-kanji-day-1.html',
 }, {
   id: 'vocab-day-2',
-  title: 'Ngày 2 – Từ vựng',
+  title: 'Ngày 2 – Từ vựng trọng điểm',
   count: 540,
   unit: 'từ',
   badge: 'Danh sách',
-  description: 'Cách đọc, Hán Việt, nghĩa Việt và lọc trọng điểm.',
+  description: 'Danh sách chọn lọc, không phải toàn bộ từ vựng N3. Cách đọc, Hán Việt, nghĩa Việt và lọc trọng điểm.',
   section: 'Ôn tủ trước thi',
   href: './exam-vocab-day-2.html',
 }, {
@@ -175,11 +175,11 @@ export const EXAM_PREP_MATERIALS = [{
   href: './exam-vocab-day-2-quiz.html',
 }, {
   id: 'synonym-day-3',
-  title: 'Ngày 3 – Từ đồng nghĩa',
+  title: 'Ngày 3 – Từ đồng nghĩa trọng điểm',
   count: 100,
   unit: 'cặp',
   badge: 'Danh sách',
-  description: 'Ôn các cặp từ đồng nghĩa và gần nghĩa.',
+  description: 'Danh sách chọn lọc, không phải toàn bộ từ đồng nghĩa N3. Các cặp từ đồng nghĩa và gần nghĩa.',
   section: 'Ôn tủ trước thi',
   href: './exam-synonym-day-3.html',
 }, {
@@ -202,11 +202,11 @@ export const EXAM_PREP_MATERIALS = [{
   href: './exam-usage-day-3.html',
 }, {
   id: 'grammar-day-4',
-  title: 'Ngày 4 – Ngữ pháp',
+  title: 'Ngày 4 – 50 mẫu ngữ pháp hay ra trong JLPT',
   count: 50,
   unit: 'mẫu',
   badge: 'Danh sách',
-  description: 'Cấu trúc, cách dùng, ví dụ và mẫu dễ nhầm.',
+  description: 'Xác định qua các năm; không phải toàn bộ ngữ pháp N3. Cấu trúc, cách dùng, ví dụ và mẫu dễ nhầm.',
   section: 'Ôn tủ trước thi',
   href: './study.html#grammar-day-4',
 }, {
