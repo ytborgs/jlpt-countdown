@@ -1,0 +1,84 @@
+/** Coverage and DOM contract for source-only, read-only quiz summaries. */
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+const root=new URL('../',import.meta.url), read=p=>fs.readFileSync(new URL(p,root),'utf8'), json=p=>JSON.parse(read(p));
+execFileSync('python3',[new URL('build-quiz-summary-catalog.py',import.meta.url).pathname,'--check'],{stdio:'inherit'});
+// A small DOM implements real text/ruby/mark operations; no browser dependencies in CI.
+class Node {
+  constructor(tag='',text=''){this.localName=tag;this.nodeType=tag==='#text'?3:tag==='#fragment'?11:1;this.childNodes=[];this.parentNode=null;this.dataset={};this.attributes={};this.className='';this._text=text;
+    this.classList={add:(...names)=>this.className=[...new Set([...this.className.split(' ').filter(Boolean),...names])].join(' '),contains:n=>this.className.split(' ').includes(n)};}
+  append(...nodes){for(let node of nodes){if(typeof node==='string')node=new Node('#text',node);if(node.nodeType===11){this.append(...node.childNodes);continue;}node.parentNode=this;this.childNodes.push(node);}}
+  set textContent(value){this.childNodes=[];this._text=String(value);}
+  get textContent(){return this._text+this.childNodes.map(c=>c.textContent).join('');}
+  get children(){return this.childNodes.filter(c=>c.nodeType===1);}
+  setAttribute(k,v){this.attributes[k]=String(v);}
+  addEventListener(){}
+  replaceWith(...nodes){const parent=this.parentNode,index=parent.childNodes.indexOf(this);for(const n of nodes)n.parentNode=parent;parent.childNodes.splice(index,1,...nodes);}
+}
+globalThis.document={createElement:tag=>new Node(tag),createTextNode:s=>new Node('#text',s),createDocumentFragment:()=>new Node('#fragment'),getElementById:()=>null};
+const {flattenSummaryDocument,summaryAnswerKeys,choiceFacts,createSummaryQuestion,createSummaryPassage,matchesSummarySearch}=await import('../exam-quiz-summary-render.js');
+const {answerKeys}=await import('../study-session.js');
+const all=(n,p)=>[...(p(n)?[n]:[]),...n.childNodes.flatMap(c=>all(c,p))];
+const baseText=n=>['rt','rp'].includes(n.localName)?'':n._text+n.childNodes.map(baseText).join('');
+const freeze=value=>{if(value&&typeof value==='object'){Object.freeze(value);Object.values(value).forEach(freeze);}return value;};
+const catalog=json('study-data/quiz-summary-catalog.json');
+assert.equal(catalog.set_count,catalog.sets.length);
+assert.equal(new Set(catalog.sets.map(s=>s.path)).size,catalog.set_count);
+const independent=[];
+const scan=dir=>{for(const e of fs.readdirSync(new URL(dir,root),{withFileTypes:true})){const name=dir+'/'+e.name;if(e.isDirectory())scan(name);else if(name.endsWith('.json')&&!name.includes('/quiz-summary/')&&!name.endsWith('/quiz-summary-catalog.json')){const d=json(name);if(flattenSummaryDocument(d).length)independent.push('./'+name);}}};scan('study-data');
+assert.deepEqual([...catalog.sets.map(s=>s.path)].sort(),independent.sort(),'every canonical quiz file, including nested mock files, must be listed exactly once');
+let count=0,unkeyed=0,rendered=0;
+for(const set of catalog.sets){
+  const file=set.path.replace(/^\.\//,'');assert.equal(crypto.createHash('sha256').update(read(file)).digest('hex'),set.source_sha256);
+  const doc=freeze(json(file)),before=JSON.stringify(doc),rows=flattenSummaryDocument(doc);
+  assert.equal(rows.length,set.count);assert.equal(rows.filter(r=>!summaryAnswerKeys(r.item).length).length,set.unkeyed_count);
+  count+=rows.length;unkeyed+=set.unkeyed_count;
+  let facts={};
+  if(set.facts_path){
+    const supplement=json(set.facts_path.slice(2));facts=freeze(supplement.items);
+    assert.equal(crypto.createHash('sha256').update(read(supplement.source_html)).digest('hex'),supplement.source_sha256);
+    assert.equal(set.facts_skipped,0);
+    const byId=new Map(rows.map(r=>[r.item.id,r.item]));let factCount=0;
+    for(const [id,choices] of Object.entries(facts))for(const [key,fact] of Object.entries(choices)){
+      const q=byId.get(id),choice=q.choices.find(c=>String(c.key)===key);assert(choice);
+      assert.equal(fact.ruby.map(s=>s.text).join(''),fact.text_jp);
+      const normalize=s=>s.normalize('NFKC').replace(/\s/g,'');
+      assert([fact.text_jp,fact.ruby.map(s=>s.reading || s.text).join('')].map(normalize).includes(normalize(choice.text_jp)));
+      assert(!('correct_answer' in fact));factCount++;
+    }assert.equal(factCount,set.facts_count);
+  }
+  for(const row of rows){
+    const q=row.item,keys=summaryAnswerKeys(q);
+    if(!q.accepted_answers)assert.deepEqual(keys,answerKeys(q),'preserve the grading contract');
+    const card=createSummaryQuestion(row,{facts});
+    const choices=all(card,n=>n.classList.contains('qs-choice'));
+    assert.equal(choices.length,q.choices.length);
+    assert.deepEqual(choices.filter(c=>c.classList.contains('qs-correct')).map(c=>c.dataset.key),q.choices.map(c=>String(c.key)).filter(k=>keys.includes(k)));
+    assert.equal(all(card,n=>n.classList.contains('qs-tick')).length,keys.length);
+    assert.equal(all(card,n=>n.localName==='button'||n.localName==='input').length,0,'review must not accept/record an answer');
+    if(!keys.length)assert(card.textContent.includes('Chưa có đáp án'));
+    if(row.passage)assert(baseText(createSummaryPassage(row)).includes(row.passage.passage_jp.replace(/＿/g,'')));
+    if(q.subtype==='star_rearrange'&&keys.length){assert(card.textContent.includes(q.correct_order.join(' → ')));if(q.completed_jp)assert(baseText(card).includes(q.completed_jp));}
+    rendered++;
+  }
+  assert.equal(JSON.stringify(doc),before,'render/search must never mutate original question data');
+}
+assert.equal(count,catalog.question_count);assert.equal(unkeyed,catalog.unkeyed_count);
+const kanji=flattenSummaryDocument(json('study-data/kanji-day-1-quiz.json'));
+const detail=choiceFacts(kanji[0].item,kanji[0].item.choices[0],json('study-data/quiz-summary/kanji-day-1-quiz-facts.json').items);
+assert.equal(detail.jp,'涙');assert.equal(detail.hanViet,'LỆ');assert(detail.ruby.some(s=>s.reading==='なみだ'));
+assert.deepEqual(summaryAnswerKeys(kanji[38].item),['2','4']);
+assert(matchesSummarySearch(kanji[0],'nuoc mat'));
+const noKey={id:'no-key',stem_jp:'例',choices:[{key:'1',text_jp:'例'}],correct_answer:null,choice_analyses:[{key:'1',status:'correct',reason_vi:'Không được dùng làm key.'}]};
+assert.equal(all(createSummaryQuestion({item:noKey,index:0}),n=>n.classList.contains('qs-correct')).length,0);
+assert.deepEqual(summaryAnswerKeys({...noKey,accepted_answers:['1']}),['1']);
+const malicious=createSummaryQuestion({item:{...noKey,stem_jp:'<img src=x onerror=alert(1)>'},index:0});assert.equal(all(malicious,n=>n.localName==='img').length,0);
+const prep=read('exam-prep.html');for(const set of catalog.sets)assert(prep.includes(`href="./exam-quiz-summary.html?set=${set.id}"`));
+assert(!read('exam-quiz-summary.js').includes('localStorage'));
+assert(!read('exam-quiz-summary-render.js').includes('innerHTML'));
+assert(read('exam-quiz-summary.js').includes('AbortController'));
+assert(read('exam-quiz-summary.css').includes('grid-template-columns:minmax(0,1fr)'));
+console.log(`test-quiz-summary PASS: ${catalog.set_count} sets, ${count} questions rendered, ${unkeyed} unkeyed, canonical answers, display ruby, nested passages, readonly DOM`);

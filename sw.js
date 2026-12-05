@@ -1,7 +1,10 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v98-review-sticky-sections';
+const CACHE = 'jlpt-n3-v99-quiz-summary-catalog';
 const RELEASE = '77';
 const ASSETS = [
+  './exam-quiz-summary.html', `./exam-quiz-summary.js?v=${RELEASE}-summary-quiz-1`,
+  `./exam-quiz-summary-render.js?v=${RELEASE}`, `./exam-quiz-summary.css?v=${RELEASE}-summary-quiz-1`,
+  `./exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-1`, `./study-data/quiz-summary-catalog.json?v=${RELEASE}-summary-quiz-1`,
   `./exam-summary-view.css?v=${RELEASE}-summary-2`, `./exam-summary-view.js?v=${RELEASE}-summary-2`,
   `./exam-review-header.css?v=${RELEASE}-compact-1`, `./exam-review-header.js?v=${RELEASE}-compact-1`,
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
@@ -47,6 +50,7 @@ const htmlFallback = url => {
   if (path.endsWith('/exam-synonym-day-3.html')) return './exam-synonym-day-3.html';
   if (path.endsWith('/exam-synonym-day-3-quiz.html')) return './exam-synonym-day-3-quiz.html';
   if (path.endsWith('/exam-usage-day-3.html')) return './exam-usage-day-3.html';
+  if (path.endsWith('/exam-quiz-summary.html')) return './exam-quiz-summary.html';
   if (path.endsWith('/mock.html')) return './mock.html';
   if (path.endsWith('/mock-listening.html')) return './mock-listening.html';
   return './index.html';

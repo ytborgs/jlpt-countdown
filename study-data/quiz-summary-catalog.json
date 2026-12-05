@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "title": "Danh sách tổng hợp trắc nghiệm",
+  "groups": [
+    {
+      "id": "kanji",
+      "title": "Kanji"
+    },
+    {
+      "id": "vocab",
+      "title": "Từ vựng · Cách dùng từ"
+    },
+    {
+      "id": "synonyms",
+      "title": "Đồng nghĩa · Gần nghĩa"
+    },
+    {
+      "id": "grammar",
+      "title": "Ngữ pháp · Bài ★"
+    },
+    {
+      "id": "reading",
+      "title": "Đọc hiểu"
+    },
+    {
+      "id": "mixed",
+      "title": "Đề tổng hợp · Câu khó"
+    },
+    {
+      "id": "listening",
+      "title": "Nghe hiểu"
+    }
+  ],
+  "set_count": 28,
+  "question_count": 2269,
+  "unkeyed_count": 224,
+  "sets": [
+    {
+      "id": "kanji-day-1-quiz",
+      "title": "Ngày 1 - Trắc nghiệm kanji",
+      "group": "kanji",
+      "path": "./study-data/kanji-day-1-quiz.json",
+      "count": 215,
+      "keyed_count": 215,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#kanji-day-1-quiz",
+      "source_sha256": "57d768ddd01e332f5bafaed95dfb6e128401e39ea2eae3552e5e5e7d6cc32668",
+      "answer_sources": [
+        "provided_html_annotation"
+      ],
+      "facts_path": "./study-data/quiz-summary/kanji-day-1-quiz-facts.json",
+      "facts_count": 860,
+      "facts_skipped": 0
+    },
+    {
+      "id": "kanji-quiz",
+      "title": "Trắc nghiệm Hán tự",
+      "group": "kanji",
+      "path": "./study-data/kanji-quiz.json",
+      "count": 96,
+      "keyed_count": 96,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#kanji-quiz",
+      "source_sha256": "a32e29bb5069bd093b6a298d0518d7a13f1f69b59f519e1348cbb92908c7e6e2",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "kanji-quiz-192",
+      "title": "192 câu TN Kanji N3",
+      "group": "kanji",
+      "path": "./study-data/kanji-quiz-192.json",
+      "count": 192,
+      "keyed_count": 0,
+      "unkeyed_count": 192,
+      "practice_url": "./study.html#kanji-quiz-192",
+      "source_sha256": "b0377f76ff6fa7a262b74dce555ecf02af810de6dbabbd658885dac1098b01c7",
+      "answer_sources": [
+        "none"
+      ]
+    },
+    {
+      "id": "chuyen-kanji-p1",
+      "title": "Chuyên Kanji — Phần 1",
+      "group": "kanji",
+      "path": "./study-data/chuyen-kanji-p1.json",
+      "count": 40,
+      "keyed_count": 40,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#chuyen-kanji-p1",
+      "source_sha256": "94803a71a60e4c0d12508dc492f1edf445a522824554d8b5340f711990ef2dff",
+      "answer_sources": [
+        "source_printed"
+      ]
+    },
+    {
+      "id": "chuyen-kanji-p2",
+      "title": "Chuyên Kanji — Phần 2",
+      "group": "kanji",
+      "path": "./study-data/chuyen-kanji-p2.json",
+      "count": 40,
+      "keyed_count": 40,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#chuyen-kanji-p2",
+      "source_sha256": "4d2acd281db8fc86bd0bb2aa4695f4f03d9a25e77300f387777173dfd0b29e44",
+      "answer_sources": [
+        "source_printed"
+      ]
+    },
+    {
+      "id": "vocab-day-2-quiz",
+      "title": "Ngày 2 - Trắc nghiệm từ vựng",
+      "group": "vocab",
+      "path": "./study-data/vocab-day-2-quiz.json",
+      "count": 240,
+      "keyed_count": 240,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#vocab-day-2-quiz",
+      "source_sha256": "4e23f1a7e598d6b71a0f92d57cdd97780f87426eb371c8ee7c4a7ea9a48f89fc",
+      "answer_sources": [
+        "provided_html_annotation"
+      ],
+      "facts_path": "./study-data/quiz-summary/vocab-day-2-quiz-facts.json",
+      "facts_count": 960,
+      "facts_skipped": 0
+    },
+    {
+      "id": "usage-day-3-quiz",
+      "title": "Ngày 3 - Cách dùng đúng của từ",
+      "group": "vocab",
+      "path": "./study-data/usage-day-3-quiz.json",
+      "count": 140,
+      "keyed_count": 140,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#usage-day-3-quiz",
+      "source_sha256": "18b779cfd831cd2f059dd841b8ef3ad176a35858e18b57332f74aa57ba45074f",
+      "answer_sources": [
+        "provided_html_annotation"
+      ],
+      "facts_path": "./study-data/quiz-summary/usage-day-3-quiz-facts.json",
+      "facts_count": 560,
+      "facts_skipped": 0
+    },
+    {
+      "id": "usage-quiz",
+      "title": "50 câu cách dùng từ",
+      "group": "vocab",
+      "path": "./study-data/usage-quiz.json",
+      "count": 50,
+      "keyed_count": 50,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#usage-quiz",
+      "source_sha256": "5a1d9653350f9fc0ab3e148e1ef9bbcb53a48d893ba789ed98261538182d6555",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "mondai3-vocab-p1",
+      "title": "Mondai 3 từ vựng — Phần 1",
+      "group": "vocab",
+      "path": "./study-data/mondai3-vocab-p1.json",
+      "count": 80,
+      "keyed_count": 80,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#mondai3-vocab-p1",
+      "source_sha256": "8753e54532d3702be337ae4677a2a2b526a94f76f6ca0d9e949001d47fb18b78",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "mondai3-vocab-p2",
+      "title": "Mondai 3 từ vựng — Phần 2",
+      "group": "vocab",
+      "path": "./study-data/mondai3-vocab-p2.json",
+      "count": 100,
+      "keyed_count": 100,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#mondai3-vocab-p2",
+      "source_sha256": "c65623df11617e5df84a867c97c22632adfff12466f72dbbdc7457d62d864191",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "cach-dung-tu-hq",
+      "title": "Cách dùng từ HQ — Mondai 5",
+      "group": "vocab",
+      "path": "./study-data/cach-dung-tu-hq.json",
+      "count": 90,
+      "keyed_count": 90,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#cach-dung-tu-hq",
+      "source_sha256": "a794c6d996704a9fa0c22d246ababc53590287732a998889530fea431d643e64",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "synonym-day-3-quiz",
+      "title": "Ngày 3 - Trắc nghiệm đồng nghĩa",
+      "group": "synonyms",
+      "path": "./study-data/synonym-day-3-quiz.json",
+      "count": 150,
+      "keyed_count": 148,
+      "unkeyed_count": 2,
+      "practice_url": "./study.html#synonym-day-3-quiz",
+      "source_sha256": "dc251b023493e88a09fdd6a7050bb62b78b51f1ac5b6b0da3536a2864c83fdeb",
+      "answer_sources": [
+        "provided_html_annotation"
+      ],
+      "facts_path": "./study-data/quiz-summary/synonym-day-3-quiz-facts.json",
+      "facts_count": 600,
+      "facts_skipped": 0
+    },
+    {
+      "id": "synonyms",
+      "title": "Từ đồng nghĩa dễ nhầm",
+      "group": "synonyms",
+      "path": "./study-data/synonyms.json",
+      "count": 30,
+      "keyed_count": 30,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#synonyms",
+      "source_sha256": "c22758fc488adf619346528647b419ab8bc6ca3b24f0256a28b0444a42d9853d",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "near-synonyms",
+      "title": "Từ gần nghĩa các năm",
+      "group": "synonyms",
+      "path": "./study-data/near-synonyms.json",
+      "count": 70,
+      "keyed_count": 70,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#near-synonyms",
+      "source_sha256": "b4c30e161f056d8dbca202c7dba567ef9bbcd7534a019227003e5d7c4c7a8e64",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "gan-nghia-hq-p1",
+      "title": "Từ gần nghĩa HQ — Phần 1",
+      "group": "synonyms",
+      "path": "./study-data/gan-nghia-hq-p1.json",
+      "count": 90,
+      "keyed_count": 90,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#gan-nghia-hq-p1",
+      "source_sha256": "2d5dfea25ee5b502a950b59b8bdc55cde08afb97fc856bd2f842d7e157533479",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "gan-nghia-hq-p2",
+      "title": "Từ gần nghĩa HQ — Phần 2",
+      "group": "synonyms",
+      "path": "./study-data/gan-nghia-hq-p2.json",
+      "count": 60,
+      "keyed_count": 60,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#gan-nghia-hq-p2",
+      "source_sha256": "4a372e9c8bb5838fd1d7727f636a9cd839a529528877ab212fff4c49a4948269",
+      "answer_sources": [
+        "visual_annotation"
+      ]
+    },
+    {
+      "id": "star-rearrange",
+      "title": "84 câu sắp xếp dấu sao N3",
+      "group": "grammar",
+      "path": "./study-data/star-rearrange.json",
+      "count": 84,
+      "keyed_count": 84,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#star-rearrange",
+      "source_sha256": "2bdae7b34c66ad3b308fe06906147102c5172c00b5fb8d0f76f4cd6dc3a3bdcd",
+      "answer_sources": [
+        "source_printed"
+      ]
+    },
+    {
+      "id": "grammar-day-4-quiz",
+      "title": "Ngày 4 - Luyện mẫu ngữ pháp",
+      "group": "grammar",
+      "path": "./study-data/grammar-day-4-quiz.json",
+      "count": 50,
+      "keyed_count": 50,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#grammar-day-4-quiz",
+      "source_sha256": "02ff78b1af7a16aa1fcb78bfde435aaf9b9c53f537b51512898b48f18c096766",
+      "answer_sources": [
+        "ai_compiled"
+      ]
+    },
+    {
+      "id": "dokkai-n3-pilot",
+      "title": "Đọc hiểu N3 (pilot ngắn)",
+      "group": "reading",
+      "path": "./study-data/dokkai-n3-pilot.json",
+      "count": 50,
+      "keyed_count": 50,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#dokkai-n3-pilot",
+      "source_sha256": "6a159f58ad4179e3e952603a7df430cd9139235fa7eb8d106c9c61aba721554c",
+      "answer_sources": [
+        "official_answer_key"
+      ]
+    },
+    {
+      "id": "dokkai-n3-medium",
+      "title": "Đọc hiểu N3 (trung bình)",
+      "group": "reading",
+      "path": "./study-data/dokkai-n3-medium.json",
+      "count": 90,
+      "keyed_count": 90,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#dokkai-n3-medium",
+      "source_sha256": "66ae1fb8ebef50b5efa999ee97947f1091edd4a541e59491fc326f3b94f48ac2",
+      "answer_sources": [
+        "official_answer_key"
+      ]
+    },
+    {
+      "id": "dokkai-n3-long",
+      "title": "Đọc hiểu N3 (dài)",
+      "group": "reading",
+      "path": "./study-data/dokkai-n3-long.json",
+      "count": 80,
+      "keyed_count": 80,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#dokkai-n3-long",
+      "source_sha256": "608c4315a301029b103a88671b7a4024f1762f285b31e9691c3e9e518e832caf",
+      "answer_sources": [
+        "official_answer_key"
+      ]
+    },
+    {
+      "id": "dokkai-n3-info",
+      "title": "Đọc hiểu N3 (tìm thông tin)",
+      "group": "reading",
+      "path": "./study-data/dokkai-n3-info.json",
+      "count": 30,
+      "keyed_count": 30,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#dokkai-n3-info",
+      "source_sha256": "e7d7013d89c3b440e5b95b38486b91423d9fdbbf56d6cc5d487fe77d04cbf292",
+      "answer_sources": [
+        "official_answer_key"
+      ]
+    },
+    {
+      "id": "hard-quiz",
+      "title": "Câu hỏi khó dễ lừa",
+      "group": "mixed",
+      "path": "./study-data/hard-quiz.json",
+      "count": 30,
+      "keyed_count": 0,
+      "unkeyed_count": 30,
+      "practice_url": "./study.html#hard-quiz",
+      "source_sha256": "5c0d3911570acf126dfef1e0a2b52877ed1b7fc88fa9399b1fe39665fc397249",
+      "answer_sources": [
+        "none"
+      ]
+    },
+    {
+      "id": "final-review-quiz",
+      "title": "Tổng ôn — 43 câu tái dùng (biên soạn)",
+      "group": "mixed",
+      "path": "./study-data/final-review-quiz.json",
+      "count": 43,
+      "keyed_count": 43,
+      "unkeyed_count": 0,
+      "practice_url": "./study.html#final-review-quiz",
+      "source_sha256": "6f9e2ea1d93aa7cca4d97841b6859464232841b0ba404403fb54267db9a329dd",
+      "answer_sources": [
+        "ai_compiled"
+      ]
+    },
+    {
+      "id": "mini-mock-n3-01",
+      "title": "Mini Mock Test 01 — JLPT N3 (trọng điểm 12/2026)",
+      "group": "mixed",
+      "path": "./study-data/mock/mini-mock-n3-01.json",
+      "count": 40,
+      "keyed_count": 40,
+      "unkeyed_count": 0,
+      "practice_url": "./mock.html?set=mini-mock-n3-01",
+      "source_sha256": "ff06fa9aafcf7e48bb7c3c3dac89f54dfe8523b238b63082da71249e9291a0eb",
+      "answer_sources": [
+        "authored_selfchecked"
+      ]
+    },
+    {
+      "id": "mock-n3-01",
+      "title": "Mock Test 01 — JLPT N3 (言語知識・読解, mô phỏng 12/2026)",
+      "group": "mixed",
+      "path": "./study-data/mock/mock-n3-01.json",
+      "count": 73,
+      "keyed_count": 73,
+      "unkeyed_count": 0,
+      "practice_url": "./mock.html?set=mock-n3-01",
+      "source_sha256": "cb76a4bf68fc65a9d78d8d71adce1f909e250db0b1eb08acb0c1886a91aaa8e8",
+      "answer_sources": [
+        "authored_selfchecked"
+      ]
+    },
+    {
+      "id": "mini-mock-n3-01-listening",
+      "title": "Mini Mock 01 — 聴解 rút gọn (TTS)",
+      "group": "listening",
+      "path": "./study-data/mock/mini-mock-n3-01-listening.json",
+      "count": 6,
+      "keyed_count": 6,
+      "unkeyed_count": 0,
+      "practice_url": "./mock-listening.html",
+      "source_sha256": "7e76511f7f84acd6253973819bfca5954d603a488bb3ae61c4a69f6c5ceae74e",
+      "answer_sources": [
+        "authored_selfchecked"
+      ]
+    },
+    {
+      "id": "mock-n3-01-listening",
+      "title": "Mock Test 01 — 聴解 rút gọn (TTS)",
+      "group": "listening",
+      "path": "./study-data/mock/mock-n3-01-listening.json",
+      "count": 10,
+      "keyed_count": 10,
+      "unkeyed_count": 0,
+      "practice_url": "./mock-listening.html",
+      "source_sha256": "b6e553918f16ece5ac72fd3dcf35fbb41b3590354c14c1fae5b0ed255c2f8486",
+      "answer_sources": [
+        "authored_selfchecked"
+      ]
+    }
+  ],
+  "audit": {
+    "scope": "All study-data JSON recursively, plus build-input question blocks and static day-sheet display facts. Static sheets reuse canonical quiz sets.",
+    "excluded_inputs": [
+      {
+        "path": "scripts/data/final-review-compiled.json",
+        "choice_blocks": 43,
+        "classification": "build_input_already_exported"
+      },
+      {
+        "path": "scripts/data/final-review-curation.json",
+        "choice_blocks": 43,
+        "classification": "build_input_already_exported"
+      },
+      {
+        "path": "scripts/data/final-review-tips.json",
+        "choice_blocks": 1,
+        "classification": "inline_theory_example"
+      },
+      {
+        "path": "scripts/data/grammar-day-4-curated.json",
+        "choice_blocks": 50,
+        "classification": "build_input_already_exported"
+      }
+    ]
+  }
+}
