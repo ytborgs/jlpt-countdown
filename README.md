@@ -430,3 +430,5 @@ Release 77: hiệu chỉnh ngữ pháp, cách dùng từ, phương án nhiễu v
 Release 78: thêm **Ngày 4b – Đối chiếu 75 cấu trúc** (`grammar-75.html`, dữ liệu `study-data/grammar-75-crosscheck.json`); Ngày 4 và tiến độ học không đổi. Ví dụ mục bổ sung `ai_compiled`, chưa có người bản ngữ duyệt.
 
 Release 79: Ngày 4b hiện trực tiếp nội dung của cấu trúc đã có ở Ngày 4 và ẩn dòng thống kê khi không có dữ liệu.
+
+Release 80: sửa lỗi hiện chữ "null" ở các mục Ngày 4b không có số liệu thống kê (và một nhánh tương tự trong đáp án câu ★).

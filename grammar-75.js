@@ -1,5 +1,5 @@
 /** Ngày 4b — đối chiếu danh sách 75 cấu trúc ôn tủ với Ngày 4 (Top 50). Chỉ đọc; không ghi tiến độ. */
-import { h, inline } from './mock-render.js?v=79';
+import { h, inline } from './mock-render.js?v=80';
 
 const V = new URL(import.meta.url).searchParams.get('v');
 const dataUrl = name => `./study-data/${name}${V ? `?v=${V}` : ''}`;
@@ -18,6 +18,8 @@ function evidence(ev) {
   return `32 kỳ: là đáp án ở ${ev.n_exams_answer} kỳ; là đáp án hoặc phương án nhiễu ở ${ev.n_exams_answer_or_distractor} kỳ${label}.`;
 }
 
+/** Native append() turns null into the text "null"; drop empty children. */
+const put = (el, ...kids) => el.append(...kids.filter(Boolean));
 const toSegs = segs => (segs || []).map(s => ({ t: s.text, ...(s.reading ? { r: s.reading } : {}) }));
 
 function card(it) {
@@ -30,7 +32,7 @@ function card(it) {
   if (covered) {
     const d = day4.get(it.day4_id);
     if (!d) return el;
-    el.append(
+    put(el,
       h('p', { class: 'g75-mean' }, d.meaning),
       d.structure ? h('p', { class: 'g75-struc', lang: 'ja' }, `Cấu trúc: ${d.structure}`) : null,
       d.usage ? h('p', { class: 'g75-note' }, d.usage) : null,
@@ -39,7 +41,7 @@ function card(it) {
       d.distinction_vi ? h('p', { class: 'g75-note' }, d.distinction_vi) : null);
   } else {
     const evi = evidence(it.evidence);
-    el.append(
+    put(el,
       h('p', { class: 'g75-mean' }, it.meaning_vi),
       h('p', { class: 'g75-ex', lang: 'ja' }, inline(it.example_jp, it.example_ruby, ruby)),
       h('p', { class: 'g75-vi' }, it.example_vi),
