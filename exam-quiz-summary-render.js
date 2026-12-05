@@ -12,6 +12,7 @@ export function summaryAnswerKeys(item) {
 
 /** Preserve source sequence, including nested mock passages and repeated source numbering. */
 export function flattenSummaryDocument(doc) {
+  if (doc.summary_kind==='vocabulary') return (doc.items || []).map((item,index)=>({item,index,passage:null,groupId:'',label:''}));
   const rows = [];
   const visit = (items, passage = null, groupId = '') => {
     for (const item of items || []) {
@@ -35,7 +36,7 @@ export function matchesSummarySearch(row, query) {
   if (!needle) return true;
   const q = row.item;
   return normalize([q.stem_jp,q.question_jp,q.lemma_jp,q.target,q.stem_gloss_vi,q.translation_vi,q.meaning_vi,row.label,
-    ...q.choices.map(c => c.text_jp),...(q.choice_analyses || []).map(c => c.meaning_vi),
+    q.meaning_en,...(q.choices || []).map(c => c.text_jp),...(q.choice_analyses || []).map(c => c.meaning_vi),
     ...(q.answer_details || []).flatMap(d => [d.kanji_jp,d.reading,d.han_viet,d.meaning_vi]),row.passage?.passage_jp].join(' ')).includes(needle);
 }
 export const normalRuby = segments => Array.isArray(segments) ? segments.map(s => ({ text: s.text ?? s.t, ...(s.reading || s.r ? { reading: s.reading || s.r } : {}) })) : undefined;
@@ -83,6 +84,7 @@ export function choiceFacts(item, choice, facts = {}) {
 
 export function createSummaryQuestion(row, options = {}) {
   const { item, index } = row;
+  if(item.type==='vocabulary') return createSummaryVocabulary(row);
   const keys = summaryAnswerKeys(item), keyed=keys.length>0;
   const card = el('article', '', 'qs-question');
   card.id='question-'+(index+1); card.dataset.questionId=item.id || '';
@@ -155,4 +157,13 @@ export function createSummaryPassage(row) {
   details.append(sourceText('div',p.passage_jp,p.passage_ruby,!!p.item_kind));
   if(p.passage_vi)details.append(el('p',p.passage_vi,'qs-translation'));
   return details;
+}
+
+export function createSummaryVocabulary({item,index}) {
+  const card=el('article','','qs-question qs-vocab');card.id='question-'+(index+1);card.dataset.questionId=item.id;
+  const word=el('div','','qs-vocab-word');word.append(el('span',(index+1)+'.','qs-number'),createRubyText('h2',item.lemma_jp,item.lemma_ruby));
+  const english=el('p',item.meaning_en || '—','qs-vocab-english','en');
+  if(!item.meaning_en)english.setAttribute('aria-label','English chưa ghi trong tài liệu');
+  card.append(word,english,el('p',item.meaning_vi || 'Chưa ghi nghĩa trong tài liệu.','qs-vocab-notes'));
+  return card;
 }

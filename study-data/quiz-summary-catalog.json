@@ -440,6 +440,19 @@
       ]
     }
   ],
+  "reference_lists": [
+    {
+      "id": "katakana-n3-121",
+      "title": "Katakana N3 · 121 từ trọng điểm",
+      "group": "vocab",
+      "kind": "vocabulary",
+      "path": "./study-data/katakana-n3-121.json",
+      "count": 121,
+      "unit": "từ",
+      "notice": "Bảng từ vựng, không phải bộ trắc nghiệm. Cột nghĩa giữ cả các ghi chú/cụm đi kèm của nguồn; English trống được giữ nguyên. Nhận định trọng điểm là của tài liệu, không đảm bảo xuất hiện trong đề thi.",
+      "source_sha256": "56525a50f628ef1fbfcf6367a5b79beea56d62943862b5d34912f438079fcfc6"
+    }
+  ],
   "audit": {
     "scope": "All study-data JSON recursively, plus build-input question blocks and static day-sheet display facts. Static sheets reuse canonical quiz sets.",
     "excluded_inputs": [

@@ -1,6 +1,7 @@
 /** Read-only entry point: fetch one selected set, no study selections/progress writes. */
 import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage } from './exam-quiz-summary-render.js?v=77';
-const VERSION='77-summary-quiz-1', DATA_VERSION='77', PAGE_SIZE=60;
+const allSets=()=>[...catalog.sets,...(catalog.reference_lists || [])];
+const VERSION='77-summary-quiz-2', DATA_VERSION='77', PAGE_SIZE=60;
 const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
 const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
 let catalog, selected, rows=[], facts={}, limit=PAGE_SIZE, requestId=0;
@@ -26,24 +27,26 @@ function render(){
     host.append(createSummaryQuestion(row,{facts}));
   }
   const visible=Math.min(matches.length,limit);
-  const note=selected.unkeyed_count ? (selected.keyed_count ? selected.unkeyed_count+' câu chưa có đáp án' : 'Chưa có đáp án') : 'Đáp án hiện sẵn';
-  status.textContent=`Hiện ${visible}/${matches.length} câu${search.value.trim() ? ' phù hợp · Bộ có '+rows.length+' câu' : ''} · ${note}`;
+  const unit=selected.unit || 'câu';
+  const note=selected.kind==='vocabulary' ? 'Bảng từ vựng · không chấm điểm' : selected.unkeyed_count ? (selected.keyed_count ? selected.unkeyed_count+' câu chưa có đáp án' : 'Chưa có đáp án') : 'Đáp án hiện sẵn';
+  status.textContent=`Hiện ${visible}/${matches.length} ${unit}${search.value.trim() ? ' phù hợp · Bộ có '+rows.length+' '+unit : ''} · ${note}`;
   if(!matches.length)status.textContent='Không có câu phù hợp.';
-  more.hidden=visible===matches.length;more.textContent='Xem thêm '+Math.min(PAGE_SIZE,matches.length-visible)+' câu';
+  more.hidden=visible===matches.length;more.textContent='Xem thêm '+Math.min(PAGE_SIZE,matches.length-visible)+' '+unit;
 }
 const sourceNames={none:'Chưa có key',visual_annotation:'Đánh dấu trong tài liệu',provided_html_annotation:'Đánh dấu trong bản tài liệu',source_printed:'Đáp án in trong tài liệu',official_answer_key:'Key đáp án của tài liệu',ai_compiled:'Câu tự biên soạn, chưa có người duyệt',authored_selfchecked:'Câu mô phỏng, tự kiểm tra'};
 function updateHeader(){
   document.getElementById('qs-title').textContent=selected.title;
   document.title=selected.title+' · Danh sách tổng hợp · JLPT N3';
-  const practice=document.getElementById('qs-practice');practice.href=selected.practice_url;practice.hidden=false;
+  const practice=document.getElementById('qs-practice');practice.hidden=!selected.practice_url;if(selected.practice_url)practice.href=selected.practice_url;
   const info=document.getElementById('qs-source');info.replaceChildren();
+  if(selected.kind==='vocabulary'){for(const text of ['Danh sách tổng hợp · '+selected.count+' từ.',selected.notice]){const p=document.createElement('p');p.textContent=text;info.append(p);}return;}
   for(const text of [`Danh sách tổng hợp · ${selected.count} câu · ${selected.keyed_count} có đáp án · ${selected.unkeyed_count} chưa có đáp án.`,
     'Chế độ đọc ôn nhanh, không chấm điểm và không thay đổi tiến độ luyện tập.',
     'Nguồn đáp án: '+selected.answer_sources.map(s=>sourceNames[s] || s).join('; '),
     'Chỉ hiện cách đọc, Hán Việt, nghĩa và giải thích đã có trong tài liệu. Bài đọc và hội thoại mở riêng khi cần.']){const p=document.createElement('p');p.textContent=text;info.append(p);}
 }
 async function loadSet(id,updateURL=true){
-  const ticket=++requestId;selected=catalog.sets.find(s=>s.id===id);
+  const ticket=++requestId;selected=allSets().find(s=>s.id===id);
   if(!selected){rows=[];list.replaceChildren();document.getElementById('qs-practice').hidden=true;setError('Không tìm thấy bộ câu hỏi. Hãy chọn một bộ trong danh sách.');return;}
   select.value=id;rows=[];facts={};limit=PAGE_SIZE;search.value='';list.replaceChildren();more.hidden=true;errorBox.hidden=true;
   status.textContent='Đang tải câu hỏi…';updateHeader();
@@ -65,7 +68,7 @@ async function start(){
     catalog=await fetchJSON('./study-data/quiz-summary-catalog.json',VERSION);
     if(!Array.isArray(catalog.sets) || !catalog.sets.length)throw new Error('Danh mục chưa có bộ câu hỏi.');
     select.replaceChildren();
-    for(const group of catalog.groups){const optgroup=document.createElement('optgroup');optgroup.label=group.title;for(const set of catalog.sets.filter(s=>s.group===group.id)){const option=new Option(set.title+' · '+set.count+' câu',set.id);optgroup.append(option);}select.append(optgroup);}
+    for(const group of catalog.groups){const optgroup=document.createElement('optgroup');optgroup.label=group.title;for(const set of allSets().filter(s=>s.group===group.id)){const option=new Option(set.title+' · '+set.count+' '+(set.unit || 'câu'),set.id);optgroup.append(option);}select.append(optgroup);}
     const id=new URL(location.href).searchParams.get('set') || catalog.sets[0].id;await loadSet(id,false);
   }catch(error){setError(error.name==='AbortError'?'Kết nối quá lâu. Vui lòng thử lại.':error.message);}
 }
