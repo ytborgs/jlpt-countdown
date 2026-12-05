@@ -33,7 +33,7 @@ body.exam-summary-view main .entry .lemma:has(ruby rt) > .reading { display:none
 body.exam-summary-view main .entry .meaning { grid-column:3; grid-row:1; margin:0; font-size:16px; overflow-wrap:anywhere; }
 body.exam-summary-view main .entry .review-known-toggle { grid-column:4; grid-row:1; font-size:12px; min-height:40px; }
 body.exam-summary-view main .entry .xh,
-body.exam-summary-view main .entry .body > :not(.lemma):not(.meaning):not(.review-known-toggle) { display:none; }
+body.exam-summary-view main .entry .body > :not(.lemma):not(.meaning):not(.review-known-toggle):not(.lemma-plain-pair) { display:none; }
 
 body.exam-summary-grammar #study-list .review-summary-columns {
   grid-template-columns:45px minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr) 85px;
@@ -87,4 +87,14 @@ body.exam-summary-view main .entry.is-known, body.exam-summary-grammar .grammar-
 /* The exam-style copy remains visible in compact rows, without ruby. */
 body.exam-summary-view main .entry .lemma .lemma-plain {
   display:inline; font-weight:400; color:var(--muted);
+}
+
+/* Synonyms keep their whole plain pair beneath the original pair in the word column. */
+body.exam-summary-view main .entry .lemma-plain-pair {
+  display:block; grid-column:2; grid-row:2; min-width:0; margin:0;
+  font-size:21px; font-weight:400; line-height:1.5; color:var(--muted); overflow-wrap:anywhere;
+}
+@media screen and (max-width:700px) {
+  body.exam-summary-view main .entry:has(.lemma-plain-pair) .meaning { grid-row:3; }
+  body.exam-summary-view main .entry .lemma-plain-pair { grid-column:2 / -1; font-size:24px; }
 }
