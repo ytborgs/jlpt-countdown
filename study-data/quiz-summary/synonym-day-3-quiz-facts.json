@@ -2,7 +2,7 @@
   "schema_version":1,
   "set_id":"synonym-day-3-quiz",
   "source_html":"exam-synonym-day-3-quiz.html",
-  "source_sha256":"fb6075f030001b344cac0f66873f4190e7504f5fbf9ad15e7f24610bab2c51ba",
+  "source_sha256":"c2201a48adc885fc2ed6efdd4a339f8c5e9dbea52cb07d49b1ebcc55419e67d8",
   "note":"Display text and ruby only; answer keys always come from the canonical quiz JSON.",
   "items":{
     "synonym-day-3-q-001":{"1":{"text_jp":"自由な","ruby":[{"text":"自由","reading":"じゆう"},{"text":"な"}]},"2":{"text_jp":"簡単な","ruby":[{"text":"簡単","reading":"かんたん"},{"text":"な"}]},"3":{"text_jp":"面白い","ruby":[{"text":"面白","reading":"おもしろ"},{"text":"い"}]},"4":{"text_jp":"難しい","ruby":[{"text":"難","reading":"むずか"},{"text":"しい"}]}},

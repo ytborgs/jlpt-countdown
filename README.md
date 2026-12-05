@@ -493,3 +493,5 @@ Release 83: rà soát toàn bộ trang con của Ôn tủ và ghi **kỳ thi JLP
 
 Release 84: sắp xếp lại các trang con của Ôn tủ theo kỳ thi đã đối chiếu (**STT Order**): mục chưa xác định kỳ đứng trước, sau đó kỳ mới nhất trước (T7/2026 → T7/2010); mục lặp nhiều kỳ xếp theo kỳ gần nhất, và nhãn cũng ghi mới → cũ (`N3: T7/2021, T7/2010`). Chỉ đổi thứ tự hiển thị bằng `exam-order.js` (trang tĩnh) và `exam-quiz-summary.js` (Danh sách tổng hợp); dữ liệu, id và STT gốc không đổi — STT gốc giữ ở `data-source-no`, ẩn khỏi giao diện nên các trang khác dùng chung dữ liệu không bị ảnh hưởng. Ngày 4 (thẻ ngữ pháp) không có cột STT nên giữ nguyên.
 
+Release 85: bài ôn tập trong Ôn tủ (Ngày 1–4, Tổng ôn) ở chế độ **Phiên**: chọn đúng thì sau 5 giây tự sang câu kế (chọn sai thì không tự chuyển; bấm Tiếp/Trước/Bỏ qua hoặc đổi chế độ sẽ hủy bộ đếm).
+

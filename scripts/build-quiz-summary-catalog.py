@@ -186,7 +186,7 @@ def prep_html(catalog):
         a=page.index(start);b=page.index(end,a)+len(end);page=page[:a]+block+page[b:]
     else:
         at=page.index('<section class="section"');page=page[:at]+block+'\n'+page[at:]
-    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=84-summary-quiz-7">'
+    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=85-summary-quiz-7">'
     page=re.sub(r'''<link\b[^>]*href=["']\./exam-quiz-summary-catalog\.css\?v=[^"']*["'][^>]*>''','',page)
     page=page.replace('</head>',asset+'</head>')
     return page

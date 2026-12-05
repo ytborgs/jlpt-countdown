@@ -2,7 +2,7 @@
   "schema_version":1,
   "set_id":"usage-day-3-quiz",
   "source_html":"exam-usage-day-3.html",
-  "source_sha256":"89d514c04c3589874a3661140ef905ca694ee7a8e84587fba9a9cd8f33b3996b",
+  "source_sha256":"7f8ee3c567e9c07c98bd257eab818beacd0407b3447a2900bdc7c4b8840a92e9",
   "note":"Display text and ruby only; answer keys always come from the canonical quiz JSON.",
   "items":{
     "usage-day-3-q-001":{"1":{"text_jp":"私の学校では、先生も生徒も胸に看板をつけています。","ruby":[{"text":"私","reading":"わたし"},{"text":"の"},{"text":"学校","reading":"がっこう"},{"text":"では、"},{"text":"先生","reading":"せんせい"},{"text":"も"},{"text":"生徒","reading":"せいと"},{"text":"も"},{"text":"胸","reading":"むね"},{"text":"に"},{"text":"看板","reading":"かんばん"},{"text":"をつけています。"}]},"2":{"text_jp":"似ている物が多いので、スーツケースに自分の看板をつけた。","ruby":[{"text":"似","reading":"に"},{"text":"ている"},{"text":"物","reading":"もの"},{"text":"が"},{"text":"多","reading":"おお"},{"text":"いので、スーツケースに"},{"text":"自分","reading":"じぶん"},{"text":"の"},{"text":"看板","reading":"かんばん"},{"text":"をつけた。"}]},"3":{"text_jp":"昨日もらった鈴木さんの看板には、課長と書かれていた。","ruby":[{"text":"昨日","reading":"きのう"},{"text":"もらった"},{"text":"鈴木","reading":"すずき"},{"text":"さんの"},{"text":"看板","reading":"かんばん"},{"text":"には、"},{"text":"課長","reading":"かちょう"},{"text":"と"},{"text":"書","reading":"か"},{"text":"かれていた。"}]},"4":{"text_jp":"薬局は、あの赤い大きな看板があるお店です。","ruby":[{"text":"薬局","reading":"やっきょく"},{"text":"は、あの"},{"text":"赤","reading":"あか"},{"text":"い"},{"text":"大","reading":"おお"},{"text":"きな"},{"text":"看板","reading":"かんばん"},{"text":"があるお"},{"text":"店","reading":"みせ"},{"text":"です。"}]}},
