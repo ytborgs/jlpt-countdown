@@ -1,5 +1,6 @@
 /** Ngày 4b — đối chiếu danh sách 75 cấu trúc ôn tủ với Ngày 4 (Top 50). Chỉ đọc; không ghi tiến độ. */
-import { h, inline } from './mock-render.js?v=82';
+import { h, inline } from './mock-render.js?v=83';
+import { formatExamSources } from './exam-prep-list-stats.js?v=83';
 
 const V = new URL(import.meta.url).searchParams.get('v');
 const dataUrl = name => `./study-data/${name}${V ? `?v=${V}` : ''}`;
@@ -38,7 +39,8 @@ function card(it) {
       d.usage ? h('p', { class: 'g75-note' }, d.usage) : null,
       h('p', { class: 'g75-ex', lang: 'ja' }, inline(d.example_jp, toSegs(d.example_ruby), ruby)),
       h('p', { class: 'g75-vi' }, d.example_vi),
-      d.distinction_vi ? h('p', { class: 'g75-note' }, d.distinction_vi) : null);
+      d.distinction_vi ? h('p', { class: 'g75-note' }, d.distinction_vi) : null,
+      formatExamSources(d.exam_stats?.tested_exams) ? h('p', { class: 'g75-evi' }, 'Được hỏi trực tiếp ở: ' + formatExamSources(d.exam_stats.tested_exams)) : null);
   } else {
     const evi = evidence(it.evidence);
     put(el,

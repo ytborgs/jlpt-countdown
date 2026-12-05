@@ -79,8 +79,8 @@ jobs:
         run: node scripts/test-exam-stats-day-1-3.mjs
       - name: Exam summary view toggle
         run: node scripts/test-exam-summary-view.mjs
-      - name: Exam source line test
-        run: node scripts/test-exam-source-line.mjs
+      - name: Exam sources test
+        run: node scripts/test-exam-sources.mjs
       - name: Quiz summary language coverage
         run: python3 scripts/enrich-quiz-summary-language.py --check
       - name: Read-only quiz summary catalog

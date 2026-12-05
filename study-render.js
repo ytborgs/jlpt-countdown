@@ -1,8 +1,8 @@
 /** Study DOM builders and search helpers. */
 
-import { createGrammarCard, createRubyText } from './grammar.js?v=82';
-import { topicCatalogProgress } from './study-storage.js?v=82';
-import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=82';
+import { createGrammarCard, createRubyText } from './grammar.js?v=83';
+import { topicCatalogProgress } from './study-storage.js?v=83';
+import { hasAnswer, answerKeys, isCorrectAnswer } from './study-session.js?v=83';
 
 export const el = (tag, value = '', className = '', lang) => {
   const node = document.createElement(tag);
@@ -440,6 +440,11 @@ export function grammarExamStatsText(stats) {
   const distractor = count('n_distractor');
   const last = String(stats.last_tested || '').match(/^(\d{4})-T(07|12)$/);
   const lines = [];
+  const exams = (Array.isArray(stats.tested_exams) ? stats.tested_exams : []).map(e => {
+    const m = /^(\d{4})-T(07|12)$/.exec(String(e));
+    return m ? 'T' + Number(m[2]) + '/' + m[1] : '';
+  }).filter(Boolean);
+  if (exams.length) lines.push('Được hỏi trực tiếp ở: N3: ' + exams.join(', '));
   if (strict !== null) lines.push('Số kỳ được nhận diện là hỏi trực tiếp: ' + strict + '/32');
   if (tested !== null) lines.push('Số kỳ có mẫu trong đáp án đúng (tiêu chí rộng hơn): ' + tested + '/32');
   if (distractor !== null) lines.push('Số lần xuất hiện trong phương án sai: ' + distractor);

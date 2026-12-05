@@ -1,10 +1,10 @@
 /** Read-only entry point: fetch one selected set, no study selections/progress writes. */
-import { examSourceLine, flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=82-summary-quiz-6';
+import { examSourceLine, flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=83-summary-quiz-6';
 const allSets=()=>[...catalog.sets,...(catalog.reference_lists || [])];
-const VERSION='82-summary-quiz-6', DATA_VERSION='82', PAGE_SIZE=60;
+const VERSION='83-summary-quiz-6', DATA_VERSION='83', PAGE_SIZE=60;
 const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
 const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
-let catalog, selected, rows=[], facts={}, limit=PAGE_SIZE, requestId=0;
+let catalog, selected, rows=[], facts={}, sources={}, limit=PAGE_SIZE, requestId=0;
 const localUrl=(path,version=DATA_VERSION)=>{
   if(typeof path!=='string' || !path.startsWith('./study-data/') || path.includes('..'))throw new Error('Đường dẫn dữ liệu không hợp lệ.');
   return path+'?v='+version;
@@ -24,7 +24,7 @@ function render(){
   for(const row of matches.slice(0,limit)) {
     if(row.passage && row.groupId!==lastGroup){host=document.createElement('section');host.className='qs-group';host.append(createSummaryPassage(row));list.append(host);lastGroup=row.groupId;}
     else if(!row.passage){host=list;lastGroup='';}
-    host.append(createSummaryQuestion(row,{facts}));
+    host.append(createSummaryQuestion(row,{facts,sources}));
   }
   const visible=Math.min(matches.length,limit);
   const unit=selected.unit || 'câu';
@@ -49,14 +49,15 @@ function updateHeader(){
 async function loadSet(id,updateURL=true){
   const ticket=++requestId;selected=allSets().find(s=>s.id===id);
   if(!selected){rows=[];list.replaceChildren();document.getElementById('qs-practice').hidden=true;setError('Không tìm thấy bộ câu hỏi. Hãy chọn một bộ trong danh sách.');return;}
-  select.value=id;rows=[];facts={};limit=PAGE_SIZE;search.value='';list.replaceChildren();more.hidden=true;errorBox.hidden=true;
+  select.value=id;rows=[];facts={};sources={};limit=PAGE_SIZE;search.value='';list.replaceChildren();more.hidden=true;errorBox.hidden=true;
   status.textContent='Đang tải câu hỏi…';updateHeader();
   if(updateURL){const url=new URL(location.href);url.searchParams.set('set',id);url.hash='';history.pushState(null,'',url);}
   try{
     const doc=await fetchJSON(selected.path);if(ticket!==requestId)return;
     rows=flattenSummaryDocument(doc);
-    {const line=examSourceLine(rows);if(line){const p=document.createElement('p');p.className='qs-exam-source';p.textContent=line;document.getElementById('qs-source').prepend(p);}}
     if(rows.length!==selected.count)throw new Error('Danh mục và bộ câu hỏi chưa đồng bộ. Vui lòng tải lại trang.');
+    try{const all=await fetchJSON('./study-data/exam-sources.json',VERSION);if(ticket!==requestId)return;sources=all.quiz?.[selected.id]||{};}catch{sources={};}
+    {const line=examSourceLine(rows,sources);if(line){const p=document.createElement('p');p.className='qs-exam-source';p.textContent=line;document.getElementById('qs-source').prepend(p);}}
     render();
     if(selected.language_path){
       try{const language=await fetchJSON(selected.language_path,VERSION);if(ticket!==requestId)return;

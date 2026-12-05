@@ -47,7 +47,9 @@ g.items.forEach((item, i) => {
   checkRuby(item.example_jp, item.example_ruby, `${where} example`);
   assert.ok(item.match_tokens.some(t => item.example_jp.includes(t)), `${where}: ví dụ không chứa mẫu`);
   // Thống kê từ Claude giữ nguyên định nghĩa/giá trị.
-  assert.deepEqual(item.exam_stats, {
+  // tested_exams được thêm bởi scripts/build-exam-sources.py; bốn số gốc phải giữ nguyên.
+  const { tested_exams: _testedExams, ...baseStats } = item.exam_stats;
+  assert.deepEqual(baseStats, {
     n_exams_tested_strict: src.n_exams_tested_strict,
     n_exams_tested: src.n_exams_tested,
     n_distractor: src.n_distractor,

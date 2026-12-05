@@ -61,3 +61,5 @@
   .review-compact-top { display: contents; }
   .review-compact-tools, .review-compact-meta { display: none !important; }
 }
+
+.exam-source { display:block; margin:0 0 4px; font-size:12px; font-weight:650; color:var(--muted, #667); }

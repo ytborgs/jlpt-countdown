@@ -12,6 +12,14 @@ const node = (tag, text, cls) => {
   if (cls) n.className = cls;
   return n;
 };
+/** ["2018-T07","2020-T12"] -> "N3: T7/2018, T12/2020"; '' when empty. */
+export function formatExamSources(exams) {
+  const parts = (Array.isArray(exams) ? exams : []).map(e => {
+    const m = /^(\d{4})-T(07|12)$/.exec(String(e));
+    return m ? 'T' + Number(m[2]) + '/' + m[1] : '';
+  }).filter(Boolean);
+  return parts.length ? 'N3: ' + parts.join(', ') : '';
+}
 export function examListStatsText(meta) {
   const lines = [];
   const count = (key, label) => {
@@ -86,6 +94,11 @@ export async function attachExamPrepStats() {
     const res = await fetch('./study-data/exam-stats-day-1-3.json?v=' + DATA_V);
     if (!res.ok) throw Error('stats unavailable');
     const doc = await res.json();
+    let sources = {};
+    try {
+      const sres = await fetch('./study-data/exam-sources.json?v=' + DATA_V);
+      if (sres.ok) sources = (await sres.json()).lists || {};
+    } catch { sources = {}; }
     if (!doc.by_id || typeof doc.by_id !== 'object' || !Object.keys(doc.by_id).length) throw Error('stats empty');
     for (const entry of entries) {
       const meta = doc.by_id[entry.dataset.itemId];
@@ -101,6 +114,13 @@ export async function attachExamPrepStats() {
         for (const line of info.lines) list.append(node('li', line));
         details.append(list);
 
+      }
+      const tested = formatExamSources(sources[entry.dataset.itemId]);
+      if (tested) {
+        if (!details.childNodes.length) details.append(node('summary', 'Thống kê các kỳ thi'));
+        let list = details.querySelector('ul');
+        if (!list) { list = node('ul', '', 'entry-exam-stats-list'); details.append(list); }
+        list.prepend(node('li', 'Được hỏi trực tiếp ở: ' + tested));
       }
       if (details.childNodes.length) meaning.after(details);
     }
