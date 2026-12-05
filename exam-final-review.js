@@ -72,6 +72,22 @@ window.addEventListener('pageshow', restore);
 window.addEventListener('storage', ev => {
   if (ev.key === KNOWN_KEY || ev.key === null) restore();
 });
+// Measure wrapped headings so nested links land below both sticky bars.
+function setupReviewSectionHeaders() {
+  const headings = [...document.querySelectorAll('.review-section > .review-section-title')];
+  const measure = heading => {
+    const height = heading.offsetHeight;
+    if (height > 0) heading.parentElement.style.setProperty('--review-section-title-height', height + 'px');
+  };
+  headings.forEach(measure);
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(entries => entries.forEach(entry => measure(entry.target)));
+    headings.forEach(heading => observer.observe(heading));
+  } else {
+    window.addEventListener('resize', () => headings.forEach(measure));
+  }
+}
+setupReviewSectionHeaders();
 // Numbered section navigation: open the destination before the browser scrolls.
 function openReviewTarget(hash) {
   if (!hash || !hash.startsWith('#')) return null;

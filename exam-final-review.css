@@ -135,6 +135,17 @@ body {
 .review-section > .review-section-title { font-size:20px; font-weight:700; }
 .review-section-title:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
 .review-section-content { padding-top:12px; }
+/* Sticky headings stay within their own section, below the measured page header. */
+@media screen {
+  .exam-compact-review .review-section[open] > .review-section-title {
+    position:sticky; top:var(--review-header-height, 120px); z-index:20;
+    background:var(--bg);
+  }
+  .exam-compact-review .review-section[open] [id] {
+    scroll-margin-top:calc(var(--review-header-height,120px) + var(--review-section-title-height,64px) + 12px);
+  }
+}
+
 .review-plan-steps { padding-left:1.4em; margin:10px 0; }
 .review-plan-steps li { margin:6px 0; }
 .review-plan-lead { margin:0; }

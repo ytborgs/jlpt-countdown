@@ -34,15 +34,15 @@ assert.equal((html.match(/class="lesson-card review-tip-card"/g) || []).length, 
 assert.equal(cards.filter(c => c.id.startsWith('tip-reading-') && ['action','reason','purpose','advice','change','main-point'].some(s => c.id.endsWith(s))).length, 6);
 assert(!html.includes('giọng cao lên đa số là đồng ý'));
 assert(!html.includes('thanh Hán–Việt để dự đoán'));
-assert(html.includes(`exam-final-review.css?v=${release}-tips-8`));
-assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-8'));
+assert(html.includes(`exam-final-review.css?v=${release}-tips-9`));
+assert(read('sw.js').includes('exam-final-review.css?v=${RELEASE}-tips-9'));
 for (const id of ['sec-plan','sec-top100','sec-reuse','sec-grammar','sec-traps','sec-tech','sec-listening','sec-star-tips','sec-practice']) {
   assert(html.includes(`id="${id}"`));
   assert(html.includes(`href="#${id}"`));
 }
 assert.equal((html.match(/class="review-section" open/g) || []).length, 10);
-assert(html.includes(`exam-final-review.js?v=${release}-sections-2`));
-assert(read('sw.js').includes('exam-final-review.js?v=${RELEASE}-sections-2'));
+assert(html.includes(`exam-final-review.js?v=${release}-sections-3`));
+assert(read('sw.js').includes('exam-final-review.js?v=${RELEASE}-sections-3'));
 assert(!read('exam-final-review.css').includes('#sec-listening { margin-top:28px; scroll-margin-top:16px; }'));
 assert(html.includes('95/180') && html.includes('19/60'));
 for (const c of cards) for (const id of c.reference_ids || []) assert(doc.references.some(r => r.id === id));
@@ -77,3 +77,28 @@ execFileSync('python3', [new URL('test-final-review-structure.py', import.meta.u
 execFileSync('python3', [new URL('test-final-review-theory.py', import.meta.url).pathname], { stdio: 'inherit' });
 
 execFileSync('python3', [new URL('test-final-review-condensed.py', import.meta.url).pathname], { stdio: 'inherit' });
+
+// Wrapped/hidden headings reserve the correct space for nested deep links.
+const headingCode = read('exam-final-review.js').slice(read('exam-final-review.js').indexOf('function setupReviewSectionHeaders()')).split('// Numbered section navigation')[0];
+const measured = new Map();
+const heading = { offsetHeight: 72, parentElement: { style: { setProperty: (key, value) => measured.set(key, value) } } };
+let observed, resized;
+runInNewContext(headingCode, {
+  document: { querySelectorAll: () => [heading] },
+  window: { ResizeObserver: true },
+  ResizeObserver: class {
+    constructor(callback) { resized = callback; }
+    observe(target) { observed = target; }
+  },
+});
+assert.equal(observed, heading);
+assert.equal(measured.get('--review-section-title-height'), '72px');
+heading.offsetHeight = 104; resized([{ target: heading }]);
+assert.equal(measured.get('--review-section-title-height'), '104px');
+heading.offsetHeight = 0; resized([{ target: heading }]);
+assert.equal(measured.get('--review-section-title-height'), '104px');
+const stickyCSS = read('exam-final-review.css');
+assert(stickyCSS.includes('.exam-compact-review .review-section[open] > .review-section-title'));
+assert(stickyCSS.includes('position:sticky; top:var(--review-header-height, 120px); z-index:20;'));
+assert(stickyCSS.includes('var(--review-section-title-height,64px) + 12px'));
+console.log('test-sticky-section-headings PASS: wrapped heights, hidden sections and nested anchor offset');

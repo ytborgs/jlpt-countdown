@@ -219,6 +219,17 @@ TIP_CARD_CSS = """
 .review-section > .review-section-title { font-size:20px; font-weight:700; }
 .review-section-title:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
 .review-section-content { padding-top:12px; }
+/* Sticky headings stay within their own section, below the measured page header. */
+@media screen {
+  .exam-compact-review .review-section[open] > .review-section-title {
+    position:sticky; top:var(--review-header-height, 120px); z-index:20;
+    background:var(--bg);
+  }
+  .exam-compact-review .review-section[open] [id] {
+    scroll-margin-top:calc(var(--review-header-height,120px) + var(--review-section-title-height,64px) + 12px);
+  }
+}
+
 .review-plan-steps { padding-left:1.4em; margin:10px 0; }
 .review-plan-steps li { margin:6px 0; }
 .review-plan-lead { margin:0; }
@@ -405,8 +416,8 @@ def build_html(bundle: dict, questions: list[dict]) -> str:
   <link rel="stylesheet" href="./theme.css?v={rel}">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <title>Tổng ôn trước giờ thi · JLPT N3</title>
-  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-8">
-  <script type="module" src="./exam-final-review.js?v={rel}-sections-2"></script>
+  <link rel="stylesheet" href="./exam-final-review.css?v={rel}-tips-9">
+  <script type="module" src="./exam-final-review.js?v={rel}-sections-3"></script>
   <script src="./register-sw.js" defer></script>
   <link rel="stylesheet" href="./exam-review-header.css?v={rel}-compact-1">
   <script src="./exam-review-header.js?v={rel}-compact-1" defer></script>
@@ -603,6 +614,22 @@ window.addEventListener('pageshow', restore);
 window.addEventListener('storage', ev => {{
   if (ev.key === KNOWN_KEY || ev.key === null) restore();
 }});
+// Measure wrapped headings so nested links land below both sticky bars.
+function setupReviewSectionHeaders() {{
+  const headings = [...document.querySelectorAll('.review-section > .review-section-title')];
+  const measure = heading => {{
+    const height = heading.offsetHeight;
+    if (height > 0) heading.parentElement.style.setProperty('--review-section-title-height', height + 'px');
+  }};
+  headings.forEach(measure);
+  if ('ResizeObserver' in window) {{
+    const observer = new ResizeObserver(entries => entries.forEach(entry => measure(entry.target)));
+    headings.forEach(heading => observer.observe(heading));
+  }} else {{
+    window.addEventListener('resize', () => headings.forEach(measure));
+  }}
+}}
+setupReviewSectionHeaders();
 // Numbered section navigation: open the destination before the browser scrolls.
 function openReviewTarget(hash) {{
   if (!hash || !hash.startsWith('#')) return null;
