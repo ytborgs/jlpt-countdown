@@ -70,3 +70,12 @@ mark, u { color:var(--accent); background:transparent; text-underline-offset:3px
   }
   .qs-passage rt { font-size:.55em; }
 }
+
+/* Supplemental quick answers: small provenance label, readable word and one short reason. */
+.qs-solution-label{color:var(--accent);font-size:12px;}
+.qs-solution{margin-top:10px;padding:10px 12px;background:var(--green-bg);border-left:3px solid var(--green);border-radius:8px;overflow-wrap:anywhere;}
+.qs-solution>small{display:block;color:var(--green);margin-bottom:10px;}
+.qs-solution>strong{font-size:21px;font-weight:650;line-height:1.9;margin-right:10px;}
+.qs-solution>span{margin-right:8px;}
+.qs-solution-reason{margin:6px 0 0;font-size:14px;line-height:1.65;}
+.qs-solution-note{margin:6px 0 0;color:var(--muted);font-size:13px;line-height:1.6;}
