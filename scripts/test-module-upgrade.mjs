@@ -119,3 +119,14 @@ fs.writeFileSync(path.join(TMP, 'result.json'), JSON.stringify({
   ok: true,
 }, null, 2));
 console.log('test-module-upgrade PASS');
+
+// A new summary export must not load the previous v77 renderer from an old SW cache.
+const summaryEntry=fs.readFileSync(path.join(ROOT,'exam-quiz-summary.js'),'utf8');
+const summaryRender=fs.readFileSync(path.join(ROOT,'exam-quiz-summary-render.js'),'utf8');
+const summarySpec=summaryEntry.match(/from '(\.\/exam-quiz-summary-render\.js\?v=[^']+)'/)[1];
+assert.notEqual(summarySpec,`./exam-quiz-summary-render.js?v=${release}`,'avoid prior cached renderer URL');
+const summaryNeeded=summaryEntry.match(/import \{([^}]+)\} from '\.\/exam-quiz-summary-render/)[1].split(',').map(s=>s.trim());
+assert(summaryNeeded.includes('applySummaryLanguage'));
+for(const name of summaryNeeded)assert(parseExports(summaryRender).has(name),name);
+assert(sw.includes(summarySpec.slice(2).replace(release,'${RELEASE}')),'precache and import use identical summary module URL');
+console.log('test-summary-module-upgrade PASS: new export uses a fresh URL, previous renderer cache cannot intercept');

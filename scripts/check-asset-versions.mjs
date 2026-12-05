@@ -41,7 +41,8 @@ for (const file of studyFiles) {
       errors.push(`${file}: unversioned import ${spec}`);
       continue;
     }
-    if (!spec.endsWith(`?v=${RELEASE}`)) {
+    const dedicatedSummaryRenderer=file==='exam-quiz-summary.js' && spec===`./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-4`;
+    if (!dedicatedSummaryRenderer && !spec.endsWith(`?v=${RELEASE}`)) {
       errors.push(`${file}: import ${spec} does not use RELEASE=${RELEASE}`);
     }
     const base = spec.split('?')[0].replace(/^\.\//, '');
@@ -123,11 +124,12 @@ for (const page of ['exam-kanji-day-1-list.html', 'exam-vocab-day-2.html', 'exam
 }
 
 for (const asset of ['exam-quiz-summary.js','exam-quiz-summary.css']) {
-  if (!read('exam-quiz-summary.html').includes(`${asset}?v=${RELEASE}-summary-quiz-3`)) errors.push('quiz summary asset mismatch: '+asset);
-  if (!sw.includes(`${asset}?v=\${RELEASE}-summary-quiz-3`)) errors.push('quiz summary precache missing: '+asset);
+  if (!read('exam-quiz-summary.html').includes(`${asset}?v=${RELEASE}-summary-quiz-4`)) errors.push('quiz summary asset mismatch: '+asset);
+  if (!sw.includes(`${asset}?v=\${RELEASE}-summary-quiz-4`)) errors.push('quiz summary precache missing: '+asset);
 }
-if (!sw.includes('exam-quiz-summary-render.js?v=\${RELEASE}')) errors.push('quiz summary renderer missing in precache');
-if (!read('exam-prep.html').includes(`exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-3`)) errors.push('quiz summary catalog CSS missing');
+if (!read('exam-quiz-summary.js').includes(`exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-4`)) errors.push('quiz summary renderer must use fresh dedicated module URL');
+if (!sw.includes('exam-quiz-summary-render.js?v=\${RELEASE}-summary-quiz-4')) errors.push('quiz summary renderer missing in precache');
+if (!read('exam-prep.html').includes(`exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-4`)) errors.push('quiz summary catalog CSS missing');
 
 if (errors.length) {
   console.error('check-asset-versions FAIL:', errors.length);

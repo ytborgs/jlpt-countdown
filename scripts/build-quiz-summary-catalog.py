@@ -176,7 +176,7 @@ def prep_html(catalog):
         a=page.index(start);b=page.index(end,a)+len(end);page=page[:a]+block+page[b:]
     else:
         at=page.index('<section class="section"');page=page[:at]+block+'\n'+page[at:]
-    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=77-summary-quiz-3">'
+    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=77-summary-quiz-4">'
     if asset not in page:page=page.replace('</head>',asset+'</head>')
     return page
 
