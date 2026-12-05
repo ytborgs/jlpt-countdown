@@ -1,7 +1,7 @@
 /** Read-only entry point: fetch one selected set, no study selections/progress writes. */
-import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage } from './exam-quiz-summary-render.js?v=77';
+import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=77';
 const allSets=()=>[...catalog.sets,...(catalog.reference_lists || [])];
-const VERSION='77-summary-quiz-2', DATA_VERSION='77', PAGE_SIZE=60;
+const VERSION='77-summary-quiz-3', DATA_VERSION='77', PAGE_SIZE=60;
 const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
 const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
 let catalog, selected, rows=[], facts={}, limit=PAGE_SIZE, requestId=0;
@@ -40,10 +40,11 @@ function updateHeader(){
   const practice=document.getElementById('qs-practice');practice.hidden=!selected.practice_url;if(selected.practice_url)practice.href=selected.practice_url;
   const info=document.getElementById('qs-source');info.replaceChildren();
   if(selected.kind==='vocabulary'){for(const text of ['Danh sách tổng hợp · '+selected.count+' từ.',selected.notice]){const p=document.createElement('p');p.textContent=text;info.append(p);}return;}
+  if(selected.language_path){const p=document.createElement('p');p.textContent='Có bản dịch/giải thích bổ sung để ôn tập (biên soạn ngôn ngữ, chưa có người duyệt); key đáp án vẫn theo tài liệu nguồn.';info.append(p);}
   for(const text of [`Danh sách tổng hợp · ${selected.count} câu · ${selected.keyed_count} có đáp án · ${selected.unkeyed_count} chưa có đáp án.`,
     'Chế độ đọc ôn nhanh, không chấm điểm và không thay đổi tiến độ luyện tập.',
     'Nguồn đáp án: '+selected.answer_sources.map(s=>sourceNames[s] || s).join('; '),
-    'Chỉ hiện cách đọc, Hán Việt, nghĩa và giải thích đã có trong tài liệu. Bài đọc và hội thoại mở riêng khi cần.']){const p=document.createElement('p');p.textContent=text;info.append(p);}
+    'Cách đọc/Hán Việt có theo nguồn; bản dịch và giải thích còn thiếu được bổ sung riêng. Bài đọc, hội thoại và giải thích mở khi cần.']){const p=document.createElement('p');p.textContent=text;info.append(p);}
 }
 async function loadSet(id,updateURL=true){
   const ticket=++requestId;selected=allSets().find(s=>s.id===id);
@@ -56,6 +57,12 @@ async function loadSet(id,updateURL=true){
     rows=flattenSummaryDocument(doc);
     if(rows.length!==selected.count)throw new Error('Danh mục và bộ câu hỏi chưa đồng bộ. Vui lòng tải lại trang.');
     render();
+    if(selected.language_path){
+      try{const language=await fetchJSON(selected.language_path,VERSION);if(ticket!==requestId)return;
+        if(language.base_sha256!==selected.source_sha256)throw new Error('Bản dịch chưa khớp phiên bản câu hỏi.');
+        rows=rows.map(row=>applySummaryLanguage(row,language));render();
+      }catch{if(ticket===requestId)status.textContent+=' · Chưa tải được bản dịch bổ sung.';}
+    }
     if(selected.facts_path){
       try{const data=await fetchJSON(selected.facts_path,VERSION);if(ticket===requestId){facts=data.items || {};render();}}
       catch{if(ticket===requestId)status.textContent+=' · Một số furigana bổ sung chưa tải được.';}

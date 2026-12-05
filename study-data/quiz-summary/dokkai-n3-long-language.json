@@ -1,0 +1,1704 @@
+{
+  "schema_version": 1,
+  "set_id": "dokkai-n3-long",
+  "base_sha256": "608c4315a301029b103a88671b7a4024f1762f285b31e9691c3e9e518e832caf",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "dokkai-long-007": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Truyền tin."
+        },
+        "2": {
+          "meaning_vi": "Gia đình."
+        },
+        "3": {
+          "meaning_vi": "Xã hội."
+        },
+        "4": {
+          "meaning_vi": "Học thuật."
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0054",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ngôn ngữ có vai trò quan trọng trong phạm vi nào?",
+      "explanation": "Bài khái quát 社会生活も言葉によって成り立っている: đời sống xã hội hình thành nhờ ngôn ngữ, rộng hơn các lĩnh vực riêng."
+    },
+    "dokkai-long-009": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Không gian chung."
+        },
+        "2": {
+          "meaning_vi": "Phòng tatami kiểu Nhật."
+        },
+        "3": {
+          "meaning_vi": "Lối vào."
+        },
+        "4": {
+          "meaning_vi": "Đường phố."
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0236",
+        "synonym-day-3-quiz/synonym-day-3-q-057",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nơi nào nên bỏ dép/giày để bước vào?",
+      "explanation": "和室に入る時は必ず履物を脱ぐ; bài không phân biệt có mang tất hay không, chỉ yêu cầu bỏ vật đi chân."
+    },
+    "dokkai-long-010": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Không gian chung."
+        },
+        "2": {
+          "meaning_vi": "Phòng tatami."
+        },
+        "3": {
+          "meaning_vi": "Lối vào."
+        },
+        "4": {
+          "meaning_vi": "Đường phố."
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0236",
+        "synonym-day-3-quiz/synonym-day-3-q-057",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nơi nào nên dùng dép trong nhà?",
+      "explanation": "Ở ký túc, phòng ăn/hành lang chung dùng dép trong nhà riêng với giày ngoài; phòng tatami lại phải bỏ dép."
+    },
+    "dokkai-long-040": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Bạn cùng phòng."
+        },
+        "2": {
+          "meaning_vi": "Tiền thuê."
+        },
+        "3": {
+          "meaning_vi": "Chủ nhà."
+        },
+        "4": {
+          "meaning_vi": "Bồn tắm và nhà vệ sinh."
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q030",
+        "speed-master-n3/speed-0257",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Điểm then chốt khi cô ấy tìm căn hộ là gì?",
+      "explanation": "Lý do chưa chọn căn hộ tốt là tiền thuê cao, và tìm bạn cùng phòng cũng nhằm giảm tiền; do đó chi phí là trọng tâm."
+    },
+    "dokkai-long-041": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Thông báo."
+        },
+        "2": {
+          "meaning_vi": "Giới thiệu."
+        },
+        "3": {
+          "meaning_vi": "Bày tỏ cảm ơn."
+        },
+        "4": {
+          "meaning_vi": "Yêu cầu."
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p1/ganhq-p1-q013",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Mục đích của thiệp năm mới là gì theo key?",
+      "explanation": "Bài nói gửi để cảm ơn người giúp trong năm, đồng thời báo bình an cho người ít gặp. Trong lựa chọn key lấy mục đích cảm ơn."
+    },
+    "dokkai-long-061": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Phòng làm việc."
+        },
+        "2": {
+          "meaning_vi": "Văn phòng công ty."
+        },
+        "3": {
+          "meaning_vi": "Nhà máy in."
+        },
+        "4": {
+          "meaning_vi": "Tòa thị chính."
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0496",
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q056",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Kẻ trộm đã vào đâu?",
+      "explanation": "Báo nói 料金所の事務室: phòng làm việc của trạm thu phí, không phải văn phòng nơi người kể đi làm hay nhà máy in vé."
+    },
+    "dokkai-long-001": {
+      "stem_gloss_vi": "Theo bài, Kanji truyền đến Nhật khoảng khi nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "3.000 năm trước."
+        },
+        "2": {
+          "meaning_vi": "1.600 năm trước."
+        },
+        "3": {
+          "meaning_vi": "Thế kỷ 16."
+        },
+        "4": {
+          "meaning_vi": "Thời Heian."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "3.000 năm là dạng sơ khai ở Trung Quốc; truyền đến Nhật được ghi riêng là khoảng 1.600 năm trước, không nhầm hai mốc."
+    },
+    "dokkai-long-002": {
+      "stem_gloss_vi": "Giải thích nào đúng về kana?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Biểu thị âm có liên quan nghĩa Kanji."
+        },
+        "2": {
+          "meaning_vi": "Xếp toàn Kanji để biểu thị nghĩa."
+        },
+        "3": {
+          "meaning_vi": "Dùng âm/kun của Kanji chỉ biểu thị âm thanh."
+        },
+        "4": {
+          "meaning_vi": "Dùng âm/kun của Kanji biểu thị nghĩa."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nhấn mạnh hệ biểu âm dựa Kanji, không phụ thuộc nghĩa gốc; phương án 3 giữ trọng tâm âm thanh theo cách giải thích nguồn."
+    },
+    "dokkai-long-003": {
+      "stem_gloss_vi": "Giải thích nào đúng về hiragana/katakana?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Katakana biến dạng toàn Kanji, dùng từ thế kỷ 16."
+        },
+        "2": {
+          "meaning_vi": "Katakana lấy bộ phận Kanji, dùng từ thế kỷ 16."
+        },
+        "3": {
+          "meaning_vi": "Hiragana lấy bộ phận Kanji, dùng từ thế kỷ 10."
+        },
+        "4": {
+          "meaning_vi": "Hiragana biến dạng toàn Kanji, phổ biến từ Heian."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Hiragana được tạo từ dạng viết biến đổi toàn chữ; katakana lấy một phần. Bài nói kana dùng phổ biến từ Heian, còn thế kỷ 16 gắn romaji."
+    },
+    "dokkai-long-004": {
+      "stem_gloss_vi": "Việc phát minh hiragana và katakana giúp điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tiếp nhận văn hóa Trung Quốc."
+        },
+        "2": {
+          "meaning_vi": "Phát triển văn hóa Nhật."
+        },
+        "3": {
+          "meaning_vi": "Thúc đẩy hiện đại hóa Meiji."
+        },
+        "4": {
+          "meaning_vi": "Phổ biến Kanji."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Câu この仮名の発明のおかげで、日本の文化は大いに発達しました nêu trực tiếp tác dụng, không cần suy từ mốc thời đại khác."
+    },
+    "dokkai-long-005": {
+      "stem_gloss_vi": "“Nghĩ như vậy” chỉ cách nghĩ nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Lời chào quan trọng."
+        },
+        "2": {
+          "meaning_vi": "Lời chào không có ý nghĩa."
+        },
+        "3": {
+          "meaning_vi": "Không hiểu được lời chào."
+        },
+        "4": {
+          "meaning_vi": "Lời chào khó."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Ngay trước だが là ý kiến lời chào hoàn toàn vô nghĩa khi xét từng từ; tác giả phản đối cách nghĩ đó."
+    },
+    "dokkai-long-006": {
+      "stem_gloss_vi": "“Ý nghĩa của lời chào” là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Truyền tình cảm thân thiện."
+        },
+        "2": {
+          "meaning_vi": "Truyền việc quan trọng."
+        },
+        "3": {
+          "meaning_vi": "Truyền thay đổi mùa."
+        },
+        "4": {
+          "meaning_vi": "Truyền trạng thái hiện tại."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Chào nhau bằng mặt/giọng tươi truyền sự thân thiện, dù nghĩa đen không nói một sự việc cụ thể."
+    },
+    "dokkai-long-008": {
+      "stem_gloss_vi": "Tác giả muốn chú ý dùng ngôn ngữ theo cách nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nói để dễ hiểu."
+        },
+        "2": {
+          "meaning_vi": "Suy nghĩ kỹ rồi nói."
+        },
+        "3": {
+          "meaning_vi": "Nói nhiều."
+        },
+        "4": {
+          "meaning_vi": "Dùng lời khiến mọi người vui sáng hơn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Kết đoạn yêu cầu tránh gây khó chịu/hiểu nhầm và dùng lời làm cả mình lẫn người khác tươi sáng; ý 4 sát yêu cầu trực tiếp."
+    },
+    "dokkai-long-011": {
+      "stem_gloss_vi": "Theo key, vấn đề nghiêm trọng của nhà tập thể là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chật."
+        },
+        "2": {
+          "meaning_vi": "Tiền thuê cao."
+        },
+        "3": {
+          "meaning_vi": "Thiếu cách âm."
+        },
+        "4": {
+          "meaning_vi": "Giao thông bất tiện."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nêu chật, đắt và thông thường không có cách âm rồi tập trung cách chịu tiếng sinh hoạt/xử lý ồn; key chọn thiếu cách âm theo trọng tâm sau đó."
+    },
+    "dokkai-long-012": {
+      "stem_gloss_vi": "Cần chú ý điều gì ở ký túc xá?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Thân với chủ nhà."
+        },
+        "2": {
+          "meaning_vi": "Tránh gây tiếng ồn."
+        },
+        "3": {
+          "meaning_vi": "Không tạo rắc rối."
+        },
+        "4": {
+          "meaning_vi": "Giữ sạch không gian chung."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả phân biệt âm sinh hoạt chấp nhận được với tiếng ồn, yêu cầu tự chú ý trước; câu trả lời cụ thể là tránh gây ồn."
+    },
+    "dokkai-long-013": {
+      "stem_gloss_vi": "Nguyên nhân nóng lên toàn cầu theo đoạn là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nhiệt độ Trái Đất tăng."
+        },
+        "2": {
+          "meaning_vi": "CO₂ phát sinh."
+        },
+        "3": {
+          "meaning_vi": "Khí nhà kính tăng."
+        },
+        "4": {
+          "meaning_vi": "Dân số tăng nhanh."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Định nghĩa đầu bài nêu tăng khí nhà kính làm nhiệt độ tăng; tăng nhiệt là kết quả, CO₂ là một thành phần của nhóm khí ấy."
+    },
+    "dokkai-long-014": {
+      "stem_gloss_vi": "“Năng lượng bức xạ từ mặt đất ra vũ trụ” chỉ năng lượng nào theo key?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Năng lượng tia Mặt Trời."
+        },
+        "2": {
+          "meaning_vi": "Năng lượng đốt nhiên liệu hóa thạch."
+        },
+        "3": {
+          "meaning_vi": "Hô hấp sinh vật."
+        },
+        "4": {
+          "meaning_vi": "Thay đổi nhiệt độ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key nguồn là 2 nhưng câu hỏi và đoạn không cung cấp cơ sở đồng nhất bức xạ từ mặt đất chỉ với đốt nhiên liệu. Cần đối chiếu bản gốc/key; không học mối đồng nhất này như kiến thức khoa học.",
+      "review_note_vi": "Cần đối chiếu: cách hỏi/key nguồn có điểm chưa rõ so với đoạn văn; xem giải thích và không tự suy rộng."
+    },
+    "dokkai-long-015": {
+      "stem_gloss_vi": "Khí nhà kính có vai trò gì theo bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Giữ nhiệt độ Trái Đất ở mức duy trì."
+        },
+        "2": {
+          "meaning_vi": "Làm nhiệt độ tăng."
+        },
+        "3": {
+          "meaning_vi": "Làm nhiệt độ giảm."
+        },
+        "4": {
+          "meaning_vi": "Làm nhiệt độ tăng giảm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài giải thích nếu năng lượng thoát hết thì rất lạnh; khí nhà kính giữ một phần nhiệt. Key 1 nói tác dụng duy trì, không nên hiểu nhiệt độ bất biến tuyệt đối."
+    },
+    "dokkai-long-016": {
+      "stem_gloss_vi": "Ý nào KHÔNG hợp nội dung theo key?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Dùng nhiên liệu hóa thạch làm CO₂ tăng."
+        },
+        "2": {
+          "meaning_vi": "Nóng lên thay đổi môi trường sống."
+        },
+        "3": {
+          "meaning_vi": "Mặt Trời là nguồn lớn nhất của năng lượng nhận."
+        },
+        "4": {
+          "meaning_vi": "Đốt nhiên liệu hóa thạch làm nhiệt độ Trái Đất tăng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Nguồn phân biệt nhiệt trực tiếp từ đốt nhiên liệu (rất nhỏ) với tác động gián tiếp CO₂ giữ nhiệt. Key chọn 4 theo ý nhiệt trực tiếp; câu lựa chọn thiếu phân biệt này nên không dùng nó phủ nhận vai trò CO₂ trong nóng lên.",
+      "review_note_vi": "Cần đối chiếu: cách hỏi/key nguồn có điểm chưa rõ so với đoạn văn; xem giải thích và không tự suy rộng."
+    },
+    "dokkai-long-017": {
+      "stem_gloss_vi": "Nếu chỉ nhìn bằng một mắt thì điều gì kém rõ theo bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Thấy hình rõ."
+        },
+        "2": {
+          "meaning_vi": "Không thấy màu rõ."
+        },
+        "3": {
+          "meaning_vi": "Khó biết vật xa hay gần."
+        },
+        "4": {
+          "meaning_vi": "Nhìn được phạm vi rộng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đầu bài gắn hai mắt với phân biệt khoảng cách; không nói một mắt không thấy màu."
+    },
+    "dokkai-long-018": {
+      "stem_gloss_vi": "Loài nào trong các lựa chọn có mắt phát triển?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Ngựa vằn."
+        },
+        "2": {
+          "meaning_vi": "Diều hâu."
+        },
+        "3": {
+          "meaning_vi": "Chó."
+        },
+        "4": {
+          "meaning_vi": "Sư tử."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Diều hâu thấy chuột/thỏ nhỏ từ khoảng một nghìn mét trên cao theo mô tả nguồn; đó là ví dụ thị giác mạnh."
+    },
+    "dokkai-long-019": {
+      "stem_gloss_vi": "Loài nào có tai phát triển theo bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Ngựa vằn."
+        },
+        "2": {
+          "meaning_vi": "Diều hâu."
+        },
+        "3": {
+          "meaning_vi": "Chó."
+        },
+        "4": {
+          "meaning_vi": "Sư tử."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài lấy ngựa vằn nghe tiếng chân sư tử từ xa để tự bảo vệ làm ví dụ thính giác; chó cũng được nói tai tốt nhưng key nhắm ví dụ cụ thể này."
+    },
+    "dokkai-long-020": {
+      "stem_gloss_vi": "Chủ đề phù hợp nhất là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì sao mắt và tay có hai bên."
+        },
+        "2": {
+          "meaning_vi": "Khác nhau giữa mũi và tai."
+        },
+        "3": {
+          "meaning_vi": "Chức năng mắt, tay, cơ."
+        },
+        "4": {
+          "meaning_vi": "Mắt/tai và đời sống động vật."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Phần kết khái quát giác quan phù hợp nơi sống/cách sống; các bộ phận người là dẫn nhập cho so sánh đó."
+    },
+    "dokkai-long-021": {
+      "stem_gloss_vi": "Vì sao giao lưu quốc tế trở thành chủ đề quan tâm?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Để hiểu dân tộc khác."
+        },
+        "2": {
+          "meaning_vi": "Vì giao lưu thế giới chưa đủ."
+        },
+        "3": {
+          "meaning_vi": "Để thế giới hòa bình."
+        },
+        "4": {
+          "meaning_vi": "Để phát triển văn hóa thế giới."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Mở bài nói để các nước sống hòa bình phải hiểu, đối thoại dù khác ngôn ngữ/văn hóa; hòa bình là mục tiêu bao quát."
+    },
+    "dokkai-long-022": {
+      "stem_gloss_vi": "Vì sao tác giả kể những chuyện hiếm lạ về động vật?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Muốn người đọc yêu động vật."
+        },
+        "2": {
+          "meaning_vi": "Vì động vật làm được thì con người cũng có thể."
+        },
+        "3": {
+          "meaning_vi": "Muốn biết khác biệt người–thú."
+        },
+        "4": {
+          "meaning_vi": "Biết động vật là biết con người."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Câu cuối muốn con người không thua động vật, mở lòng giao lưu; các ví dụ chứng minh khác loài vẫn có thể hòa hợp."
+    },
+    "dokkai-long-023": {
+      "stem_gloss_vi": "Bài nói về điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Giao lưu người với thú cưng."
+        },
+        "2": {
+          "meaning_vi": "Tình yêu sâu của động vật."
+        },
+        "3": {
+          "meaning_vi": "Giao lưu với mọi người trên thế giới."
+        },
+        "4": {
+          "meaning_vi": "Khác biệt ngôn ngữ và văn hóa."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Động vật là ví dụ hỗ trợ lời kêu gọi giao lưu thế giới, không phải chủ đề cuối cùng riêng về thú cưng."
+    },
+    "dokkai-long-024": {
+      "stem_gloss_vi": "“Quan hệ chó và khỉ” được dùng với nghĩa gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Xưa xấu, nay ngược lại."
+        },
+        "2": {
+          "meaning_vi": "Xưa tốt, nay ngược lại."
+        },
+        "3": {
+          "meaning_vi": "Xưa nay đều ví quan hệ rất xấu."
+        },
+        "4": {
+          "meaning_vi": "Xưa nay đều ví quan hệ rất tốt."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Thành ngữ 犬猿の仲 nghĩa bất hòa; có đôi chó–khỉ hòa thuận trong ví dụ không làm nghĩa thành ngữ đổi đi."
+    },
+    "dokkai-long-025": {
+      "stem_gloss_vi": "Món nào không nấu bằng nhiệt?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Trứng."
+        },
+        "2": {
+          "meaning_vi": "Sashimi."
+        },
+        "3": {
+          "meaning_vi": "Tempura."
+        },
+        "4": {
+          "meaning_vi": "Bánh manju."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Sashimi là cá sống, được đối lập với các phương pháp gia nhiệt dành người không hợp đồ sống."
+    },
+    "dokkai-long-026": {
+      "stem_gloss_vi": "Điểm nào là “gián tiếp” theo key?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Dùng hơi nước."
+        },
+        "2": {
+          "meaning_vi": "Đặt lên vỉ."
+        },
+        "3": {
+          "meaning_vi": "Bọc bằng bột."
+        },
+        "4": {
+          "meaning_vi": "Không gia nhiệt."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key chọn bọc bột trong ví dụ chiên. Tuy nhiên bài còn xếp đun/hấp/xào vào nhóm gián tiếp nên “dùng hơi nước” cũng có cơ sở; cần đối chiếu nguồn trước khi kết luận duy nhất.",
+      "review_note_vi": "Cần đối chiếu: cách hỏi/key nguồn có điểm chưa rõ so với đoạn văn; xem giải thích và không tự suy rộng."
+    },
+    "dokkai-long-027": {
+      "stem_gloss_vi": "Khi nướng, điều gì quan trọng?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Độ mạnh lửa."
+        },
+        "2": {
+          "meaning_vi": "Thời gian."
+        },
+        "3": {
+          "meaning_vi": "Loại thức ăn."
+        },
+        "4": {
+          "meaning_vi": "Khoảng cách giữa lửa và thức ăn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nhấn mạnh không quá gần hay quá xa, 微妙な間隔がカギ: khoảng cách tinh tế là then chốt."
+    },
+    "dokkai-long-028": {
+      "stem_gloss_vi": "Bài nói đặc điểm ẩm thực Nhật thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nhanh như mì ăn liền."
+        },
+        "2": {
+          "meaning_vi": "Chủ yếu nấu chín, không có đồ sống."
+        },
+        "3": {
+          "meaning_vi": "Tạo vị nguyên liệu bằng các cách gia nhiệt."
+        },
+        "4": {
+          "meaning_vi": "Nhiều phương pháp và khó."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài giới thiệu đa dạng cách nấu và cách áp nhiệt ảnh hưởng vị; không phủ nhận món sống, cũng không coi mì tức thì là tiêu biểu."
+    },
+    "dokkai-long-029": {
+      "stem_gloss_vi": "Lúc đầu vợ chồng quán soba nhìn nhau với tâm trạng gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Xúc động bởi người mẹ kiên cường."
+        },
+        "2": {
+          "meaning_vi": "Ngạc nhiên sức ăn trẻ."
+        },
+        "3": {
+          "meaning_vi": "Thương hoàn cảnh nghèo của mẹ con."
+        },
+        "4": {
+          "meaning_vi": "Yên tâm được trả tiền."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Ba mẹ con chỉ gọi một bát, mẹ nhìn con ăn rồi uống nước còn lại; chủ quán thêm mì và lặng lẽ cho tiền vì thương."
+    },
+    "dokkai-long-030": {
+      "stem_gloss_vi": "Vì sao gia đình quay lại quán?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì mì ngon."
+        },
+        "2": {
+          "meaning_vi": "Vì đúng năm thứ 20."
+        },
+        "3": {
+          "meaning_vi": "Vì muốn gặp vợ chồng chủ quán."
+        },
+        "4": {
+          "meaning_vi": "Vì muốn thanh toán tiền mì cũ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Họ trở lại cùng gia đình sau khi trưởng thành, gợi mong gặp lại người từng giúp; không có nợ tiền vì lần trước đã trả."
+    },
+    "dokkai-long-031": {
+      "stem_gloss_vi": "Điều gì là “bất ngờ”?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Các con trưởng thành thành đạt."
+        },
+        "2": {
+          "meaning_vi": "Sau 20 năm họ vẫn nhớ."
+        },
+        "3": {
+          "meaning_vi": "Quán duy trì được 20 năm."
+        },
+        "4": {
+          "meaning_vi": "Người mẹ thành bà tóc bạc hiền."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Niềm vui ấm áp là cả gia đình vẫn nhớ và quay lại sau hai mươi năm; thay đổi nghề/tuổi là phần thể hiện thời gian qua."
+    },
+    "dokkai-long-032": {
+      "stem_gloss_vi": "Tiêu đề phù hợp nhất?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Một bát soba."
+        },
+        "2": {
+          "meaning_vi": "Quán soba thân thiện."
+        },
+        "3": {
+          "meaning_vi": "Sự ra đời của nghị viên."
+        },
+        "4": {
+          "meaning_vi": "Nếp nhăn người mẹ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Một bát mì chia ba khởi đầu câu chuyện giúp đỡ và cuộc gặp sau 20 năm, nên là hình ảnh nối toàn bài."
+    },
+    "dokkai-long-033": {
+      "stem_gloss_vi": "Vì sao một thời gian người phụ nữ ngại ra ngoài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì xe buýt chỉ vài chuyến mỗi giờ."
+        },
+        "2": {
+          "meaning_vi": "Vì không lên được xe cùng xe đẩy."
+        },
+        "3": {
+          "meaning_vi": "Vì tài xế lạnh lùng."
+        },
+        "4": {
+          "meaning_vi": "Vì taxi đắt."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cô phải bỏ chuyến do xe đẩy không qua cửa và không được hỗ trợ; sự cố đi lại với trẻ nhỏ làm ngại ra ngoài, key chọn 2."
+    },
+    "dokkai-long-034": {
+      "stem_gloss_vi": "Lần sau người phụ nữ gần bỏ ý định gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Lên xe buýt."
+        },
+        "2": {
+          "meaning_vi": "Đến cửa hàng điện."
+        },
+        "3": {
+          "meaning_vi": "Chờ xe."
+        },
+        "4": {
+          "meaning_vi": "Về nhà."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đang ở chuyến về, thấy xe đông nên gần bỏ việc lên xe; không phải bỏ chuyến đi cửa hàng đã xong."
+    },
+    "dokkai-long-035": {
+      "stem_gloss_vi": "Hiện người phụ nữ nghĩ gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Quên tên tài xế nên không cảm ơn được."
+        },
+        "2": {
+          "meaning_vi": "Muốn tra tên để cảm ơn."
+        },
+        "3": {
+          "meaning_vi": "Ước lúc đó đã xem tên để cảm ơn."
+        },
+        "4": {
+          "meaning_vi": "Nếu tên dễ nhớ thì cảm ơn được."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "あの時名前を見て、お礼をしたかった là tiếc đã không ghi nhận tên lúc ấy; không nói từng biết rồi quên."
+    },
+    "dokkai-long-036": {
+      "stem_gloss_vi": "Người phụ nữ muốn nói điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Hãy so sánh hai tài xế."
+        },
+        "2": {
+          "meaning_vi": "Hãy cho phép xe đẩy lên xe."
+        },
+        "3": {
+          "meaning_vi": "Phụ nữ nuôi hai con vất vả."
+        },
+        "4": {
+          "meaning_vi": "Biết ơn những người giúp đỡ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đoạn cuối tập trung lòng ấm áp và mong cảm ơn tài xế/hành khách; hai sự cố tạo đối lập làm nổi bật lòng biết ơn."
+    },
+    "dokkai-long-037": {
+      "stem_gloss_vi": "Vì sao chưa quyết định thuê nhà?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chưa bàn xong với chủ."
+        },
+        "2": {
+          "meaning_vi": "Anh trai chưa trả lời."
+        },
+        "3": {
+          "meaning_vi": "Chưa trao đổi với bạn cùng phòng."
+        },
+        "4": {
+          "meaning_vi": "Tiền thuê một mình hơi cao."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Căn hộ nhiều ưu điểm nhưng 家賃がちょっと高い nên chưa quyết, đang tìm người ở chung giảm gánh tiền."
+    },
+    "dokkai-long-038": {
+      "stem_gloss_vi": "Ai được đề xuất làm bạn cùng phòng?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người cô."
+        },
+        "2": {
+          "meaning_vi": "Lynn."
+        },
+        "3": {
+          "meaning_vi": "Tôi."
+        },
+        "4": {
+          "meaning_vi": "Anh trai."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Người kể nghĩ tới Lynn, bạn của anh trai; đây là đề xuất “Lynn thì sao”, chưa phải xác nhận đã ký ở cùng."
+    },
+    "dokkai-long-039": {
+      "stem_gloss_vi": "Căn hộ người cô giới thiệu như thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nắng tốt và sạch."
+        },
+        "2": {
+          "meaning_vi": "Thoáng gió và mới."
+        },
+        "3": {
+          "meaning_vi": "Bếp cũ nhưng có vườn."
+        },
+        "4": {
+          "meaning_vi": "Đã có bạn phòng, gần ga."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key chọn 3, bếp hơi cũ và vườn nhỏ được nêu rõ. Ý 1 cũng gần mô tả phòng sáng/sạch, còn nguồn không nói toàn căn hộ mới; giữ key và chú ý độ sát từ."
+    },
+    "dokkai-long-042": {
+      "stem_gloss_vi": "“Năm nay hơi khác” là điểm gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nhận nhiều hơn mọi năm."
+        },
+        "2": {
+          "meaning_vi": "Chồng thiệp trông kỳ lạ."
+        },
+        "3": {
+          "meaning_vi": "Nhận thiệp yêu cầu trả lời sớm."
+        },
+        "4": {
+          "meaning_vi": "Tháng Mười Hai trước chưa viết thiệp."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả chọn chỉ hồi âm người gửi sau năm mới nên khi thấy chồng thiệp thấy phải vội trả lời; không nói số lượng thực tế nhiều hơn."
+    },
+    "dokkai-long-043": {
+      "stem_gloss_vi": "Câu nào thích hợp vào chỗ trống cuối?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Lẽ ra nên gửi thiệp từ tháng Mười Hai."
+        },
+        "2": {
+          "meaning_vi": "Nên viết và gửi vào đầu năm."
+        },
+        "3": {
+          "meaning_vi": "Nhận nhiều thiệp thật vui."
+        },
+        "4": {
+          "meaning_vi": "Chỉ cần trả lời người đã gửi."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Kế hoạch tưởng hay lại khiến bị thúc ép ngay đầu năm, nên tác giả tiếc không làm trước tháng Mười Hai."
+    },
+    "dokkai-long-044": {
+      "stem_gloss_vi": "Tác giả nghĩ gì về thiệp năm mới?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Chỉ lời chúc nên khỏi gửi người quen."
+        },
+        "2": {
+          "meaning_vi": "Phong tục tốt nhưng bỏ từ năm nay."
+        },
+        "3": {
+          "meaning_vi": "Niềm vui mỗi năm nên nên viết."
+        },
+        "4": {
+          "meaning_vi": "Phải viết vì gửi họ hàng/công ty."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả coi là thói quen tốt, thích đọc chậm từng tấm; điều muốn đổi là thời điểm viết để bớt vội, không phải bỏ hẳn."
+    },
+    "dokkai-long-045": {
+      "stem_gloss_vi": "Sau khi mất chìa khóa nhà hồi nhỏ, việc gì xảy ra?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Kẻ trộm nhặt được."
+        },
+        "2": {
+          "meaning_vi": "Mơ thấy trộm vào."
+        },
+        "3": {
+          "meaning_vi": "Được thay khóa mới."
+        },
+        "4": {
+          "meaning_vi": "Phải chuyển nhà."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Trộm thử cửa chỉ là tưởng tượng làm tác giả sợ; kết quả thật là xin bố mẹ thay khóa."
+    },
+    "dokkai-long-046": {
+      "stem_gloss_vi": "“Rồi sẽ biết chủ” nghĩa là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Rồi sẽ biết chìa thuộc ai."
+        },
+        "2": {
+          "meaning_vi": "Rồi sẽ biết thuộc xe nào."
+        },
+        "3": {
+          "meaning_vi": "Mọi người đều biết ai làm mất."
+        },
+        "4": {
+          "meaning_vi": "Mọi người đều biết nơi mất."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "持ち主 là người sở hữu; thử từng xe có thể tìm xe rồi lần ra người, nhưng câu hỏi diễn đạt nghĩa chủ sở hữu."
+    },
+    "dokkai-long-047": {
+      "stem_gloss_vi": "“Việc như thế” là việc gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Hỏi từng nhà."
+        },
+        "2": {
+          "meaning_vi": "Cắm thử vào từng xe."
+        },
+        "3": {
+          "meaning_vi": "Hỏi từng người."
+        },
+        "4": {
+          "meaning_vi": "So sánh từng chiếc."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Ngay trước đó người kể nghĩ đi bãi xe ban đêm thử chìa vào từng xe rồi bác ý đó là không thể làm."
+    },
+    "dokkai-long-048": {
+      "stem_gloss_vi": "Vì sao chủ chìa viết “đã bỏ hy vọng”?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Đã chờ chìa quay lại mãi."
+        },
+        "2": {
+          "meaning_vi": "Nghĩ chìa mất sẽ không trở lại."
+        },
+        "3": {
+          "meaning_vi": "Đã quá lâu không chờ được."
+        },
+        "4": {
+          "meaning_vi": "Không nghĩ chìa về nhanh."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "あきらめる là không còn hy vọng tìm lại; văn bản không nêu rõ thời gian chờ dài hay ngắn."
+    },
+    "dokkai-long-049": {
+      "stem_gloss_vi": "Ai dễ “hiểu nhầm” theo câu này?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người Hokkaido."
+        },
+        "2": {
+          "meaning_vi": "Người Tokyo."
+        },
+        "3": {
+          "meaning_vi": "Người làm sữa."
+        },
+        "4": {
+          "meaning_vi": "Tác giả."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Người chỉ uống sữa bán Tokyo, chưa nếm sữa tươi Hokkaido, có thể nghĩ đó là toàn bộ hương vị sữa theo trải nghiệm tác giả."
+    },
+    "dokkai-long-050": {
+      "stem_gloss_vi": "Vì sao có thể không muốn về Tokyo?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Môi trường tốt và ăn được sản vật địa phương."
+        },
+        "2": {
+          "meaning_vi": "Chỉ Hokkaido mới uống sữa tươi được."
+        },
+        "3": {
+          "meaning_vi": "Vì rau Tokyo trồng nhà kính."
+        },
+        "4": {
+          "meaning_vi": "Vì ghét thiên nhiên nhân tạo Tokyo."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cả cảnh quan/không khí và đồ ăn tươi làm người kể thích; bài nói không ghét Tokyo nên ý 4 sai."
+    },
+    "dokkai-long-051": {
+      "stem_gloss_vi": "Giới thiệu nào đúng về Hokkaido theo bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Cá ít loại nhưng ngon nhất."
+        },
+        "2": {
+          "meaning_vi": "Có công viên lớn phủ thảm hoa."
+        },
+        "3": {
+          "meaning_vi": "Rau tươi, dinh dưỡng và giá đều cao."
+        },
+        "4": {
+          "meaning_vi": "Uống được sữa có hương vị thật khác Tokyo."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tác giả đối chiếu sữa tươi rất ngon với sữa uống ở Tokyo; không nói giá rau hay “công viên” cụ thể. Đây là cảm nhận trong bài, không kết luận chất lượng mọi sữa."
+    },
+    "dokkai-long-052": {
+      "stem_gloss_vi": "Từ khóa của Hokkaido trong bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Thiên nhiên phong phú."
+        },
+        "2": {
+          "meaning_vi": "Cảnh đẹp."
+        },
+        "3": {
+          "meaning_vi": "Món ngon."
+        },
+        "4": {
+          "meaning_vi": "Kỹ thuật nông nghiệp."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài giải thích cả cảnh và sản vật nhờ thiên nhiên giàu có; từ khóa 1 bao quát các mặt còn lại."
+    },
+    "dokkai-long-053": {
+      "stem_gloss_vi": "Người này đi từ đồn cảnh sát đến tòa thị chính theo thứ tự nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Đi bộ, xe buýt, tàu."
+        },
+        "2": {
+          "meaning_vi": "Xe buýt, đi bộ, tàu."
+        },
+        "3": {
+          "meaning_vi": "Đi bộ, tàu, xe buýt."
+        },
+        "4": {
+          "meaning_vi": "Tàu, đi bộ, xe buýt."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cảnh sát bảo đến ga gần đó, lên tàu đến Sagamihara rồi xe buýt tới thị chính: đi bộ–tàu–xe buýt."
+    },
+    "dokkai-long-054": {
+      "stem_gloss_vi": "“Tôi ngốc quá” thể hiện tâm trạng gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tức vì cảnh sát lừa."
+        },
+        "2": {
+          "meaning_vi": "Hối tiếc sai sót của mình."
+        },
+        "3": {
+          "meaning_vi": "Chê bản đồ sai."
+        },
+        "4": {
+          "meaning_vi": "Hối tiếc lên nhầm tàu."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Không xác định đúng thành phố nơi cư trú nên đến sai cơ quan; tác giả tự trách, không có bằng chứng cảnh sát cố lừa hay tàu đi sai."
+    },
+    "dokkai-long-055": {
+      "stem_gloss_vi": "Sai sót của người này là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không biết Sagamigaoka và Zama là cùng một nơi."
+        },
+        "2": {
+          "meaning_vi": "Không biết Sagamigaoka thuộc thành phố Zama."
+        },
+        "3": {
+          "meaning_vi": "Không biết Sagamigaoka đổi tên thành Zama."
+        },
+        "4": {
+          "meaning_vi": "Không biết tên Sagamigaoka hết dùng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Địa danh có chữ Sagami khiến người kể tưởng thuộc Sagamihara, thực ra cơ quan yêu cầu đến Zama."
+    },
+    "dokkai-long-056": {
+      "stem_gloss_vi": "Ngày đó đối với người này là ngày thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Một ngày đi uổng công."
+        },
+        "2": {
+          "meaning_vi": "Một ngày tốn tiền vô ích."
+        },
+        "3": {
+          "meaning_vi": "Một ngày đi vòng."
+        },
+        "4": {
+          "meaning_vi": "Một ngày trải nghiệm tốt."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đi một giờ, điền mẫu nhưng không làm được thủ tục vì sai thành phố, nên 無駄足を踏む: đi uổng công là sát nhất."
+    },
+    "dokkai-long-057": {
+      "stem_gloss_vi": "Vì sao Keiko chụp ảnh và đi làm tóc?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Để đẹp hơn."
+        },
+        "2": {
+          "meaning_vi": "Để trông trẻ hơn."
+        },
+        "3": {
+          "meaning_vi": "Để kết hôn."
+        },
+        "4": {
+          "meaning_vi": "Để chuẩn bị gặp mặt mai mối."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Ảnh được người cô đưa cho Ito rồi sắp buổi gặp; mục tiêu cụ thể của các chuẩn bị là お見合い, dù mục tiêu xa là hôn nhân."
+    },
+    "dokkai-long-058": {
+      "stem_gloss_vi": "Mục đích buổi gặp mai mối theo lựa chọn là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Cho nhau xem ảnh."
+        },
+        "2": {
+          "meaning_vi": "Ăn món ngon."
+        },
+        "3": {
+          "meaning_vi": "Hai người nói chuyện riêng."
+        },
+        "4": {
+          "meaning_vi": "Giới thiệu gia đình."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Sau bữa ăn người cô rời đi để hai người tự hỏi sở thích/công việc, tìm hiểu nhau; không chỉ trao ảnh hay ăn."
+    },
+    "dokkai-long-059": {
+      "stem_gloss_vi": "Giải thích nào đúng về mai mối?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Có người giới thiệu ở giữa."
+        },
+        "2": {
+          "meaning_vi": "Hai người đã gặp vài lần."
+        },
+        "3": {
+          "meaning_vi": "Thường người già gặp người trẻ."
+        },
+        "4": {
+          "meaning_vi": "Không hợp người bận."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cô chuyển ảnh và sắp gặp là trung gian; người bận không tự hẹn hò lại là nhóm được bài nêu có thể dùng mai mối."
+    },
+    "dokkai-long-060": {
+      "stem_gloss_vi": "Mai mối sau này có thể ra sao theo bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Ngày càng phát triển mạnh."
+        },
+        "2": {
+          "meaning_vi": "Dần biến mất."
+        },
+        "3": {
+          "meaning_vi": "Cách làm thay đổi nhưng vẫn tồn tại."
+        },
+        "4": {
+          "meaning_vi": "Không biết sẽ thế nào."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Cuối bài nói hình thức dùng máy tính đang phổ biến, cho thấy cách mai mối đổi; không nói mất hẳn."
+    },
+    "dokkai-long-062": {
+      "stem_gloss_vi": "Kẻ trộm tiếc điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vé mất công trộm không còn bán được."
+        },
+        "2": {
+          "meaning_vi": "Bị cảnh sát biết và điều tra."
+        },
+        "3": {
+          "meaning_vi": "Lo sẽ bị bắt."
+        },
+        "4": {
+          "meaning_vi": "Hối tiếc không trộm nhiều hơn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Thành phố bỏ thu phí ngay sau vụ trộm nên vé không còn giá trị mua bán; đó là sự trớ trêu của chuyện."
+    },
+    "dokkai-long-063": {
+      "stem_gloss_vi": "“Tên trộm, nhờ anh đấy” gần tâm trạng nào nhất?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Biết ơn không phải chờ hàng dài."
+        },
+        "2": {
+          "meaning_vi": "Ngạc nhiên đọc tin sớm."
+        },
+        "3": {
+          "meaning_vi": "Yên tâm vì chờ lấy vé từ lâu."
+        },
+        "4": {
+          "meaning_vi": "Vui vì từ nay không phải trả phí cầu."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đã tốn 200.000 trong ba năm, người kể vui khi vụ trộm gián tiếp dẫn đến bỏ phí; hàng xe ngắn là lợi ích phụ."
+    },
+    "dokkai-long-064": {
+      "stem_gloss_vi": "Câu chuyện thể hiện điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Đời thay đổi nhanh."
+        },
+        "2": {
+          "meaning_vi": "Đời không đổi."
+        },
+        "3": {
+          "meaning_vi": "Sau tốt nhất định có xấu."
+        },
+        "4": {
+          "meaning_vi": "Khó biết chuyện gì tốt, chuyện gì xấu."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Trộm vé là việc xấu nhưng dẫn tới lợi ích đi cầu miễn phí cho người dân, tạo nghịch lý tốt/xấu theo góc nhìn."
+    },
+    "dokkai-long-065": {
+      "stem_gloss_vi": "Vì sao chán công việc hiện tại?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì công ty nhỏ và chán."
+        },
+        "2": {
+          "meaning_vi": "Vì không làm được việc mình muốn."
+        },
+        "3": {
+          "meaning_vi": "Vì không nịnh sẽ bị mắng."
+        },
+        "4": {
+          "meaning_vi": "Vì nghĩ du học."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Người viết chỉ bị giao sắp giấy tờ lặp lại, không được làm điều muốn làm; đây là lý do trực tiếp trước bất mãn đồng nghiệp/sếp."
+    },
+    "dokkai-long-066": {
+      "stem_gloss_vi": "Công ty Kimura có vấn đề gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Lương thấp."
+        },
+        "2": {
+          "meaning_vi": "Là doanh nghiệp vừa nhỏ."
+        },
+        "3": {
+          "meaning_vi": "Quan hệ con người không tốt."
+        },
+        "4": {
+          "meaning_vi": "Đi làm bất tiện."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Anh chê đồng nghiệp nịnh sếp/lười, sếp hay bắt bẻ; lại nói lương không tệ nên vấn đề chính là con người."
+    },
+    "dokkai-long-067": {
+      "stem_gloss_vi": "Kimura định làm gì tiếp?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nghỉ ngay."
+        },
+        "2": {
+          "meaning_vi": "Đi Mỹ du học ngay."
+        },
+        "3": {
+          "meaning_vi": "Ở công ty thêm thời gian rồi rời đi."
+        },
+        "4": {
+          "meaning_vi": "Đi lấy thư giới thiệu càng sớm càng tốt."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Dự tính ở lại nửa năm kiếm học phí rồi đi học kinh doanh Mỹ, không nghỉ ngay lập tức."
+    },
+    "dokkai-long-068": {
+      "stem_gloss_vi": "Nội dung chính của thư là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Bất mãn công ty cũ và kỳ vọng công ty mới."
+        },
+        "2": {
+          "meaning_vi": "Du học trường kinh doanh và nhờ thư giới thiệu."
+        },
+        "3": {
+          "meaning_vi": "Phê bình sếp/bạn và kể đời mình."
+        },
+        "4": {
+          "meaning_vi": "Lương và phí du học."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Lý do công việc là bối cảnh; mục đích liên lạc thầy là xin viết thư giới thiệu trước tháng Bảy để nộp trường."
+    },
+    "dokkai-long-069": {
+      "stem_gloss_vi": "Tác giả nói gì về New York?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Khu mua sắm có đồ từ khắp thế giới."
+        },
+        "2": {
+          "meaning_vi": "Khách gặp án mạng ban đêm."
+        },
+        "3": {
+          "meaning_vi": "Đông người mua sắm."
+        },
+        "4": {
+          "meaning_vi": "Ngạc nhiên vì giá cao."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói thật sự có đồ nhiều nước. Không có thông tin xác nhận người phụ nữ bị giết hay bàn giá đắt."
+    },
+    "dokkai-long-070": {
+      "stem_gloss_vi": "Vì sao người đi đường không nhìn người phụ nữ theo key?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nghĩ chuyện người khác không liên quan mình."
+        },
+        "2": {
+          "meaning_vi": "Biết không phải gia đình mình."
+        },
+        "3": {
+          "meaning_vi": "Tối nên không rõ nam nữ."
+        },
+        "4": {
+          "meaning_vi": "Sợ có cảnh sát."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key suy ra thái độ thờ ơ từ việc họ đi gấp không nhìn. Văn bản chỉ tả hành động, không ghi lời giải thích của từng người; không nên coi là kết luận về mọi người New York."
+    },
+    "dokkai-long-071": {
+      "stem_gloss_vi": "Thư muốn truyền đạt điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Đến nơi an toàn nhưng trời tuyết."
+        },
+        "2": {
+          "meaning_vi": "Hai trải nghiệm ở New York."
+        },
+        "3": {
+          "meaning_vi": "Gặp tội phạm nên sợ."
+        },
+        "4": {
+          "meaning_vi": "Đã gọi điện cho cha mẹ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Thư kể trải nghiệm mua sắm và cảnh người phụ nữ/cảnh sát, rồi muốn tiếp tục tìm hiểu xã hội Mỹ; không chỉ báo đã đến."
+    },
+    "dokkai-long-072": {
+      "stem_gloss_vi": "Ý nào đúng theo thư?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Ngày đến Mỹ trời nắng."
+        },
+        "2": {
+          "meaning_vi": "Hôm sau còn tuyết khi đi mua."
+        },
+        "3": {
+          "meaning_vi": "Đồ mua là quà cho bố mẹ."
+        },
+        "4": {
+          "meaning_vi": "Giáng sinh đã qua."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Người kể quyết mua đồng hồ đôi cho cha mẹ; lúc đến có tuyết nhưng hôm sau đã ngừng, cảnh đang trang trí Giáng sinh."
+    },
+    "dokkai-long-073": {
+      "stem_gloss_vi": "Vì sao người viết thích Maeda?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vì làm công ty thương mại và trẻ."
+        },
+        "2": {
+          "meaning_vi": "Vì phụ trách bản dịch nổi tiếng."
+        },
+        "3": {
+          "meaning_vi": "Vì chung sở thích, nói chuyện hợp."
+        },
+        "4": {
+          "meaning_vi": "Vì được tặng nhẫn và cầu hôn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Sau khi thân hơn mới thấy thú vị, biết cùng du học Mỹ và thích sách nên nói nhiều; tình cảm có trước nhẫn."
+    },
+    "dokkai-long-074": {
+      "stem_gloss_vi": "Điểm chung của cặp đôi là gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Luận văn tốt nghiệp."
+        },
+        "2": {
+          "meaning_vi": "Thâm niên làm việc."
+        },
+        "3": {
+          "meaning_vi": "Quan hệ thương mại."
+        },
+        "4": {
+          "meaning_vi": "Trải nghiệm du học."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói Maeda cũng có kinh nghiệm du học Mỹ, là điểm tương đồng khiến họ có nhiều chuyện chung."
+    },
+    "dokkai-long-075": {
+      "stem_gloss_vi": "Trong bữa ăn, người viết thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vui vì gặp Maeda."
+        },
+        "2": {
+          "meaning_vi": "Tiếc vì bố bệnh."
+        },
+        "3": {
+          "meaning_vi": "Buồn vì anh lại công tác."
+        },
+        "4": {
+          "meaning_vi": "Ngượng vì ngủ gật trước mọi người."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Gần hạn luận văn nên thiếu ngủ, cô ngủ gật lúc ăn và rất xấu hổ; bố chỉ không tiện đến chứ không nói bệnh."
+    },
+    "dokkai-long-076": {
+      "stem_gloss_vi": "Thư muốn truyền đạt điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Giới thiệu công ty và lần gặp Maeda."
+        },
+        "2": {
+          "meaning_vi": "Đề tài luận văn và nhận việc."
+        },
+        "3": {
+          "meaning_vi": "Giới thiệu hôn phu và mời dự cưới."
+        },
+        "4": {
+          "meaning_vi": "Gặp bố mẹ Maeda và kể bố mẹ mình."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Mở đầu báo cưới tháng sau, kể người sắp cưới và cuối mời dự; đó là cấu trúc chính thư."
+    },
+    "dokkai-long-077": {
+      "stem_gloss_vi": "Việc học của Kumi hiện thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Có phần khó nên hơi lúng túng."
+        },
+        "2": {
+          "meaning_vi": "Hoàn toàn không làm được bài nên rất khổ."
+        },
+        "3": {
+          "meaning_vi": "Học xong nên nhẹ lòng."
+        },
+        "4": {
+          "meaning_vi": "Rất thích văn học cổ Trung Quốc."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Kumi đã ở lớp cao cấp nhưng đọc/viết chậm, văn học cổ khó, thi không được dùng từ điển; không nói hoàn toàn không làm bài được."
+    },
+    "dokkai-long-078": {
+      "stem_gloss_vi": "Kumi nói gì về học cao học?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Định vào lớp cao cấp, bài có vẻ khó."
+        },
+        "2": {
+          "meaning_vi": "Mọi giờ văn học cổ đều không được từ điển."
+        },
+        "3": {
+          "meaning_vi": "Trong thi được dùng từ điển nên còn viết được."
+        },
+        "4": {
+          "meaning_vi": "Đọc/viết tốn thời gian nên khó làm bài."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đang học lớp cao cấp, không phải mới định vào. Hạn chế từ điển là khi thi; tốc độ đọc/viết khiến bài tập mất nhiều giờ."
+    },
+    "dokkai-long-079": {
+      "stem_gloss_vi": "Ngày tiệc, nhân vật được hỏi đã làm gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nấu món sở trường."
+        },
+        "2": {
+          "meaning_vi": "Mưa nên không vui."
+        },
+        "3": {
+          "meaning_vi": "Ngạc nhiên biết là tiệc vườn."
+        },
+        "4": {
+          "meaning_vi": "Nhờ Chen giúp."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Người viết không biết làm món nên nhờ Chen làm; câu hỏi gọi 道子 nhưng thư ký 久美, có dấu hiệu lệch tên trong nguồn.",
+      "review_note_vi": "Câu hỏi dùng tên 道子 nhưng thư ký 久美; ghi chú này bảo lưu lỗi tên trong nguồn."
+    },
+    "dokkai-long-080": {
+      "stem_gloss_vi": "Marie là người như thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Bạn phòng, nói Nhật trôi chảy."
+        },
+        "2": {
+          "meaning_vi": "Người Mỹ và nói được tiếng Pháp."
+        },
+        "3": {
+          "meaning_vi": "Ở ngoại ô, nấu giỏi."
+        },
+        "4": {
+          "meaning_vi": "Kết hôn người Trung và tổ chức tiệc Chủ nhật."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Marie từ Mỹ, nói Pháp/Đức và đọc ít Nhật. Người ở ngoại ô là bạn Trung Quốc tổ chức tiệc, không phải Marie."
+    }
+  }
+}

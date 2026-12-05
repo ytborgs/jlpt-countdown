@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "set_id": "dokkai-n3-info",
+  "base_sha256": "e7d7013d89c3b440e5b95b38486b91423d9fdbbf56d6cc5d487fe77d04cbf292",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "dokkai-info-012": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Hộ chiếu."
+        },
+        "2": {
+          "meaning_vi": "Thẻ đăng ký người nước ngoài."
+        },
+        "3": {
+          "meaning_vi": "Bản sao giấy phép nhập học."
+        },
+        "4": {
+          "meaning_vi": "Lệ phí."
+        }
+      },
+      "source_refs": [
+        "tu-chi-phi/chiphi-024",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Giấy nào chỉ cần ở thủ tục mục II?",
+      "explanation": "Đối chiếu hai danh sách trong văn bản: giấy nhập học chỉ có ở đổi tư cách; hộ chiếu, thẻ và phí đều xuất hiện cả hai."
+    },
+    "dokkai-info-018": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Cơm hộp."
+        },
+        "2": {
+          "meaning_vi": "Phí tham gia."
+        },
+        "3": {
+          "meaning_vi": "Sĩ số."
+        },
+        "4": {
+          "meaning_vi": "Giờ ăn trưa."
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0074",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sau trao đổi với nữ giám đốc, người làm tờ giới thiệu sẽ bổ sung gì?",
+      "explanation": "Giám đốc nói người ở đến chiều sẽ đóng một ít tiền; người nam nhận ra điều đó và nói thêm ngay. Cơm hộp có thể mua hoặc ăn ngoài nên không phải điều cần bổ sung."
+    },
+    "dokkai-info-001": {
+      "stem_gloss_vi": "Người muốn gửi bài cần chú ý điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không vượt số chữ của dòng đầu."
+        },
+        "2": {
+          "meaning_vi": "Đừng quên gửi tranh cùng bài."
+        },
+        "3": {
+          "meaning_vi": "Không dùng email, hãy gửi bưu điện."
+        },
+        "4": {
+          "meaning_vi": "Gửi đúng số chữ và trước hạn quy định."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Thông báo yêu cầu khoảng 360 chữ và hạn 5/10; email được chấp nhận, không bắt buộc gửi kèm tranh."
+    },
+    "dokkai-info-002": {
+      "stem_gloss_vi": "Ý nào đúng theo thông tin?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nhất định phải tư vấn cho tòa soạn."
+        },
+        "2": {
+          "meaning_vi": "Hãy gửi mong muốn hoặc ý kiến cho báo."
+        },
+        "3": {
+          "meaning_vi": "Dù được chọn hay không đều có thù lao."
+        },
+        "4": {
+          "meaning_vi": "Trong một tuần sẽ quyết định chọn bài."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Phần mời gọi muốn nhận mong muốn/ý kiến về vai trò và nội dung báo; chỉ bài được chọn mới có nhuận bút nhỏ."
+    },
+    "dokkai-info-003": {
+      "stem_gloss_vi": "Ý nào phù hợp hướng dẫn?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Ai sống trong thành phố cũng dùng được buổi tối."
+        },
+        "2": {
+          "meaning_vi": "Đăng ký bằng bưu thiếp ghi ngày giờ và số người."
+        },
+        "3": {
+          "meaning_vi": "Có thể uống rượu, hút thuốc ở khu nghỉ."
+        },
+        "4": {
+          "meaning_vi": "Người tóc dài phải đội mũ khi xuống bể."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key nguồn chọn 4, phù hợp mục ③. Tuy nhiên phương án 2 cũng khớp cách đăng ký trong bản chép hiện tại; cần đối chiếu bản gốc trước khi coi đây là câu chỉ có một ý đúng.",
+      "review_note_vi": "Cần đối chiếu: key nguồn và nội dung bản chép hiện tại có điểm chưa thống nhất. Giữ nguyên key, xem ghi chú giải thích."
+    },
+    "dokkai-info-004": {
+      "stem_gloss_vi": "Người giám hộ cần chú ý điều gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Cho trẻ đi vệ sinh trước khi xuống bể."
+        },
+        "2": {
+          "meaning_vi": "Không để trẻ đùa nghịch, gây ồn trong bể."
+        },
+        "3": {
+          "meaning_vi": "Không cho bé gái mang nước và bánh."
+        },
+        "4": {
+          "meaning_vi": "Cho mọi bé trai đội mũ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Mục ⑦ yêu cầu không gây phiền người xung quanh, đặc biệt trẻ em; điều này tương ứng phương án 2."
+    },
+    "dokkai-info-005": {
+      "stem_gloss_vi": "Tranh nào phù hợp điều kiện dự thi?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người già dắt chó đi dạo."
+        },
+        "2": {
+          "meaning_vi": "Mẹ nấu ăn trong bếp."
+        },
+        "3": {
+          "meaning_vi": "Người đàn ông sửa ô tô ở nhà máy."
+        },
+        "4": {
+          "meaning_vi": "Thầy giáo dạy trước bảng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Chủ đề là người lao động và yêu cầu ra ngoài vẽ người không quen. Cảnh thợ sửa xe phù hợp hơn mẹ/thầy quen biết hay đi dạo."
+    },
+    "dokkai-info-006": {
+      "stem_gloss_vi": "Ý nào phù hợp thông tin triển lãm?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người đang làm việc thì vẽ manga cũng được."
+        },
+        "2": {
+          "meaning_vi": "Mọi người tham gia đều được tiền thưởng."
+        },
+        "3": {
+          "meaning_vi": "Anh chị em có thể cùng gửi tranh."
+        },
+        "4": {
+          "meaning_vi": "Tranh cỡ 15 vẽ bằng bút chì màu."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key chọn 4: bút chì màu được phép và cỡ 15 không vượt mức 20. Giải tham gia là nhãn kỷ niệm, không phải tiền."
+    },
+    "dokkai-info-007": {
+      "stem_gloss_vi": "Anh Iwa muốn đi sau giờ làm, nghỉ suối nóng, ăn ngon và xem cảnh đêm; chọn tour nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tour A."
+        },
+        "2": {
+          "meaning_vi": "Tour B."
+        },
+        "3": {
+          "meaning_vi": "Tour C."
+        },
+        "4": {
+          "meaning_vi": "Tour D."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key nguồn chọn C, có giờ 19:00 và hải sản. Nhưng A mới ghi rõ suối nóng và cảnh đêm trong bảng hiện có; key và điều kiện chưa thống nhất, cần đối chiếu nguồn.",
+      "review_note_vi": "Cần đối chiếu: key nguồn và nội dung bản chép hiện tại có điểm chưa thống nhất. Giữ nguyên key, xem ghi chú giải thích."
+    },
+    "dokkai-info-008": {
+      "stem_gloss_vi": "Chị Rai muốn ngắm anh đào và mua sắm với bạn, tránh kỳ nghỉ tháng Năm; chọn tour nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tour A."
+        },
+        "2": {
+          "meaning_vi": "Tour B."
+        },
+        "3": {
+          "meaning_vi": "Tour C."
+        },
+        "4": {
+          "meaning_vi": "Tour D."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "B khởi hành 17/4, có phố mua sắm và anh đào, tránh tour D ngày 1/5 trong Tuần lễ Vàng."
+    },
+    "dokkai-info-009": {
+      "stem_gloss_vi": "Ý nào KHÔNG đúng về học viện?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Sĩ số cố định, khóa dài nhất hai năm."
+        },
+        "2": {
+          "meaning_vi": "Lớp ít người và chia theo quốc tịch."
+        },
+        "3": {
+          "meaning_vi": "Không khí gia đình, ôn thi đầy đủ."
+        },
+        "4": {
+          "meaning_vi": "Có ngoại khóa và hỗ trợ bảo hiểm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Thông báo nói lớp đa quốc tịch để giao lưu văn hóa, không chia lớp theo nước; vì thế 2 là ý sai cần chọn."
+    },
+    "dokkai-info-010": {
+      "stem_gloss_vi": "Thông tin nào không được ghi trong thông báo?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Điều kiện nhập học."
+        },
+        "2": {
+          "meaning_vi": "Phí nhập học."
+        },
+        "3": {
+          "meaning_vi": "Năng lực tiếng Nhật."
+        },
+        "4": {
+          "meaning_vi": "Phương thức tuyển chọn."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Có điều kiện tiếng Nhật và các khoản phí, nhưng không nêu cách tuyển như thi/phỏng vấn; phí xét tuyển không đồng nghĩa phương pháp xét tuyển."
+    },
+    "dokkai-info-011": {
+      "stem_gloss_vi": "Người làm thủ tục gia hạn ở mục I đi đâu theo trình tự?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Trường rồi cơ quan xuất nhập cảnh."
+        },
+        "2": {
+          "meaning_vi": "Cơ quan xuất nhập cảnh rồi quận/thành phố."
+        },
+        "3": {
+          "meaning_vi": "Quận/thành phố rồi cơ quan xuất nhập cảnh."
+        },
+        "4": {
+          "meaning_vi": "Trường rồi quận/thành phố."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Theo văn bản học đọc, nộp gia hạn tại xuất nhập cảnh, sau khi được phép thì báo quận/thành phố. Đây là thủ tục trong nguồn cũ, không phải hướng dẫn pháp lý hiện hành."
+    },
+    "dokkai-info-013": {
+      "stem_gloss_vi": "Kote từ châu Phi học thạc sĩ, muốn học bổng lâu nhất; nên xin tổ chức nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Quỹ Quốc tế Thế kỷ 21."
+        },
+        "2": {
+          "meaning_vi": "Hội học bổng Suzuki."
+        },
+        "3": {
+          "meaning_vi": "Quỹ học bổng Quốc tế Yamada."
+        },
+        "4": {
+          "meaning_vi": "Học bổng hỗ trợ Ngân hàng Shin-Osaka."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Trong bốn lựa chọn, Shin-Osaka nhận người châu Phi học thạc sĩ và ghi thời hạn dài hơn Yamada; Suzuki/Thế kỷ 21 không đúng vùng xuất thân."
+    },
+    "dokkai-info-014": {
+      "stem_gloss_vi": "Mini từ Malaysia học thạc sĩ nên xin tổ chức nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Quỹ Quốc tế Thế kỷ 21."
+        },
+        "2": {
+          "meaning_vi": "Hội học bổng Suzuki."
+        },
+        "3": {
+          "meaning_vi": "Quỹ học bổng Quốc tế Yamada."
+        },
+        "4": {
+          "meaning_vi": "Học bổng hỗ trợ Ngân hàng Shin-Osaka."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Malaysia thuộc Đông Nam Á; Suzuki nhận sinh viên từ khu vực này ở bậc thạc sĩ. Quỹ Thế kỷ 21 chỉ liệt kê Thái–Việt–Indonesia và bậc đại học."
+    },
+    "dokkai-info-015": {
+      "stem_gloss_vi": "Báo cũ thuộc loại rác nào theo bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Rác cháy được."
+        },
+        "2": {
+          "meaning_vi": "Rác không cháy."
+        },
+        "3": {
+          "meaning_vi": "Rác cồng kềnh."
+        },
+        "4": {
+          "meaning_vi": "Rác tài nguyên tái chế."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Ghi chú cuối liệt kê báo trong giấy cũ được thu riêng để tái sử dụng, nên key chọn rác tài nguyên. Quy tắc là của bài đọc, có thể khác từng địa phương."
+    },
+    "dokkai-info-016": {
+      "stem_gloss_vi": "Cách bỏ rác nào SAI theo bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Không được bỏ bình xịt vào rác không cháy."
+        },
+        "2": {
+          "meaning_vi": "Tivi đi theo diện tái chế, không phải rác cồng kềnh thông thường."
+        },
+        "3": {
+          "meaning_vi": "Xe đạp được thu có phí như rác cồng kềnh."
+        },
+        "4": {
+          "meaning_vi": "Áo len thuộc rác cháy được."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài xếp bình xịt vào rác không cháy nên ý 1 trái văn bản. Đây là đọc hiểu nguồn cũ; không dùng đoạn này làm hướng dẫn xử lý bình xịt thực tế."
+    },
+    "dokkai-info-017": {
+      "stem_gloss_vi": "Haruka thích đọc, định làm ở nhà trẻ và muốn học tiếp buổi chiều theo sở thích; chọn hai tour nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "A và B."
+        },
+        "2": {
+          "meaning_vi": "A và C."
+        },
+        "3": {
+          "meaning_vi": "B và D."
+        },
+        "4": {
+          "meaning_vi": "B và C."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "A về sách tranh/cách đọc hợp nghề nhà trẻ, B về tác phẩm văn học hợp sở thích đọc; C tra cứu và D video không sát hai mục tiêu bằng."
+    },
+    "dokkai-info-019": {
+      "stem_gloss_vi": "Tiền thu từ chợ đồ cũ được đưa đến đâu?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vùng bị thiên tai ở Tohoku."
+        },
+        "2": {
+          "meaning_vi": "Ban công dân Tsukuba."
+        },
+        "3": {
+          "meaning_vi": "Nơi sơ tán ở Tohoku."
+        },
+        "4": {
+          "meaning_vi": "Nơi sơ tán tại Tsukuba."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Mục 7 nói hỗ trợ người Tohoku đang sơ tán ở Tsukuba; không chuyển về vùng Tohoku. Đồ tồn cũng gửi thẳng nơi sơ tán."
+    },
+    "dokkai-info-020": {
+      "stem_gloss_vi": "Người muốn tham gia được xử lý như thế nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Gửi bưu thiếp rồi bốc thăm."
+        },
+        "2": {
+          "meaning_vi": "Theo thứ tự đăng ký tại quầy."
+        },
+        "3": {
+          "meaning_vi": "Gửi bưu thiếp khứ hồi rồi xét theo món đồ ghi."
+        },
+        "4": {
+          "meaning_vi": "Gửi bưu thiếp khứ hồi đến tòa thị chính."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Đăng ký tham gia bằng bưu thiếp khứ hồi; bốc thăm ở ghi chú dành cho món có nhiều người muốn mua, không phải tuyển người tham gia."
+    },
+    "dokkai-info-021": {
+      "stem_gloss_vi": "Theo kế hoạch tiệc chính rồi tiệc hai, nam giới đến các quán nào?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nomugi rồi Sushihiro."
+        },
+        "2": {
+          "meaning_vi": "Sushihiro rồi Ishin."
+        },
+        "3": {
+          "meaning_vi": "La Seine rồi Ishin."
+        },
+        "4": {
+          "meaning_vi": "La Seine rồi Nomugi."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tiệc đầu cần cá ngon và bia, kết thúc sớm: Sushihiro hợp. Tiệc hai nam muốn uống và hát: Ishin có uống thoải mái/karaoke."
+    },
+    "dokkai-info-022": {
+      "stem_gloss_vi": "Quán nào cân bằng thịt và rau?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Nomugi."
+        },
+        "2": {
+          "meaning_vi": "Sushihiro."
+        },
+        "3": {
+          "meaning_vi": "Ishin."
+        },
+        "4": {
+          "meaning_vi": "La Seine."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Ishin nêu thịt bò Kobe và rau không thuốc, nên là lựa chọn được ghi rõ cả hai thành phần."
+    },
+    "dokkai-info-023": {
+      "stem_gloss_vi": "Suzuki gọi nhiều lần đều bận, muốn kiểm tra có thật đang gọi không; làm gì?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Sau 17 giờ gọi 113."
+        },
+        "2": {
+          "meaning_vi": "Dùng di động gọi 114."
+        },
+        "3": {
+          "meaning_vi": "Sau 9 giờ gọi trung tâm tư vấn."
+        },
+        "4": {
+          "meaning_vi": "Dùng di động gọi số báo hỏng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Trong bài, 114 là お話し中調べ, nhận 24 giờ và cho phép di động; 113 là báo hỏng, không phải kiểm tra máy bận."
+    },
+    "dokkai-info-024": {
+      "stem_gloss_vi": "Máy Sato bị nhiễu từ sáng; hiện 8 giờ, nên làm gì theo key?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Gọi 113 ngay."
+        },
+        "2": {
+          "meaning_vi": "Gọi 116 lúc 10 giờ."
+        },
+        "3": {
+          "meaning_vi": "Gọi 113 lúc 9 giờ."
+        },
+        "4": {
+          "meaning_vi": "Gọi 114 ngay."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key chọn 9 giờ vì xử lý sửa lỗi từ 9–17 giờ. Văn bản vẫn cho tiếp nhận ghi âm ngoài giờ; cần phân biệt lúc nhận báo với lúc nhân viên xử lý."
+    },
+    "dokkai-info-025": {
+      "stem_gloss_vi": "Với cự ly 10 km, ý nào đúng?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Thời gian được công nhận thành tích chính thức."
+        },
+        "2": {
+          "meaning_vi": "Phí trong và ngoài nước như nhau."
+        },
+        "3": {
+          "meaning_vi": "Phải từ 19 tuổi."
+        },
+        "4": {
+          "meaning_vi": "Chuyển phí vào tài khoản chỉ định."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Hướng dẫn nộp phí vào tài khoản áp dụng người trúng chọn; 10 km không có thành tích công nhận, tuổi tối thiểu 16, phí nội/ngoại khác nhau."
+    },
+    "dokkai-info-026": {
+      "stem_gloss_vi": "Với marathon, ý nào đúng?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người nước ngoài được tham gia và thành tích được công nhận."
+        },
+        "2": {
+          "meaning_vi": "Trên 19 tuổi đóng tiền là ai cũng tham gia."
+        },
+        "3": {
+          "meaning_vi": "Giải nhất marathon 100.000 yên, 10 km 50.000 yên."
+        },
+        "4": {
+          "meaning_vi": "Nếu hủy do động đất sẽ hoàn phí."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Tuyến marathon được công nhận và có phí cho người từ nước ngoài. Quá số lượng phải bốc thăm; bài không cho số tiền giải cụ thể và nêu không hoàn phí ngoài trách nhiệm ban tổ chức."
+    },
+    "dokkai-info-027": {
+      "stem_gloss_vi": "Dịch vụ nào dành cho người Trung Quốc nói chung tại Nhật?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Tư vấn học lên."
+        },
+        "2": {
+          "meaning_vi": "Tư vấn việc làm."
+        },
+        "3": {
+          "meaning_vi": "Dịch vụ xuất bản."
+        },
+        "4": {
+          "meaning_vi": "Dịch vụ xin học bổng."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Mục báo chí/xuất bản hướng người Trung Quốc ở Nhật nói chung; ba dịch vụ tư vấn kia ghi riêng dành cho du học sinh."
+    },
+    "dokkai-info-028": {
+      "stem_gloss_vi": "Ý nào đúng về hoạt động doanh nghiệp?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Vé giá rẻ chỉ đi các thành phố Trung Quốc."
+        },
+        "2": {
+          "meaning_vi": "Hoạt động chính là quảng cáo Internet."
+        },
+        "3": {
+          "meaning_vi": "Không làm hộ visa Trung Quốc."
+        },
+        "4": {
+          "meaning_vi": "Có dạy tiếng Trung thương mại và biên dịch."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Mục 5 và 6 ghi rõ lớp tiếng Trung thương mại, dịch Trung–Nhật/Nhật–Trung. Vé còn tới thế giới và có nhận hỗ trợ visa."
+    },
+    "dokkai-info-029": {
+      "stem_gloss_vi": "Người thi ở nước ngoài nộp đơn ở đâu theo bài?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Hiệp hội Hỗ trợ Giáo dục Quốc tế Nhật Bản."
+        },
+        "2": {
+          "meaning_vi": "Quỹ Giao lưu Quốc tế Nhật Bản."
+        },
+        "3": {
+          "meaning_vi": "Hiệp hội Giao lưu."
+        },
+        "4": {
+          "meaning_vi": "Ban thực hiện kỳ thi năng lực Nhật ngữ."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Key nguồn chọn Quỹ Giao lưu Quốc tế. Tuy nhiên thân bài nói nộp cho cơ quan tổ chức tại quốc gia/khu vực dự thi; Quỹ là địa chỉ tham khảo. Cần đối chiếu câu/key nguồn, không dùng làm hướng dẫn đăng ký hiện hành.",
+      "review_note_vi": "Cần đối chiếu: key nguồn và nội dung bản chép hiện tại có điểm chưa thống nhất. Giữ nguyên key, xem ghi chú giải thích."
+    },
+    "dokkai-info-030": {
+      "stem_gloss_vi": "Ý nào đúng theo thông tin?",
+      "choices": {
+        "1": {
+          "meaning_vi": "Người thi Nhật và nước ngoài cùng nơi đăng ký."
+        },
+        "2": {
+          "meaning_vi": "Lần này mới có hỗ trợ người khuyết tật."
+        },
+        "3": {
+          "meaning_vi": "Quỹ Giao lưu thông báo kết quả cho mọi thí sinh."
+        },
+        "4": {
+          "meaning_vi": "Làm thủ tục quy định thì được giấy chứng nhận kết quả và điểm."
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "Bài nói giấy chứng nhận kết quả/điểm cấp cho người có yêu cầu và làm thủ tục. Hỗ trợ đã có trước, nơi đăng ký và cơ quan thông báo khác theo khu vực."
+    }
+  }
+}

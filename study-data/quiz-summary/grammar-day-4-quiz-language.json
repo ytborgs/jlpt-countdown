@@ -1,0 +1,974 @@
+{
+  "schema_version": 1,
+  "set_id": "grammar-day-4-quiz",
+  "base_sha256": "02ff78b1af7a16aa1fcb78bfde435aaf9b9c53f537b51512898b48f18c096766",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "grammar-day-4-q-02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ví dụ"
+        },
+        "2": {
+          "meaning_vi": "tuy nhiên"
+        },
+        "3": {
+          "meaning_vi": "vì vậy"
+        },
+        "4": {
+          "meaning_vi": "ví dụ"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-だが",
+        "connectors/connector-だから",
+        "connectors/connector-それに"
+      ]
+    },
+    "grammar-day-4-q-11": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì vậy"
+        },
+        "2": {
+          "meaning_vi": "tuy nhiên"
+        },
+        "3": {
+          "meaning_vi": "ví dụ"
+        },
+        "4": {
+          "meaning_vi": "hay là"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-すると",
+        "connectors/connector-そこで",
+        "connectors/connector-ところが"
+      ]
+    },
+    "grammar-day-4-q-12": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì vậy"
+        },
+        "2": {
+          "meaning_vi": "tuy nhiên"
+        },
+        "3": {
+          "meaning_vi": "hay là"
+        },
+        "4": {
+          "meaning_vi": "hơn nữa"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-だから",
+        "connectors/connector-ところが",
+        "connectors/connector-それなのに"
+      ]
+    },
+    "grammar-day-4-q-18": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ví dụ"
+        },
+        "2": {
+          "meaning_vi": "tuy nhiên"
+        },
+        "3": {
+          "meaning_vi": "vì vậy"
+        },
+        "4": {
+          "meaning_vi": "hơn nữa"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-それに",
+        "connectors/connector-ところが",
+        "connectors/connector-だから"
+      ]
+    },
+    "grammar-day-4-q-19": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vừa mới; chỉ"
+        },
+        "2": {
+          "meaning_vi": "trong khi còn"
+        },
+        "3": {
+          "meaning_vi": "vì vậy"
+        },
+        "4": {
+          "meaning_vi": "sau khi"
+        }
+      },
+      "source_refs": [
+        "grammar-15-mau/grammar-15-mau-04",
+        "connectors/connector-ところで"
+      ]
+    },
+    "grammar-day-4-q-20": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vì (kết quả xấu)"
+        },
+        "2": {
+          "meaning_vi": "nhờ"
+        },
+        "3": {
+          "meaning_vi": "mặc dù"
+        },
+        "4": {
+          "meaning_vi": "so với mức mong đợi"
+        }
+      },
+      "source_refs": [
+        "grammar-15-mau/grammar-15-mau-08",
+        "grammar-15-mau/grammar-15-mau-15",
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q004"
+      ]
+    },
+    "grammar-day-4-q-31": {
+      "choices": {
+        "1": {
+          "meaning_vi": "so với mức mong đợi"
+        },
+        "2": {
+          "meaning_vi": "vì"
+        },
+        "3": {
+          "meaning_vi": "với ý định"
+        },
+        "4": {
+          "meaning_vi": "do; vì"
+        }
+      },
+      "source_refs": [
+        "grammar-15-mau/grammar-15-mau-15",
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q004"
+      ]
+    },
+    "grammar-day-4-q-40": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sau khi"
+        },
+        "2": {
+          "meaning_vi": "vì"
+        },
+        "3": {
+          "meaning_vi": "sau khi"
+        },
+        "4": {
+          "meaning_vi": "chậm nhất trước"
+        }
+      },
+      "source_refs": [
+        "connectors/connector-あと"
+      ]
+    },
+    "grammar-day-4-q-45": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không được phép"
+        },
+        "2": {
+          "meaning_vi": "vừa mới; chỉ"
+        },
+        "3": {
+          "meaning_vi": "không cần"
+        },
+        "4": {
+          "meaning_vi": "được phép"
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m2-q01"
+      ]
+    },
+    "grammar-day-4-q-49": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mỗi khi"
+        },
+        "2": {
+          "meaning_vi": "đến mức"
+        },
+        "3": {
+          "meaning_vi": "trong lúc"
+        },
+        "4": {
+          "meaning_vi": "chỉ vì (hậu quả xấu)"
+        }
+      },
+      "source_refs": [
+        "grammar-15-mau/grammar-15-mau-04"
+      ]
+    },
+    "grammar-day-4-q-50": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhờ"
+        },
+        "2": {
+          "meaning_vi": "vì"
+        },
+        "3": {
+          "meaning_vi": "so với mức mong đợi"
+        },
+        "4": {
+          "meaning_vi": "tại; do (kết quả xấu)"
+        }
+      },
+      "source_refs": [
+        "grammar-15-mau/grammar-15-mau-15",
+        "grammar-15-mau/grammar-15-mau-08",
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q004"
+      ]
+    },
+    "grammar-day-4-q-34": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sai dạng nối của すぎる"
+        },
+        "2": {
+          "meaning_vi": "quá… nên"
+        },
+        "3": {
+          "meaning_vi": "sai dạng nối của tính từ 難しい"
+        },
+        "4": {
+          "meaning_vi": "có vẻ"
+        }
+      },
+      "source_refs": [
+        "quiz-summary/gan-nghia-hq-p1/ganhq-p1-q072"
+      ]
+    },
+    "grammar-day-4-q-01": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "nếu đã uống"
+        },
+        "2": {
+          "meaning_vi": "vì uống"
+        },
+        "3": {
+          "meaning_vi": "dù uống"
+        },
+        "4": {
+          "meaning_vi": "mặc dù uống"
+        }
+      }
+    },
+    "grammar-day-4-q-03": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "đã nhận giúp đỡ (khiêm nhường)"
+        },
+        "2": {
+          "meaning_vi": "đã làm cho người trên (khiêm nhường)"
+        },
+        "3": {
+          "meaning_vi": "đã nhận giúp đỡ"
+        },
+        "4": {
+          "meaning_vi": "đã làm giúp tôi (kính ngữ)"
+        }
+      }
+    },
+    "grammar-day-4-q-04": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "để sẵn"
+        },
+        "2": {
+          "meaning_vi": "lỡ; mất rồi"
+        },
+        "3": {
+          "meaning_vi": "thử"
+        },
+        "4": {
+          "meaning_vi": "đã được làm sẵn"
+        }
+      }
+    },
+    "grammar-day-4-q-05": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "nghe nói sẽ rơi"
+        },
+        "2": {
+          "meaning_vi": "nghe nói đã rơi"
+        },
+        "3": {
+          "meaning_vi": "không có vẻ sắp rơi"
+        },
+        "4": {
+          "meaning_vi": "có vẻ sắp rơi"
+        }
+      }
+    },
+    "grammar-day-4-q-06": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "bị lo lắng"
+        },
+        "2": {
+          "meaning_vi": "bị bắt làm lo lắng"
+        },
+        "3": {
+          "meaning_vi": "nhận sự lo lắng giúp"
+        },
+        "4": {
+          "meaning_vi": "làm cho lo lắng"
+        }
+      }
+    },
+    "grammar-day-4-q-07": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "chỉ; ngoài ra không"
+        },
+        "2": {
+          "meaning_vi": "chậm nhất trước"
+        },
+        "3": {
+          "meaning_vi": "không chỉ"
+        },
+        "4": {
+          "meaning_vi": "chỉ cần"
+        }
+      }
+    },
+    "grammar-day-4-q-08": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "được làm sẵn"
+        },
+        "2": {
+          "meaning_vi": "làm giúp tôi"
+        },
+        "3": {
+          "meaning_vi": "thử"
+        },
+        "4": {
+          "meaning_vi": "làm sẵn"
+        }
+      }
+    },
+    "grammar-day-4-q-09": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "đã làm giúp tôi (kính ngữ)"
+        },
+        "2": {
+          "meaning_vi": "đã làm cho người trên"
+        },
+        "3": {
+          "meaning_vi": "đã làm giúp tôi"
+        },
+        "4": {
+          "meaning_vi": "đã được người trên làm giúp"
+        }
+      }
+    },
+    "grammar-day-4-q-10": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "dần đi; từ nay về sau"
+        },
+        "2": {
+          "meaning_vi": "dần đến hiện tại"
+        },
+        "3": {
+          "meaning_vi": "đã làm sẵn"
+        },
+        "4": {
+          "meaning_vi": "đã thử"
+        }
+      }
+    },
+    "grammar-day-4-q-13": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "nếu đã mua"
+        },
+        "2": {
+          "meaning_vi": "dù mua"
+        },
+        "3": {
+          "meaning_vi": "nếu định mua"
+        },
+        "4": {
+          "meaning_vi": "để mua; mặc dù mua"
+        }
+      }
+    },
+    "grammar-day-4-q-14": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "ăn; nhận (khiêm nhường)"
+        },
+        "2": {
+          "meaning_vi": "đi; đến (khiêm nhường)"
+        },
+        "3": {
+          "meaning_vi": "ăn; uống (kính ngữ)"
+        },
+        "4": {
+          "meaning_vi": "xem (khiêm nhường)"
+        }
+      }
+    },
+    "grammar-day-4-q-15": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "đã trở nên có thể"
+        },
+        "2": {
+          "meaning_vi": "đã cố gắng tạo thói quen"
+        },
+        "3": {
+          "meaning_vi": "đã quyết định"
+        },
+        "4": {
+          "meaning_vi": "vừa mới; toàn là"
+        }
+      }
+    },
+    "grammar-day-4-q-16": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "quyết định việc"
+        },
+        "2": {
+          "meaning_vi": "sao cho; để không"
+        },
+        "3": {
+          "meaning_vi": "nhằm mục đích"
+        },
+        "4": {
+          "meaning_vi": "có vẻ"
+        }
+      }
+    },
+    "grammar-day-4-q-17": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "với tư cách"
+        },
+        "2": {
+          "meaning_vi": "đối với; xét từ lập trường"
+        },
+        "3": {
+          "meaning_vi": "hướng tới; đối với"
+        },
+        "4": {
+          "meaning_vi": "về"
+        }
+      }
+    },
+    "grammar-day-4-q-21": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "biểu lộ cảm giác của người khác"
+        },
+        "2": {
+          "meaning_vi": "có vẻ"
+        },
+        "3": {
+          "meaning_vi": "vì; vừa… vừa"
+        },
+        "4": {
+          "meaning_vi": "muốn"
+        }
+      }
+    },
+    "grammar-day-4-q-22": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "tại (trang trọng)"
+        },
+        "2": {
+          "meaning_vi": "đối với; xét từ lập trường"
+        },
+        "3": {
+          "meaning_vi": "bởi (tác nhân)"
+        },
+        "4": {
+          "meaning_vi": "hướng tới; đối với"
+        }
+      }
+    },
+    "grammar-day-4-q-23": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "có vẻ"
+        },
+        "2": {
+          "meaning_vi": "giống như và"
+        },
+        "3": {
+          "meaning_vi": "giống như"
+        },
+        "4": {
+          "meaning_vi": "chỉ vì (hậu quả xấu)"
+        }
+      }
+    },
+    "grammar-day-4-q-24": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "cùng với sự thay đổi"
+        },
+        "2": {
+          "meaning_vi": "đối với"
+        },
+        "3": {
+          "meaning_vi": "so với"
+        },
+        "4": {
+          "meaning_vi": "bởi; tùy theo"
+        }
+      }
+    },
+    "grammar-day-4-q-25": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "đã dần trở nên"
+        },
+        "2": {
+          "meaning_vi": "đã quyết định"
+        },
+        "3": {
+          "meaning_vi": "đang đúng lúc"
+        },
+        "4": {
+          "meaning_vi": "nghe nói"
+        }
+      }
+    },
+    "grammar-day-4-q-26": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "phải làm (lược phần sau)"
+        },
+        "2": {
+          "meaning_vi": "dù không làm"
+        },
+        "3": {
+          "meaning_vi": "không làm mà"
+        },
+        "4": {
+          "meaning_vi": "vì không làm"
+        }
+      }
+    },
+    "grammar-day-4-q-27": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "cái gọi là; lý do là"
+        },
+        "2": {
+          "meaning_vi": "cố gắng tạo thói quen"
+        },
+        "3": {
+          "meaning_vi": "quyết định"
+        },
+        "4": {
+          "meaning_vi": "nghe nói; được biết rằng"
+        }
+      }
+    },
+    "grammar-day-4-q-28": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "sai dạng; する dùng せずに"
+        },
+        "2": {
+          "meaning_vi": "giữ nguyên sau khi làm"
+        },
+        "3": {
+          "meaning_vi": "sau khi làm"
+        },
+        "4": {
+          "meaning_vi": "không làm mà"
+        }
+      }
+    },
+    "grammar-day-4-q-29": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "vừa mới"
+        },
+        "2": {
+          "meaning_vi": "đúng lúc"
+        },
+        "3": {
+          "meaning_vi": "trong lúc"
+        },
+        "4": {
+          "meaning_vi": "đến mức"
+        }
+      }
+    },
+    "grammar-day-4-q-30": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "đúng lúc"
+        },
+        "2": {
+          "meaning_vi": "toàn là; ngày càng"
+        },
+        "3": {
+          "meaning_vi": "nghe nói"
+        },
+        "4": {
+          "meaning_vi": "thỉnh thoảng có"
+        }
+      }
+    },
+    "grammar-day-4-q-32": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "trong lúc"
+        },
+        "2": {
+          "meaning_vi": "chỉ vì (kết quả xấu)"
+        },
+        "3": {
+          "meaning_vi": "để; nhằm"
+        },
+        "4": {
+          "meaning_vi": "quyết định việc"
+        }
+      }
+    },
+    "grammar-day-4-q-33": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "cứ tưởng; ý định"
+        },
+        "2": {
+          "meaning_vi": "vì; mục đích"
+        },
+        "3": {
+          "meaning_vi": "đến mức"
+        },
+        "4": {
+          "meaning_vi": "giữ nguyên"
+        }
+      }
+    },
+    "grammar-day-4-q-35": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "có ý định"
+        },
+        "2": {
+          "meaning_vi": "quyết định"
+        },
+        "3": {
+          "meaning_vi": "vừa mới; toàn là"
+        },
+        "4": {
+          "meaning_vi": "chắc hẳn theo căn cứ"
+        }
+      }
+    },
+    "grammar-day-4-q-36": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "so với"
+        },
+        "2": {
+          "meaning_vi": "càng… càng; cùng với"
+        },
+        "3": {
+          "meaning_vi": "tại"
+        },
+        "4": {
+          "meaning_vi": "theo (nguồn tin)"
+        }
+      }
+    },
+    "grammar-day-4-q-37": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "xin nhận việc ai đó về"
+        },
+        "2": {
+          "meaning_vi": "xin phép được về"
+        },
+        "3": {
+          "meaning_vi": "cho người khác về"
+        },
+        "4": {
+          "meaning_vi": "bị bắt về"
+        }
+      }
+    },
+    "grammar-day-4-q-38": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "để; nhằm"
+        },
+        "2": {
+          "meaning_vi": "sao cho có thể"
+        },
+        "3": {
+          "meaning_vi": "chỉ vì (kết quả xấu)"
+        },
+        "4": {
+          "meaning_vi": "quyết định việc"
+        }
+      }
+    },
+    "grammar-day-4-q-39": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "vì"
+        },
+        "2": {
+          "meaning_vi": "để"
+        },
+        "3": {
+          "meaning_vi": "mặc dù"
+        },
+        "4": {
+          "meaning_vi": "vì"
+        }
+      }
+    },
+    "grammar-day-4-q-41": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "dễ"
+        },
+        "2": {
+          "meaning_vi": "muốn"
+        },
+        "3": {
+          "meaning_vi": "quá mức"
+        },
+        "4": {
+          "meaning_vi": "khó"
+        }
+      }
+    },
+    "grammar-day-4-q-42": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "đã xem (kính ngữ)"
+        },
+        "2": {
+          "meaning_vi": "đã ăn (kính ngữ)"
+        },
+        "3": {
+          "meaning_vi": "đã xem (khiêm nhường)"
+        },
+        "4": {
+          "meaning_vi": "đã đi; đến; ở (kính ngữ)"
+        }
+      }
+    },
+    "grammar-day-4-q-43": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "sai: danh từ trước かもしれない không thêm だ"
+        },
+        "2": {
+          "meaning_vi": "có lẽ"
+        },
+        "3": {
+          "meaning_vi": "sai: không thêm な"
+        },
+        "4": {
+          "meaning_vi": "sai: không thêm の ở đây"
+        }
+      }
+    },
+    "grammar-day-4-q-44": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "thỉnh thoảng có"
+        },
+        "2": {
+          "meaning_vi": "quyết định duy trì thói quen"
+        },
+        "3": {
+          "meaning_vi": "đang đúng lúc"
+        },
+        "4": {
+          "meaning_vi": "chỉ toàn làm"
+        }
+      }
+    },
+    "grammar-day-4-q-46": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "bị bắt hát"
+        },
+        "2": {
+          "meaning_vi": "ai đó hát giúp tôi"
+        },
+        "3": {
+          "meaning_vi": "ai đó cho phép tôi hát"
+        },
+        "4": {
+          "meaning_vi": "đã hát trước"
+        }
+      }
+    },
+    "grammar-day-4-q-47": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "bổ nghĩa danh từ: tại"
+        },
+        "2": {
+          "meaning_vi": "tại (trang trọng)"
+        },
+        "3": {
+          "meaning_vi": "bởi; tùy theo"
+        },
+        "4": {
+          "meaning_vi": "đối với"
+        }
+      }
+    },
+    "grammar-day-4-q-48": {
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "choices": {
+        "1": {
+          "meaning_vi": "hướng tới; đối với"
+        },
+        "2": {
+          "meaning_vi": "xét từ lập trường"
+        },
+        "3": {
+          "meaning_vi": "bởi; tùy theo"
+        },
+        "4": {
+          "meaning_vi": "tại"
+        }
+      }
+    }
+  }
+}

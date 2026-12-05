@@ -1,0 +1,1817 @@
+{
+  "schema_version": 1,
+  "set_id": "kanji-quiz-192",
+  "base_sha256": "b0377f76ff6fa7a262b74dce555ecf02af810de6dbabbd658885dac1098b01c7",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "kanji192-d21-q01": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q01"
+      ],
+      "study_note_vi": "Từ đích 「行事」: sự kiện. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Vùng này có nhiều sự kiện độc đáo."
+    },
+    "kanji192-d21-q02": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q02"
+      ],
+      "study_note_vi": "Từ đích 「首都」: thủ đô. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Thủ đô của Mỹ là Washington."
+    },
+    "kanji192-d21-q03": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q03"
+      ],
+      "study_note_vi": "Từ đích 「知人」: người quen. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi ngạc nhiên khi thấy một người quen xuất hiện trên tivi."
+    },
+    "kanji192-d21-q04": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q04"
+      ],
+      "study_note_vi": "Từ đích 「一生」: cuộc đời. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi sẽ suốt đời không quên lòng tốt của mọi người."
+    },
+    "kanji192-d21-q05": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q05"
+      ],
+      "study_note_vi": "Từ đích 「無事」: bình an vô sự. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Con chó mất tích hai ngày trước đã trở về bình an."
+    },
+    "kanji192-d21-q06": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q06"
+      ],
+      "study_note_vi": "Từ đích 「夜中」: giữa đêm. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Do công việc, tôi thường về nhà vào giữa đêm."
+    },
+    "kanji192-d21-q07": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q07"
+      ],
+      "study_note_vi": "Từ đích 「通じ」: thông hiểu. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Ở Nhật, tiếng Anh không được hiểu rộng rãi lắm."
+    },
+    "kanji192-d21-q08": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q08"
+      ],
+      "study_note_vi": "Từ đích 「流行」: thịnh hành. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Hiện nay, thứ này đang thịnh hành trong giới trẻ."
+    },
+    "kanji192-d21-q09": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q09"
+      ],
+      "study_note_vi": "Từ đích 「絵画」: hội họa. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Chị gái tôi đang học hội họa ở đại học."
+    },
+    "kanji192-d21-q10": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q10"
+      ],
+      "study_note_vi": "Từ đích 「作業」: thao tác công việc. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Làm thêm một chút nữa rồi chúng ta nghỉ một lát nhé."
+    },
+    "kanji192-d21-q11": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q11"
+      ],
+      "study_note_vi": "Từ đích 「親しく」: thân thiết. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi vẫn luôn giữ quan hệ thân thiết với những người hàng xóm."
+    },
+    "kanji192-d21-q12": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q12"
+      ],
+      "study_note_vi": "Từ đích 「物事」: sự vật sự việc. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Mọi việc trong xã hội đều có quy tắc."
+    },
+    "kanji192-d21-q13": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q13"
+      ],
+      "study_note_vi": "Từ đích 「秘書」: thư ký. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Chị gái tôi làm thư ký cho giám đốc một công ty thương mại."
+    },
+    "kanji192-d21-q14": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q14"
+      ],
+      "study_note_vi": "Từ đích 「航空」: hàng không. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi đã quyết định vào làm tại một hãng hàng không sau khi tốt nghiệp đại học."
+    },
+    "kanji192-d21-q15": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q15"
+      ],
+      "study_note_vi": "Từ đích 「長所」: sở trường. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Trong buổi phỏng vấn, tôi được yêu cầu kể năm ưu điểm của bản thân."
+    },
+    "kanji192-d21-q16": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q16"
+      ],
+      "study_note_vi": "Từ đích 「左右」: trái phải. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Khi sang đường, hãy nhìn kỹ bên trái và bên phải."
+    },
+    "kanji192-d21-q18": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q18"
+      ],
+      "study_note_vi": "Từ đích 「予算」: ngân sách dự toán. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi muốn mua một chiếc áo khoác mùa đông với ngân sách 30.000 yên."
+    },
+    "kanji192-d21-q19": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q19"
+      ],
+      "study_note_vi": "Từ đích 「協力」: hợp tác. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Điều quan trọng là mọi người cùng hợp tác."
+    },
+    "kanji192-d21-q20": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q20"
+      ],
+      "study_note_vi": "Từ đích 「続く」: tiếp tục. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Nghe nói trời sẽ mưa liên tục suốt tuần này."
+    },
+    "kanji192-d21-q22": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q22"
+      ],
+      "study_note_vi": "Từ đích 「疑問」: nghi ngờ. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi chưa chắc cách này có phải tốt nhất hay không, nhưng cứ thử xem."
+    },
+    "kanji192-d21-q23": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q23"
+      ],
+      "study_note_vi": "Từ đích 「寝不足」: thiếu ngủ. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Gần đây tôi bận việc nên bị thiếu ngủ."
+    },
+    "kanji192-d21-q24": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q24"
+      ],
+      "study_note_vi": "Từ đích 「出張」: công tác. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tuần sau tôi sẽ đi công tác ở Singapore."
+    },
+    "kanji192-d21-q25": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q25"
+      ],
+      "study_note_vi": "Từ đích 「読書」: đọc sách. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi thích đọc sách từ khi còn học tiểu học."
+    },
+    "kanji192-d21-q26": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q26"
+      ],
+      "study_note_vi": "Từ đích 「珍しい」: hiếm có. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Hiếm khi thấy anh ấy uể oải đến như vậy."
+    },
+    "kanji192-d21-q27": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q27"
+      ],
+      "study_note_vi": "Từ đích 「無料」: miễn phí. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Cuốn ca-ta-lô này miễn phí."
+    },
+    "kanji192-d21-q28": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q28"
+      ],
+      "study_note_vi": "Từ đích 「人形」: búp bê. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Đây là con búp bê tôi mua ở Pháp."
+    },
+    "kanji192-d21-q29": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q29"
+      ],
+      "study_note_vi": "Từ đích 「応募」: đăng ký ứng tuyển. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi thử đăng ký tham gia cuộc thi áo tắm xem sao."
+    },
+    "kanji192-d21-q30": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q30"
+      ],
+      "study_note_vi": "Từ đích 「苦手」: yếu kém. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi không giỏi chơi thể thao nhưng rất thích xem."
+    },
+    "kanji192-d21-q31": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q31"
+      ],
+      "study_note_vi": "Từ đích 「訪ねた」: đến thăm. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi đã đến thăm một người bạn ở Kyoto trong kỳ nghỉ Tuần lễ Vàng."
+    },
+    "kanji192-d21-q32": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q32"
+      ],
+      "study_note_vi": "Từ đích 「順番」: lượt, thứ tự. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Sắp đến lượt tôi phát biểu rồi."
+    },
+    "kanji192-d22-q01": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q01"
+      ],
+      "study_note_vi": "Từ đích 「兆」: nghìn tỷ. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Nợ của đất nước lại tăng thêm nhiều nghìn tỷ yên."
+    },
+    "kanji192-d22-q02": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q02"
+      ],
+      "study_note_vi": "Từ đích 「言語」: ngôn ngữ. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi đang nghiên cứu các ngôn ngữ trên thế giới ở bậc cao học."
+    },
+    "kanji192-d22-q03": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q03"
+      ],
+      "study_note_vi": "Từ đích 「冷めて」: nguội. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Cà phê này vẫn ngon ngay cả khi đã nguội."
+    },
+    "kanji192-d22-q04": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q04"
+      ],
+      "study_note_vi": "Từ đích 「地球」: trái đất. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Trên Trái Đất có nhiều loài sinh vật khác nhau."
+    },
+    "kanji192-d22-q05": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q05"
+      ],
+      "study_note_vi": "Từ đích 「渡る」: băng qua. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Ngay sau khi băng qua chỗ đèn giao thông này là có ngân hàng."
+    },
+    "kanji192-d22-q06": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q06"
+      ],
+      "study_note_vi": "Từ đích 「首相」: thủ tướng. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Cuối cùng cũng đã chọn được thủ tướng mới."
+    },
+    "kanji192-d22-q10": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q10"
+      ],
+      "study_note_vi": "Từ đích 「通って」: đi lại (học, làm…). Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi thường xuyên đến câu lạc bộ thể thao để giữ sức khỏe."
+    },
+    "kanji192-d22-q11": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q11"
+      ],
+      "study_note_vi": "Từ đích 「全く」: hoàn toàn. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi hoàn toàn không hiểu câu này muốn nói điều gì."
+    },
+    "kanji192-d22-q12": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q12"
+      ],
+      "study_note_vi": "Từ đích 「日課」: thói quen hàng ngày. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Chạy bộ 30 phút mỗi ngày là thói quen hằng ngày của tôi."
+    },
+    "kanji192-d22-q13": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q13"
+      ],
+      "study_note_vi": "Từ đích 「守ら」: tuân thủ, bảo vệ. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Chúng ta phải tuân thủ các quy tắc xã hội."
+    },
+    "kanji192-d22-q14": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q14"
+      ],
+      "study_note_vi": "Từ đích 「深」: sâu. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Con sông này có vẻ khá sâu."
+    },
+    "kanji192-d22-q17": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q17"
+      ],
+      "study_note_vi": "Từ đích 「空っぽ」: trống rỗng. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi mở chiếc hộp trên bàn ra nhưng bên trong trống rỗng."
+    },
+    "kanji192-d22-q20": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q20"
+      ],
+      "study_note_vi": "Từ đích 「上着」: áo khoác. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Trời hơi lạnh nên hãy mặc thêm áo khoác rồi ra ngoài."
+    },
+    "kanji192-d22-q22": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q22"
+      ],
+      "study_note_vi": "Từ đích 「温めた」: làm ấm. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Đồ uống này sẽ ngon hơn nếu hâm nóng."
+    },
+    "kanji192-d22-q23": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q23"
+      ],
+      "study_note_vi": "Từ đích 「深夜」: đêm khuya. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Về khuya, bên ngoài căn hộ lại có tiếng động lạ."
+    },
+    "kanji192-d22-q24": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q24"
+      ],
+      "study_note_vi": "Từ đích 「頭痛」: đau đầu. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Thỉnh thoảng tôi bị đau đầu dữ dội."
+    },
+    "kanji192-d22-q25": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q25"
+      ],
+      "study_note_vi": "Từ đích 「先日」: ngày hôm trước. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Xin chân thành cảm ơn về sự giúp đỡ hôm trước."
+    },
+    "kanji192-d22-q26": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q26"
+      ],
+      "study_note_vi": "Từ đích 「改めて」: thêm 1 lần nữa. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Bây giờ không tiện nên tôi sẽ gọi lại vào dịp khác."
+    },
+    "kanji192-d22-q27": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q27"
+      ],
+      "study_note_vi": "Từ đích 「祝日」: ngày nghỉ. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Ở Nhật có nhiều kỳ nghỉ ba ngày liên tiếp do ngày lễ được bố trí vào thứ Hai."
+    },
+    "kanji192-d22-q28": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q28"
+      ],
+      "study_note_vi": "Từ đích 「梅雨」: mùa mưa. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tokyo sắp bước vào mùa mưa."
+    },
+    "kanji192-d22-q29": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q29"
+      ],
+      "study_note_vi": "Từ đích 「本物」: đồ thật. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Chiếc túi hàng hiệu cao cấp này là hàng thật."
+    },
+    "kanji192-d22-q30": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q30"
+      ],
+      "study_note_vi": "Từ đích 「分野」: lĩnh vực. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Nếu là vấn đề thuộc lĩnh vực này thì anh Tanaka biết rất rõ."
+    },
+    "kanji192-d22-q31": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q31"
+      ],
+      "study_note_vi": "Từ đích 「昼食」: bữa trưa. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Bữa trưa của tôi lúc nào cũng là cơm hộp mua ở cửa hàng tiện lợi."
+    },
+    "kanji192-d22-q32": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q32"
+      ],
+      "study_note_vi": "Từ đích 「辛い」: cay. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi rất thích đồ ăn cay."
+    },
+    "kanji192-d23-q01": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q01"
+      ],
+      "study_note_vi": "Từ đích 「夫婦」: vợ chồng. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Hai người ấy là một cặp vợ chồng rất đáng mến."
+    },
+    "kanji192-d23-q02": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q02"
+      ],
+      "study_note_vi": "Từ đích 「伝言」: lời nhắn. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi đã ghi lại lời nhắn gửi cho trưởng phòng."
+    },
+    "kanji192-d23-q03": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q03"
+      ],
+      "study_note_vi": "Từ đích 「毛布」: chăn. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Trời bắt đầu lạnh nên tôi đã mua chăn."
+    },
+    "kanji192-d23-q07": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q07"
+      ],
+      "study_note_vi": "Từ đích 「船便」: đường biển. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Món này không cần gấp nên gửi bằng đường biển cũng được."
+    },
+    "kanji192-d23-q08": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q08"
+      ],
+      "study_note_vi": "Từ đích 「骨折」: gãy xương. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi bị gãy chân nên đã nhập viện."
+    },
+    "kanji192-d23-q09": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q09"
+      ],
+      "study_note_vi": "Từ đích 「乗客」: hành khách. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Hành khách đã bị thương do sự cố tàu điện."
+    },
+    "kanji192-d23-q10": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q10"
+      ],
+      "study_note_vi": "Từ đích 「口紅」: son môi. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Trên chiếc áo sơ mi trắng có dính vết son đỏ chót."
+    },
+    "kanji192-d23-q13": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q13"
+      ],
+      "study_note_vi": "Từ đích 「汚して」: làm bẩn. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi lỡ làm bẩn cuốn sách quý vì cà phê."
+    },
+    "kanji192-d23-q17": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q17"
+      ],
+      "study_note_vi": "Từ đích 「相談」: thảo luận. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Nếu gặp điều gì khó khăn, bạn cứ trao đổi với tôi bất cứ lúc nào."
+    },
+    "kanji192-d23-q18": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q18"
+      ],
+      "study_note_vi": "Từ đích 「凍る」: đóng đá, đông lạnh. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Ở khu vực này, đôi khi nước cũng đóng băng."
+    },
+    "kanji192-d23-q19": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q19"
+      ],
+      "study_note_vi": "Từ đích 「薄い」: nhạt, mỏng. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi cảm thấy trà đen này hơi nhạt."
+    },
+    "kanji192-d23-q20": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q20"
+      ],
+      "study_note_vi": "Từ đích 「遅れ」: chậm, muộn. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Ngày mai nhất định đừng đến muộn."
+    },
+    "kanji192-d23-q21": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q21"
+      ],
+      "study_note_vi": "Từ đích 「服装」: quần áo. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Nên mặc trang phục như thế nào để dự đám cưới?"
+    },
+    "kanji192-d23-q23": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q23"
+      ],
+      "study_note_vi": "Từ đích 「忙しい」: bận. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Kể từ khi vào công ty hiện nay, ngày nào tôi cũng bận rộn."
+    },
+    "kanji192-d23-q24": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q24"
+      ],
+      "study_note_vi": "Từ đích 「居酒屋」: quán nhậu. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Tôi thường uống rượu ở quán nhậu gần đây."
+    },
+    "kanji192-d23-q25": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q25"
+      ],
+      "study_note_vi": "Từ đích 「募集」: tuyển dụng. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Cửa hàng trước ga đang tuyển người làm thêm."
+    },
+    "kanji192-d23-q26": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q26"
+      ],
+      "study_note_vi": "Từ đích 「周辺」: vùng lân cận. Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Xung quanh tòa chung cư này có nhiều công viên."
+    },
+    "kanji192-d23-q27": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q27"
+      ],
+      "study_note_vi": "Từ đích 「熱い」: nóng (cảm giác). Bộ này chưa có key nguồn để kết luận phương án đúng/sai.",
+      "stem_gloss_vi": "Vào ngày lạnh, súp nóng ăn rất ngon."
+    },
+    "kanji192-d24-q03": {
+      "choices": {
+        "2": {
+          "meaning_vi": "gặp khó"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-103",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Vì đã đến ga nên tôi tiện ghé hiệu sách gần đó."
+    },
+    "kanji192-d24-q04": {
+      "choices": {
+        "2": {
+          "meaning_vi": "hoãn lại"
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p1/ganhq-p1-q020",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nếu trời mưa thì sẽ hoãn đại hội ngày mai."
+    },
+    "kanji192-d24-q05": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Tham quan"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-486",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Suối nước nóng này cũng có nhiều khách tham quan từ nước ngoài."
+    },
+    "kanji192-d24-q06": {
+      "choices": {
+        "1": {
+          "meaning_vi": "So sánh"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-185",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "So sánh hai cái này thì cái này tốt hơn."
+    },
+    "kanji192-d24-q08": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sai dạng · → 達する: đạt"
+        },
+        "4": {
+          "meaning_vi": "đến nơi, với tới"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-057",
+        "jido-tado/jido-tado-が届く",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chiều nay hàng từ cửa hàng bách hóa sẽ được giao tới."
+    },
+    "kanji192-d24-q09": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Tắm, dội lên người"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-193",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Về đến nhà là tôi đi tắm vòi sen ngay."
+    },
+    "kanji192-d24-q11": {
+      "choices": {
+        "3": {
+          "meaning_vi": "nỗi lo, phiền muộn"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0705",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Không có ai là hoàn toàn không có điều phiền muộn."
+    },
+    "kanji192-d24-q15": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Thành tích"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-387",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Kết quả học tập của tôi đã tốt hơn học kỳ trước."
+    },
+    "kanji192-d24-q17": {
+      "choices": {
+        "4": {
+          "meaning_vi": "quá khứ"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0003",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cứ mãi nghĩ về chuyện quá khứ cũng chẳng có ý nghĩa gì."
+    },
+    "kanji192-d24-q18": {
+      "choices": {
+        "1": {
+          "meaning_vi": "~ lần"
+        },
+        "3": {
+          "meaning_vi": "vun trồng, bồi dưỡng"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0354",
+        "kanji-day-1-quiz/kanji-day-1-q-112",
+        "linguistic_translation"
+      ],
+      "review_note_vi": "Cần đối chiếu nguồn: cụm 「こばい」 có vẻ bị lỗi OCR nên chưa xác định được số lần tăng; không tự đổi thành một con số.",
+      "stem_gloss_vi": "Giá rau đã tăng gấp … lần so với tháng trước."
+    },
+    "kanji192-d24-q22": {
+      "choices": {
+        "3": {
+          "meaning_vi": "cuối tháng"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0015",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bạn cho tôi vay 10.000 yên được không? Cuối tháng tôi sẽ trả."
+    },
+    "kanji192-d24-q23": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phức tạp"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q018",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bộ phim này quá phức tạp nên tôi không hiểu được."
+    },
+    "kanji192-d24-q24": {
+      "choices": {
+        "2": {
+          "meaning_vi": "tiền thuê nhà"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q030",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã trả tiền thuê nhà tháng tới tại ngân hàng."
+    },
+    "kanji192-d24-q25": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lượng nhiều"
+        },
+        "3": {
+          "meaning_vi": "Số lượng lớn"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-213",
+        "kanji-day-1-list/kanji-day-1-list-137",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nghe nói uống nước tốt cho sức khỏe nên ngày nào chị tôi cũng uống rất nhiều nước."
+    },
+    "kanji192-d24-q27": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Cháy"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-445",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Có lẽ có thể bỏ thứ này vào nhóm rác đốt được."
+    },
+    "kanji192-d24-q28": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đắng"
+        },
+        "2": {
+          "meaning_vi": "cay"
+        },
+        "3": {
+          "meaning_vi": "chán / không thích"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0102",
+        "speed-master-n3/speed-0090",
+        "gan-nghia-hq-p2/ganhq-p2-q051",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Trẻ em thường không ăn nhiều loại rau có vị đắng."
+    },
+    "kanji192-d24-q29": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sai chữ · 困 là khó khăn"
+        },
+        "2": {
+          "meaning_vi": "sai chữ · 元 là gốc nhưng chữ chuẩn là 原"
+        },
+        "3": {
+          "meaning_vi": "Nguyên nhân"
+        },
+        "4": {
+          "meaning_vi": "sai chữ · nguồn gốc + khó khăn"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-080",
+        "vocab-day-2/vocab-day-2-016",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chưa rõ nguyên nhân của căn bệnh này."
+    },
+    "kanji192-d24-q30": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Đi bộ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-381",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Từ nhà tôi đến ga đi bộ mất khoảng năm, sáu phút."
+    },
+    "kanji192-d24-q31": {
+      "choices": {
+        "2": {
+          "meaning_vi": "bánh kẹo"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-055",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đói rồi nên ăn chút bánh kẹo hay gì đó thôi."
+    },
+    "kanji192-d25-q01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giao hàng"
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p1/ganhq-p1-q041",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Vì hành lý nặng nên tôi đã nhờ giao đến nhà."
+    },
+    "kanji192-d25-q02": {
+      "choices": {
+        "4": {
+          "meaning_vi": "bán hàng, kinh doanh"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0829",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Anh trai tôi làm công việc kinh doanh tại một hãng thực phẩm."
+    },
+    "kanji192-d25-q03": {
+      "choices": {
+        "2": {
+          "meaning_vi": "đổi tiền"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q047",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Trước chuyến đi, tôi đã đổi yên sang đô la."
+    },
+    "kanji192-d25-q04": {
+      "choices": {
+        "2": {
+          "meaning_vi": "gói, bọc"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-020",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã nhờ gói cuốn sách để làm quà tặng."
+    },
+    "kanji192-d25-q05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mục tiêu"
+        },
+        "3": {
+          "meaning_vi": "mục đích"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q002",
+        "mondai3-vocab-p1/mondai3-p1-q07",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Mục tiêu cuộc đời nên đặt cao thì tốt hơn."
+    },
+    "kanji192-d25-q07": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Ném"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-159",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bóng mà vận động viên đó ném có tốc độ trên 150 km/h."
+    },
+    "kanji192-d25-q10": {
+      "choices": {
+        "2": {
+          "meaning_vi": "khứ hồi"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0203",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã mua vé khứ hồi đi Kyoto."
+    },
+    "kanji192-d25-q11": {
+      "choices": {
+        "4": {
+          "meaning_vi": "đặt hàng, yêu cầu"
+        }
+      },
+      "source_refs": [
+        "near-synonyms/nearsyn-p12-q27",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ở cửa hàng này, tôi luôn gọi cà phê đá."
+    },
+    "kanji192-d25-q12": {
+      "choices": {
+        "3": {
+          "meaning_vi": "cứu, giúp"
+        }
+      },
+      "source_refs": [
+        "jido-tado/jido-tado-を助ける",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Giúp đỡ người đang gặp khó khăn là điều đương nhiên."
+    },
+    "kanji192-d25-q14": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Đột nhiên (trang trọng)"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-029",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chiều tối, trời đột nhiên đổ mưa lớn."
+    },
+    "kanji192-d25-q16": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Nội dung"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-143",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cuốn tiểu thuyết này không có nhiều nội dung sâu sắc."
+    },
+    "kanji192-d25-q17": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Đối phương"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-218",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Người mà chị gái tôi sẽ kết hôn là thợ làm tóc."
+    },
+    "kanji192-d25-q20": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Tình trạng (sức khỏe, máy móc)"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-142",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Có vẻ hôm nay trưởng phòng vẫn không khỏe."
+    },
+    "kanji192-d25-q23": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Buồn ngủ"
+        },
+        "3": {
+          "meaning_vi": "Buồn ngủ"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-219",
+        "linguistic_translation"
+      ],
+      "review_note_vi": "Cần đối chiếu nguồn: cách ghép 「今朝は夜更かしした」 không tự nhiên về thời gian; bản dịch chỉ diễn đạt quan hệ nguyên nhân thức khuya → buồn ngủ, không sửa câu Nhật.",
+      "stem_gloss_vi": "Sáng nay tôi rất buồn ngủ vì đã thức khuya."
+    },
+    "kanji192-d25-q24": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Đến nơi"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-020",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chiếc máy bay này đến nơi vào buổi tối."
+    },
+    "kanji192-d25-q25": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Sở thích"
+        },
+        "3": {
+          "meaning_vi": "quan tâm, hứng thú"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-502",
+        "gan-nghia-hq-p2/ganhq-p2-q033",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Dường như anh ấy không quan tâm nhiều đến tiền bạc."
+    },
+    "kanji192-d25-q26": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tấm ván"
+        },
+        "2": {
+          "meaning_vi": "sàn nhà"
+        },
+        "3": {
+          "meaning_vi": "đáy"
+        },
+        "4": {
+          "meaning_vi": "Bậc, cấp"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0560",
+        "speed-master-n3/speed-0232",
+        "mondai3-vocab-p1/mondai3-p1-q44",
+        "vocab-day-2/vocab-day-2-424",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Khi định ăn bánh, tôi đã làm rơi bánh xuống sàn."
+    },
+    "kanji192-d25-q28": {
+      "choices": {
+        "2": {
+          "meaning_vi": "làm việc tại"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-081",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bố tôi làm việc tại một hãng thực phẩm."
+    },
+    "kanji192-d25-q29": {
+      "choices": {
+        "4": {
+          "meaning_vi": "Từ vựng"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-114",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi chưa từng thấy một từ như thế này."
+    },
+    "kanji192-d25-q30": {
+      "choices": {
+        "3": {
+          "meaning_vi": "liên lạc"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-068",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hãy liên lạc cho tôi biết bạn có tham dự hay không."
+    },
+    "kanji192-d26-q01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "khóc"
+        },
+        "2": {
+          "meaning_vi": "Mồ hôi"
+        },
+        "4": {
+          "meaning_vi": "nước mắt"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-045",
+        "vocab-day-2/vocab-day-2-232",
+        "speed-master-n3/speed-0713",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Mồ hôi đổ ra khi chơi thể thao thật sảng khoái."
+    },
+    "kanji192-d26-q04": {
+      "choices": {
+        "2": {
+          "meaning_vi": "con dâu"
+        },
+        "4": {
+          "meaning_vi": "con gái"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0039",
+        "speed-master-n3/speed-0035",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Anh Tanaka có một con trai và một con gái."
+    },
+    "kanji192-d26-q07": {
+      "choices": {
+        "1": {
+          "meaning_vi": "độc thân"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0057",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Anh trai tôi vẫn còn độc thân."
+    },
+    "kanji192-d26-q08": {
+      "choices": {
+        "2": {
+          "meaning_vi": "kết quả"
+        },
+        "3": {
+          "meaning_vi": "hiệu quả"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-051",
+        "mondai3-vocab-p1/mondai3-p1-q76",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sắp có kết quả bài kiểm tra rồi."
+    },
+    "kanji192-d26-q11": {
+      "choices": {
+        "2": {
+          "meaning_vi": "Lời hứa, cuộc hẹn"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-459",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Không được hứa điều mình không thể làm."
+    },
+    "kanji192-d26-q12": {
+      "choices": {
+        "4": {
+          "meaning_vi": "Nỗ lực"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-321",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Anh ấy đã nỗ lực và học tiếp lên cao học."
+    },
+    "kanji192-d26-q13": {
+      "choices": {
+        "1": {
+          "meaning_vi": "kín chỗ, hết chỗ"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0130",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cửa hàng này lúc nào cũng kín chỗ."
+    },
+    "kanji192-d26-q15": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Thu nhỏ"
+        },
+        "3": {
+          "meaning_vi": "Giảm thiểu"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-102",
+        "vocab-day-2/vocab-day-2-191",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Dân số thị trấn này đang giảm."
+    },
+    "kanji192-d26-q16": {
+      "choices": {
+        "4": {
+          "meaning_vi": "thất lễ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-148",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cách nói của anh ấy thật bất lịch sự."
+    },
+    "kanji192-d26-q17": {
+      "choices": {
+        "1": {
+          "meaning_vi": "Huấn luyện"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-251",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Con chó này đã được huấn luyện rất tốt."
+    },
+    "kanji192-d26-q18": {
+      "choices": {
+        "3": {
+          "meaning_vi": "nhanh"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-21",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Người ta nói báo săn là loài chạy nhanh nhất trong các loài động vật."
+    },
+    "kanji192-d26-q22": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tiền thuế"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0318",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nước tôi có mức thuế cao hơn Nhật Bản."
+    },
+    "kanji192-d26-q24": {
+      "choices": {
+        "3": {
+          "meaning_vi": "Tốt nghiệp"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-022",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sau khi tốt nghiệp trường tiếng Nhật, tôi định về nước."
+    },
+    "kanji192-d26-q25": {
+      "choices": {
+        "2": {
+          "meaning_vi": "hồi âm"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-051",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Xin lỗi vì tôi đã trả lời email muộn."
+    },
+    "kanji192-d26-q26": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giao thông"
+        },
+        "2": {
+          "meaning_vi": "Chung, phổ biến"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0929",
+        "vocab-day-2/vocab-day-2-060",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi và anh Tanaka quen nhau thông qua một sở thích chung."
+    },
+    "kanji192-d26-q27": {
+      "choices": {
+        "4": {
+          "meaning_vi": "Đậu"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-255",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nghe nói đậu rất tốt cho sức khỏe."
+    },
+    "kanji192-d26-q30": {
+      "choices": {
+        "4": {
+          "meaning_vi": "xe cứu thương"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0542",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Một cụ già bị ngã gục nên tôi đã gọi xe cứu thương."
+    },
+    "kanji192-d21-q17": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q17"
+      ],
+      "stem_gloss_vi": "Cuối cùng thì ngày mai cũng công bố kết quả trúng tuyển đại học."
+    },
+    "kanji192-d21-q21": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m1-q21"
+      ],
+      "stem_gloss_vi": "Ai cũng có lúc thất bại."
+    },
+    "kanji192-d22-q07": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q07"
+      ],
+      "stem_gloss_vi": "Tôi định đi du lịch nước ngoài vào kỳ nghỉ liền ngày tới."
+    },
+    "kanji192-d22-q08": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q08"
+      ],
+      "stem_gloss_vi": "Nếu không thích thì bạn nên nói rõ."
+    },
+    "kanji192-d22-q09": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q09"
+      ],
+      "stem_gloss_vi": "Mọi người cùng nghĩ xem phương pháp nào phù hợp nhé."
+    },
+    "kanji192-d22-q15": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q15"
+      ],
+      "stem_gloss_vi": "Tôi đã được chọn làm đại diện của trường tại giải bóng đá."
+    },
+    "kanji192-d22-q16": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q16"
+      ],
+      "stem_gloss_vi": "Tôi muốn bày tỏ tình cảm với người mình thích."
+    },
+    "kanji192-d22-q18": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q18"
+      ],
+      "stem_gloss_vi": "Bố tôi đã được cho phép xuất viện vào ngày mai."
+    },
+    "kanji192-d22-q19": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q19"
+      ],
+      "stem_gloss_vi": "Chủ nhật tuần sau nữa, bố mẹ tôi sẽ từ quê nhà sang chơi."
+    },
+    "kanji192-d22-q21": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m2-q21"
+      ],
+      "stem_gloss_vi": "Chúng tôi đã đến cơ quan hành chính thành phố và chính thức trở thành vợ chồng."
+    },
+    "kanji192-d23-q04": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q04"
+      ],
+      "stem_gloss_vi": "Anh chị em chúng tôi chia đều chiếc bánh lớn."
+    },
+    "kanji192-d23-q05": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q05"
+      ],
+      "stem_gloss_vi": "Tôi không hiểu phương ngữ của vùng đó."
+    },
+    "kanji192-d23-q06": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q06"
+      ],
+      "stem_gloss_vi": "Phong cảnh nhìn từ cửa sổ này thật tuyệt vời."
+    },
+    "kanji192-d23-q11": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q11"
+      ],
+      "stem_gloss_vi": "Cô ấy là một giáo viên rất tận tâm với việc giảng dạy."
+    },
+    "kanji192-d23-q12": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q12"
+      ],
+      "stem_gloss_vi": "Nhật Bản có nhiều chuyên gia về động đất."
+    },
+    "kanji192-d23-q14": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q14"
+      ],
+      "stem_gloss_vi": "Nếu đấu với đội đó thì kết quả thắng thua đã rõ rồi."
+    },
+    "kanji192-d23-q15": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q15"
+      ],
+      "stem_gloss_vi": "Chủ nhật tới là ngày bầu cử thị trưởng."
+    },
+    "kanji192-d23-q16": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q16"
+      ],
+      "stem_gloss_vi": "Anh trai tôi làm bác sĩ ngoại khoa."
+    },
+    "kanji192-d23-q22": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q22"
+      ],
+      "stem_gloss_vi": "Em trai tôi đang học chuyên ngành sinh vật học ở đại học."
+    },
+    "kanji192-d23-q28": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q28"
+      ],
+      "stem_gloss_vi": "Ngày mai có phỏng vấn nên từ bây giờ tôi đã hồi hộp rồi."
+    },
+    "kanji192-d23-q29": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q29"
+      ],
+      "stem_gloss_vi": "Hãy chủ động phòng bệnh cúm trước khi mùa đông đến."
+    },
+    "kanji192-d23-q30": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q30"
+      ],
+      "stem_gloss_vi": "Tôi không giỏi tiếng Anh."
+    },
+    "kanji192-d23-q31": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q31"
+      ],
+      "stem_gloss_vi": "Dường như giới trẻ không quan tâm nhiều đến chính trị."
+    },
+    "kanji192-d23-q32": {
+      "choices": {},
+      "source_refs": [
+        "quiz-summary/kanji-quiz/kanji96-m3-q32"
+      ],
+      "stem_gloss_vi": "Tôi rất khâm phục vốn kiến thức phong phú của cô ấy."
+    },
+    "kanji192-d24-q01": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bà tôi đã sống một cuộc đời thật sự hạnh phúc."
+    },
+    "kanji192-d24-q02": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi tham gia tình nguyện nhặt rác ở bờ biển."
+    },
+    "kanji192-d24-q07": {
+      "choices": {
+        "2": {
+          "meaning_vi": "danh tiếng"
+        },
+        "4": {
+          "meaning_vi": "đánh giá"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation",
+        "quiz-summary/mondai3-vocab-p2/mondai3-p2-q064"
+      ],
+      "stem_gloss_vi": "Chương trình mới này được đánh giá rất tốt."
+    },
+    "kanji192-d24-q10": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Thị trấn này có thiên nhiên phong phú."
+    },
+    "kanji192-d24-q12": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Không biết tại sao anh ấy lại giận dữ đến như vậy."
+    },
+    "kanji192-d24-q13": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Cô ấy là người lạnh lùng như băng."
+    },
+    "kanji192-d24-q14": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tỷ lệ đỗ kỳ thi này không cao."
+    },
+    "kanji192-d24-q16": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ngày nào tôi cũng đi cầu thang bộ lên tầng tám của tòa chung cư."
+    },
+    "kanji192-d24-q19": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã được mời dự đám cưới của đồng nghiệp."
+    },
+    "kanji192-d24-q20": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã mua quà mừng bạn sinh con."
+    },
+    "kanji192-d24-q21": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Khi đang đi một mình giữa đêm, tôi đã bị cảnh sát nghi ngờ."
+    },
+    "kanji192-d24-q26": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hôm nay là ngày rất thích hợp để giặt giũ."
+    },
+    "kanji192-d24-q32": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã đăng ký với đoàn thể tình nguyện của thị trấn."
+    },
+    "kanji192-d25-q06": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã nhận được một chiếc nhẫn vào ngày sinh nhật."
+    },
+    "kanji192-d25-q08": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Theo câu ví dụ, ở Nhật từ 20 tuổi trở lên mới được hút thuốc."
+    },
+    "kanji192-d25-q09": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hai người ấy là chị em gái và cùng làm người mẫu."
+    },
+    "kanji192-d25-q13": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đang mong đợi màn pháo hoa của lễ hội mùa hè."
+    },
+    "kanji192-d25-q15": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hôm qua tôi đau răng nên không ngủ được."
+    },
+    "kanji192-d25-q18": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã ra sân bay để tiễn bạn."
+    },
+    "kanji192-d25-q19": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Chỉ cần ký tên ở đây là hoàn tất thủ tục."
+    },
+    "kanji192-d25-q21": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Trước cửa hàng đó lúc nào cũng có người xếp hàng."
+    },
+    "kanji192-d25-q22": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Anh ấy là người tốt nhưng không giỏi bộc lộ suy nghĩ và tình cảm."
+    },
+    "kanji192-d25-q27": {
+      "choices": {
+        "3": {
+          "meaning_vi": "thói quen"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation",
+        "quiz-summary/gan-nghia-hq-p2/ganhq-p2-q033"
+      ],
+      "stem_gloss_vi": "Thói quen sinh hoạt khác nhau tùy từng nước."
+    },
+    "kanji192-d25-q31": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chạy trốn"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation",
+        "quiz-summary/mondai3-vocab-p1/mondai3-p1-q25"
+      ],
+      "stem_gloss_vi": "Có vẻ thủ phạm đã trốn đi ngay."
+    },
+    "kanji192-d25-q32": {
+      "choices": {
+        "2": {
+          "meaning_vi": "nguy hiểm"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation",
+        "quiz-summary/gan-nghia-hq-p1/ganhq-p1-q012"
+      ],
+      "stem_gloss_vi": "Đi bộ một mình trên con đường này vào ban đêm rất nguy hiểm."
+    },
+    "kanji192-d26-q02": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã gửi áo khoác cho nhân viên nhà hàng giữ hộ."
+    },
+    "kanji192-d26-q03": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã quên mất tên bộ phim mình từng thích."
+    },
+    "kanji192-d26-q05": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Vào mùa hè tôi thường mặc quần áo 100% cotton."
+    },
+    "kanji192-d26-q06": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Sau khi xong, hãy đặt lại vào đây nhé."
+    },
+    "kanji192-d26-q09": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tuần sau bắt đầu đi du lịch nên tôi muốn chữa khỏi cảm."
+    },
+    "kanji192-d26-q10": {
+      "choices": {
+        "4": {
+          "meaning_vi": "khác"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hãy bỏ hai thứ này vào hai túi riêng."
+    },
+    "kanji192-d26-q14": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Có vẻ ngày mai trời sẽ nhiều mây."
+    },
+    "kanji192-d26-q19": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ở công ty, ngày nào tôi cũng ngủ trưa khoảng 30 phút."
+    },
+    "kanji192-d26-q20": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Nhật Bản nhập khẩu nhiều thực phẩm."
+    },
+    "kanji192-d26-q21": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Mẹ tôi là con út trong bốn chị em gái."
+    },
+    "kanji192-d26-q23": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hãy hâm nóng súp này trước khi dùng."
+    },
+    "kanji192-d26-q28": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Xem bộ phim này là lần nào tôi cũng khóc."
+    },
+    "kanji192-d26-q29": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Một người bạn cùng lớp đang khoác tay người yêu đi dạo."
+    },
+    "kanji192-d26-q31": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lý tưởng"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation",
+        "quiz-summary/mondai3-vocab-p2/mondai3-p2-q059"
+      ],
+      "stem_gloss_vi": "Chính anh ấy là mẫu người lý tưởng của tôi."
+    },
+    "kanji192-d26-q32": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ở trường đại học của tôi có nhiều người ăn mặc cá tính."
+    }
+  }
+}

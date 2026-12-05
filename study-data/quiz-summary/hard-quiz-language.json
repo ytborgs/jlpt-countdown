@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "set_id": "hard-quiz",
+  "base_sha256": "5c0d3911570acf126dfef1e0a2b52877ed1b7fc88fa9399b1fe39665fc397249",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "hard-q-002": {
+      "choices": {
+        "B": {
+          "meaning_vi": "sai chữ · 方 là phương/hướng"
+        },
+        "C": {
+          "meaning_vi": "Pháp luật"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-042",
+        "kanji-day-1-list/kanji-day-1-list-043"
+      ],
+      "stem_gloss_vi": "Tôi đã học luật ở đại học."
+    },
+    "hard-q-003": {
+      "choices": {
+        "A": {
+          "meaning_vi": "Tham quan"
+        },
+        "B": {
+          "meaning_vi": "Quan sát"
+        },
+        "C": {
+          "meaning_vi": "sai chữ · nhầm 歓 với 観"
+        },
+        "D": {
+          "meaning_vi": "sai chữ · vui mừng + quan sát"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-043",
+        "vocab-day-2/vocab-day-2-486",
+        "vocab-day-2/vocab-day-2-032"
+      ],
+      "stem_gloss_vi": "Một ngày nào đó tôi muốn thong thả tham quan Kyoto."
+    },
+    "hard-q-004": {
+      "choices": {
+        "A": {
+          "meaning_vi": "cuộn, tập"
+        },
+        "B": {
+          "meaning_vi": "Vé, phiếu"
+        },
+        "C": {
+          "meaning_vi": "tuyển mộ"
+        },
+        "D": {
+          "meaning_vi": "bến cảng"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-044",
+        "kanji-day-1-list/kanji-day-1-list-104"
+      ],
+      "stem_gloss_vi": "Đến hôm đó, nhớ đừng quên vé này."
+    },
+    "hard-q-005": {
+      "choices": {
+        "A": {
+          "meaning_vi": "đọc nhiễu / sai của 「外科」"
+        },
+        "B": {
+          "meaning_vi": "cách đọc đúng của 「外科」"
+        },
+        "C": {
+          "meaning_vi": "âm đầu không có い"
+        },
+        "D": {
+          "meaning_vi": "外 không đọc が ở đây"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-215",
+        "kanji-quiz/kanji96-m3-q16"
+      ],
+      "stem_gloss_vi": "Anh Tanaka là bác sĩ ngoại khoa."
+    },
+    "hard-q-006": {
+      "choices": {
+        "A": {
+          "meaning_vi": "băng qua"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-183"
+      ],
+      "stem_gloss_vi": "Khi băng qua đường, hãy hết sức chú ý xe cộ."
+    },
+    "hard-q-007": {
+      "choices": {
+        "A": {
+          "meaning_vi": "sai cả hai âm"
+        },
+        "B": {
+          "meaning_vi": "図 đọc ず"
+        },
+        "C": {
+          "meaning_vi": "合 đọc あい"
+        },
+        "D": {
+          "meaning_vi": "hiệu lệnh, tín hiệu"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-050"
+      ],
+      "stem_gloss_vi": "Hãy bắt đầu khi tôi ra hiệu."
+    },
+    "hard-q-008": {
+      "choices": {
+        "A": {
+          "meaning_vi": "Ghi chép, kỷ lục"
+        },
+        "C": {
+          "meaning_vi": "sai chữ · nhầm 紀 với 記"
+        },
+        "B": {
+          "meaning_vi": "ghép chữ sai cho きろく; đúng là 記録"
+        },
+        "D": {
+          "meaning_vi": "ghép chữ sai cho きろく; đúng là 記録"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-052",
+        "vocab-day-2/vocab-day-2-491",
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hãy ghi lại cẩn thận những điều đã được quyết định trong cuộc họp."
+    },
+    "hard-q-009": {
+      "choices": {
+        "A": {
+          "meaning_vi": "vun trồng, bồi dưỡng"
+        },
+        "B": {
+          "meaning_vi": "~ lần"
+        },
+        "C": {
+          "meaning_vi": "tăng lên"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-154",
+        "kanji-day-1-quiz/kanji-day-1-q-112",
+        "speed-master-n3/speed-0354"
+      ],
+      "stem_gloss_vi": "Lượng gạo xuất khẩu đã tăng gấp đôi năm ngoái."
+    },
+    "hard-q-011": {
+      "choices": {
+        "A": {
+          "meaning_vi": "hồ"
+        },
+        "B": {
+          "meaning_vi": "bến cảng"
+        },
+        "C": {
+          "meaning_vi": "ao"
+        },
+        "D": {
+          "meaning_vi": "変 đọc へん"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-083",
+        "kanji-day-1-quiz/kanji-day-1-q-084"
+      ],
+      "stem_gloss_vi": "Một con chim trắng đang bay trên mặt hồ."
+    },
+    "hard-q-013": {
+      "choices": {
+        "A": {
+          "meaning_vi": "分 đọc ぶん"
+        },
+        "B": {
+          "meaning_vi": "部 đọc ぶ, âm ngắn"
+        },
+        "C": {
+          "meaning_vi": "phần, bộ phận"
+        },
+        "D": {
+          "meaning_vi": "dư う và sai 分"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-119"
+      ],
+      "stem_gloss_vi": "Hãy nhìn kỹ phần này."
+    },
+    "hard-q-014": {
+      "choices": {
+        "A": {
+          "meaning_vi": "sai dạng · → 病む: mắc bệnh"
+        },
+        "B": {
+          "meaning_vi": "sự mệt mỏi"
+        },
+        "C": {
+          "meaning_vi": "sai dạng · → 痛み: cơn đau"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-120"
+      ],
+      "stem_gloss_vi": "Sự mệt mỏi."
+    },
+    "hard-q-015": {
+      "choices": {
+        "A": {
+          "meaning_vi": "Rẽ phải"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-119"
+      ],
+      "stem_gloss_vi": "Ở giao lộ này không được rẽ phải."
+    },
+    "hard-q-016": {
+      "choices": {
+        "C": {
+          "meaning_vi": "huyết áp"
+        },
+        "D": {
+          "meaning_vi": "血 ở đây đọc けつ"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-180"
+      ],
+      "stem_gloss_vi": "Huyết áp cao hơn trước đấy."
+    },
+    "hard-q-017": {
+      "choices": {
+        "A": {
+          "meaning_vi": "Tạp chí tuần"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-072"
+      ],
+      "stem_gloss_vi": "Tôi nhờ anh Takahashi mua giúp tạp chí tuần."
+    },
+    "hard-q-018": {
+      "choices": {
+        "A": {
+          "meaning_vi": "dày"
+        },
+        "B": {
+          "meaning_vi": "Sâu"
+        },
+        "D": {
+          "meaning_vi": "Nông"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-130",
+        "speed-master-n3/speed-0366",
+        "kanji-day-1-list/kanji-day-1-list-195",
+        "kanji-day-1-list/kanji-day-1-list-045"
+      ],
+      "stem_gloss_vi": "Tôi muốn cái dày hơn một chút."
+    },
+    "hard-q-019": {
+      "choices": {
+        "A": {
+          "meaning_vi": "Câu chuyện"
+        },
+        "B": {
+          "meaning_vi": "sai chữ · 化 là biến đổi"
+        },
+        "C": {
+          "meaning_vi": "sai chữ · 記 là ghi chép"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-205",
+        "kanji-day-1-quiz/kanji-day-1-q-205"
+      ],
+      "stem_gloss_vi": "Câu chuyện này ai cũng biết."
+    },
+    "hard-q-020": {
+      "choices": {
+        "A": {
+          "meaning_vi": "rễ"
+        },
+        "B": {
+          "meaning_vi": "lá"
+        },
+        "C": {
+          "meaning_vi": "vỏ"
+        },
+        "D": {
+          "meaning_vi": "mầm"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-210"
+      ],
+      "stem_gloss_vi": "Nghe nói rễ cây đó cũng có thể dùng làm thuốc."
+    },
+    "hard-q-021": {
+      "choices": {
+        "A": {
+          "meaning_vi": "đồ đựng"
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p2/ganhq-p2-q032"
+      ],
+      "stem_gloss_vi": "Nhà máy này sản xuất các loại đồ chứa bằng nhựa."
+    },
+    "hard-q-022": {
+      "choices": {
+        "A": {
+          "meaning_vi": "sai cả hai âm"
+        },
+        "B": {
+          "meaning_vi": "図 đọc ず"
+        },
+        "C": {
+          "meaning_vi": "合 đọc あい"
+        },
+        "D": {
+          "meaning_vi": "hiệu lệnh, tín hiệu"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-050"
+      ],
+      "stem_gloss_vi": "Hãy bắt đầu khi tôi ra hiệu."
+    },
+    "hard-q-024": {
+      "choices": {
+        "A": {
+          "meaning_vi": "bị mắng lớn tiếng"
+        },
+        "B": {
+          "meaning_vi": "bị mắng nhỏ tiếng"
+        },
+        "C": {
+          "meaning_vi": "bị cười to"
+        },
+        "D": {
+          "meaning_vi": "bị cười nhỏ tiếng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-079"
+      ],
+      "stem_gloss_vi": "Tôi bị anh Takahashi quát."
+    },
+    "hard-q-025": {
+      "choices": {
+        "A": {
+          "meaning_vi": "một"
+        },
+        "B": {
+          "meaning_vi": "tất cả"
+        },
+        "C": {
+          "meaning_vi": "khó"
+        },
+        "D": {
+          "meaning_vi": "đơn giản"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-080",
+        "synonym-day-3-quiz/synonym-day-3-q-001",
+        "synonyms/synonym-q-28"
+      ],
+      "stem_gloss_vi": "Chị Nakajima trả lời mọi câu hỏi một cách lịch sự."
+    },
+    "hard-q-026": {
+      "choices": {
+        "A": {
+          "meaning_vi": "locker"
+        },
+        "B": {
+          "meaning_vi": "bucket"
+        },
+        "C": {
+          "meaning_vi": "brush"
+        },
+        "D": {
+          "meaning_vi": "towel"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-055"
+      ],
+      "stem_gloss_vi": "Tôi sẽ dọn dẹp nên hãy cho nước vào cái (　) này."
+    },
+    "hard-q-027": {
+      "choices": {
+        "A": {
+          "meaning_vi": "khô"
+        },
+        "B": {
+          "meaning_vi": "Thu nhỏ"
+        },
+        "C": {
+          "meaning_vi": "Giảm thiểu"
+        },
+        "D": {
+          "meaning_vi": "Sôi (nước)"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-129",
+        "mondai3-vocab-p1/mondai3-p1-q35",
+        "vocab-day-2/vocab-day-2-102",
+        "vocab-day-2/vocab-day-2-191",
+        "vocab-day-2/vocab-day-2-428"
+      ],
+      "stem_gloss_vi": "Nước này ít mưa nên không khí lúc nào cũng khô."
+    },
+    "hard-q-001": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Quá khứ."
+    },
+    "hard-q-010": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi đã kiểm tra nhóm máu ở bệnh viện."
+    },
+    "hard-q-012": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Tôi cầu mong gia đình hạnh phúc."
+    },
+    "hard-q-023": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Thu nhỏ."
+    },
+    "hard-q-028": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Ở nhà hàng: Khách gọi một suất ăn trưa. Nhân viên hỏi khách chọn suất A hay B. Khách chọn suất A."
+    },
+    "hard-q-029": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Bác sĩ dặn uống thuốc ba lần mỗi ngày trong ba ngày. Bệnh nhân hỏi dù không đau thì (　). Bác sĩ nhấn mạnh nhất định phải uống."
+    },
+    "hard-q-030": {
+      "choices": {},
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "stem_gloss_vi": "Hôm nay là sinh nhật lần thứ 80 của ông tôi. Tôi (　) người ông yêu quý luôn khỏe mạnh và sống lâu."
+    }
+  }
+}

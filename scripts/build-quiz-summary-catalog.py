@@ -133,6 +133,11 @@ def build():
         if sid in SHEETS:
             facts,skipped=sheet_facts(sid,qs);fp=f'study-data/quiz-summary/{sid}-facts.json';supplements[fp]=facts
             entry['facts_path']='./'+fp;entry['facts_count']=sum(len(rows) for rows in facts['items'].values());entry['facts_skipped']=skipped
+        language=ROOT/f'study-data/quiz-summary/{sid}-language.json'
+        if language.exists():
+            supplement=json.loads(language.read_text())
+            assert supplement['base_sha256']==entry['source_sha256'],f'{sid}: language supplement is stale'
+            if supplement.get('items'):entry['language_path']='./'+language.relative_to(ROOT).as_posix()
         sets.append(entry)
     reference_lists=[]
     for rel in ['study-data/katakana-n3-121.json']:
@@ -171,7 +176,7 @@ def prep_html(catalog):
         a=page.index(start);b=page.index(end,a)+len(end);page=page[:a]+block+page[b:]
     else:
         at=page.index('<section class="section"');page=page[:at]+block+'\n'+page[at:]
-    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=77-summary-quiz-2">'
+    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=77-summary-quiz-3">'
     if asset not in page:page=page.replace('</head>',asset+'</head>')
     return page
 

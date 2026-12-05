@@ -64,7 +64,8 @@
       "source_sha256": "a32e29bb5069bd093b6a298d0518d7a13f1f69b59f519e1348cbb92908c7e6e2",
       "answer_sources": [
         "visual_annotation"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/kanji-quiz-language.json"
     },
     {
       "id": "kanji-quiz-192",
@@ -78,7 +79,8 @@
       "source_sha256": "b0377f76ff6fa7a262b74dce555ecf02af810de6dbabbd658885dac1098b01c7",
       "answer_sources": [
         "none"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/kanji-quiz-192-language.json"
     },
     {
       "id": "chuyen-kanji-p1",
@@ -92,7 +94,8 @@
       "source_sha256": "94803a71a60e4c0d12508dc492f1edf445a522824554d8b5340f711990ef2dff",
       "answer_sources": [
         "source_printed"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/chuyen-kanji-p1-language.json"
     },
     {
       "id": "chuyen-kanji-p2",
@@ -106,7 +109,8 @@
       "source_sha256": "4d2acd281db8fc86bd0bb2aa4695f4f03d9a25e77300f387777173dfd0b29e44",
       "answer_sources": [
         "source_printed"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/chuyen-kanji-p2-language.json"
     },
     {
       "id": "vocab-day-2-quiz",
@@ -168,7 +172,8 @@
       "source_sha256": "8753e54532d3702be337ae4677a2a2b526a94f76f6ca0d9e949001d47fb18b78",
       "answer_sources": [
         "visual_annotation"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/mondai3-vocab-p1-language.json"
     },
     {
       "id": "mondai3-vocab-p2",
@@ -182,7 +187,8 @@
       "source_sha256": "c65623df11617e5df84a867c97c22632adfff12466f72dbbdc7457d62d864191",
       "answer_sources": [
         "visual_annotation"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/mondai3-vocab-p2-language.json"
     },
     {
       "id": "cach-dung-tu-hq",
@@ -196,7 +202,8 @@
       "source_sha256": "a794c6d996704a9fa0c22d246ababc53590287732a998889530fea431d643e64",
       "answer_sources": [
         "visual_annotation"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/cach-dung-tu-hq-language.json"
     },
     {
       "id": "synonym-day-3-quiz",
@@ -227,7 +234,8 @@
       "source_sha256": "c22758fc488adf619346528647b419ab8bc6ca3b24f0256a28b0444a42d9853d",
       "answer_sources": [
         "visual_annotation"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/synonyms-language.json"
     },
     {
       "id": "near-synonyms",
@@ -241,7 +249,8 @@
       "source_sha256": "b4c30e161f056d8dbca202c7dba567ef9bbcd7534a019227003e5d7c4c7a8e64",
       "answer_sources": [
         "visual_annotation"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/near-synonyms-language.json"
     },
     {
       "id": "gan-nghia-hq-p1",
@@ -255,7 +264,8 @@
       "source_sha256": "2d5dfea25ee5b502a950b59b8bdc55cde08afb97fc856bd2f842d7e157533479",
       "answer_sources": [
         "visual_annotation"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/gan-nghia-hq-p1-language.json"
     },
     {
       "id": "gan-nghia-hq-p2",
@@ -269,7 +279,8 @@
       "source_sha256": "4a372e9c8bb5838fd1d7727f636a9cd839a529528877ab212fff4c49a4948269",
       "answer_sources": [
         "visual_annotation"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/gan-nghia-hq-p2-language.json"
     },
     {
       "id": "star-rearrange",
@@ -283,7 +294,8 @@
       "source_sha256": "2bdae7b34c66ad3b308fe06906147102c5172c00b5fb8d0f76f4cd6dc3a3bdcd",
       "answer_sources": [
         "source_printed"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/star-rearrange-language.json"
     },
     {
       "id": "grammar-day-4-quiz",
@@ -297,7 +309,8 @@
       "source_sha256": "02ff78b1af7a16aa1fcb78bfde435aaf9b9c53f537b51512898b48f18c096766",
       "answer_sources": [
         "ai_compiled"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/grammar-day-4-quiz-language.json"
     },
     {
       "id": "dokkai-n3-pilot",
@@ -311,7 +324,8 @@
       "source_sha256": "6a159f58ad4179e3e952603a7df430cd9139235fa7eb8d106c9c61aba721554c",
       "answer_sources": [
         "official_answer_key"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/dokkai-n3-pilot-language.json"
     },
     {
       "id": "dokkai-n3-medium",
@@ -325,7 +339,8 @@
       "source_sha256": "66ae1fb8ebef50b5efa999ee97947f1091edd4a541e59491fc326f3b94f48ac2",
       "answer_sources": [
         "official_answer_key"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/dokkai-n3-medium-language.json"
     },
     {
       "id": "dokkai-n3-long",
@@ -339,7 +354,8 @@
       "source_sha256": "608c4315a301029b103a88671b7a4024f1762f285b31e9691c3e9e518e832caf",
       "answer_sources": [
         "official_answer_key"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/dokkai-n3-long-language.json"
     },
     {
       "id": "dokkai-n3-info",
@@ -353,7 +369,8 @@
       "source_sha256": "e7d7013d89c3b440e5b95b38486b91423d9fdbbf56d6cc5d487fe77d04cbf292",
       "answer_sources": [
         "official_answer_key"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/dokkai-n3-info-language.json"
     },
     {
       "id": "hard-quiz",
@@ -367,7 +384,8 @@
       "source_sha256": "5c0d3911570acf126dfef1e0a2b52877ed1b7fc88fa9399b1fe39665fc397249",
       "answer_sources": [
         "none"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/hard-quiz-language.json"
     },
     {
       "id": "final-review-quiz",
@@ -381,7 +399,8 @@
       "source_sha256": "6f9e2ea1d93aa7cca4d97841b6859464232841b0ba404403fb54267db9a329dd",
       "answer_sources": [
         "ai_compiled"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/final-review-quiz-language.json"
     },
     {
       "id": "mini-mock-n3-01",
@@ -395,7 +414,8 @@
       "source_sha256": "ff06fa9aafcf7e48bb7c3c3dac89f54dfe8523b238b63082da71249e9291a0eb",
       "answer_sources": [
         "authored_selfchecked"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/mini-mock-n3-01-language.json"
     },
     {
       "id": "mock-n3-01",
@@ -409,7 +429,8 @@
       "source_sha256": "cb76a4bf68fc65a9d78d8d71adce1f909e250db0b1eb08acb0c1886a91aaa8e8",
       "answer_sources": [
         "authored_selfchecked"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/mock-n3-01-language.json"
     },
     {
       "id": "mini-mock-n3-01-listening",
@@ -423,7 +444,8 @@
       "source_sha256": "7e76511f7f84acd6253973819bfca5954d603a488bb3ae61c4a69f6c5ceae74e",
       "answer_sources": [
         "authored_selfchecked"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/mini-mock-n3-01-listening-language.json"
     },
     {
       "id": "mock-n3-01-listening",
@@ -437,7 +459,8 @@
       "source_sha256": "b6e553918f16ece5ac72fd3dcf35fbb41b3590354c14c1fae5b0ed255c2f8486",
       "answer_sources": [
         "authored_selfchecked"
-      ]
+      ],
+      "language_path": "./study-data/quiz-summary/mock-n3-01-listening-language.json"
     }
   ],
   "reference_lists": [

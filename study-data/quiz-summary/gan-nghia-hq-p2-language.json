@@ -1,0 +1,1378 @@
+{
+  "schema_version": 1,
+  "set_id": "gan-nghia-hq-p2",
+  "base_sha256": "4a372e9c8bb5838fd1d7727f636a9cd839a529528877ab212fff4c49a4948269",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "ganhq-p2-q001": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nghiêm túc"
+        },
+        "2": {
+          "meaning_vi": "vui vẻ, cởi mở"
+        },
+        "3": {
+          "meaning_vi": "đáng ngờ"
+        },
+        "4": {
+          "meaning_vi": "chân thành"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「あやしい」 trong câu mang nghĩa đáng ngờ, đáng nghi. 「不審な」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi không phải là người đáng ngờ."
+    },
+    "ganhq-p2-q002": {
+      "choices": {
+        "2": {
+          "meaning_vi": "buồn"
+        },
+        "3": {
+          "meaning_vi": "xấu hổ"
+        },
+        "4": {
+          "meaning_vi": "ấm ức, tiếc"
+        },
+        "1": {
+          "meaning_vi": "có lỗi, xin lỗi"
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m1-q26",
+        "synonym-day-3-quiz/synonym-day-3-q-142",
+        "mondai3-vocab-p2/mondai3-p2-q052",
+        "linguistic_translation"
+      ],
+      "explanation": "「すまない」 trong câu mang nghĩa xin lỗi. 「もうしわけない」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi cảm thấy có lỗi vì đến đường đột như thế này."
+    },
+    "ganhq-p2-q003": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đầu tiên"
+        },
+        "2": {
+          "meaning_vi": "do sơ ý"
+        },
+        "3": {
+          "meaning_vi": "lúc nào không hay"
+        },
+        "4": {
+          "meaning_vi": "đột nhiên"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-初めに",
+        "adverbs/adverb-うっかり",
+        "so-tay-pho-tu/sotaypt-030",
+        "so-tay-pho-tu/sotaypt-029",
+        "linguistic_translation"
+      ],
+      "explanation": "「いきなり」 trong câu mang nghĩa đột nhiên. 「突然」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Khi mắng trẻ, đừng bất ngờ quát tháo."
+    },
+    "ganhq-p2-q004": {
+      "choices": {
+        "2": {
+          "meaning_vi": "hơn hẳn, suốt"
+        },
+        "3": {
+          "meaning_vi": "gần đây"
+        },
+        "4": {
+          "meaning_vi": "nhất"
+        },
+        "1": {
+          "meaning_vi": "tương đối, so với"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-124",
+        "synonyms/synonym-q-11",
+        "so-tay-pho-tu/sotaypt-048",
+        "linguistic_translation"
+      ],
+      "explanation": "「もっとも」 trong câu mang nghĩa nhất. 「一番」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hôm nay là ngày hạnh phúc nhất trong cuộc đời tôi từ trước đến nay."
+    },
+    "ganhq-p2-q005": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hàng mẫu"
+        },
+        "2": {
+          "meaning_vi": "tài liệu"
+        },
+        "3": {
+          "meaning_vi": "nguyên liệu"
+        },
+        "4": {
+          "meaning_vi": "giá cả"
+        }
+      },
+      "source_refs": [
+        "usage-day-3-quiz/usage-day-3-q-044",
+        "speed-master-n3/speed-0803",
+        "mondai3-vocab-p2/mondai3-p2-q054",
+        "gan-nghia-hq-p1/ganhq-p1-q021",
+        "linguistic_translation"
+      ],
+      "explanation": "「サンプル」 trong câu mang nghĩa hàng mẫu. 「見本」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Xin hãy gửi mẫu sản phẩm mới của quý công ty."
+    },
+    "ganhq-p2-q006": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hiểm trở"
+        },
+        "2": {
+          "meaning_vi": "nguy cấp, nguy hiểm"
+        },
+        "3": {
+          "meaning_vi": "dữ dội"
+        },
+        "4": {
+          "meaning_vi": "xấu xí"
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m1-q26",
+        "linguistic_translation"
+      ],
+      "explanation": "「あぶない」 trong câu mang nghĩa nguy hiểm. 「あやうい」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Nếu không phẫu thuật sớm thì tính mạng sẽ nguy hiểm."
+    },
+    "ganhq-p2-q007": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã trở nên kỳ lạ"
+        },
+        "2": {
+          "meaning_vi": "đã trở nên dịu dàng"
+        },
+        "3": {
+          "meaning_vi": "đã chán ghét"
+        },
+        "4": {
+          "meaning_vi": "đã thích"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「気に入った」 trong câu mang nghĩa thích. 「すきになった」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Có vẻ bạn đã thích ngôi nhà mới nhỉ."
+    },
+    "ganhq-p2-q008": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã dừng, hủy"
+        },
+        "2": {
+          "meaning_vi": "đã xuống xe"
+        },
+        "3": {
+          "meaning_vi": "đã chú ý, cẩn thận"
+        },
+        "4": {
+          "meaning_vi": "đã thay đổi"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「気をつけた」 trong câu mang nghĩa chú ý. 「注意した」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Bạn nên cẩn thận với những lời mời quá hấp dẫn."
+    },
+    "ganhq-p2-q009": {
+      "choices": {
+        "3": {
+          "meaning_vi": "quanh quẩn"
+        },
+        "1": {
+          "meaning_vi": "chỗ này chỗ kia"
+        },
+        "2": {
+          "meaning_vi": "điều này điều kia"
+        },
+        "4": {
+          "meaning_vi": "lúng túng"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-うろうろ",
+        "linguistic_translation"
+      ],
+      "explanation": "「ほうぼう」 trong câu mang nghĩa các nơi, khắp nơi. 「あちこち」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Chuyện đó đang được đồn khắp các nơi trong khu phố."
+    },
+    "ganhq-p2-q010": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sự nâng đỡ"
+        },
+        "3": {
+          "meaning_vi": "nguyên cớ, cơ hội khởi đầu"
+        },
+        "2": {
+          "meaning_vi": "sự cứu giúp"
+        },
+        "4": {
+          "meaning_vi": "sự liên kết"
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m2-q16",
+        "usage-quiz/usage-q-29",
+        "linguistic_translation"
+      ],
+      "explanation": "「契機」 trong câu mang nghĩa nguyên cớ, cơ hội. 「きっかけ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Phát ngôn thiếu thận trọng của tôi đã châm ngòi cuộc cãi vã."
+    },
+    "ganhq-p2-q011": {
+      "choices": {
+        "4": {
+          "meaning_vi": "đã hiếm thấy"
+        },
+        "1": {
+          "meaning_vi": "đã nghiêm khắc"
+        },
+        "2": {
+          "meaning_vi": "đã chính xác"
+        },
+        "3": {
+          "meaning_vi": "đã tuyệt vời"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-041",
+        "linguistic_translation"
+      ],
+      "explanation": "「見事」 trong câu mang nghĩa tuyệt vời, đẹp đẽ. 「すばらしかった」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Phần hát của anh/chị Yamada thật xuất sắc."
+    },
+    "ganhq-p2-q012": {
+      "choices": {
+        "4": {
+          "meaning_vi": "dầu"
+        },
+        "1": {
+          "meaning_vi": "phụ tùng"
+        },
+        "2": {
+          "meaning_vi": "không khí"
+        },
+        "3": {
+          "meaning_vi": "ghế ngồi"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-116",
+        "linguistic_translation"
+      ],
+      "explanation": "「オイル」 trong câu mang nghĩa dầu. 「あぶら」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã mua dầu cho xe máy."
+    },
+    "ganhq-p2-q013": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tình hình, dáng vẻ"
+        },
+        "2": {
+          "meaning_vi": "tình trạng"
+        },
+        "3": {
+          "meaning_vi": "sự kiểm tra"
+        },
+        "4": {
+          "meaning_vi": "sự thuận tiện"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-186",
+        "vocab-day-2/vocab-day-2-142",
+        "mondai3-vocab-p1/mondai3-p1-q53",
+        "synonym-day-3-quiz/synonym-day-3-q-051",
+        "linguistic_translation"
+      ],
+      "explanation": "「テスト」 trong câu mang nghĩa kiểm tra. 「検査」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Người lái xe đã kiểm tra động cơ."
+    },
+    "ganhq-p2-q014": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hay uống"
+        },
+        "2": {
+          "meaning_vi": "hay ăn"
+        },
+        "3": {
+          "meaning_vi": "hay nói"
+        },
+        "4": {
+          "meaning_vi": "hay nổi giận"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「おしゃべり」 trong câu mang nghĩa hay nói. 「よく話す」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh/chị Mori là người hay nói."
+    },
+    "ganhq-p2-q015": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chắc chắn là"
+        },
+        "2": {
+          "meaning_vi": "tất nhiên"
+        },
+        "3": {
+          "meaning_vi": "cho dù"
+        },
+        "4": {
+          "meaning_vi": "có lẽ"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-062",
+        "synonym-day-3-quiz/synonym-day-3-q-088",
+        "kanji-quiz/kanji96-m2-q16",
+        "synonym-day-3-quiz/synonym-day-3-q-048",
+        "linguistic_translation"
+      ],
+      "explanation": "「おそらく」 trong câu mang nghĩa có lẽ. 「たぶん」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Có lẽ kế hoạch này sẽ không thành công."
+    },
+    "ganhq-p2-q016": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã hồi phục sức khỏe"
+        },
+        "2": {
+          "meaning_vi": "đã rèn thêm thể lực"
+        },
+        "3": {
+          "meaning_vi": "đã bị bệnh"
+        },
+        "4": {
+          "meaning_vi": "đã bị cảm"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「元気になった」 trong câu mang nghĩa khỏe mạnh. 「健康を回復した」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Ông tôi đã khỏe lại hoàn toàn."
+    },
+    "ganhq-p2-q017": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không sao, được"
+        },
+        "2": {
+          "meaning_vi": "đáng cảm kích"
+        },
+        "3": {
+          "meaning_vi": "không được"
+        },
+        "4": {
+          "meaning_vi": "không có cách nào khác"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "差し支えない biểu thị không có trở ngại, nên bản sao được chấp nhận; khác với いけない là không được.",
+      "stem_gloss_vi": "Nộp bản sao giấy chứng nhận cũng không vấn đề gì."
+    },
+    "ganhq-p2-q018": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hy vọng"
+        },
+        "4": {
+          "meaning_vi": "kỳ vọng"
+        },
+        "2": {
+          "meaning_vi": "trượt kỳ thi"
+        },
+        "3": {
+          "meaning_vi": "thất vọng"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q059",
+        "mondai3-vocab-p2/mondai3-p2-q096",
+        "linguistic_translation"
+      ],
+      "explanation": "「がっかりした」 trong câu mang nghĩa thất vọng. 「失望」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã thất vọng khi nghe tin mình trượt kỳ thi."
+    },
+    "ganhq-p2-q019": {
+      "choices": {
+        "1": {
+          "meaning_vi": "dồn sức"
+        },
+        "2": {
+          "meaning_vi": "không xen lời"
+        },
+        "3": {
+          "meaning_vi": "thay đổi hình dạng"
+        },
+        "4": {
+          "meaning_vi": "không chạm tay"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "ぐっと ở đây mô tả kéo mạnh, dồn lực; không nói về thay đổi hình dạng hay tránh chạm tay.",
+      "stem_gloss_vi": "Hãy dùng sức kéo mạnh sợi dây này."
+    },
+    "ganhq-p2-q020": {
+      "choices": {
+        "2": {
+          "meaning_vi": "hầu hết"
+        },
+        "4": {
+          "meaning_vi": "cuối cùng cũng"
+        },
+        "1": {
+          "meaning_vi": "một ngày nào đó, sớm muộn"
+        },
+        "3": {
+          "meaning_vi": "sắp, chẳng bao lâu nữa"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-16",
+        "synonym-day-3-quiz/synonym-day-3-q-015",
+        "linguistic_translation"
+      ],
+      "explanation": "「まもなく」 trong câu mang nghĩa chẳng bao lâu nữa, sắp. 「もうすぐ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tàu sắp đến Kyoto."
+    },
+    "ganhq-p2-q021": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ý tưởng"
+        },
+        "2": {
+          "meaning_vi": "hình ảnh, ấn tượng"
+        },
+        "3": {
+          "meaning_vi": "kế hoạch"
+        },
+        "4": {
+          "meaning_vi": "nhịp độ, đà tiến triển"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-022",
+        "mondai3-vocab-p1/mondai3-p1-q14",
+        "linguistic_translation"
+      ],
+      "explanation": "この分なら nghĩa là nếu tình hình cứ tiến triển như hiện nay; ペース diễn đạt gần nghĩa với đà/nhịp đó.",
+      "stem_gloss_vi": "Với đà này, có vẻ tôi có thể thi đỗ."
+    },
+    "ganhq-p2-q022": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chuẩn bị"
+        },
+        "3": {
+          "meaning_vi": "đặt trước"
+        },
+        "2": {
+          "meaning_vi": "mục đích sử dụng"
+        },
+        "4": {
+          "meaning_vi": "doanh thu"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-067",
+        "vocab-day-2/vocab-day-2-288",
+        "linguistic_translation"
+      ],
+      "explanation": "「用意」 trong câu mang nghĩa chuẩn bị. 「準備」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Khách sạn chúng tôi cũng có chuẩn bị món Nhật."
+    },
+    "ganhq-p2-q023": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cách làm"
+        },
+        "2": {
+          "meaning_vi": "sự thay đổi"
+        },
+        "3": {
+          "meaning_vi": "vấn đề, trở ngại"
+        },
+        "4": {
+          "meaning_vi": "sự bất mãn"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「差し支え」 trong câu mang nghĩa vấn đề, trở ngại. 「問題」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Nếu không có gì bất tiện, xin viết tên và địa chỉ vào đây."
+    },
+    "ganhq-p2-q024": {
+      "choices": {
+        "3": {
+          "meaning_vi": "kỳ vọng"
+        },
+        "4": {
+          "meaning_vi": "thời hạn"
+        },
+        "1": {
+          "meaning_vi": "sự kiện, vụ việc"
+        },
+        "2": {
+          "meaning_vi": "điều kiện"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q096",
+        "speed-master-n3/speed-0792",
+        "linguistic_translation"
+      ],
+      "explanation": "「できごと」 trong câu mang nghĩa sự việc. 「事件」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Sự có mặt của anh ấy là một sự việc nằm ngoài dự đoán."
+    },
+    "ganhq-p2-q025": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mượn"
+        },
+        "2": {
+          "meaning_vi": "phù hợp, hướng về"
+        },
+        "3": {
+          "meaning_vi": "thêm vào"
+        },
+        "4": {
+          "meaning_vi": "sử dụng"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-095",
+        "jido-tado/jido-tado-が向く",
+        "vocab-day-2/vocab-day-2-015",
+        "linguistic_translation"
+      ],
+      "explanation": "「もちいる」 trong câu mang nghĩa sử dụng. 「使う」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Con dao này dùng để cắt thịt."
+    },
+    "ganhq-p2-q026": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không thể chấp nhận được"
+        },
+        "2": {
+          "meaning_vi": "không nghiêm ngặt"
+        },
+        "3": {
+          "meaning_vi": "không dịu dàng"
+        },
+        "4": {
+          "meaning_vi": "không còn cách nào"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "ゆるい mô tả sự lỏng lẻo, thiếu chặt chẽ của việc cảnh giới; đối lập với きびしい.",
+      "stem_gloss_vi": "Có vẻ việc cảnh giới của cảnh sát không nghiêm ngặt."
+    },
+    "ganhq-p2-q027": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tuyệt đối"
+        },
+        "4": {
+          "meaning_vi": "dần dần"
+        },
+        "2": {
+          "meaning_vi": "hạnh phúc"
+        },
+        "3": {
+          "meaning_vi": "đồng đều"
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p1/ganhq-p1-q045",
+        "gan-nghia-hq-p1/ganhq-p1-q081",
+        "linguistic_translation"
+      ],
+      "explanation": "「公平」 trong câu mang nghĩa công bằng. 「均等に」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Chúng ta hãy chia số tiền đó một cách công bằng."
+    },
+    "ganhq-p2-q028": {
+      "choices": {
+        "1": {
+          "meaning_vi": "miễn phí"
+        },
+        "2": {
+          "meaning_vi": "có thu phí"
+        },
+        "3": {
+          "meaning_vi": "phí, tiền cước"
+        },
+        "4": {
+          "meaning_vi": "món ăn"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-18",
+        "synonym-day-3-quiz/synonym-day-3-q-091",
+        "speed-master-n3/speed-0438",
+        "linguistic_translation"
+      ],
+      "explanation": "「ただ」 trong câu mang nghĩa miễn phí. 「無料」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tạp chí đó có miễn phí không?"
+    },
+    "ganhq-p2-q029": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã điền vào"
+        },
+        "2": {
+          "meaning_vi": "đã tham khảo"
+        },
+        "3": {
+          "meaning_vi": "đã gia nhập tổ chức"
+        },
+        "4": {
+          "meaning_vi": "đã tham gia hoạt động"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "加わる trong câu là cùng tham gia một phong trào, gần với 参加する. 加入する thường nhấn mạnh gia nhập một tổ chức.",
+      "stem_gloss_vi": "Anh ấy đã tham gia phong trào sinh viên."
+    },
+    "ganhq-p2-q030": {
+      "choices": {
+        "1": {
+          "meaning_vi": "dần dần"
+        },
+        "2": {
+          "meaning_vi": "liên tục, dồn dập"
+        },
+        "3": {
+          "meaning_vi": "từ bây giờ"
+        },
+        "4": {
+          "meaning_vi": "bất cứ lúc nào"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-021",
+        "synonym-day-3-quiz/synonym-day-3-q-105",
+        "vocab-day-2-quiz/vocab-day-2-q-027",
+        "synonym-day-3-quiz/synonym-day-3-q-081",
+        "linguistic_translation"
+      ],
+      "explanation": "「次々に」 trong câu mang nghĩa liên tiếp. 「どんどん」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh ấy liên tiếp có những phát minh độc đáo khiến thế giới ngạc nhiên."
+    },
+    "ganhq-p2-q031": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đầy đủ"
+        },
+        "2": {
+          "meaning_vi": "thiếu, không đủ"
+        },
+        "3": {
+          "meaning_vi": "đầy"
+        },
+        "4": {
+          "meaning_vi": "thỏa mãn"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「たりない」 trong câu mang nghĩa không đủ, thiếu. 「不足だ」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Thu nhập thực nhận 200.000 yên mỗi tháng hoàn toàn không đủ cho gia đình bốn người."
+    },
+    "ganhq-p2-q032": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hộp, vật đựng"
+        },
+        "2": {
+          "meaning_vi": "trò chơi"
+        },
+        "3": {
+          "meaning_vi": "người lãnh đạo"
+        },
+        "4": {
+          "meaning_vi": "áo len"
+        }
+      },
+      "source_refs": [
+        "katakana-n3-121/katakana-n3-121-113",
+        "linguistic_translation"
+      ],
+      "explanation": "「容器」 trong câu mang nghĩa đồ đựng. 「ケース」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi cần một vật đựng để mang thứ đó đi."
+    },
+    "ganhq-p2-q033": {
+      "choices": {
+        "2": {
+          "meaning_vi": "câu chuyện"
+        },
+        "3": {
+          "meaning_vi": "sự quan tâm"
+        },
+        "1": {
+          "meaning_vi": "thói quen"
+        },
+        "4": {
+          "meaning_vi": "điều kiện"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-list/kanji-day-1-list-205",
+        "vocab-day-2/vocab-day-2-035",
+        "linguistic_translation"
+      ],
+      "explanation": "「興味」 trong câu mang nghĩa quan tâm, hứng thú. 「関心」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi không quan tâm nhiều đến thể thao."
+    },
+    "ganhq-p2-q034": {
+      "choices": {
+        "4": {
+          "meaning_vi": "rất, vô cùng"
+        },
+        "1": {
+          "meaning_vi": "cuối cùng thì"
+        },
+        "2": {
+          "meaning_vi": "một cách thành thật, ngoan ngoãn"
+        },
+        "3": {
+          "meaning_vi": "thực ra"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-032",
+        "linguistic_translation"
+      ],
+      "explanation": "「実は」 trong câu mang nghĩa thực ra thì. 「本当は」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Thực ra tôi đến vì có việc muốn nhờ."
+    },
+    "ganhq-p2-q035": {
+      "choices": {
+        "2": {
+          "meaning_vi": "kiểm tra, tìm hiểu"
+        },
+        "4": {
+          "meaning_vi": "nhờ vả"
+        },
+        "1": {
+          "meaning_vi": "thay đổi"
+        },
+        "3": {
+          "meaning_vi": "đi"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-066",
+        "synonym-day-3-quiz/synonym-day-3-q-047",
+        "linguistic_translation"
+      ],
+      "explanation": "「確認」 trong câu mang nghĩa xác nhận. 「調べて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy gọi điện xác nhận đặt phòng khách sạn."
+    },
+    "ganhq-p2-q036": {
+      "choices": {
+        "1": {
+          "meaning_vi": "khó khăn"
+        },
+        "2": {
+          "meaning_vi": "dễ, dịu dàng"
+        },
+        "3": {
+          "meaning_vi": "đáng ghen tị"
+        },
+        "4": {
+          "meaning_vi": "xấu hổ"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-182",
+        "kanji-day-1-quiz/kanji-day-1-q-118",
+        "vocab-day-2-quiz/vocab-day-2-q-201",
+        "synonym-day-3-quiz/synonym-day-3-q-142",
+        "linguistic_translation"
+      ],
+      "explanation": "「くるしい」 trong câu mang nghĩa khổ sở, khó khăn. 「むずかしい」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Vì phải nuôi năm người con nên cuộc sống rất khó khăn."
+    },
+    "ganhq-p2-q037": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không hẳn là"
+        },
+        "2": {
+          "meaning_vi": "có lẽ"
+        },
+        "3": {
+          "meaning_vi": "cố gắng hết mức có thể"
+        },
+        "4": {
+          "meaning_vi": "nhất định, rất mong"
+        }
+      },
+      "source_refs": [
+        "adverb-patterns/adv-col-かならずしも-とは限らない",
+        "synonym-day-3-quiz/synonym-day-3-q-048",
+        "so-tay-pho-tu/sotaypt-143",
+        "so-tay-pho-tu/sotaypt-059",
+        "linguistic_translation"
+      ],
+      "explanation": "どうしても đi với 願望 nhấn mạnh mong muốn bằng mọi giá; ぜひ cũng nhấn mạnh mong muốn mạnh mẽ trong câu này.",
+      "stem_gloss_vi": "Dù thế nào tôi cũng muốn thắng trận này."
+    },
+    "ganhq-p2-q038": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mát mẻ"
+        },
+        "2": {
+          "meaning_vi": "nhớ nhung"
+        },
+        "3": {
+          "meaning_vi": "đơn giản"
+        },
+        "4": {
+          "meaning_vi": "sạch sẽ"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「清潔」 trong câu mang nghĩa sạch sẽ. 「きれいに」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Hãy giữ phòng sạch sẽ."
+    },
+    "ganhq-p2-q039": {
+      "choices": {
+        "2": {
+          "meaning_vi": "toàn bộ"
+        },
+        "1": {
+          "meaning_vi": "phần lớn"
+        },
+        "3": {
+          "meaning_vi": "một nửa"
+        },
+        "4": {
+          "meaning_vi": "một phần"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-101",
+        "linguistic_translation"
+      ],
+      "explanation": "「残らず」 trong câu mang nghĩa không còn thừa / hết. 「全部」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh ấy đã tiêu hết sạch số tiền đó."
+    },
+    "ganhq-p2-q040": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giao hàng"
+        },
+        "2": {
+          "meaning_vi": "đặt hàng"
+        },
+        "3": {
+          "meaning_vi": "đăng ký, nộp đơn"
+        },
+        "4": {
+          "meaning_vi": "hy vọng, nguyện vọng"
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p1/ganhq-p1-q041",
+        "near-synonyms/nearsyn-p12-q27",
+        "dong-am/dongam-024",
+        "mondai3-vocab-p2/mondai3-p2-q059",
+        "linguistic_translation"
+      ],
+      "explanation": "「もうしこみ」 trong câu mang nghĩa đăng ký. 「申請」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Việc đăng ký kỳ thi này được tiếp nhận qua Internet."
+    },
+    "ganhq-p2-q041": {
+      "choices": {
+        "1": {
+          "meaning_vi": "có nhiều câu hỏi"
+        },
+        "2": {
+          "meaning_vi": "có ít câu hỏi"
+        },
+        "3": {
+          "meaning_vi": "có nội dung, có chiều sâu"
+        },
+        "4": {
+          "meaning_vi": "không có nội dung"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「中身が濃い」 trong câu mang nghĩa giàu nội dung, chất lượng. 「内容がある」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Bài diễn thuyết của vị giáo sư đó lúc nào cũng có nội dung sâu sắc."
+    },
+    "ganhq-p2-q042": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hôm trước"
+        },
+        "3": {
+          "meaning_vi": "lúc nãy"
+        },
+        "2": {
+          "meaning_vi": "cả ngày"
+        },
+        "4": {
+          "meaning_vi": "tối hôm qua"
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m2-q25",
+        "gan-nghia-hq-p1/ganhq-p1-q047",
+        "linguistic_translation"
+      ],
+      "explanation": "このあいだ chỉ một dịp cách đây không lâu, tương ứng với 先日; không giới hạn là tối qua hay vừa nãy.",
+      "stem_gloss_vi": "Hôm nọ vui thật nhỉ."
+    },
+    "ganhq-p2-q043": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chủ yếu"
+        },
+        "2": {
+          "meaning_vi": "ít nhất"
+        },
+        "4": {
+          "meaning_vi": "không hẳn là"
+        },
+        "3": {
+          "meaning_vi": "ngay lập tức"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q004",
+        "usage-quiz/usage-q-43",
+        "adverb-patterns/adv-col-かならずしも-とは限らない",
+        "linguistic_translation"
+      ],
+      "explanation": "「最低」 trong câu mang nghĩa tối thiểu. 「少なくとも」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Muốn cho con trai học đại học ở Tokyo thì mỗi tháng ít nhất cũng tốn 150.000 yên."
+    },
+    "ganhq-p2-q044": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cất, kết thúc"
+        },
+        "2": {
+          "meaning_vi": "ngừng"
+        },
+        "3": {
+          "meaning_vi": "kết thúc"
+        },
+        "4": {
+          "meaning_vi": "đóng lại"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "仕事を上がる là kết thúc công việc trong ngày, tức tan làm; không phải nghĩa lên cao thông thường của 上がる.",
+      "stem_gloss_vi": "Tôi tan làm lúc 5 giờ, nên hãy đợi nhé."
+    },
+    "ganhq-p2-q045": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tuyển người, kêu gọi"
+        },
+        "2": {
+          "meaning_vi": "đổi tiền"
+        },
+        "3": {
+          "meaning_vi": "lịch trình"
+        },
+        "4": {
+          "meaning_vi": "chuẩn bị"
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m3-q25",
+        "mondai3-vocab-p2/mondai3-p2-q047",
+        "vocab-day-2/vocab-day-2-407",
+        "synonym-day-3-quiz/synonym-day-3-q-067",
+        "linguistic_translation"
+      ],
+      "explanation": "「支度」 trong câu mang nghĩa chuẩn bị. 「準備」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã chuẩn bị xong cho chuyến du lịch."
+    },
+    "ganhq-p2-q046": {
+      "choices": {
+        "1": {
+          "meaning_vi": "một ít"
+        },
+        "2": {
+          "meaning_vi": "nhiều"
+        },
+        "3": {
+          "meaning_vi": "khoảng chừng"
+        },
+        "4": {
+          "meaning_vi": "cố gắng hết mức có thể"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-16",
+        "synonyms/synonym-q-24",
+        "synonym-day-3-quiz/synonym-day-3-q-101",
+        "so-tay-pho-tu/sotaypt-143",
+        "linguistic_translation"
+      ],
+      "explanation": "「いっぱい」 trong câu mang nghĩa đầy. 「たくさん」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã đổ đầy nước vào xô."
+    },
+    "ganhq-p2-q047": {
+      "choices": {
+        "3": {
+          "meaning_vi": "ngay, không chậm trễ"
+        },
+        "4": {
+          "meaning_vi": "hoàn toàn"
+        },
+        "1": {
+          "meaning_vi": "ngay lập tức"
+        },
+        "2": {
+          "meaning_vi": "luôn luôn"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q027",
+        "adverbs/adverb-まったく",
+        "linguistic_translation"
+      ],
+      "explanation": "さっぱり đi với わからない diễn tả hoàn toàn không hiểu, gần với まったく trong câu phủ định.",
+      "stem_gloss_vi": "Tôi hoàn toàn không hiểu lời anh ấy nói."
+    },
+    "ganhq-p2-q048": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vui vẻ"
+        },
+        "2": {
+          "meaning_vi": "vui mừng"
+        },
+        "3": {
+          "meaning_vi": "am hiểu"
+        },
+        "4": {
+          "meaning_vi": "sắc bén"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-142",
+        "synonyms/synonym-q-14",
+        "vocab-day-2-quiz/vocab-day-2-q-178",
+        "linguistic_translation"
+      ],
+      "explanation": "地理に明るい là thành ngữ nghĩa là rành địa lý/đường sá, không phải sáng về ánh sáng.",
+      "stem_gloss_vi": "Anh ấy rất am hiểu đường sá ở Kyoto."
+    },
+    "ganhq-p2-q049": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nói chuyện"
+        },
+        "3": {
+          "meaning_vi": "trả lời"
+        },
+        "4": {
+          "meaning_vi": "suy nghĩ, xem xét"
+        },
+        "2": {
+          "meaning_vi": "đếm"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-002",
+        "synonym-day-3-quiz/synonym-day-3-q-125",
+        "linguistic_translation"
+      ],
+      "explanation": "「検討」 trong câu mang nghĩa cân nhắc, xem xét. 「考えて」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Câu trả lời đang sai, hãy xem xét lại một lần nữa."
+    },
+    "ganhq-p2-q050": {
+      "choices": {
+        "2": {
+          "meaning_vi": "vất vả, nghiêm trọng"
+        },
+        "1": {
+          "meaning_vi": "cần thiết"
+        },
+        "3": {
+          "meaning_vi": "thật"
+        },
+        "4": {
+          "meaning_vi": "không giỏi"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-052",
+        "linguistic_translation"
+      ],
+      "explanation": "「いる」 trong câu mang nghĩa cần. 「必要な」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Nếu có thứ gì cần thì hãy nói với tôi."
+    },
+    "ganhq-p2-q051": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đã đợi đến lượt"
+        },
+        "2": {
+          "meaning_vi": "đã có sự quan tâm"
+        },
+        "3": {
+          "meaning_vi": "đã làm sâu sắc mối quan hệ"
+        },
+        "4": {
+          "meaning_vi": "đã mất hứng thú"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「嫌い」 trong câu mang nghĩa chán / không thích. 「興味を失った」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã hoàn toàn chán ghét phim ảnh."
+    },
+    "ganhq-p2-q052": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chuẩn bị"
+        },
+        "2": {
+          "meaning_vi": "chuẩn bị, sửa soạn"
+        },
+        "4": {
+          "meaning_vi": "bài văn"
+        },
+        "3": {
+          "meaning_vi": "bất mãn, lời phàn nàn"
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p2/ganhq-p2-q022",
+        "gan-nghia-hq-p2/ganhq-p2-q045",
+        "speed-master-n3/speed-0811",
+        "linguistic_translation"
+      ],
+      "explanation": "「もんく」 trong câu mang nghĩa phàn nàn. 「不平」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Anh ấy đã than phiền với cảnh sát rằng hàng xóm quá ồn."
+    },
+    "ganhq-p2-q053": {
+      "choices": {
+        "1": {
+          "meaning_vi": "độ cao"
+        },
+        "2": {
+          "meaning_vi": "sức nặng"
+        },
+        "3": {
+          "meaning_vi": "điểm mạnh"
+        },
+        "4": {
+          "meaning_vi": "chiều sâu"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "こく vốn dùng cho vị đậm đà; với tiểu thuyết ở đây chỉ chiều sâu của nội dung, gần với 深み.",
+      "stem_gloss_vi": "Cuốn tiểu thuyết này của anh ấy khá thú vị nhưng thiếu chiều sâu."
+    },
+    "ganhq-p2-q054": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vẫn như trước"
+        },
+        "2": {
+          "meaning_vi": "tuyệt đối"
+        },
+        "3": {
+          "meaning_vi": "đột nhiên"
+        },
+        "4": {
+          "meaning_vi": "dần dần"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-相変わらず",
+        "gan-nghia-hq-p1/ganhq-p1-q045",
+        "so-tay-pho-tu/sotaypt-029",
+        "gan-nghia-hq-p1/ganhq-p1-q081",
+        "linguistic_translation"
+      ],
+      "explanation": "「決して」 trong câu mang nghĩa quyết không. 「絶対に」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi nhất định không nói dối."
+    },
+    "ganhq-p2-q055": {
+      "choices": {
+        "2": {
+          "meaning_vi": "hết mức có thể"
+        },
+        "3": {
+          "meaning_vi": "giống hệt, toàn bộ"
+        },
+        "4": {
+          "meaning_vi": "không hẳn là"
+        },
+        "1": {
+          "meaning_vi": "luôn luôn"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-144",
+        "adverbs/adverb-そっくり",
+        "adverb-patterns/adv-col-かならずしも-とは限らない",
+        "linguistic_translation"
+      ],
+      "explanation": "せいぜい trong lời chúc này mang nghĩa hãy tận hưởng tối đa, không phải sắc thái chê ít ỏi trong mọi trường hợp.",
+      "stem_gloss_vi": "Lâu rồi mới đi du lịch, hai bạn hãy tận hưởng hết mức nhé."
+    },
+    "ganhq-p2-q056": {
+      "choices": {
+        "1": {
+          "meaning_vi": "văn phòng"
+        },
+        "2": {
+          "meaning_vi": "cơ sở kinh doanh"
+        },
+        "3": {
+          "meaning_vi": "điểm đến"
+        },
+        "4": {
+          "meaning_vi": "vùng nổi tiếng về đặc sản"
+        }
+      },
+      "source_refs": [
+        "linguistic_translation"
+      ],
+      "explanation": "「行き先」 trong câu mang nghĩa đích đến. 「目的地」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi vẫn chưa quyết định điểm đến."
+    },
+    "ganhq-p2-q057": {
+      "choices": {
+        "2": {
+          "meaning_vi": "bị bao vây"
+        },
+        "1": {
+          "meaning_vi": "được chỉ bảo"
+        },
+        "3": {
+          "meaning_vi": "được khen"
+        },
+        "4": {
+          "meaning_vi": "bị mắng"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q55",
+        "linguistic_translation"
+      ],
+      "explanation": "「どなられた」 trong câu mang nghĩa bị quát mắng. 「しかられた」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi đã bị cảnh sát quát mắng."
+    },
+    "ganhq-p2-q058": {
+      "choices": {
+        "1": {
+          "meaning_vi": "thất bại, sai sót"
+        },
+        "3": {
+          "meaning_vi": "thành công"
+        },
+        "4": {
+          "meaning_vi": "phàn nàn"
+        },
+        "2": {
+          "meaning_vi": "bắt đầu lại"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-348",
+        "synonym-day-3-quiz/synonym-day-3-q-084",
+        "mondai3-vocab-p2/mondai3-p2-q011",
+        "linguistic_translation"
+      ],
+      "explanation": "「ミス」 trong câu mang nghĩa lỗi lầm. 「失敗」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Tôi lại mắc lỗi."
+    },
+    "ganhq-p2-q059": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giá tiền"
+        },
+        "4": {
+          "meaning_vi": "dầu"
+        },
+        "2": {
+          "meaning_vi": "mặt trước"
+        },
+        "3": {
+          "meaning_vi": "sự nối, đồ mặc liền"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-036",
+        "kanji-day-1-quiz/kanji-day-1-q-116",
+        "linguistic_translation"
+      ],
+      "explanation": "コスト là chi phí; trong ngữ cảnh nhập hàng, phương án ねだん nói đến mức giá phải trả. Không nên coi hai từ thay thế được trong mọi ngữ cảnh.",
+      "stem_gloss_vi": "Chi phí nhập hàng cao."
+    },
+    "ganhq-p2-q060": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tham quan, xem"
+        },
+        "2": {
+          "meaning_vi": "đi tham quan để học"
+        },
+        "3": {
+          "meaning_vi": "cảnh, phân cảnh"
+        },
+        "4": {
+          "meaning_vi": "trường hợp"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-484",
+        "vocab-day-2/vocab-day-2-483",
+        "linguistic_translation"
+      ],
+      "explanation": "「シーン」 trong câu mang nghĩa cảnh (phim). 「場面」 là cách diễn đạt tương ứng trong ngữ cảnh này.",
+      "stem_gloss_vi": "Bộ phim tôi xem hôm nay có vài cảnh rất ấn tượng."
+    }
+  }
+}

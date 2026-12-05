@@ -1,0 +1,1964 @@
+{
+  "schema_version": 1,
+  "set_id": "mondai3-vocab-p1",
+  "base_sha256": "8753e54532d3702be337ae4677a2a2b526a94f76f6ca0d9e949001d47fb18b78",
+  "content_source": "linguistic_supplement",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Bản dịch và giải thích bổ sung để ôn tập; không phải giải thích chính thức và không thay đổi key của tài liệu.",
+  "items": {
+    "mondai3-p1-q01": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không ngờ"
+        },
+        "2": {
+          "meaning_vi": "mất công; hiếm có dịp"
+        },
+        "3": {
+          "meaning_vi": "nhân tiện"
+        },
+        "4": {
+          "meaning_vi": "tình cờ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-023",
+        "so-tay-pho-tu/sotaypt-079",
+        "grammar-15-mau/grammar-15-mau-11",
+        "mondai3-vocab-p1/mondai3-p1-q01",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「偶然」 được dùng với nghĩa ngẫu nhiên, tình cờ. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi rất ngạc nhiên khi tình cờ gặp bạn thời học sinh trên tàu."
+    },
+    "mondai3-p1-q02": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ngáp"
+        },
+        "2": {
+          "meaning_vi": "hắt hơi"
+        },
+        "3": {
+          "meaning_vi": "ho"
+        },
+        "4": {
+          "meaning_vi": "nấc cụt"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q02",
+        "vocab-day-2/vocab-day-2-121",
+        "vocab-day-2/vocab-day-2-128",
+        "vocab-day-2/vocab-day-2-125",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「あくび」 được dùng với nghĩa ngáp ngủ. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Con người thường ngáp khi buồn ngủ hoặc buồn chán."
+    },
+    "mondai3-p1-q03": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đến muộn"
+        },
+        "2": {
+          "meaning_vi": "kỳ nghỉ liên tiếp"
+        },
+        "3": {
+          "meaning_vi": "hoãn lại"
+        },
+        "4": {
+          "meaning_vi": "về sớm"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-523",
+        "speed-master-n3/speed-0021",
+        "gan-nghia-hq-p1/ganhq-p1-q020",
+        "vocab-day-2/vocab-day-2-408",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「延期」 được dùng với nghĩa bị trì hoãn. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Cuộc thi marathon bị hoãn đến tuần sau vì mưa."
+    },
+    "mondai3-p1-q04": {
+      "choices": {
+        "1": {
+          "meaning_vi": "công thức nấu ăn"
+        },
+        "2": {
+          "meaning_vi": "thiết kế"
+        },
+        "3": {
+          "meaning_vi": "chữ ký"
+        },
+        "4": {
+          "meaning_vi": "pha trộn"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-056",
+        "mondai3-vocab-p1/mondai3-p1-q04",
+        "vocab-day-2-quiz/vocab-day-2-q-045",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「デザイン」 được dùng với nghĩa thiết kế. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Bộ quần áo này tôi tự thiết kế đấy."
+    },
+    "mondai3-p1-q05": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhẹ nhàng; lặng lẽ"
+        },
+        "2": {
+          "meaning_vi": "ngủ say"
+        },
+        "3": {
+          "meaning_vi": "sơ ý; đãng trí"
+        },
+        "4": {
+          "meaning_vi": "ồ ạt; đột ngột"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-12",
+        "adverbs/adverb-ぐっすり",
+        "adverbs/adverb-うっかり",
+        "vocab-day-2-quiz/vocab-day-2-q-020",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「うっかり」 được dùng với nghĩa lỡ lĩnh, đãng trí. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi sơ ý quên mất hôm nay là sinh nhật anh Ikeda."
+    },
+    "mondai3-p1-q06": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chỉ định"
+        },
+        "2": {
+          "meaning_vi": "điểm tối đa"
+        },
+        "3": {
+          "meaning_vi": "hàng đầu"
+        },
+        "4": {
+          "meaning_vi": "mục tiêu"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-177",
+        "vocab-day-2/vocab-day-2-439",
+        "vocab-day-2/vocab-day-2-137",
+        "mondai3-vocab-p2/mondai3-p2-q002",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「目標」 được dùng với nghĩa mục tiêu. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Mục tiêu của lớp học này là giúp các em có năng lực tiếng Nhật thực tế."
+    },
+    "mondai3-p1-q07": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ảnh hưởng"
+        },
+        "2": {
+          "meaning_vi": "mục đích"
+        },
+        "3": {
+          "meaning_vi": "tình hình; dáng vẻ"
+        },
+        "4": {
+          "meaning_vi": "nguyên nhân"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q067",
+        "mondai3-vocab-p1/mondai3-p1-q07",
+        "vocab-day-2/vocab-day-2-186",
+        "vocab-day-2/vocab-day-2-016",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「目的」 được dùng với nghĩa mục đích. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Để đạt được mục đích này, mọi người phải hợp tác."
+    },
+    "mondai3-p1-q08": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhất định"
+        },
+        "2": {
+          "meaning_vi": "càng… càng tốt; cố gắng"
+        },
+        "3": {
+          "meaning_vi": "rất; khá nhiều"
+        },
+        "4": {
+          "meaning_vi": "bất cứ lúc nào"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-048",
+        "so-tay-pho-tu/sotaypt-143",
+        "mondai3-vocab-p1/mondai3-p1-q08",
+        "synonym-day-3-quiz/synonym-day-3-q-081",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「ずいぶん」 được dùng với nghĩa khá là…. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Mới không gặp một thời gian mà cháu đã lớn lên nhiều quá."
+    },
+    "mondai3-p1-q09": {
+      "choices": {
+        "1": {
+          "meaning_vi": "truy cập"
+        },
+        "2": {
+          "meaning_vi": "thử sức; thử thách"
+        },
+        "3": {
+          "meaning_vi": "mở cửa"
+        },
+        "4": {
+          "meaning_vi": "cài đặt; bộ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-051",
+        "mondai3-vocab-p1/mondai3-p1-q09",
+        "vocab-day-2-quiz/vocab-day-2-q-048",
+        "mondai3-vocab-p1/mondai3-p1-q24",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「チャレンジ」 được dùng với nghĩa thử thách, thách thức. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Năm sau tôi định thử sức học tiếng Nhật, môn vốn là điểm yếu của tôi."
+    },
+    "mondai3-p1-q10": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tin đồn"
+        },
+        "2": {
+          "meaning_vi": "quảng cáo; tuyên truyền"
+        },
+        "3": {
+          "meaning_vi": "lời nói dối"
+        },
+        "4": {
+          "meaning_vi": "lời nói đùa"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q10",
+        "vocab-day-2/vocab-day-2-075",
+        "vocab-day-2-quiz/vocab-day-2-q-116",
+        "mondai3-vocab-p2/mondai3-p2-q017",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「うわさ」 được dùng với nghĩa tin đồn. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Theo tin đồn, tương lai ở đây sẽ có một siêu thị lớn."
+    },
+    "mondai3-p1-q11": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lau"
+        },
+        "2": {
+          "meaning_vi": "mặc đồ phần dưới; quét"
+        },
+        "3": {
+          "meaning_vi": "rửa"
+        },
+        "4": {
+          "meaning_vi": "thổi"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q11",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「ふく」 được dùng với nghĩa lau tay. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Lau đôi tay ướt bằng khăn."
+    },
+    "mondai3-p1-q12": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chắc chắn"
+        },
+        "2": {
+          "meaning_vi": "đơn thuần"
+        },
+        "3": {
+          "meaning_vi": "đơn giản; dễ"
+        },
+        "4": {
+          "meaning_vi": "gần gũi"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q12",
+        "gan-nghia-hq-p1/ganhq-p1-q090",
+        "synonym-day-3-quiz/synonym-day-3-q-084",
+        "vocab-day-2/vocab-day-2-218",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「確実」 được dùng với nghĩa chính xác. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi nghĩ có lẽ đi được, nhưng hãy chờ đến mai để có câu trả lời chắc chắn."
+    },
+    "mondai3-p1-q13": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mặt sau"
+        },
+        "2": {
+          "meaning_vi": "bí mật"
+        },
+        "3": {
+          "meaning_vi": "phía sau"
+        },
+        "4": {
+          "meaning_vi": "phần bên trong"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-479",
+        "mondai3-vocab-p1/mondai3-p1-q13",
+        "vocab-day-2/vocab-day-2-379",
+        "vocab-day-2/vocab-day-2-283",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「内緒」 được dùng với nghĩa nội bộ, bí mật. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Chuyện vẫn còn bí mật, nhưng nghe nói hai người ấy sẽ cưới vào mùa thu năm nay."
+    },
+    "mondai3-p1-q14": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tiêu đề"
+        },
+        "2": {
+          "meaning_vi": "gợi ý"
+        },
+        "3": {
+          "meaning_vi": "hình ảnh; ấn tượng"
+        },
+        "4": {
+          "meaning_vi": "ý tưởng"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-052",
+        "mondai3-vocab-p2/mondai3-p2-q005",
+        "mondai3-vocab-p1/mondai3-p1-q14",
+        "synonym-day-3-quiz/synonym-day-3-q-043",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「イメージ」 được dùng với nghĩa hình ảnh, ấn tượng. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Để thay đổi ấn tượng của căn phòng, tôi sơn tường màu hồng nhạt."
+    },
+    "mondai3-p1-q15": {
+      "choices": {
+        "1": {
+          "meaning_vi": "calo"
+        },
+        "2": {
+          "meaning_vi": "tăng lên"
+        },
+        "3": {
+          "meaning_vi": "sự hài hước"
+        },
+        "4": {
+          "meaning_vi": "hoạt động giải trí"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-057",
+        "mondai3-vocab-p1/mondai3-p1-q15",
+        "usage-quiz/usage-q-04",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「ユーモア」 được dùng với nghĩa hài hước. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Câu chuyện của chú đầy hài hước khiến chúng tôi cứ cười suốt."
+    },
+    "mondai3-p1-q16": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giao hàng"
+        },
+        "2": {
+          "meaning_vi": "báo cáo"
+        },
+        "3": {
+          "meaning_vi": "truyền gửi dữ liệu"
+        },
+        "4": {
+          "meaning_vi": "thăm viếng"
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p1/ganhq-p1-q041",
+        "gan-nghia-hq-p1/ganhq-p1-q013",
+        "vocab-day-2/vocab-day-2-516",
+        "vocab-day-2/vocab-day-2-492",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「配達」 được dùng với nghĩa gửi đi. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Họ giao những món đã mua ở siêu thị đến tận cửa nhà ngay trong ngày."
+    },
+    "mondai3-p1-q17": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phiên dịch"
+        },
+        "2": {
+          "meaning_vi": "hướng dẫn"
+        },
+        "3": {
+          "meaning_vi": "lời nhắn"
+        },
+        "4": {
+          "meaning_vi": "liên lạc"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0816",
+        "vocab-day-2/vocab-day-2-184",
+        "kanji-quiz/kanji96-m3-q02",
+        "synonym-day-3-quiz/synonym-day-3-q-068",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「通訳」 được dùng với nghĩa thông dịch. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Anh Tanaka phiên dịch tiếng Trung sang tiếng Nhật giúp tôi."
+    },
+    "mondai3-p1-q18": {
+      "choices": {
+        "1": {
+          "meaning_vi": "héo"
+        },
+        "2": {
+          "meaning_vi": "gầy đi"
+        },
+        "3": {
+          "meaning_vi": "nguội; tỉnh lại"
+        },
+        "4": {
+          "meaning_vi": "tan chảy"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q18",
+        "vocab-day-2-quiz/vocab-day-2-q-151",
+        "kanji-quiz/kanji96-m2-q03",
+        "mondai3-vocab-p1/mondai3-p1-q23",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「かれて」 được dùng với nghĩa bị héo. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Nếu không tưới nước, hoa sẽ nhanh chóng héo đi."
+    },
+    "mondai3-p1-q19": {
+      "choices": {
+        "1": {
+          "meaning_vi": "dịch vụ"
+        },
+        "2": {
+          "meaning_vi": "động cơ"
+        },
+        "3": {
+          "meaning_vi": "gợi ý"
+        },
+        "4": {
+          "meaning_vi": "năng lượng"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-022",
+        "vocab-day-2-quiz/vocab-day-2-q-054",
+        "mondai3-vocab-p2/mondai3-p2-q005",
+        "mondai3-vocab-p1/mondai3-p1-q19",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「エネルギー」 được dùng với nghĩa năng lượng. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Công ty đó đang tìm nhân tài có năng lực và tràn đầy năng lượng."
+    },
+    "mondai3-p1-q20": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ngủ say"
+        },
+        "2": {
+          "meaning_vi": "giống hệt"
+        },
+        "3": {
+          "meaning_vi": "rõ ràng"
+        },
+        "4": {
+          "meaning_vi": "chắc chắn; chặt"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-ぐっすり",
+        "adverbs/adverb-そっくり",
+        "so-tay-pho-tu/sotaypt-096",
+        "mondai3-vocab-p2/mondai3-p2-q077",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「しっかり」 được dùng với nghĩa nắm chặt. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tàu sẽ rung lắc nên hãy nắm chắc dây treo hoặc tay vịn gần mình."
+    },
+    "mondai3-p1-q21": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhập môn"
+        },
+        "2": {
+          "meaning_vi": "ra ngoài"
+        },
+        "3": {
+          "meaning_vi": "phát sinh"
+        },
+        "4": {
+          "meaning_vi": "xuất hiện"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-310",
+        "vocab-day-2/vocab-day-2-343",
+        "vocab-day-2/vocab-day-2-008",
+        "mondai3-vocab-p1/mondai3-p1-q21",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「登場」 được dùng với nghĩa xuất hiện. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Do sự xuất hiện của điện thoại di động, gần đây ít người dùng điện thoại công cộng hơn."
+    },
+    "mondai3-p1-q22": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cảm giác"
+        },
+        "2": {
+          "meaning_vi": "mong muốn"
+        },
+        "3": {
+          "meaning_vi": "ý thức"
+        },
+        "4": {
+          "meaning_vi": "quyết tâm"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-020",
+        "mondai3-vocab-p2/mondai3-p2-q059",
+        "vocab-day-2/vocab-day-2-172",
+        "vocab-day-2/vocab-day-2-427",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「希望」 được dùng với nghĩa kỳ vọng. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Chúng tôi chân thành mong vấn đề đó sớm được giải quyết."
+    },
+    "mondai3-p1-q23": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cháy"
+        },
+        "2": {
+          "meaning_vi": "tan chảy"
+        },
+        "3": {
+          "meaning_vi": "nguội"
+        },
+        "4": {
+          "meaning_vi": "héo"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-105",
+        "mondai3-vocab-p1/mondai3-p1-q23",
+        "kanji-quiz/kanji96-m2-q03",
+        "mondai3-vocab-p1/mondai3-p1-q18",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「とけて」 được dùng với nghĩa bị tan chảy. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Sô-cô-la đã tan chảy trong túi."
+    },
+    "mondai3-p1-q24": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đánh dấu"
+        },
+        "2": {
+          "meaning_vi": "dừng"
+        },
+        "3": {
+          "meaning_vi": "bắt đầu"
+        },
+        "4": {
+          "meaning_vi": "cài đặt"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-058",
+        "vocab-day-2-quiz/vocab-day-2-q-049",
+        "mondai3-vocab-p1/mondai3-p1-q24",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「セット」 được dùng với nghĩa set, cài đặt. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Hãy cài bộ hẹn giờ của lò nướng ở mức 30 phút."
+    },
+    "mondai3-p1-q25": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chết đuối"
+        },
+        "2": {
+          "meaning_vi": "còn thừa"
+        },
+        "3": {
+          "meaning_vi": "tràn ra"
+        },
+        "4": {
+          "meaning_vi": "chạy trốn"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q25",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「あふれた」 được dùng với nghĩa bọt bị tràn ra. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Khi rót mạnh cô-la, bọt tràn ra khỏi cốc."
+    },
+    "mondai3-p1-q26": {
+      "choices": {
+        "1": {
+          "meaning_vi": "ấn; đẩy"
+        },
+        "2": {
+          "meaning_vi": "gấp"
+        },
+        "3": {
+          "meaning_vi": "nắm lấy"
+        },
+        "4": {
+          "meaning_vi": "vắt"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q024",
+        "mondai3-vocab-p1/mondai3-p1-q26",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「しぼって」 được dùng với nghĩa vắt cam. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi vắt cam tươi làm nước ép cho con."
+    },
+    "mondai3-p1-q27": {
+      "choices": {
+        "1": {
+          "meaning_vi": "sóng"
+        },
+        "2": {
+          "meaning_vi": "dải; thắt lưng"
+        },
+        "3": {
+          "meaning_vi": "đường; tuyến"
+        },
+        "4": {
+          "meaning_vi": "hàng"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0570",
+        "vocab-day-2/vocab-day-2-162",
+        "vocab-day-2/vocab-day-2-209",
+        "mondai3-vocab-p1/mondai3-p1-q27",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「列」 được dùng với nghĩa xếp hàng dài. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tại buổi ký tặng của ca sĩ nổi tiếng ấy, người hâm mộ xếp thành một hàng dài."
+    },
+    "mondai3-p1-q28": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hoàn toàn"
+        },
+        "2": {
+          "meaning_vi": "giống hệt"
+        },
+        "3": {
+          "meaning_vi": "rõ ràng"
+        },
+        "4": {
+          "meaning_vi": "sơ ý"
+        }
+      },
+      "source_refs": [
+        "usage-quiz/usage-q-31",
+        "adverbs/adverb-そっくり",
+        "so-tay-pho-tu/sotaypt-096",
+        "adverbs/adverb-うっかり",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「そっくり」 được dùng với nghĩa mặt giống y đúc. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Hai chị em ấy có khuôn mặt giống hệt như sinh đôi nên không phân biệt được."
+    },
+    "mondai3-p1-q29": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhìn chăm chú"
+        },
+        "2": {
+          "meaning_vi": "lặp lại"
+        },
+        "3": {
+          "meaning_vi": "để tâm"
+        },
+        "4": {
+          "meaning_vi": "xác nhận; kiểm tra"
+        }
+      },
+      "source_refs": [
+        "near-synonyms/nearsyn-p12-q28",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「たしかめて」 được dùng với nghĩa xác nhận. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Hãy kiểm tra an toàn hai bên rồi mới qua đường."
+    },
+    "mondai3-p1-q30": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tư thế; thái độ"
+        },
+        "2": {
+          "meaning_vi": "tình trạng; dáng vẻ"
+        },
+        "3": {
+          "meaning_vi": "khoảng cách"
+        },
+        "4": {
+          "meaning_vi": "ấn tượng"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q30",
+        "vocab-day-2/vocab-day-2-186",
+        "mondai3-vocab-p2/mondai3-p2-q072",
+        "mondai3-vocab-p2/mondai3-p2-q073",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「姿勢」 được dùng với nghĩa tư thế. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi nghĩ điều quan trọng là làm mọi việc với thái độ tích cực."
+    },
+    "mondai3-p1-q31": {
+      "choices": {
+        "1": {
+          "meaning_vi": "rõ ràng"
+        },
+        "2": {
+          "meaning_vi": "thất vọng"
+        },
+        "3": {
+          "meaning_vi": "vừa khít"
+        },
+        "4": {
+          "meaning_vi": "giống hệt"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-096",
+        "adverbs/adverb-がっかり",
+        "mondai3-vocab-p1/mondai3-p1-q31",
+        "adverbs/adverb-そっくり",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「ぴったり」 được dùng với nghĩa vừa vặn. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Chiếc váy mặc thử lúc nãy hơi rộng, nhưng chiếc này vừa khít."
+    },
+    "mondai3-p1-q32": {
+      "choices": {
+        "1": {
+          "meaning_vi": "thất lễ"
+        },
+        "2": {
+          "meaning_vi": "phàn nàn"
+        },
+        "3": {
+          "meaning_vi": "chịu đựng"
+        },
+        "4": {
+          "meaning_vi": "phản đối"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-148",
+        "mondai3-vocab-p2/mondai3-p2-q011",
+        "mondai3-vocab-p2/mondai3-p2-q083",
+        "synonym-day-3-quiz/synonym-day-3-q-034",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「文句」 được dùng với nghĩa phàn nàn, claim. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Một số khách hàng đã phàn nàn về dịch vụ của nhà hàng này."
+    },
+    "mondai3-p1-q33": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhấp nháy"
+        },
+        "2": {
+          "meaning_vi": "tim đập thình thịch"
+        },
+        "3": {
+          "meaning_vi": "rộng thùng thình"
+        },
+        "4": {
+          "meaning_vi": "gõ cộc cộc"
+        }
+      },
+      "source_refs": [
+        "adverbs/adverb-ちかちか",
+        "adverbs/adverb-どきどき",
+        "vocab-day-2-quiz/vocab-day-2-q-022",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「どきどき」 được dùng với nghĩa hồi hộp, run, căng thẳng. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Chỉ nghĩ đến việc được ra nước ngoài, anh Ikeda đã hồi hộp."
+    },
+    "mondai3-p1-q34": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tươi mới"
+        },
+        "2": {
+          "meaning_vi": "bình thường"
+        },
+        "3": {
+          "meaning_vi": "lịch sự; cẩn thận"
+        },
+        "4": {
+          "meaning_vi": "sạch sẽ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-179",
+        "vocab-day-2/vocab-day-2-025",
+        "vocab-day-2/vocab-day-2-271",
+        "gan-nghia-hq-p2/ganhq-p2-q038",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「清潔」 được dùng với nghĩa sạch sẽ. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi khâm phục sự sạch sẽ hoàn hảo của ngôi nhà ấm cúng ấy."
+    },
+    "mondai3-p1-q35": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giảm đi"
+        },
+        "2": {
+          "meaning_vi": "sôi"
+        },
+        "3": {
+          "meaning_vi": "khô"
+        },
+        "4": {
+          "meaning_vi": "thu nhỏ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-191",
+        "vocab-day-2/vocab-day-2-428",
+        "mondai3-vocab-p1/mondai3-p1-q35",
+        "vocab-day-2/vocab-day-2-102",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「乾燥」 được dùng với nghĩa khô. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Khi khô hanh, tĩnh điện dễ phát sinh."
+    },
+    "mondai3-p1-q36": {
+      "choices": {
+        "1": {
+          "meaning_vi": "kỳ vọng"
+        },
+        "2": {
+          "meaning_vi": "xác nhận"
+        },
+        "3": {
+          "meaning_vi": "tưởng tượng"
+        },
+        "4": {
+          "meaning_vi": "quan sát"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q096",
+        "gan-nghia-hq-p2/ganhq-p2-q035",
+        "mondai3-vocab-p2/mondai3-p2-q076",
+        "vocab-day-2/vocab-day-2-032",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「想像」 được dùng với nghĩa tưởng tượng. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi không thể tưởng tượng Trái Đất sau 1.000 năm sẽ như thế nào."
+    },
+    "mondai3-p1-q37": {
+      "choices": {
+        "1": {
+          "meaning_vi": "thành công"
+        },
+        "2": {
+          "meaning_vi": "mở cửa địa điểm"
+        },
+        "3": {
+          "meaning_vi": "phát triển"
+        },
+        "4": {
+          "meaning_vi": "hoàn thành"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-084",
+        "vocab-day-2/vocab-day-2-531",
+        "mondai3-vocab-p1/mondai3-p1-q65",
+        "mondai3-vocab-p1/mondai3-p1-q37",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「完成」 được dùng với nghĩa hoàn thành. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Bản dịch cuốn tiểu thuyết tôi đang làm hẳn sẽ hoàn thành trong một tháng."
+    },
+    "mondai3-p1-q38": {
+      "choices": {
+        "1": {
+          "meaning_vi": "bọt"
+        },
+        "2": {
+          "meaning_vi": "nấm mốc"
+        },
+        "3": {
+          "meaning_vi": "vết thương; vết xước"
+        },
+        "4": {
+          "meaning_vi": "vết ố"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-430",
+        "vocab-day-2/vocab-day-2-243",
+        "mondai3-vocab-p1/mondai3-p1-q54",
+        "mondai3-vocab-p1/mondai3-p1-q38",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「しみ」 được dùng với nghĩa vết bẩn, vết ố. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Cà phê dính vào váy thành vết ố, giặt nhiều lần vẫn khó sạch."
+    },
+    "mondai3-p1-q39": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vắng tanh"
+        },
+        "2": {
+          "meaning_vi": "sơ ý"
+        },
+        "3": {
+          "meaning_vi": "loạng choạng"
+        },
+        "4": {
+          "meaning_vi": "ngủ say"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q39",
+        "adverbs/adverb-うっかり",
+        "mondai3-vocab-p2/mondai3-p2-q092",
+        "adverbs/adverb-ぐっすり",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「がらがら」 được dùng với nghĩa vắng tanh. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Cửa hàng lúc 17 giờ còn vắng tanh nhưng đến 19 giờ đã chật kín."
+    },
+    "mondai3-p1-q40": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đặc điểm nổi bật; ưu điểm"
+        },
+        "2": {
+          "meaning_vi": "ứng dụng thực tế"
+        },
+        "3": {
+          "meaning_vi": "chuyên môn"
+        },
+        "4": {
+          "meaning_vi": "lập luận; chủ trương"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q40",
+        "vocab-day-2/vocab-day-2-357",
+        "mondai3-vocab-p2/mondai3-p2-q048",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「特長」 được dùng với nghĩa đặc trưng. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Thầy ấy khéo léo phát huy điểm mạnh của từng học sinh."
+    },
+    "mondai3-p1-q41": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cuối cùng"
+        },
+        "2": {
+          "meaning_vi": "cấm"
+        },
+        "3": {
+          "meaning_vi": "giới hạn"
+        },
+        "4": {
+          "meaning_vi": "thứ tự"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-415",
+        "vocab-day-2/vocab-day-2-097",
+        "mondai3-vocab-p1/mondai3-p1-q41",
+        "mondai3-vocab-p2/mondai3-p2-q021",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「制限」 được dùng với nghĩa giới hạn về số người. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Vì số người có giới hạn nên nếu đăng ký đông sẽ bốc thăm."
+    },
+    "mondai3-p1-q42": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cưỡng ép; quá sức"
+        },
+        "2": {
+          "meaning_vi": "không ngờ"
+        },
+        "3": {
+          "meaning_vi": "đột ngột"
+        },
+        "4": {
+          "meaning_vi": "hoàn toàn"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-166",
+        "adverbs/adverb-意外に",
+        "so-tay-pho-tu/sotaypt-028",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「意外に」 được dùng với nghĩa không ngờ. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi nghĩ kỳ thi đó khó nhưng không ngờ lại dễ."
+    },
+    "mondai3-p1-q43": {
+      "choices": {
+        "1": {
+          "meaning_vi": "không nhận lời"
+        },
+        "2": {
+          "meaning_vi": "không bận tâm"
+        },
+        "3": {
+          "meaning_vi": "không kịp"
+        },
+        "4": {
+          "meaning_vi": "không yên lòng"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q43",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「落ちつかない」 được dùng với nghĩa không yên, bồn chồn. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Vì em gái về muộn nên mẹ có vẻ bồn chồn."
+    },
+    "mondai3-p1-q44": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tường"
+        },
+        "2": {
+          "meaning_vi": "bề ngoài"
+        },
+        "3": {
+          "meaning_vi": "đáy"
+        },
+        "4": {
+          "meaning_vi": "vùng lân cận"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0235",
+        "mondai3-vocab-p1/mondai3-p1-q44",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「底」 được dùng với nghĩa đáy. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Cái túi này bị thủng ở đáy."
+    },
+    "mondai3-p1-q45": {
+      "choices": {
+        "1": {
+          "meaning_vi": "quan tâm"
+        },
+        "2": {
+          "meaning_vi": "tự tin"
+        },
+        "3": {
+          "meaning_vi": "ấn tượng"
+        },
+        "4": {
+          "meaning_vi": "hứng thú"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-035",
+        "mondai3-vocab-p1/mondai3-p1-q45",
+        "mondai3-vocab-p2/mondai3-p2-q073",
+        "gan-nghia-hq-p2/ganhq-p2-q033",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「自信」 được dùng với nghĩa tự tin. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi tự tin hơn sau khi trình bày đàng hoàng trước cả lớp."
+    },
+    "mondai3-p1-q46": {
+      "choices": {
+        "1": {
+          "meaning_vi": "từ chối"
+        },
+        "2": {
+          "meaning_vi": "phủ nhận"
+        },
+        "3": {
+          "meaning_vi": "cấm"
+        },
+        "4": {
+          "meaning_vi": "hủy bỏ"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q46",
+        "mondai3-vocab-p1/mondai3-p1-q62",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「断った」 được dùng với nghĩa từ chối. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Vì bận nên tôi lịch sự từ chối lời mời dự tiệc."
+    },
+    "mondai3-p1-q47": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phân biệt"
+        },
+        "2": {
+          "meaning_vi": "so sánh"
+        },
+        "3": {
+          "meaning_vi": "lựa chọn"
+        },
+        "4": {
+          "meaning_vi": "chiến tranh"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-069",
+        "mondai3-vocab-p1/mondai3-p1-q47",
+        "vocab-day-2/vocab-day-2-224",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「比較」 được dùng với nghĩa so sánh. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Giá xăng ở Mỹ rẻ đến mức không thể so với Nhật."
+    },
+    "mondai3-p1-q48": {
+      "choices": {
+        "1": {
+          "meaning_vi": "rút ra"
+        },
+        "2": {
+          "meaning_vi": "nhận lấy"
+        },
+        "3": {
+          "meaning_vi": "lắp đặt"
+        },
+        "4": {
+          "meaning_vi": "nhận lời; đảm nhận"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-229",
+        "mondai3-vocab-p1/mondai3-p1-q48",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「引き受けた」 được dùng với nghĩa nhận (việc). Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi đã nhận lời làm người dẫn chương trình đám cưới bạn nhưng không biết nên làm thế nào."
+    },
+    "mondai3-p1-q49": {
+      "choices": {
+        "1": {
+          "meaning_vi": "gõ cửa"
+        },
+        "2": {
+          "meaning_vi": "bắt đầu"
+        },
+        "3": {
+          "meaning_vi": "ký tên"
+        },
+        "4": {
+          "meaning_vi": "cắt"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q019",
+        "vocab-day-2-quiz/vocab-day-2-q-058",
+        "vocab-day-2-quiz/vocab-day-2-q-045",
+        "vocab-day-2-quiz/vocab-day-2-q-043",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「ノック」 được dùng với nghĩa gõ cửa. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Anh Ishihara gõ cửa ở lối vào."
+    },
+    "mondai3-p1-q50": {
+      "choices": {
+        "1": {
+          "meaning_vi": "thương mại"
+        },
+        "2": {
+          "meaning_vi": "khoa học"
+        },
+        "3": {
+          "meaning_vi": "nghệ thuật"
+        },
+        "4": {
+          "meaning_vi": "công nghiệp"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-107",
+        "vocab-day-2/vocab-day-2-458",
+        "mondai3-vocab-p1/mondai3-p1-q50",
+        "vocab-day-2/vocab-day-2-363",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「芸術」 được dùng với nghĩa nghệ thuật. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Nghệ thuật theo nghĩa rộng bao gồm mỹ thuật, kiến trúc, âm nhạc, văn học, sân khấu và nhiều lĩnh vực khác."
+    },
+    "mondai3-p1-q51": {
+      "choices": {
+        "1": {
+          "meaning_vi": "mái nhà"
+        },
+        "2": {
+          "meaning_vi": "trần nhà"
+        },
+        "3": {
+          "meaning_vi": "tường"
+        },
+        "4": {
+          "meaning_vi": "sàn nhà"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-362",
+        "speed-master-n3/speed-0231",
+        "speed-master-n3/speed-0235",
+        "speed-master-n3/speed-0232",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「床」 được dùng với nghĩa làm rơi xuống sàn nhà. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Sáng nay tôi làm rơi cốc xuống sàn và vỡ mất."
+    },
+    "mondai3-p1-q52": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giải quyết"
+        },
+        "2": {
+          "meaning_vi": "dừng; hủy"
+        },
+        "3": {
+          "meaning_vi": "sửa chữa"
+        },
+        "4": {
+          "meaning_vi": "thu hồi"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q52",
+        "vocab-day-2/vocab-day-2-282",
+        "vocab-day-2/vocab-day-2-302",
+        "gan-nghia-hq-p1/ganhq-p1-q011",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「解決」 được dùng với nghĩa giải quyết. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Thông tin của người dân đã dẫn đến việc giải quyết vụ án."
+    },
+    "mondai3-p1-q53": {
+      "choices": {
+        "1": {
+          "meaning_vi": "kiểm tra"
+        },
+        "2": {
+          "meaning_vi": "nghiên cứu"
+        },
+        "3": {
+          "meaning_vi": "chứng minh"
+        },
+        "4": {
+          "meaning_vi": "quan sát"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q53",
+        "vocab-day-2/vocab-day-2-455",
+        "vocab-day-2/vocab-day-2-494",
+        "vocab-day-2/vocab-day-2-032",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「検査」 được dùng với nghĩa kiểm tra. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Chúng tôi sẽ kiểm tra đồ mang theo. Hãy đặt lên bàn."
+    },
+    "mondai3-p1-q54": {
+      "choices": {
+        "1": {
+          "meaning_vi": "khuyết điểm"
+        },
+        "2": {
+          "meaning_vi": "hỏng hóc"
+        },
+        "3": {
+          "meaning_vi": "vết thương"
+        },
+        "4": {
+          "meaning_vi": "vết bẩn"
+        }
+      },
+      "source_refs": [
+        "gan-nghia-hq-p1/ganhq-p1-q087",
+        "vocab-day-2/vocab-day-2-022",
+        "mondai3-vocab-p1/mondai3-p1-q54",
+        "vocab-day-2/vocab-day-2-087",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「傷」 được dùng với nghĩa vết thương, vết xước. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Bác sĩ ngoại khoa bôi thuốc và băng vết thương ở chân cho tôi."
+    },
+    "mondai3-p1-q55": {
+      "choices": {
+        "1": {
+          "meaning_vi": "bị lấp đầy"
+        },
+        "2": {
+          "meaning_vi": "được bao bọc"
+        },
+        "3": {
+          "meaning_vi": "bị vây quanh"
+        },
+        "4": {
+          "meaning_vi": "bị trộn lẫn"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-149",
+        "mondai3-vocab-p1/mondai3-p1-q55",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「かこまれた」 được dùng với nghĩa được bao quanh. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Ca sĩ Hàn Quốc đến sân bay khuya hôm qua bị đông đảo người hâm mộ chờ sẵn vây quanh."
+    },
+    "mondai3-p1-q56": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cảm tính"
+        },
+        "2": {
+          "meaning_vi": "tích cực"
+        },
+        "3": {
+          "meaning_vi": "tự động"
+        },
+        "4": {
+          "meaning_vi": "hiệu quả"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-174",
+        "mondai3-vocab-p2/mondai3-p2-q053",
+        "mondai3-vocab-p2/mondai3-p2-q045",
+        "vocab-day-2/vocab-day-2-067",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「積極的」 được dùng với nghĩa mang tính tích cực. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Người thợ cả không tích cực với việc đưa máy móc vào sử dụng."
+    },
+    "mondai3-p1-q57": {
+      "choices": {
+        "1": {
+          "meaning_vi": "thân thiết"
+        },
+        "2": {
+          "meaning_vi": "hiền; yên lặng"
+        },
+        "3": {
+          "meaning_vi": "rất; xuất sắc"
+        },
+        "4": {
+          "meaning_vi": "hiếm khi"
+        }
+      },
+      "source_refs": [
+        "kanji-quiz/kanji96-m1-q11",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「したしく」 được dùng với nghĩa thân thiết. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Anh Suzuki có quan hệ thân thiết với nhiều nhà văn."
+    },
+    "mondai3-p1-q58": {
+      "choices": {
+        "1": {
+          "meaning_vi": "địa chỉ người nhận"
+        },
+        "2": {
+          "meaning_vi": "tín hiệu"
+        },
+        "3": {
+          "meaning_vi": "hạn chót"
+        },
+        "4": {
+          "meaning_vi": "tổng cộng"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-233",
+        "vocab-day-2/vocab-day-2-150",
+        "speed-master-n3/speed-0791",
+        "speed-master-n3/speed-0352",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「締め切り」 được dùng với nghĩa hạn chót. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Đến hạn chót tìm người thuê vẫn không có đơn đăng ký nào."
+    },
+    "mondai3-p1-q59": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hẹn gặp"
+        },
+        "2": {
+          "meaning_vi": "giao du; hẹn hò"
+        },
+        "3": {
+          "meaning_vi": "làm cho kịp"
+        },
+        "4": {
+          "meaning_vi": "quen biết"
+        }
+      },
+      "source_refs": [
+        "verbs/compound-verb-74",
+        "speed-master-n3/speed-0469",
+        "vocab-day-2/vocab-day-2-225",
+        "verbs/compound-verb-02",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「待ち合わせる」 được dùng với nghĩa gặp gỡ, hẹn. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi quyết định hẹn gặp anh Kobayashi tại cửa bảo tàng mỹ thuật lúc 1 giờ chiều."
+    },
+    "mondai3-p1-q60": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nghi ngờ"
+        },
+        "2": {
+          "meaning_vi": "sợ hãi"
+        },
+        "3": {
+          "meaning_vi": "trả tiền; phủi"
+        },
+        "4": {
+          "meaning_vi": "lạc; phân vân"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-061",
+        "vocab-day-2-quiz/vocab-day-2-q-135",
+        "kanji-day-1-quiz/kanji-day-1-q-095",
+        "mondai3-vocab-p2/mondai3-p2-q079",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「まよって」 được dùng với nghĩa lạc đường, phân vân. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Ở trung tâm mua sắm lớn thế này có vẻ tôi sẽ bị lạc."
+    },
+    "mondai3-p1-q61": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nhân viên; thành viên"
+        },
+        "2": {
+          "meaning_vi": "người"
+        },
+        "3": {
+          "meaning_vi": "dân"
+        },
+        "4": {
+          "meaning_vi": "người làm; tay"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-230",
+        "mondai3-vocab-p1/mondai3-p1-q61",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「者」 được dùng với nghĩa khách hàng thường xuyên, quen thuộc. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Cô ấy là người thường xuyên dùng mỹ phẩm Sakura."
+    },
+    "mondai3-p1-q62": {
+      "choices": {
+        "1": {
+          "meaning_vi": "trừ tiền tự động"
+        },
+        "2": {
+          "meaning_vi": "nói lại"
+        },
+        "3": {
+          "meaning_vi": "hủy bỏ"
+        },
+        "4": {
+          "meaning_vi": "ném bỏ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-238",
+        "mondai3-vocab-p1/mondai3-p1-q62",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「取り消した」 được dùng với nghĩa hủy. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Phí hủy là khoản tiền bị thu khi hủy đặt chỗ."
+    },
+    "mondai3-p1-q63": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đáng ghét"
+        },
+        "2": {
+          "meaning_vi": "luộm thuộm"
+        },
+        "3": {
+          "meaning_vi": "không còn cách nào"
+        },
+        "4": {
+          "meaning_vi": "phiền phức"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-140",
+        "vocab-day-2/vocab-day-2-046",
+        "vocab-day-2/vocab-day-2-127",
+        "mondai3-vocab-p1/mondai3-p1-q63",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「めんどうくさい」 được dùng với nghĩa phiền hà. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Cạo râu mỗi sáng trước khi đi làm thật phiền."
+    },
+    "mondai3-p1-q64": {
+      "choices": {
+        "1": {
+          "meaning_vi": "buôn bán"
+        },
+        "2": {
+          "meaning_vi": "quản lý; kinh doanh"
+        },
+        "3": {
+          "meaning_vi": "kế toán; thanh toán"
+        },
+        "4": {
+          "meaning_vi": "ngoại thương"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-336",
+        "mondai3-vocab-p1/mondai3-p1-q64",
+        "speed-master-n3/speed-0295",
+        "vocab-day-2/vocab-day-2-107",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「経営」 được dùng với nghĩa quản lý, kinh doanh. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Nghe nói cô ấy kinh doanh đến ba tiệm làm tóc lớn."
+    },
+    "mondai3-p1-q65": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tiến bộ"
+        },
+        "2": {
+          "meaning_vi": "bắt đầu"
+        },
+        "3": {
+          "meaning_vi": "phát triển"
+        },
+        "4": {
+          "meaning_vi": "xuất phát"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-221",
+        "vocab-day-2/vocab-day-2-532",
+        "mondai3-vocab-p1/mondai3-p1-q65",
+        "vocab-day-2/vocab-day-2-318",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「発展」 được dùng với nghĩa phát triển. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Anh Yamada đã phát triển việc kinh doanh thành chuỗi toàn quốc."
+    },
+    "mondai3-p1-q66": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đón"
+        },
+        "2": {
+          "meaning_vi": "gửi nhờ giữ"
+        },
+        "3": {
+          "meaning_vi": "rót"
+        },
+        "4": {
+          "meaning_vi": "chồng lên"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-133",
+        "kanji-day-1-quiz/kanji-day-1-q-145",
+        "mondai3-vocab-p1/mondai3-p1-q66",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「かさねて」 được dùng với nghĩa xếp chồng lên nhau. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Khi leo núi, tôi mang chồng khoảng ba đôi tất."
+    },
+    "mondai3-p1-q67": {
+      "choices": {
+        "1": {
+          "meaning_vi": "phép lịch sự; quy tắc ứng xử"
+        },
+        "2": {
+          "meaning_vi": "thực đơn"
+        },
+        "3": {
+          "meaning_vi": "tốc độ"
+        },
+        "4": {
+          "meaning_vi": "ý tưởng"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q67",
+        "synonym-day-3-quiz/synonym-day-3-q-022",
+        "vocab-day-2-quiz/vocab-day-2-q-053",
+        "synonym-day-3-quiz/synonym-day-3-q-043",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「マナー」 được dùng với nghĩa phép tắc, tác phong, ứng xử. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Hãy hiểu bản chất của Internet, giữ phép lịch sự và sử dụng đúng cách."
+    },
+    "mondai3-p1-q68": {
+      "choices": {
+        "1": {
+          "meaning_vi": "vắng tanh; lạch cạch"
+        },
+        "2": {
+          "meaning_vi": "cộc cộc; ngang bằng"
+        },
+        "3": {
+          "meaning_vi": "nhẹ nhàng; lặng lẽ"
+        },
+        "4": {
+          "meaning_vi": "ngủ say"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q39",
+        "vocab-day-2-quiz/vocab-day-2-q-015",
+        "synonyms/synonym-q-12",
+        "adverbs/adverb-ぐっすり",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「そっと」 được dùng với nghĩa nhẹ nhàng, không phát ra tiếng. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Nghe có tiếng động, tôi lặng lẽ nhìn ra hành lang qua lỗ nhòm trên cửa."
+    },
+    "mondai3-p1-q69": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hôi"
+        },
+        "2": {
+          "meaning_vi": "đáng tiếc"
+        },
+        "3": {
+          "meaning_vi": "đáng sợ"
+        },
+        "4": {
+          "meaning_vi": "nghèo"
+        }
+      },
+      "source_refs": [
+        "kanji-day-1-quiz/kanji-day-1-q-103",
+        "mondai3-vocab-p1/mondai3-p1-q69",
+        "synonym-day-3-quiz/synonym-day-3-q-142",
+        "cach-dung-tu-hq/cach-dung-tu-hq-q90",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「おしい」 được dùng với nghĩa đáng tiếc. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Thật đáng tiếc khi nhà thơ ấy qua đời lúc còn trẻ như vậy."
+    },
+    "mondai3-p1-q70": {
+      "choices": {
+        "1": {
+          "meaning_vi": "hiền; ngoan"
+        },
+        "2": {
+          "meaning_vi": "gợi nhớ"
+        },
+        "3": {
+          "meaning_vi": "vĩ đại; xuất sắc"
+        },
+        "4": {
+          "meaning_vi": "giỏi"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q70",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「うまく」 được dùng với nghĩa giỏi. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Anh Tanaka nói tiếng Anh giỏi lên nhiều."
+    },
+    "mondai3-p1-q71": {
+      "choices": {
+        "1": {
+          "meaning_vi": "tuân theo"
+        },
+        "2": {
+          "meaning_vi": "kiềm chế"
+        },
+        "3": {
+          "meaning_vi": "cho phép"
+        },
+        "4": {
+          "meaning_vi": "bảo vệ"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-117",
+        "mondai3-vocab-p1/mondai3-p1-q71",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「許して」 được dùng với nghĩa cho phép. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Bố mẹ không cho phép tôi đến bữa tiệc đó."
+    },
+    "mondai3-p1-q72": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lặng lẽ"
+        },
+        "2": {
+          "meaning_vi": "lung lay"
+        },
+        "3": {
+          "meaning_vi": "cuối cùng cũng"
+        },
+        "4": {
+          "meaning_vi": "sơ ý"
+        }
+      },
+      "source_refs": [
+        "synonyms/synonym-q-12",
+        "adverbs/adverb-ぐらぐら",
+        "synonym-day-3-quiz/synonym-day-3-q-015",
+        "adverbs/adverb-うっかり",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「うっかり」 được dùng với nghĩa lỡ lĩnh, đãng trí. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi sơ ý gửi thư cho anh ấy mà chưa dán tem."
+    },
+    "mondai3-p1-q73": {
+      "choices": {
+        "1": {
+          "meaning_vi": "bảng khảo sát"
+        },
+        "2": {
+          "meaning_vi": "phỏng vấn"
+        },
+        "3": {
+          "meaning_vi": "lời khuyên"
+        },
+        "4": {
+          "meaning_vi": "bài phát biểu"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2-quiz/vocab-day-2-q-050",
+        "mondai3-vocab-p2/mondai3-p2-q038",
+        "mondai3-vocab-p1/mondai3-p1-q73",
+        "vocab-day-2-quiz/vocab-day-2-q-044",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「アドバイス」 được dùng với nghĩa đưa ra lời khuyên. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Bác sĩ khuyên tôi vận động đều đặn."
+    },
+    "mondai3-p1-q74": {
+      "choices": {
+        "1": {
+          "meaning_vi": "dai dẳng"
+        },
+        "2": {
+          "meaning_vi": "không còn cách nào"
+        },
+        "3": {
+          "meaning_vi": "nhớ nhung"
+        },
+        "4": {
+          "meaning_vi": "lãng phí; tiếc của"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-254",
+        "vocab-day-2/vocab-day-2-127",
+        "kanji-day-1-quiz/kanji-day-1-q-118",
+        "mondai3-vocab-p1/mondai3-p1-q74",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「もったいない」 được dùng với nghĩa lãng phí, đáng tiếc. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Vứt quần áo còn mặc được thì thật lãng phí."
+    },
+    "mondai3-p1-q75": {
+      "choices": {
+        "1": {
+          "meaning_vi": "giúp đỡ"
+        },
+        "2": {
+          "meaning_vi": "khen"
+        },
+        "3": {
+          "meaning_vi": "bảo vệ"
+        },
+        "4": {
+          "meaning_vi": "tin"
+        }
+      },
+      "source_refs": [
+        "synonym-day-3-quiz/synonym-day-3-q-025",
+        "vocab-day-2-quiz/vocab-day-2-q-117",
+        "mondai3-vocab-p1/mondai3-p1-q75",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「信じて」 được dùng với nghĩa tin tưởng. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi tin những điều viết ở đây là sự thật."
+    },
+    "mondai3-p1-q76": {
+      "choices": {
+        "1": {
+          "meaning_vi": "cổ vũ"
+        },
+        "2": {
+          "meaning_vi": "giá trị"
+        },
+        "3": {
+          "meaning_vi": "hiệu quả"
+        },
+        "4": {
+          "meaning_vi": "thành tích"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p2/mondai3-p2-q036",
+        "vocab-day-2/vocab-day-2-012",
+        "mondai3-vocab-p1/mondai3-p1-q76",
+        "vocab-day-2/vocab-day-2-387",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「効果」 được dùng với nghĩa hiệu quả. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Không có tác dụng trực tiếp nào từ việc quảng cáo."
+    },
+    "mondai3-p1-q77": {
+      "choices": {
+        "1": {
+          "meaning_vi": "chật"
+        },
+        "2": {
+          "meaning_vi": "âm ấm"
+        },
+        "3": {
+          "meaning_vi": "chói mắt"
+        },
+        "4": {
+          "meaning_vi": "lỏng; rộng"
+        }
+      },
+      "source_refs": [
+        "mondai3-vocab-p1/mondai3-p1-q77",
+        "gan-nghia-hq-p1/ganhq-p1-q018",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「きつくて」 được dùng với nghĩa chật. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Giày chật nên chân tôi bị đau."
+    },
+    "mondai3-p1-q78": {
+      "choices": {
+        "1": {
+          "meaning_vi": "nền tảng"
+        },
+        "2": {
+          "meaning_vi": "nguyên liệu"
+        },
+        "3": {
+          "meaning_vi": "dinh dưỡng"
+        },
+        "4": {
+          "meaning_vi": "tài nguyên"
+        }
+      },
+      "source_refs": [
+        "speed-master-n3/speed-0752",
+        "mondai3-vocab-p1/mondai3-p1-q78",
+        "speed-master-n3/speed-0720",
+        "mondai3-vocab-p2/mondai3-p2-q063",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「原料」 được dùng với nghĩa nguyên liệu. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Nhiều loại đồ uống có cồn dùng ngũ cốc làm nguyên liệu."
+    },
+    "mondai3-p1-q79": {
+      "choices": {
+        "1": {
+          "meaning_vi": "lịch sự; cẩn thận"
+        },
+        "2": {
+          "meaning_vi": "xuất sắc"
+        },
+        "3": {
+          "meaning_vi": "khỏe mạnh"
+        },
+        "4": {
+          "meaning_vi": "bình thường"
+        }
+      },
+      "source_refs": [
+        "so-tay-pho-tu/sotaypt-160",
+        "vocab-day-2-quiz/vocab-day-2-q-014",
+        "mondai3-vocab-p1/mondai3-p1-q79",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「正常に」 được dùng với nghĩa vận hành bình thường. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Hiện tại các đoàn tàu đều đang hoạt động bình thường."
+    },
+    "mondai3-p1-q80": {
+      "choices": {
+        "1": {
+          "meaning_vi": "đặt trước"
+        },
+        "2": {
+          "meaning_vi": "ứng tuyển; đăng ký dự thi"
+        },
+        "3": {
+          "meaning_vi": "giao lưu"
+        },
+        "4": {
+          "meaning_vi": "đặt hàng"
+        }
+      },
+      "source_refs": [
+        "vocab-day-2/vocab-day-2-288",
+        "kanji-quiz/kanji96-m1-q29",
+        "vocab-day-2/vocab-day-2-290",
+        "near-synonyms/nearsyn-p12-q27",
+        "linguistic_translation"
+      ],
+      "explanation": "Trong câu này, 「応募」 được dùng với nghĩa đăng ký, ứng tuyển. Đọc cả câu để phân biệt với nghĩa của các phương án còn lại.",
+      "stem_gloss_vi": "Tôi đã gửi bưu thiếp đăng ký tham gia chương trình đố vui đó."
+    }
+  }
+}

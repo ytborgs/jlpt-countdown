@@ -19,7 +19,7 @@ class Node {
   replaceWith(...nodes){const parent=this.parentNode,index=parent.childNodes.indexOf(this);for(const n of nodes)n.parentNode=parent;parent.childNodes.splice(index,1,...nodes);}
 }
 globalThis.document={createElement:tag=>new Node(tag),createTextNode:s=>new Node('#text',s),createDocumentFragment:()=>new Node('#fragment'),getElementById:()=>null};
-const {flattenSummaryDocument,summaryAnswerKeys,choiceFacts,createSummaryQuestion,createSummaryPassage,matchesSummarySearch}=await import('../exam-quiz-summary-render.js');
+const {flattenSummaryDocument,summaryAnswerKeys,choiceFacts,createSummaryQuestion,createSummaryPassage,matchesSummarySearch,applySummaryLanguage}=await import('../exam-quiz-summary-render.js');
 const {answerKeys}=await import('../study-session.js');
 const all=(n,p)=>[...(p(n)?[n]:[]),...n.childNodes.flatMap(c=>all(c,p))];
 const baseText=n=>['rt','rp'].includes(n.localName)?'':n._text+n.childNodes.map(baseText).join('');
@@ -30,7 +30,7 @@ assert.equal(new Set(catalog.sets.map(s=>s.path)).size,catalog.set_count);
 const independent=[];
 const scan=dir=>{for(const e of fs.readdirSync(new URL(dir,root),{withFileTypes:true})){const name=dir+'/'+e.name;if(e.isDirectory())scan(name);else if(name.endsWith('.json')&&!name.includes('/quiz-summary/')&&!name.endsWith('/quiz-summary-catalog.json')){const d=json(name);if(d.summary_kind!=='vocabulary' && flattenSummaryDocument(d).length)independent.push('./'+name);}}};scan('study-data');
 assert.deepEqual([...catalog.sets.map(s=>s.path)].sort(),independent.sort(),'every canonical quiz file, including nested mock files, must be listed exactly once');
-let count=0,unkeyed=0,rendered=0;
+let count=0,unkeyed=0,rendered=0,languageCount=0;
 for(const set of catalog.sets){
   const file=set.path.replace(/^\.\//,'');assert.equal(crypto.createHash('sha256').update(read(file)).digest('hex'),set.source_sha256);
   const doc=freeze(json(file)),before=JSON.stringify(doc),rows=flattenSummaryDocument(doc);
@@ -50,8 +50,20 @@ for(const set of catalog.sets){
       assert(!('correct_answer' in fact));factCount++;
     }assert.equal(factCount,set.facts_count);
   }
-  for(const row of rows){
+  let language=null;
+  if(set.language_path){
+    language=freeze(json(set.language_path.slice(2)));
+    assert.equal(language.base_sha256,set.source_sha256);
+    assert.equal(language.set_id,set.id);
+    assert.equal(language.review_status,'ai_compiled_needs_review');
+    languageCount+=Object.keys(language.items).length;
+  }
+  for(const sourceRow of rows){
+    const row=applySummaryLanguage(sourceRow,language);
     const q=row.item,keys=summaryAnswerKeys(q);
+    assert.deepEqual(keys,summaryAnswerKeys(sourceRow.item));
+    assert.strictEqual(q.choices,sourceRow.item.choices,'supplement never replaces choices');
+    for(const field of ['correct_answer','correct_answers','accepted_answers','answer_source','knowledge_id','id'])assert.deepEqual(q[field],sourceRow.item[field],field+' unchanged');
     if(!q.accepted_answers)assert.deepEqual(keys,answerKeys(q),'preserve the grading contract');
     const card=createSummaryQuestion(row,{facts});
     const choices=all(card,n=>n.classList.contains('qs-choice'));
@@ -62,6 +74,9 @@ for(const set of catalog.sets){
     if(!keys.length)assert(card.textContent.includes('Chưa có đáp án'));
     if(row.passage)assert(baseText(createSummaryPassage(row)).includes(row.passage.passage_jp.replace(/＿/g,'')));
     if(q.subtype==='star_rearrange'&&keys.length){assert(card.textContent.includes(q.correct_order.join(' → ')));if(q.completed_jp)assert(baseText(card).includes(q.completed_jp));}
+    const extra=language?.items?.[q.id];
+    if(extra?.stem_gloss_vi && !sourceRow.item.stem_gloss_vi && !sourceRow.item.question_trans && !sourceRow.item.translation_vi && !/^Dịch:/m.test(sourceRow.item.explanation || ''))assert(card.textContent.includes(extra.stem_gloss_vi),'render the supplementary translation');
+    if(extra?.explanation && !sourceRow.item.explanation && keys.length)assert(card.textContent.includes(extra.explanation),'supplementary reason in expandable explanation');
     rendered++;
   }
   assert.equal(JSON.stringify(doc),before,'render/search must never mutate original question data');
@@ -96,3 +111,20 @@ for(const row of flattenSummaryDocument(words)){assert.equal(summaryAnswerKeys(r
 assert(matchesSummarySearch(flattenSummaryDocument(words)[0],'hint'));
 assert(read('exam-prep.html').includes('exam-quiz-summary.html?set=katakana-n3-121'));
 console.log('katakana-reference PASS: 121 ordered words, English blanks preserved, rows 46/75 continued, no quizzes invented');
+
+assert.equal(languageCount,1418);
+const hqDoc=json('study-data/gan-nghia-hq-p1.json');
+const hqLanguage=freeze(json('study-data/quiz-summary/gan-nghia-hq-p1-language.json'));
+const hqRows=flattenSummaryDocument(hqDoc).map(r=>applySummaryLanguage(r,hqLanguage));
+const hqCard=createSummaryQuestion(hqRows[0]);
+assert(hqCard.textContent.includes('tiền') && hqCard.textContent.includes('Giải thích'));
+assert.equal(all(hqCard,n=>n.classList.contains('qs-translation')).length,1);
+assert.equal(all(hqCard,n=>n.classList.contains('qs-meaning')).length,4);
+assert(matchesSummarySearch(hqRows[0],'tien'));
+const ignoredKey=applySummaryLanguage({item:freeze(noKey),index:0},{items:{'no-key':{correct_answer:'1',choices:{'1':{status:'correct',meaning_vi:'ví dụ'}},stem_gloss_vi:'Ví dụ.'}}});
+assert.deepEqual(summaryAnswerKeys(ignoredKey.item),[]);
+assert.equal(all(createSummaryQuestion(ignoredKey),n=>n.classList.contains('qs-correct')).length,0);
+const review=json('study-data/quiz-summary/dokkai-n3-info-language.json');
+const flagged=applySummaryLanguage(flattenSummaryDocument(json('study-data/dokkai-n3-info.json'))[6],review);
+assert(createSummaryQuestion(flagged).textContent.includes('Cần đối chiếu'));
+console.log(`language supplements PASS: ${languageCount} rows; translations, choice glosses, explanations, immutable keys and uncertain-source notes`);
