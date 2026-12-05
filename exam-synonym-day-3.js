@@ -1,5 +1,5 @@
-import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=81';
-import { attachExamPrepStats } from './exam-prep-list-stats.js?v=81';
+import { KNOWN_KEY, loadStudyKnown, patchStudyKnown } from './study-storage.js?v=82';
+import { attachExamPrepStats } from './exam-prep-list-stats.js?v=82';
 
 const topicId = 'exam-synonym-day-3';
 const entries = [...document.querySelectorAll('main .entry')];

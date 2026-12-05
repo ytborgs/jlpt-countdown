@@ -1,7 +1,7 @@
 /** Read-only entry point: fetch one selected set, no study selections/progress writes. */
-import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=81-summary-quiz-6';
+import { examSourceLine, flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=82-summary-quiz-6';
 const allSets=()=>[...catalog.sets,...(catalog.reference_lists || [])];
-const VERSION='81-summary-quiz-6', DATA_VERSION='81', PAGE_SIZE=60;
+const VERSION='82-summary-quiz-6', DATA_VERSION='82', PAGE_SIZE=60;
 const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
 const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
 let catalog, selected, rows=[], facts={}, limit=PAGE_SIZE, requestId=0;
@@ -55,6 +55,7 @@ async function loadSet(id,updateURL=true){
   try{
     const doc=await fetchJSON(selected.path);if(ticket!==requestId)return;
     rows=flattenSummaryDocument(doc);
+    {const line=examSourceLine(rows);if(line){const p=document.createElement('p');p.className='qs-exam-source';p.textContent=line;document.getElementById('qs-source').prepend(p);}}
     if(rows.length!==selected.count)throw new Error('Danh mục và bộ câu hỏi chưa đồng bộ. Vui lòng tải lại trang.');
     render();
     if(selected.language_path){

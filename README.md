@@ -485,3 +485,5 @@ Release 79: Ngày 4b hiện trực tiếp nội dung của cấu trúc đã có 
 Release 80: sửa lỗi hiện chữ "null" ở các mục Ngày 4b không có số liệu thống kê (và một nhánh tương tự trong đáp án câu ★).
 
 Release 81: ghi rõ phạm vi từng danh sách ở màn Ôn tủ để tránh hiểu nhầm N3 chỉ có chừng đó: Ngày 1–3 đánh dấu "trọng điểm / chọn lọc, không phải toàn bộ N3"; Ngày 4 đổi tên thành "50 mẫu ngữ pháp hay ra trong JLPT" (xác định qua các năm); Ngày 4b đổi thành "75 cấu trúc chủ yếu của N3".
+
+Release 82: trang Danh sách tổng hợp trắc nghiệm có thêm một dòng ghi rõ kỳ thi JLPT N3 (tháng 7 / tháng 12 của năm nào) mà bộ câu lấy ra, chỉ khi dữ liệu có nhãn kỳ thi xác thực (hiện là "Câu hỏi khó dễ lừa"; "Tổng ôn" ghi là câu biên soạn tham chiếu từ các kỳ thi). Bộ nào không có dữ liệu kỳ thi thì không ghi gì.
