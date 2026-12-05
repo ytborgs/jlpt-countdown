@@ -1,7 +1,7 @@
 /** Read-only entry point: fetch one selected set, no study selections/progress writes. */
-import { examSourceLine, flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=83-summary-quiz-6';
+import { examSourceLine, flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage, applySummarySolution } from './exam-quiz-summary-render.js?v=83-summary-quiz-7';
 const allSets=()=>[...catalog.sets,...(catalog.reference_lists || [])];
-const VERSION='83-summary-quiz-6', DATA_VERSION='83', PAGE_SIZE=60;
+const VERSION='83-summary-quiz-7', DATA_VERSION='83', PAGE_SIZE=60;
 const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
 const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
 let catalog, selected, rows=[], facts={}, sources={}, limit=PAGE_SIZE, requestId=0;
@@ -28,7 +28,8 @@ function render(){
   }
   const visible=Math.min(matches.length,limit);
   const unit=selected.unit || 'câu';
-  const note=selected.kind==='vocabulary' ? 'Bảng từ vựng · không chấm điểm' : selected.unkeyed_count ? (selected.keyed_count ? selected.unkeyed_count+' câu chưa có đáp án' : 'Chưa có đáp án') : 'Đáp án hiện sẵn';
+  const unresolved=rows.filter(r=>!r.item.summary_solution && !r.item.correct_answer && !r.item.correct_answers?.length && !r.item.accepted_answers?.length).length;
+  const note=selected.kind==='vocabulary' ? 'Bảng từ vựng · không chấm điểm' : unresolved ? unresolved+' câu chưa tải được lời giải' : selected.solution_count ? 'Đáp án hiện sẵn · có lời giải biên soạn' : 'Đáp án hiện sẵn';
   status.textContent=`Hiện ${visible}/${matches.length} ${unit}${search.value.trim() ? ' phù hợp · Bộ có '+rows.length+' '+unit : ''} · ${note}`;
   if(!matches.length)status.textContent='Không có câu phù hợp.';
   more.hidden=visible===matches.length;more.textContent='Xem thêm '+Math.min(PAGE_SIZE,matches.length-visible)+' '+unit;
@@ -40,8 +41,9 @@ function updateHeader(){
   const practice=document.getElementById('qs-practice');practice.hidden=!selected.practice_url;if(selected.practice_url)practice.href=selected.practice_url;
   const info=document.getElementById('qs-source');info.replaceChildren();
   if(selected.kind==='vocabulary'){for(const text of ['Danh sách tổng hợp · '+selected.count+' từ.',selected.notice]){const p=document.createElement('p');p.textContent=text;info.append(p);}return;}
-  if(selected.language_path){const p=document.createElement('p');p.textContent='Có bản dịch/giải thích bổ sung để ôn tập (biên soạn ngôn ngữ, chưa có người duyệt); key đáp án vẫn theo tài liệu nguồn.';info.append(p);}
-  for(const text of [`Danh sách tổng hợp · ${selected.count} câu · ${selected.keyed_count} có đáp án · ${selected.unkeyed_count} chưa có đáp án.`,
+  if(selected.language_path){const p=document.createElement('p');p.textContent='Có bản dịch/giải thích bổ sung để ôn tập (biên soạn ngôn ngữ, chưa có người duyệt).';info.append(p);}
+  if(selected.solution_count){const p=document.createElement('p');p.textContent=selected.solution_count+' câu có đáp án/lời giải tự biên soạn, chưa có người duyệt; không phải key nguồn hay đáp án chính thức. Câu nguồn có lỗi được ghi cách diễn đạt đúng riêng, không tô một lựa chọn sai.';info.append(p);}
+  for(const text of [`Danh sách tổng hợp · ${selected.count} câu · ${selected.keyed_count} có đáp án · ${selected.unkeyed_count} thiếu key gốc · ${selected.solution_count || 0} có lời giải bổ sung.`,
     'Chế độ đọc ôn nhanh, không chấm điểm và không thay đổi tiến độ luyện tập.',
     'Nguồn đáp án: '+selected.answer_sources.map(s=>sourceNames[s] || s).join('; '),
     'Cách đọc/Hán Việt có theo nguồn; bản dịch và giải thích còn thiếu được bổ sung riêng. Bài đọc mở khi cần, có tab 日本語 / Tiếng Việt để xem bản dịch toàn văn. Hội thoại và giải thích mở riêng.']){const p=document.createElement('p');p.textContent=text;info.append(p);}
@@ -58,6 +60,12 @@ async function loadSet(id,updateURL=true){
     if(rows.length!==selected.count)throw new Error('Danh mục và bộ câu hỏi chưa đồng bộ. Vui lòng tải lại trang.');
     try{const all=await fetchJSON('./study-data/exam-sources.json',VERSION);if(ticket!==requestId)return;sources=all.quiz?.[selected.id]||{};}catch{sources={};}
     {const line=examSourceLine(rows,sources);if(line){const p=document.createElement('p');p.className='qs-exam-source';p.textContent=line;document.getElementById('qs-source').prepend(p);}}
+    if(selected.solution_path){
+      // Load solutions before first render so a successful request never flashes an unresolved card.
+      const solutions=await fetchJSON(selected.solution_path,VERSION);if(ticket!==requestId)return;
+      if(solutions.set_id!==selected.id || solutions.base_sha256!==selected.source_sha256)throw new Error('Lời giải chưa khớp phiên bản câu hỏi.');
+      rows=rows.map(row=>applySummarySolution(row,solutions));
+    }
     render();
     if(selected.language_path){
       try{const language=await fetchJSON(selected.language_path,VERSION);if(ticket!==requestId)return;

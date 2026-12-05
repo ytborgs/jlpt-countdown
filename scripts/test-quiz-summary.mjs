@@ -8,6 +8,7 @@ const root=new URL('../',import.meta.url), read=p=>fs.readFileSync(new URL(p,roo
 execFileSync('python3',[new URL('build-quiz-summary-catalog.py',import.meta.url).pathname,'--check'],{stdio:'inherit'});
 execFileSync('python3',[new URL('enrich-quiz-summary-language.py',import.meta.url).pathname,'--check'],{stdio:'inherit'});
 execFileSync('python3',[new URL('build-reading-passage-ruby.py',import.meta.url).pathname,'--check'],{stdio:'inherit'});
+execFileSync('python3',[new URL('check-quiz-summary-solutions.py',import.meta.url).pathname],{stdio:'inherit'});
 // A small DOM implements real text/ruby/mark operations; no browser dependencies in CI.
 class Node {
   constructor(tag='',text=''){this.localName=tag;this.nodeType=tag==='#text'?3:tag==='#fragment'?11:1;this.childNodes=[];this.parentNode=null;this.dataset={};this.attributes={};this.className='';this._text=text;this.events={};
@@ -175,3 +176,34 @@ const readingCss=read('exam-quiz-summary.css');
 assert(readingCss.lastIndexOf('font-size:16px; line-height:2')>readingCss.lastIndexOf('font-size:19px'));
 assert(/@media screen and \(max-width:600px\) \{\s*\.qs-passage > div\[lang="ja"\], \.qs-passage-panel > div\[lang="ja"\]/.test(readingCss));
 assert(!read('exam-quiz-summary.html').includes('user-scalable=no'));
+
+// Supplemental solutions resolve every missing source key without changing practice answers.
+const {applySummarySolution,summaryDisplayKeys}=await import('../exam-quiz-summary-render.js');
+let resolved=0,corrected=0;
+for(const set of catalog.sets){
+  const doc=freeze(json(set.path.slice(2))),before=JSON.stringify(doc);
+  const lang=set.language_path?freeze(json(set.language_path.slice(2))):null;
+  const solution=set.solution_path?freeze(json(set.solution_path.slice(2))):null;
+  for(const original of flattenSummaryDocument(doc)){
+    const row=applySummarySolution(applySummaryLanguage(original,lang),solution);
+    const q=row.item,keys=summaryDisplayKeys(q),view=createSummaryQuestion(row);
+    assert.deepEqual(summaryAnswerKeys(q),summaryAnswerKeys(original.item));
+    assert.strictEqual(q.choices,original.item.choices);
+    for(const name of ['correct_answer','correct_answers','accepted_answers','answer_source','id'])assert.deepEqual(q[name],original.item[name]);
+    assert(!view.textContent.includes('Chưa có đáp án để đối chiếu.'));
+    if(q.summary_solution){
+      resolved++;
+      assert.equal(all(view,n=>n.classList.contains('qs-solution')).length,1);
+      assert(view.textContent.includes(q.summary_solution.explanation_vi));
+      assert(view.textContent.includes(q.summary_solution.meaning_vi));
+      assert(!view.textContent.includes('chưa có key nguồn'));
+      assert.deepEqual(all(view,n=>n.classList.contains('qs-correct')).map(n=>n.dataset.key),q.choices.map(c=>String(c.key)).filter(k=>keys.includes(k)));
+      if(!keys.length){corrected++;assert(view.textContent.includes('Cách diễn đạt đúng'));assert.equal(all(view,n=>n.classList.contains('qs-tick')).length,0);}
+    }else assert(summaryAnswerKeys(q).length);
+  }
+  assert.equal(JSON.stringify(doc),before,'quick solutions preserve the canonical source');
+}
+assert.equal(resolved,224);assert.equal(corrected,2);
+const keyedOriginal=flattenSummaryDocument(json('study-data/kanji-quiz.json'))[0];
+assert.strictEqual(applySummarySolution(keyedOriginal,{answer_source:'linguistic_solution',items:{[keyedOriginal.item.id]:{answer_keys:['4'],answer_jp:'bad',explanation_vi:'bad'}}}),keyedOriginal);
+console.log('compiled solutions DOM PASS: all 2269 summaries resolved; 224 supplements, 2 source corrections, canonical grading unchanged');

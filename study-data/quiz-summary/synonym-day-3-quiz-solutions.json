@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "set_id": "synonym-day-3-quiz",
+  "base_sha256": "dc251b023493e88a09fdd6a7050bb62b78b51f1ac5b6b0da3536a2864c83fdeb",
+  "answer_source": "linguistic_solution",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Đáp án tự giải để đọc ôn nhanh, không phải key gốc hay đáp án chính thức; không dùng để thay đổi chấm điểm/tiến độ luyện tập. Câu nguồn có lỗi được ghi cách diễn đạt đúng riêng.",
+  "items": {
+    "synonym-day-3-q-016": {
+      "answer_keys": [],
+      "resolution": "source_error",
+      "answer_jp": "全部売れました",
+      "reading": "ぜんぶうれました",
+      "meaning_vi": "đã bán hết",
+      "explanation_vi": "売り切れました = 全部売れました. Bản nguồn in 全然売れました ở phương án 2, không có lựa chọn diễn đạt chính xác nghĩa bán hết. ほとんど chỉ gần hết, không phải hết sạch.",
+      "note_vi": "Học cách nói đúng ở đây; không ghi nhớ một số phương án sai."
+    },
+    "synonym-day-3-q-104": {
+      "answer_keys": [],
+      "resolution": "source_error",
+      "answer_jp": "何も話さないで",
+      "reading": "なにもはなさないで",
+      "meaning_vi": "không nói gì, im lặng",
+      "explanation_vi": "だまって仕事をする = 何も話さないで仕事をする: làm việc trong im lặng. Cả bốn phương án 届けて (giao), 探して (tìm), 取り替えて (thay), 手伝って (giúp) đều không đồng nghĩa.",
+      "note_vi": "Nguồn thiếu phương án đúng; ghi nhớ だまる → im lặng, không chọn bừa một phương án."
+    }
+  }
+}

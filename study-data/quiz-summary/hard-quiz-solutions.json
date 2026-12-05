@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "set_id": "hard-quiz",
+  "base_sha256": "5c0d3911570acf126dfef1e0a2b52877ed1b7fc88fa9399b1fe39665fc397249",
+  "answer_source": "linguistic_solution",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Đáp án tự giải để đọc ôn nhanh, không phải key gốc hay đáp án chính thức; không dùng để thay đổi chấm điểm/tiến độ luyện tập. Câu nguồn có lỗi được ghi cách diễn đạt đúng riêng.",
+  "items": {
+    "hard-q-001": {
+      "answer_keys": [
+        "C"
+      ],
+      "answer_jp": "過去",
+      "reading": "かこ",
+      "han_viet": "QUÁ KHỨ",
+      "meaning_vi": "quá khứ",
+      "explanation_vi": "過去 đọc かこ: quá khứ. Không thêm trường âm hay âm nhỏ ょ."
+    },
+    "hard-q-002": {
+      "answer_keys": [
+        "C"
+      ],
+      "answer_jp": "法律",
+      "reading": "ほうりつ",
+      "han_viet": "PHÁP LUẬT",
+      "meaning_vi": "pháp luật",
+      "explanation_vi": "ほうりつ viết 法律: pháp luật. Luật lệ dùng chữ 律, không phải 建 hay 健."
+    },
+    "hard-q-003": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "観光",
+      "reading": "かんこう",
+      "han_viet": "QUAN QUANG",
+      "meaning_vi": "tham quan",
+      "explanation_vi": "かんこう khi nói đi thăm Kyoto viết 観光: tham quan. 観察 đọc かんさつ: quan sát."
+    },
+    "hard-q-004": {
+      "answer_keys": [
+        "B"
+      ],
+      "answer_jp": "券",
+      "reading": "けん",
+      "han_viet": "KHOÁN",
+      "meaning_vi": "vé, phiếu",
+      "explanation_vi": "けん là vé/phiếu trong câu này nên viết 券. 巻 chỉ quyển/cuộn; 港 là cảng."
+    },
+    "hard-q-005": {
+      "answer_keys": [
+        "B"
+      ],
+      "answer_jp": "外科",
+      "reading": "げか",
+      "han_viet": "NGOẠI KHOA",
+      "meaning_vi": "ngoại khoa",
+      "explanation_vi": "外科 đọc げか: ngoại khoa. Chú ý 外 ở đây đọc げ, không phải がい."
+    },
+    "hard-q-006": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "横断",
+      "reading": "おうだん",
+      "han_viet": "HOÀNH ĐOẠN",
+      "meaning_vi": "băng qua",
+      "explanation_vi": "横断 đọc おうだん: băng qua. 横 đọc おう; 断 có âm đục だん."
+    },
+    "hard-q-007": {
+      "answer_keys": [
+        "D"
+      ],
+      "answer_jp": "合図",
+      "reading": "あいず",
+      "han_viet": "HỢP ĐỒ",
+      "meaning_vi": "ra hiệu, tín hiệu",
+      "explanation_vi": "合図 đọc あいず: tín hiệu, ra hiệu. Nhớ nguyên từ, không ghép ごう + ず."
+    },
+    "hard-q-008": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "記録",
+      "reading": "きろく",
+      "han_viet": "KÝ LỤC",
+      "meaning_vi": "ghi chép, ghi lại",
+      "explanation_vi": "きろく viết 記録: ghi lại. 緑 là màu xanh, không phải chữ 録 trong ghi chép."
+    },
+    "hard-q-009": {
+      "answer_keys": [
+        "B"
+      ],
+      "answer_jp": "倍",
+      "reading": "ばい",
+      "han_viet": "BỘI",
+      "meaning_vi": "lần, gấp",
+      "explanation_vi": "２ばい là gấp đôi: dùng 倍. 培 là bồi trồng; 増 là tăng nhưng không viết từ ばい."
+    },
+    "hard-q-010": {
+      "answer_keys": [
+        "D"
+      ],
+      "answer_jp": "血液型",
+      "reading": "けつえきがた",
+      "han_viet": "HUYẾT DỊCH HÌNH",
+      "meaning_vi": "nhóm máu",
+      "explanation_vi": "血液型 đọc けつえきがた: nhóm máu. 血液 = けつえき, 型 = がた trong từ ghép."
+    },
+    "hard-q-011": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "湖",
+      "reading": "みずうみ",
+      "han_viet": "HỒ",
+      "meaning_vi": "hồ",
+      "explanation_vi": "湖 đọc みずうみ: hồ. みなと = 港 (cảng); いけ = 池 (ao)."
+    },
+    "hard-q-012": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "願って",
+      "reading": "ねがって",
+      "han_viet": "NGUYỆN",
+      "meaning_vi": "mong ước",
+      "explanation_vi": "ねがって viết 願って: mong ước. 頼って đọc たよって: nương tựa, nhờ cậy."
+    },
+    "hard-q-013": {
+      "answer_keys": [
+        "C"
+      ],
+      "answer_jp": "部分",
+      "reading": "ぶぶん",
+      "han_viet": "BỘ PHẬN",
+      "meaning_vi": "bộ phận, phần",
+      "explanation_vi": "部分 đọc ぶぶん: bộ phận, phần. Cả hai âm đều là ぶ."
+    },
+    "hard-q-014": {
+      "answer_keys": [
+        "B"
+      ],
+      "answer_jp": "疲れ",
+      "reading": "つかれ",
+      "han_viet": "BÌ",
+      "meaning_vi": "mệt mỏi",
+      "explanation_vi": "つかれ viết 疲れ, từ 疲れる: mệt. 痛 là đau; 病 là bệnh."
+    },
+    "hard-q-015": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "右折",
+      "reading": "うせつ",
+      "han_viet": "HỮU CHIẾT",
+      "meaning_vi": "rẽ phải",
+      "explanation_vi": "うせつ viết 右折: rẽ phải. 左折 đọc させつ: rẽ trái."
+    },
+    "hard-q-016": {
+      "answer_keys": [
+        "C"
+      ],
+      "answer_jp": "血圧",
+      "reading": "けつあつ",
+      "han_viet": "HUYẾT ÁP",
+      "meaning_vi": "huyết áp",
+      "explanation_vi": "血圧 đọc けつあつ: huyết áp. 血 đọc けつ trong từ ghép này."
+    },
+    "hard-q-017": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "週刊誌",
+      "reading": "しゅうかんし",
+      "han_viet": "CHU SAN CHÍ",
+      "meaning_vi": "tạp chí tuần",
+      "explanation_vi": "しゅうかんし viết 週刊誌: tạp chí xuất bản hằng tuần. 週 = tuần, 刊 = xuất bản, 誌 = tạp chí."
+    },
+    "hard-q-018": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "厚い",
+      "reading": "あつい",
+      "han_viet": "HẬU",
+      "meaning_vi": "dày",
+      "explanation_vi": "あつい mang nghĩa dày ở lựa chọn này: 厚い. 暑い là nóng về thời tiết; 深い đọc ふかい; 浅い đọc あさい."
+    },
+    "hard-q-019": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "物語",
+      "reading": "ものがたり",
+      "han_viet": "VẬT NGỮ",
+      "meaning_vi": "câu chuyện",
+      "explanation_vi": "ものがたり viết 物語: câu chuyện. Nhớ 語 là ngôn ngữ/lời kể."
+    },
+    "hard-q-020": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "根",
+      "reading": "ね",
+      "han_viet": "CĂN",
+      "meaning_vi": "rễ cây",
+      "explanation_vi": "木の根 là rễ cây: 根 đọc ね. 葉 = は (lá), 皮 = かわ (vỏ), 芽 = め (chồi)."
+    },
+    "hard-q-021": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "容器",
+      "reading": "ようき",
+      "han_viet": "DUNG KHÍ",
+      "meaning_vi": "đồ đựng, vật chứa",
+      "explanation_vi": "ようき khi nói sản phẩm nhựa dùng đựng đồ viết 容器. Chữ 器 chỉ dụng cụ, đồ chứa."
+    },
+    "hard-q-022": {
+      "answer_keys": [
+        "D"
+      ],
+      "answer_jp": "合図",
+      "reading": "あいず",
+      "han_viet": "HỢP ĐỒ",
+      "meaning_vi": "ra hiệu",
+      "explanation_vi": "合図 đọc あいず: ra hiệu. Câu trùng từ đích với câu 7, cách đọc giữ nguyên."
+    },
+    "hard-q-023": {
+      "answer_keys": [
+        "C"
+      ],
+      "answer_jp": "縮小",
+      "reading": "しゅくしょう",
+      "han_viet": "SÚC TIỂU",
+      "meaning_vi": "thu nhỏ",
+      "explanation_vi": "縮小 dùng thu nhỏ ảnh, bản đồ, quy mô: C đúng. Giọng nói cần 小さくする; cục tẩy nhỏ đi là 小さくなる; hứng thú giảm là 薄れる."
+    },
+    "hard-q-024": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "大声で怒られた",
+      "reading": "おおごえでおこられた",
+      "han_viet": "",
+      "meaning_vi": "bị quát mắng lớn tiếng",
+      "explanation_vi": "どなる là quát, hét giận dữ; どなられた là bị quát mắng lớn tiếng → 大声で怒られた."
+    },
+    "hard-q-025": {
+      "answer_keys": [
+        "B"
+      ],
+      "answer_jp": "全部の",
+      "reading": "ぜんぶの",
+      "han_viet": "",
+      "meaning_vi": "tất cả",
+      "explanation_vi": "あらゆる nghĩa mọi, tất cả các loại → 全部の. Không có nghĩa một, khó hay dễ."
+    },
+    "hard-q-026": {
+      "answer_keys": [
+        "B"
+      ],
+      "answer_jp": "バケツ",
+      "reading": "バケツ",
+      "han_viet": "",
+      "meaning_vi": "xô",
+      "explanation_vi": "Dọn vệ sinh rồi đổ nước vào vật chứa: バケツ (xô). ロッカー là tủ, ブラシ là bàn chải, タオル là khăn."
+    },
+    "hard-q-027": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "乾燥",
+      "reading": "かんそう",
+      "han_viet": "",
+      "meaning_vi": "khô, khô ráo",
+      "explanation_vi": "Ít mưa làm không khí khô: 乾燥している. 縮小 là thu nhỏ, 減少 là giảm số lượng, 沸騰 là sôi."
+    },
+    "hard-q-028": {
+      "answer_keys": [
+        "C"
+      ],
+      "answer_jp": "なさいます",
+      "reading": "なさいます",
+      "han_viet": "",
+      "meaning_vi": "anh/chị chọn, quyết định (kính ngữ)",
+      "explanation_vi": "どちらになさいますか là cách kính trọng hỏi khách chọn bộ nào; なさる là kính ngữ của する. 差し上げる là khiêm nhường ngữ của cho."
+    },
+    "hard-q-029": {
+      "answer_keys": [
+        "B"
+      ],
+      "answer_jp": "飲まないといけないでしょうか",
+      "reading": "のまないといけないでしょうか",
+      "han_viet": "",
+      "meaning_vi": "có bắt buộc phải uống không?",
+      "explanation_vi": "Người bệnh hỏi cả khi không đau có bắt buộc uống không: 飲まないといけないでしょうか. Câu trả lời 必ず飲んでください xác nhận nghĩa vụ uống."
+    },
+    "hard-q-030": {
+      "answer_keys": [
+        "A"
+      ],
+      "answer_jp": "してほしい",
+      "reading": "してほしい",
+      "han_viet": "",
+      "meaning_vi": "mong ai đó làm gì",
+      "explanation_vi": "Mong ông sống khỏe lâu dùng 長生きしてほしい. したい là chính mình muốn; したがる diễn tả mong muốn của người khác."
+    }
+  }
+}

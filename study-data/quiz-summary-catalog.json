@@ -80,7 +80,10 @@
       "answer_sources": [
         "none"
       ],
-      "language_path": "./study-data/quiz-summary/kanji-quiz-192-language.json"
+      "language_path": "./study-data/quiz-summary/kanji-quiz-192-language.json",
+      "solution_path": "./study-data/quiz-summary/kanji-quiz-192-solutions.json",
+      "solution_count": 192,
+      "source_error_count": 0
     },
     {
       "id": "chuyen-kanji-p1",
@@ -220,7 +223,10 @@
       ],
       "facts_path": "./study-data/quiz-summary/synonym-day-3-quiz-facts.json",
       "facts_count": 600,
-      "facts_skipped": 0
+      "facts_skipped": 0,
+      "solution_path": "./study-data/quiz-summary/synonym-day-3-quiz-solutions.json",
+      "solution_count": 2,
+      "source_error_count": 2
     },
     {
       "id": "synonyms",
@@ -385,7 +391,10 @@
       "answer_sources": [
         "none"
       ],
-      "language_path": "./study-data/quiz-summary/hard-quiz-language.json"
+      "language_path": "./study-data/quiz-summary/hard-quiz-language.json",
+      "solution_path": "./study-data/quiz-summary/hard-quiz-solutions.json",
+      "solution_count": 30,
+      "source_error_count": 0
     },
     {
       "id": "final-review-quiz",

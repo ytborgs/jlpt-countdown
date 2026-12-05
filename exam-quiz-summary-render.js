@@ -10,6 +10,17 @@ export function summaryAnswerKeys(item) {
   return keys.length && keys.every(key => item.choices?.some(c => String(c.key) === key)) ? [...new Set(keys)] : [];
 }
 
+/** Proposed study answers never become canonical grading keys. */
+export const summaryDisplayKeys = item => summaryAnswerKeys(item).length ? summaryAnswerKeys(item) : item.summary_solution?.answer_keys || [];
+export function applySummarySolution(row, supplement) {
+  if(summaryAnswerKeys(row.item).length || supplement?.answer_source!=='linguistic_solution')return row;
+  const solution=supplement.items?.[row.item.id];
+  if(!solution || !Array.isArray(solution.answer_keys) || !solution.explanation_vi || !solution.answer_jp)return row;
+  if(solution.answer_keys.some(key=>!row.item.choices.some(c=>String(c.key)===String(key))))return row;
+  if(!solution.answer_keys.length && solution.resolution!=='source_error')return row;
+  return {...row,item:{...row.item,summary_solution:solution}};
+}
+
 /** Preserve source sequence, including nested mock passages and repeated source numbering. */
 /** ["2018-T07","2020-T12"] -> "N3: T7/2018, T12/2020"; '' when nothing is verified. */
 export function formatExamSources(exams) {
@@ -86,7 +97,7 @@ export function choiceFacts(item, choice, facts = {}) {
   const key = String(choice.key);
   const detail = (item.answer_details || []).find(d=>String(d.key)===key) || {};
   const analysis = (item.choice_analyses || []).find(d=>String(d.key)===key) || {};
-  const correct=summaryAnswerKeys(item).includes(key);
+  const correct=summaryDisplayKeys(item).includes(key);
   const kanjiReading=/^kanji_reading/.test(item.subtype || '');
   const kanjiWriting=/^kanji_writing/.test(item.subtype || '');
   const targetWord=correct && kanjiReading && /[\u3400-\u9fff々]/.test(item.target || '') ? item.target : '';
@@ -101,15 +112,21 @@ export function choiceFacts(item, choice, facts = {}) {
     jp=detail.kanji_jp || targetWord;
     if (reading && reading!==jp) ruby=[{text:jp,reading}];
   }
+  const solution=correct ? item.summary_solution : null;
+  if(solution && shortWord(choice.text_jp) && shortWord(solution.answer_jp)) {
+    // Keep each distinct dictionary variant as printed rather than replacing it with the preferred one.
+    jp=solution.answer_keys[0]===key ? solution.answer_jp : choice.text_jp;
+    if(solution.reading && solution.reading!==jp && solution.answer_keys[0]===key)ruby=[{text:jp,reading:solution.reading}];
+  }
   const encoded = glossParts(analysis.meaning_vi);
-  return { jp, ruby, reading, hanViet: String(detail.han_viet || (correct && (kanjiReading || kanjiWriting) ? item.han_viet : '') || encoded.hv).toLocaleUpperCase('vi'),
-    meaning: detail.example_vi || detail.meaning_vi || (correct && (kanjiReading || kanjiWriting) ? item.meaning_vi : '') || encoded.meaning || '', english: detail.meaning_en || '', analysis };
+  return { jp, ruby, reading, hanViet: String(solution?.han_viet || detail.han_viet || (correct && (kanjiReading || kanjiWriting) ? item.han_viet : '') || encoded.hv).toLocaleUpperCase('vi'),
+    meaning: solution?.meaning_vi || detail.example_vi || detail.meaning_vi || (correct && (kanjiReading || kanjiWriting) ? item.meaning_vi : '') || encoded.meaning || '', english: detail.meaning_en || '', analysis };
 }
 
 export function createSummaryQuestion(row, options = {}) {
   const { item, index } = row;
   if(item.type==='vocabulary') return createSummaryVocabulary(row);
-  const keys = summaryAnswerKeys(item), keyed=keys.length>0;
+  const keys = summaryDisplayKeys(item), keyed=keys.length>0, solution=item.summary_solution;
   const card = el('article', '', 'qs-question');
   card.id='question-'+(index+1); card.dataset.questionId=item.id || '';
   const head=el('div','','qs-question-head');
@@ -126,8 +143,9 @@ export function createSummaryQuestion(row, options = {}) {
   if (item.intro_jp) card.append(el('p',item.intro_jp,'qs-intro','ja'));
   const gloss=sentenceGloss(item) || item.translation_vi || (!item.stem_jp ? item.meaning_vi : '') || '';
   if(gloss)card.append(el('p','→ '+gloss,'qs-translation'));
-  if(!keyed)card.append(el('p','Chưa có đáp án để đối chiếu.','qs-unkeyed'));
-  if(item.study_note_vi)card.append(el('p',item.study_note_vi,'qs-translation'));
+  if(!keyed && !solution)card.append(el('p','Chưa có đáp án để đối chiếu.','qs-unkeyed'));
+  if(solution)head.append(el('small',solution.resolution==='source_error'?'Câu nguồn có lỗi':'Tự giải','qs-solution-label'));
+  if(item.study_note_vi && !solution)card.append(el('p',item.study_note_vi,'qs-translation'));
   if(item.review_note_vi)card.append(el('p',item.review_note_vi,'qs-unkeyed'));
   const list=el('ol','','qs-choices');
   if (item.choices.some(c=>String(c.text_jp || '').length>45)) list.classList.add('qs-long-choices');
@@ -155,7 +173,17 @@ export function createSummaryQuestion(row, options = {}) {
     if(item.completed_jp)card.append(sourceText('p',item.completed_jp,item.completed_ruby,false));
     if(item.completed_vi && item.completed_vi!==gloss)card.append(el('p',item.completed_vi,'qs-translation'));
   }
-  if(keyed) {
+  if(solution) {
+    const answer=el('div','','qs-solution');
+    answer.append(el('small',solution.resolution==='source_error'?'Cách diễn đạt đúng để nhớ':'Đáp án tự giải · Ghi nhớ'));
+    answer.append(sourceText('strong',solution.answer_jp,solution.reading && solution.reading!==solution.answer_jp ? [{text:solution.answer_jp,reading:solution.reading}] : null));
+    if(solution.han_viet)answer.append(el('span',solution.han_viet,'qs-hv'));
+    if(solution.meaning_vi)answer.append(el('span',solution.meaning_vi));
+    answer.append(el('p',solution.explanation_vi,'qs-solution-reason'));
+    if(solution.note_vi)answer.append(el('p',solution.note_vi,'qs-solution-note'));
+    card.append(answer);
+  }
+  if(keyed && !solution) {
     const quick=quickExplanation(item) || item.tip_vi || '';
     const tip=item.summary_language_added && quick.length>180 ? '' : quick;
     if(tip && tip!==gloss)card.append(el('p',tip,'qs-tip'));

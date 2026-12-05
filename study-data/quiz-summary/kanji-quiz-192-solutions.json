@@ -1,0 +1,1955 @@
+{
+  "schema_version": 1,
+  "set_id": "kanji-quiz-192",
+  "base_sha256": "b0377f76ff6fa7a262b74dce555ecf02af810de6dbabbd658885dac1098b01c7",
+  "answer_source": "linguistic_solution",
+  "review_status": "ai_compiled_needs_review",
+  "notice": "Đáp án tự giải để đọc ôn nhanh, không phải key gốc hay đáp án chính thức; không dùng để thay đổi chấm điểm/tiến độ luyện tập. Câu nguồn có lỗi được ghi cách diễn đạt đúng riêng.",
+  "items": {
+    "kanji192-d21-q01": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "行事",
+      "reading": "ぎょうじ",
+      "han_viet": "HÀNH SỰ",
+      "meaning_vi": "sự kiện",
+      "explanation_vi": "「行事」 đọc là 「ぎょうじ」: sự kiện."
+    },
+    "kanji192-d21-q02": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "首都",
+      "reading": "しゅと",
+      "han_viet": "THỦ ĐÔ",
+      "meaning_vi": "thủ đô",
+      "explanation_vi": "「首都」 đọc là 「しゅと」: thủ đô."
+    },
+    "kanji192-d21-q03": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "知人",
+      "reading": "ちじん",
+      "han_viet": "CHI NHÂN",
+      "meaning_vi": "người quen",
+      "explanation_vi": "「知人」 đọc là 「ちじん」: người quen."
+    },
+    "kanji192-d21-q04": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "一生",
+      "reading": "いっしょう",
+      "han_viet": "NHẤT SINH",
+      "meaning_vi": "cả cuộc đời",
+      "explanation_vi": "「一生」 đọc là 「いっしょう」: cả cuộc đời."
+    },
+    "kanji192-d21-q05": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "無事",
+      "reading": "ぶじ",
+      "han_viet": "VÔ SỰ",
+      "meaning_vi": "bình an, không có sự cố",
+      "explanation_vi": "「無事」 đọc là 「ぶじ」: bình an, không có sự cố."
+    },
+    "kanji192-d21-q06": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "夜中",
+      "reading": "よなか",
+      "han_viet": "DẠ TRUNG",
+      "meaning_vi": "nửa đêm",
+      "explanation_vi": "「夜中」 đọc là 「よなか」: nửa đêm."
+    },
+    "kanji192-d21-q07": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "通じ",
+      "reading": "つうじ",
+      "han_viet": "THÔNG",
+      "meaning_vi": "hiểu được, thông hiểu",
+      "explanation_vi": "「通じ」 đọc là 「つうじ」: hiểu được, thông hiểu."
+    },
+    "kanji192-d21-q08": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "流行",
+      "reading": "りゅうこう",
+      "han_viet": "LƯU HÀNH",
+      "meaning_vi": "thịnh hành",
+      "explanation_vi": "「流行」 đọc là 「りゅうこう」: thịnh hành."
+    },
+    "kanji192-d21-q09": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "絵画",
+      "reading": "かいが",
+      "han_viet": "HỘI HỌA",
+      "meaning_vi": "hội họa, tranh vẽ",
+      "explanation_vi": "「絵画」 đọc là 「かいが」: hội họa, tranh vẽ."
+    },
+    "kanji192-d21-q10": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "作業",
+      "reading": "さぎょう",
+      "han_viet": "TÁC NGHIỆP",
+      "meaning_vi": "công việc, thao tác",
+      "explanation_vi": "「作業」 đọc là 「さぎょう」: công việc, thao tác."
+    },
+    "kanji192-d21-q11": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "親しく",
+      "reading": "したしく",
+      "han_viet": "THÂN",
+      "meaning_vi": "thân thiết",
+      "explanation_vi": "「親しく」 đọc là 「したしく」: thân thiết."
+    },
+    "kanji192-d21-q12": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "物事",
+      "reading": "ものごと",
+      "han_viet": "VẬT SỰ",
+      "meaning_vi": "sự việc",
+      "explanation_vi": "「物事」 đọc là 「ものごと」: sự việc."
+    },
+    "kanji192-d21-q13": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "秘書",
+      "reading": "ひしょ",
+      "han_viet": "BÍ THƯ",
+      "meaning_vi": "thư ký",
+      "explanation_vi": "「秘書」 đọc là 「ひしょ」: thư ký."
+    },
+    "kanji192-d21-q14": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "航空",
+      "reading": "こうくう",
+      "han_viet": "HÀNG KHÔNG",
+      "meaning_vi": "hàng không",
+      "explanation_vi": "「航空」 đọc là 「こうくう」: hàng không."
+    },
+    "kanji192-d21-q15": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "長所",
+      "reading": "ちょうしょ",
+      "han_viet": "TRƯỜNG SỞ",
+      "meaning_vi": "điểm mạnh",
+      "explanation_vi": "「長所」 đọc là 「ちょうしょ」: điểm mạnh."
+    },
+    "kanji192-d21-q16": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "左右",
+      "reading": "さゆう",
+      "han_viet": "TẢ HỮU",
+      "meaning_vi": "trái và phải",
+      "explanation_vi": "「左右」 đọc là 「さゆう」: trái và phải."
+    },
+    "kanji192-d21-q17": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "発表",
+      "reading": "はっぴょう",
+      "han_viet": "PHÁT BIỂU",
+      "meaning_vi": "công bố, trình bày",
+      "explanation_vi": "「発表」 đọc là 「はっぴょう」: công bố, trình bày."
+    },
+    "kanji192-d21-q18": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "予算",
+      "reading": "よさん",
+      "han_viet": "DỰ TOÁN",
+      "meaning_vi": "ngân sách",
+      "explanation_vi": "「予算」 đọc là 「よさん」: ngân sách."
+    },
+    "kanji192-d21-q19": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "協力",
+      "reading": "きょうりょく",
+      "han_viet": "HIỆP LỰC",
+      "meaning_vi": "hợp tác",
+      "explanation_vi": "「協力」 đọc là 「きょうりょく」: hợp tác."
+    },
+    "kanji192-d21-q20": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "続く",
+      "reading": "つづく",
+      "han_viet": "TỤC",
+      "meaning_vi": "tiếp tục, kéo dài",
+      "explanation_vi": "「続く」 đọc là 「つづく」: tiếp tục, kéo dài."
+    },
+    "kanji192-d21-q21": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "失敗",
+      "reading": "しっぱい",
+      "han_viet": "THẤT BẠI",
+      "meaning_vi": "thất bại",
+      "explanation_vi": "「失敗」 đọc là 「しっぱい」: thất bại."
+    },
+    "kanji192-d21-q22": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "疑問",
+      "reading": "ぎもん",
+      "han_viet": "NGHI VẤN",
+      "meaning_vi": "nghi vấn, điều thắc mắc",
+      "explanation_vi": "「疑問」 đọc là 「ぎもん」: nghi vấn, điều thắc mắc."
+    },
+    "kanji192-d21-q23": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "寝不足",
+      "reading": "ねぶそく",
+      "han_viet": "TẨM BẤT TÚC",
+      "meaning_vi": "thiếu ngủ",
+      "explanation_vi": "「寝不足」 đọc là 「ねぶそく」: thiếu ngủ."
+    },
+    "kanji192-d21-q24": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "出張",
+      "reading": "しゅっちょう",
+      "han_viet": "XUẤT TRƯƠNG",
+      "meaning_vi": "đi công tác",
+      "explanation_vi": "「出張」 đọc là 「しゅっちょう」: đi công tác."
+    },
+    "kanji192-d21-q25": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "読書",
+      "reading": "どくしょ",
+      "han_viet": "ĐỘC THƯ",
+      "meaning_vi": "đọc sách",
+      "explanation_vi": "「読書」 đọc là 「どくしょ」: đọc sách."
+    },
+    "kanji192-d21-q26": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "珍しい",
+      "reading": "めずらしい",
+      "han_viet": "TRÂN",
+      "meaning_vi": "hiếm, khác thường",
+      "explanation_vi": "「珍しい」 đọc là 「めずらしい」: hiếm, khác thường."
+    },
+    "kanji192-d21-q27": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "無料",
+      "reading": "むりょう",
+      "han_viet": "VÔ LIỆU",
+      "meaning_vi": "miễn phí",
+      "explanation_vi": "「無料」 đọc là 「むりょう」: miễn phí."
+    },
+    "kanji192-d21-q28": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "人形",
+      "reading": "にんぎょう",
+      "han_viet": "NHÂN HÌNH",
+      "meaning_vi": "búp bê",
+      "explanation_vi": "「人形」 đọc là 「にんぎょう」: búp bê."
+    },
+    "kanji192-d21-q29": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "応募",
+      "reading": "おうぼ",
+      "han_viet": "ỨNG MỘ",
+      "meaning_vi": "ứng tuyển",
+      "explanation_vi": "「応募」 đọc là 「おうぼ」: ứng tuyển."
+    },
+    "kanji192-d21-q30": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "苦手",
+      "reading": "にがて",
+      "han_viet": "KHỔ THỦ",
+      "meaning_vi": "không giỏi, không thích",
+      "explanation_vi": "「苦手」 đọc là 「にがて」: không giỏi, không thích."
+    },
+    "kanji192-d21-q31": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "訪ねた",
+      "reading": "たずねた",
+      "han_viet": "PHÓNG",
+      "meaning_vi": "đã đến thăm",
+      "explanation_vi": "「訪ねた」 đọc là 「たずねた」: đã đến thăm."
+    },
+    "kanji192-d21-q32": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "順番",
+      "reading": "じゅんばん",
+      "han_viet": "THUẬN PHIÊN",
+      "meaning_vi": "thứ tự, lượt",
+      "explanation_vi": "「順番」 đọc là 「じゅんばん」: thứ tự, lượt."
+    },
+    "kanji192-d22-q01": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "兆",
+      "reading": "ちょう",
+      "han_viet": "TRIỆU",
+      "meaning_vi": "nghìn tỷ (10¹²)",
+      "explanation_vi": "「兆」 đọc là 「ちょう」: nghìn tỷ (10¹²)."
+    },
+    "kanji192-d22-q02": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "言語",
+      "reading": "げんご",
+      "han_viet": "NGÔN NGỮ",
+      "meaning_vi": "ngôn ngữ",
+      "explanation_vi": "「言語」 đọc là 「げんご」: ngôn ngữ."
+    },
+    "kanji192-d22-q03": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "冷めて",
+      "reading": "さめて",
+      "han_viet": "LÃNH",
+      "meaning_vi": "nguội đi",
+      "explanation_vi": "「冷めて」 đọc là 「さめて」: nguội đi."
+    },
+    "kanji192-d22-q04": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "地球",
+      "reading": "ちきゅう",
+      "han_viet": "ĐỊA CẦU",
+      "meaning_vi": "Trái Đất",
+      "explanation_vi": "「地球」 đọc là 「ちきゅう」: Trái Đất."
+    },
+    "kanji192-d22-q05": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "渡る",
+      "reading": "わたる",
+      "han_viet": "ĐỘ",
+      "meaning_vi": "băng qua",
+      "explanation_vi": "「渡る」 đọc là 「わたる」: băng qua."
+    },
+    "kanji192-d22-q06": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "首相",
+      "reading": "しゅしょう",
+      "han_viet": "THỦ TƯỚNG",
+      "meaning_vi": "thủ tướng",
+      "explanation_vi": "「首相」 đọc là 「しゅしょう」: thủ tướng."
+    },
+    "kanji192-d22-q07": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "旅行",
+      "reading": "りょこう",
+      "han_viet": "LỮ HÀNH",
+      "meaning_vi": "du lịch",
+      "explanation_vi": "「旅行」 đọc là 「りょこう」: du lịch."
+    },
+    "kanji192-d22-q08": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "嫌",
+      "reading": "いや",
+      "han_viet": "HIỀM",
+      "meaning_vi": "không thích, khó chịu",
+      "explanation_vi": "「嫌」 đọc là 「いや」: không thích, khó chịu."
+    },
+    "kanji192-d22-q09": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "方法",
+      "reading": "ほうほう",
+      "han_viet": "PHƯƠNG PHÁP",
+      "meaning_vi": "phương pháp",
+      "explanation_vi": "「方法」 đọc là 「ほうほう」: phương pháp."
+    },
+    "kanji192-d22-q10": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "通って",
+      "reading": "かよって",
+      "han_viet": "THÔNG",
+      "meaning_vi": "thường xuyên đi đến",
+      "explanation_vi": "通って ở câu nói đi câu lạc bộ đều đặn đọc かよって (通う). とおって là 通る: đi ngang qua."
+    },
+    "kanji192-d22-q11": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "全く",
+      "reading": "まったく",
+      "han_viet": "TOÀN",
+      "meaning_vi": "hoàn toàn",
+      "explanation_vi": "「全く」 đọc là 「まったく」: hoàn toàn."
+    },
+    "kanji192-d22-q12": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "日課",
+      "reading": "にっか",
+      "han_viet": "NHẬT KHÓA",
+      "meaning_vi": "việc thường lệ hằng ngày",
+      "explanation_vi": "「日課」 đọc là 「にっか」: việc thường lệ hằng ngày."
+    },
+    "kanji192-d22-q13": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "守ら",
+      "reading": "まもら",
+      "han_viet": "THỦ",
+      "meaning_vi": "tuân thủ, bảo vệ",
+      "explanation_vi": "「守ら」 đọc là 「まもら」: tuân thủ, bảo vệ."
+    },
+    "kanji192-d22-q14": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "深そう",
+      "reading": "ふかそう",
+      "han_viet": "THÂM",
+      "meaning_vi": "có vẻ sâu",
+      "explanation_vi": "「深そう」 đọc là 「ふかそう」: có vẻ sâu."
+    },
+    "kanji192-d22-q15": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "代表",
+      "reading": "だいひょう",
+      "han_viet": "ĐẠI BIỂU",
+      "meaning_vi": "đại diện",
+      "explanation_vi": "「代表」 đọc là 「だいひょう」: đại diện."
+    },
+    "kanji192-d22-q16": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "伝え",
+      "reading": "つたえ",
+      "han_viet": "TRUYỀN",
+      "meaning_vi": "truyền đạt",
+      "explanation_vi": "「伝え」 đọc là 「つたえ」: truyền đạt."
+    },
+    "kanji192-d22-q17": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "空っぽ",
+      "reading": "からっぽ",
+      "han_viet": "KHÔNG",
+      "meaning_vi": "trống rỗng",
+      "explanation_vi": "「空っぽ」 đọc là 「からっぽ」: trống rỗng."
+    },
+    "kanji192-d22-q18": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "退院",
+      "reading": "たいいん",
+      "han_viet": "THOÁI VIỆN",
+      "meaning_vi": "xuất viện",
+      "explanation_vi": "「退院」 đọc là 「たいいん」: xuất viện."
+    },
+    "kanji192-d22-q19": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "再来週",
+      "reading": "さらいしゅう",
+      "han_viet": "TÁI LAI CHU",
+      "meaning_vi": "tuần sau nữa",
+      "explanation_vi": "再来週 đọc さらいしゅう: tuần sau nữa. Không đọc さいらいしゅう; bỏ âm い trong cách đọc chuẩn của từ này."
+    },
+    "kanji192-d22-q20": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "上着",
+      "reading": "うわぎ",
+      "han_viet": "THƯỢNG TRỨ",
+      "meaning_vi": "áo khoác ngoài",
+      "explanation_vi": "「上着」 đọc là 「うわぎ」: áo khoác ngoài."
+    },
+    "kanji192-d22-q21": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "正式",
+      "reading": "せいしき",
+      "han_viet": "CHÍNH THỨC",
+      "meaning_vi": "chính thức",
+      "explanation_vi": "「正式」 đọc là 「せいしき」: chính thức."
+    },
+    "kanji192-d22-q22": {
+      "answer_keys": [
+        "1",
+        "2"
+      ],
+      "answer_jp": "温めた",
+      "reading": "あたためた",
+      "han_viet": "ÔN",
+      "meaning_vi": "đã làm ấm",
+      "explanation_vi": "「温めた」 đọc là 「あたためた」: đã làm ấm.",
+      "note_vi": "Ưu tiên nhớ cách đọc thông dụng あたためた. ぬくめた cũng là cách đọc có trong từ điển; bản nguồn không đủ để kết luận chỉ một lựa chọn được chấm.",
+      "evidence_refs": [
+        "https://kotobank.jp/word/温める-594117"
+      ]
+    },
+    "kanji192-d22-q23": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "深夜",
+      "reading": "しんや",
+      "han_viet": "THÂM DẠ",
+      "meaning_vi": "đêm khuya",
+      "explanation_vi": "「深夜」 đọc là 「しんや」: đêm khuya."
+    },
+    "kanji192-d22-q24": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "頭痛",
+      "reading": "ずつう",
+      "han_viet": "ĐẦU THỐNG",
+      "meaning_vi": "đau đầu",
+      "explanation_vi": "「頭痛」 đọc là 「ずつう」: đau đầu."
+    },
+    "kanji192-d22-q25": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "先日",
+      "reading": "せんじつ",
+      "han_viet": "TIÊN NHẬT",
+      "meaning_vi": "hôm trước",
+      "explanation_vi": "「先日」 đọc là 「せんじつ」: hôm trước."
+    },
+    "kanji192-d22-q26": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "改めて",
+      "reading": "あらためて",
+      "han_viet": "CẢI",
+      "meaning_vi": "một lần nữa, lại một cách chính thức",
+      "explanation_vi": "「改めて」 đọc là 「あらためて」: một lần nữa, lại một cách chính thức."
+    },
+    "kanji192-d22-q27": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "祝日",
+      "reading": "しゅくじつ",
+      "han_viet": "CHÚC NHẬT",
+      "meaning_vi": "ngày lễ",
+      "explanation_vi": "「祝日」 đọc là 「しゅくじつ」: ngày lễ."
+    },
+    "kanji192-d22-q28": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "梅雨",
+      "reading": "つゆ",
+      "han_viet": "MAI VŨ",
+      "meaning_vi": "mùa mưa",
+      "explanation_vi": "「梅雨」 đọc là 「つゆ」: mùa mưa."
+    },
+    "kanji192-d22-q29": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "本物",
+      "reading": "ほんもの",
+      "han_viet": "BẢN VẬT",
+      "meaning_vi": "đồ thật",
+      "explanation_vi": "「本物」 đọc là 「ほんもの」: đồ thật."
+    },
+    "kanji192-d22-q30": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "分野",
+      "reading": "ぶんや",
+      "han_viet": "PHÂN DÃ",
+      "meaning_vi": "lĩnh vực",
+      "explanation_vi": "「分野」 đọc là 「ぶんや」: lĩnh vực."
+    },
+    "kanji192-d22-q31": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "昼食",
+      "reading": "ちゅうしょく",
+      "han_viet": "TRÚ THỰC",
+      "meaning_vi": "bữa trưa",
+      "explanation_vi": "「昼食」 đọc là 「ちゅうしょく」: bữa trưa."
+    },
+    "kanji192-d22-q32": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "辛い",
+      "reading": "からい",
+      "han_viet": "TÂN",
+      "meaning_vi": "cay",
+      "explanation_vi": "辛い料理 là món cay: đọc からい. つらい dùng khi nói khổ sở, đau lòng."
+    },
+    "kanji192-d23-q01": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "夫婦",
+      "reading": "ふうふ",
+      "han_viet": "PHU PHỤ",
+      "meaning_vi": "vợ chồng",
+      "explanation_vi": "「夫婦」 đọc là 「ふうふ」: vợ chồng."
+    },
+    "kanji192-d23-q02": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "伝言",
+      "reading": "でんごん",
+      "han_viet": "TRUYỀN NGÔN",
+      "meaning_vi": "lời nhắn",
+      "explanation_vi": "「伝言」 đọc là 「でんごん」: lời nhắn."
+    },
+    "kanji192-d23-q03": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "毛布",
+      "reading": "もうふ",
+      "han_viet": "MAO PHỦ",
+      "meaning_vi": "chăn",
+      "explanation_vi": "「毛布」 đọc là 「もうふ」: chăn."
+    },
+    "kanji192-d23-q04": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "平等",
+      "reading": "びょうどう",
+      "han_viet": "BÌNH ĐẲNG",
+      "meaning_vi": "bình đẳng",
+      "explanation_vi": "「平等」 đọc là 「びょうどう」: bình đẳng."
+    },
+    "kanji192-d23-q05": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "方言",
+      "reading": "ほうげん",
+      "han_viet": "PHƯƠNG NGÔN",
+      "meaning_vi": "phương ngữ",
+      "explanation_vi": "「方言」 đọc là 「ほうげん」: phương ngữ."
+    },
+    "kanji192-d23-q06": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "景色",
+      "reading": "けしき",
+      "han_viet": "CẢNH SẮC",
+      "meaning_vi": "phong cảnh",
+      "explanation_vi": "「景色」 đọc là 「けしき」: phong cảnh."
+    },
+    "kanji192-d23-q07": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "船便",
+      "reading": "ふなびん",
+      "han_viet": "THUYỀN TIỆN",
+      "meaning_vi": "đường biển, gửi bằng tàu",
+      "explanation_vi": "「船便」 đọc là 「ふなびん」: đường biển, gửi bằng tàu."
+    },
+    "kanji192-d23-q08": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "骨折",
+      "reading": "こっせつ",
+      "han_viet": "CỐT TRIẾT",
+      "meaning_vi": "gãy xương",
+      "explanation_vi": "「骨折」 đọc là 「こっせつ」: gãy xương."
+    },
+    "kanji192-d23-q09": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "乗客",
+      "reading": "じょうきゃく",
+      "han_viet": "THỪA KHÁCH",
+      "meaning_vi": "hành khách",
+      "explanation_vi": "「乗客」 đọc là 「じょうきゃく」: hành khách."
+    },
+    "kanji192-d23-q10": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "口紅",
+      "reading": "くちべに",
+      "han_viet": "KHẨU HỒNG",
+      "meaning_vi": "son môi",
+      "explanation_vi": "「口紅」 đọc là 「くちべに」: son môi."
+    },
+    "kanji192-d23-q11": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "熱心",
+      "reading": "ねっしん",
+      "han_viet": "NHIỆT TÂM",
+      "meaning_vi": "nhiệt tình",
+      "explanation_vi": "「熱心」 đọc là 「ねっしん」: nhiệt tình."
+    },
+    "kanji192-d23-q12": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "地震",
+      "reading": "じしん",
+      "han_viet": "ĐỊA CHẤN",
+      "meaning_vi": "động đất",
+      "explanation_vi": "「地震」 đọc là 「じしん」: động đất."
+    },
+    "kanji192-d23-q13": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "汚して",
+      "reading": "よごして",
+      "han_viet": "Ô",
+      "meaning_vi": "làm bẩn",
+      "explanation_vi": "「汚して」 đọc là 「よごして」: làm bẩn."
+    },
+    "kanji192-d23-q14": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "勝負",
+      "reading": "しょうぶ",
+      "han_viet": "THẮNG PHỤ",
+      "meaning_vi": "thắng thua, cuộc đấu",
+      "explanation_vi": "「勝負」 đọc là 「しょうぶ」: thắng thua, cuộc đấu."
+    },
+    "kanji192-d23-q15": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "選挙",
+      "reading": "せんきょ",
+      "han_viet": "TUYỂN CỬ",
+      "meaning_vi": "bầu cử",
+      "explanation_vi": "「選挙」 đọc là 「せんきょ」: bầu cử."
+    },
+    "kanji192-d23-q16": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "外科",
+      "reading": "げか",
+      "han_viet": "NGOẠI KHOA",
+      "meaning_vi": "ngoại khoa",
+      "explanation_vi": "「外科」 đọc là 「げか」: ngoại khoa."
+    },
+    "kanji192-d23-q17": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "相談",
+      "reading": "そうだん",
+      "han_viet": "TƯƠNG ĐÀM",
+      "meaning_vi": "bàn bạc, hỏi ý kiến",
+      "explanation_vi": "「相談」 đọc là 「そうだん」: bàn bạc, hỏi ý kiến."
+    },
+    "kanji192-d23-q18": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "凍る",
+      "reading": "こおる",
+      "han_viet": "ĐÔNG",
+      "meaning_vi": "đóng băng",
+      "explanation_vi": "「凍る」 đọc là 「こおる」: đóng băng."
+    },
+    "kanji192-d23-q19": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "薄い",
+      "reading": "うすい",
+      "han_viet": "BẠC",
+      "meaning_vi": "mỏng, nhạt",
+      "explanation_vi": "「薄い」 đọc là 「うすい」: mỏng, nhạt."
+    },
+    "kanji192-d23-q20": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "遅れ",
+      "reading": "おくれ",
+      "han_viet": "TRÌ",
+      "meaning_vi": "chậm, trễ",
+      "explanation_vi": "「遅れ」 đọc là 「おくれ」: chậm, trễ."
+    },
+    "kanji192-d23-q21": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "服装",
+      "reading": "ふくそう",
+      "han_viet": "PHỤC TRANG",
+      "meaning_vi": "trang phục",
+      "explanation_vi": "「服装」 đọc là 「ふくそう」: trang phục."
+    },
+    "kanji192-d23-q22": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "生物",
+      "reading": "せいぶつ",
+      "han_viet": "SINH VẬT",
+      "meaning_vi": "sinh vật; trong 生物学 là sinh vật học",
+      "explanation_vi": "Trong 生物学 (せいぶつがく, sinh vật học), 生物 đọc せいぶつ. いきもの là một cách đọc khác khi chỉ sinh vật nói chung, không dùng để đọc tên ngành này."
+    },
+    "kanji192-d23-q23": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "忙しい",
+      "reading": "いそがしい",
+      "han_viet": "MANG",
+      "meaning_vi": "bận rộn",
+      "explanation_vi": "「忙しい」 đọc là 「いそがしい」: bận rộn."
+    },
+    "kanji192-d23-q24": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "居酒屋",
+      "reading": "いざかや",
+      "han_viet": "CƯ TỬU ỐC",
+      "meaning_vi": "quán rượu kiểu Nhật",
+      "explanation_vi": "「居酒屋」 đọc là 「いざかや」: quán rượu kiểu Nhật."
+    },
+    "kanji192-d23-q25": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "募集",
+      "reading": "ぼしゅう",
+      "han_viet": "MỘ TẬP",
+      "meaning_vi": "tuyển người",
+      "explanation_vi": "「募集」 đọc là 「ぼしゅう」: tuyển người."
+    },
+    "kanji192-d23-q26": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "周辺",
+      "reading": "しゅうへん",
+      "han_viet": "CHU BIÊN",
+      "meaning_vi": "khu vực xung quanh",
+      "explanation_vi": "「周辺」 đọc là 「しゅうへん」: khu vực xung quanh."
+    },
+    "kanji192-d23-q27": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "熱い",
+      "reading": "あつい",
+      "han_viet": "NHIỆT",
+      "meaning_vi": "nóng (đồ vật, thức ăn)",
+      "explanation_vi": "「熱い」 đọc là 「あつい」: nóng (đồ vật, thức ăn)."
+    },
+    "kanji192-d23-q28": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "面接",
+      "reading": "めんせつ",
+      "han_viet": "DIỆN TIẾP",
+      "meaning_vi": "phỏng vấn",
+      "explanation_vi": "「面接」 đọc là 「めんせつ」: phỏng vấn."
+    },
+    "kanji192-d23-q29": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "予防",
+      "reading": "よぼう",
+      "han_viet": "DỰ PHÒNG",
+      "meaning_vi": "phòng ngừa",
+      "explanation_vi": "「予防」 đọc là 「よぼう」: phòng ngừa."
+    },
+    "kanji192-d23-q30": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "得意",
+      "reading": "とくい",
+      "han_viet": "ĐẮC Ý",
+      "meaning_vi": "sở trường, giỏi",
+      "explanation_vi": "「得意」 đọc là 「とくい」: sở trường, giỏi."
+    },
+    "kanji192-d23-q31": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "関心",
+      "reading": "かんしん",
+      "han_viet": "QUAN TÂM",
+      "meaning_vi": "sự quan tâm",
+      "explanation_vi": "「関心」 đọc là 「かんしん」: sự quan tâm."
+    },
+    "kanji192-d23-q32": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "知識",
+      "reading": "ちしき",
+      "han_viet": "TRI THỨC",
+      "meaning_vi": "kiến thức",
+      "explanation_vi": "「知識」 đọc là 「ちしき」: kiến thức."
+    },
+    "kanji192-d24-q01": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "幸せ",
+      "reading": "しあわせ",
+      "han_viet": "HẠNH",
+      "meaning_vi": "hạnh phúc",
+      "explanation_vi": "「しあわせ」 viết là 「幸せ」, nghĩa là hạnh phúc."
+    },
+    "kanji192-d24-q02": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "拾う",
+      "reading": "ひろう",
+      "han_viet": "THẬP",
+      "meaning_vi": "nhặt lên",
+      "explanation_vi": "「ひろう」 viết là 「拾う」, nghĩa là nhặt lên."
+    },
+    "kanji192-d24-q03": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "寄った",
+      "reading": "よった",
+      "han_viet": "KÝ",
+      "meaning_vi": "đã ghé qua",
+      "explanation_vi": "「よった」 viết là 「寄った」, nghĩa là đã ghé qua."
+    },
+    "kanji192-d24-q04": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "延期",
+      "reading": "えんき",
+      "han_viet": "DIÊN KỲ",
+      "meaning_vi": "hoãn lại",
+      "explanation_vi": "「えんき」 viết là 「延期」, nghĩa là hoãn lại."
+    },
+    "kanji192-d24-q05": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "観光",
+      "reading": "かんこう",
+      "han_viet": "QUAN QUANG",
+      "meaning_vi": "tham quan, du lịch",
+      "explanation_vi": "「かんこう」 viết là 「観光」, nghĩa là tham quan, du lịch."
+    },
+    "kanji192-d24-q06": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "比べる",
+      "reading": "くらべる",
+      "han_viet": "TỶ",
+      "meaning_vi": "so sánh",
+      "explanation_vi": "「くらべる」 viết là 「比べる」, nghĩa là so sánh."
+    },
+    "kanji192-d24-q07": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "評判",
+      "reading": "ひょうばん",
+      "han_viet": "BÌNH PHÁN",
+      "meaning_vi": "tiếng tăm, đánh giá",
+      "explanation_vi": "「ひょうばん」 viết là 「評判」, nghĩa là tiếng tăm, đánh giá."
+    },
+    "kanji192-d24-q08": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "届く",
+      "reading": "とどく",
+      "han_viet": "GIỚI",
+      "meaning_vi": "được chuyển đến, đến nơi",
+      "explanation_vi": "「とどく」 viết là 「届く」, nghĩa là được chuyển đến, đến nơi."
+    },
+    "kanji192-d24-q09": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "浴びる",
+      "reading": "あびる",
+      "han_viet": "DỤC",
+      "meaning_vi": "tắm, dội lên người",
+      "explanation_vi": "「あびる」 viết là 「浴びる」, nghĩa là tắm, dội lên người."
+    },
+    "kanji192-d24-q10": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "豊か",
+      "reading": "ゆたか",
+      "han_viet": "PHONG",
+      "meaning_vi": "phong phú",
+      "explanation_vi": "「ゆたか」 viết là 「豊か」, nghĩa là phong phú."
+    },
+    "kanji192-d24-q11": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "悩み",
+      "reading": "なやみ",
+      "han_viet": "NÃO",
+      "meaning_vi": "nỗi lo",
+      "explanation_vi": "「なやみ」 viết là 「悩み」, nghĩa là nỗi lo."
+    },
+    "kanji192-d24-q12": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "怒って",
+      "reading": "おこって",
+      "han_viet": "NỘ",
+      "meaning_vi": "tức giận",
+      "explanation_vi": "「おこって」 viết là 「怒って」, nghĩa là tức giận."
+    },
+    "kanji192-d24-q13": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "氷",
+      "reading": "こおり",
+      "han_viet": "BĂNG",
+      "meaning_vi": "nước đá, băng",
+      "explanation_vi": "「こおり」 viết là 「氷」, nghĩa là nước đá, băng."
+    },
+    "kanji192-d24-q14": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "率",
+      "reading": "りつ",
+      "han_viet": "SUẤT",
+      "meaning_vi": "tỷ lệ",
+      "explanation_vi": "「りつ」 viết là 「率」, nghĩa là tỷ lệ."
+    },
+    "kanji192-d24-q15": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "成績",
+      "reading": "せいせき",
+      "han_viet": "THÀNH TÍCH",
+      "meaning_vi": "thành tích, kết quả học tập",
+      "explanation_vi": "「せいせき」 viết là 「成績」, nghĩa là thành tích, kết quả học tập."
+    },
+    "kanji192-d24-q16": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "階段",
+      "reading": "かいだん",
+      "han_viet": "GIAI ĐOẠN",
+      "meaning_vi": "cầu thang",
+      "explanation_vi": "「かいだん」 viết là 「階段」, nghĩa là cầu thang."
+    },
+    "kanji192-d24-q17": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "過去",
+      "reading": "かこ",
+      "han_viet": "QUÁ KHỨ",
+      "meaning_vi": "quá khứ",
+      "explanation_vi": "「かこ」 viết là 「過去」, nghĩa là quá khứ."
+    },
+    "kanji192-d24-q18": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "倍",
+      "reading": "ばい",
+      "han_viet": "BỘI",
+      "meaning_vi": "lần, gấp (số lượng)",
+      "explanation_vi": "「ばい」 viết là 「倍」, nghĩa là lần, gấp (số lượng).",
+      "note_vi": "Bản chép có 「こばい」 bất thường; từ được hỏi vẫn là ばい → 倍. Không sửa ngầm câu nguồn."
+    },
+    "kanji192-d24-q19": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "招待",
+      "reading": "しょうたい",
+      "han_viet": "CHIÊU ĐÃI",
+      "meaning_vi": "mời",
+      "explanation_vi": "「しょうたい」 viết là 「招待」, nghĩa là mời."
+    },
+    "kanji192-d24-q20": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "祝い",
+      "reading": "いわい",
+      "han_viet": "CHÚC",
+      "meaning_vi": "quà mừng, sự chúc mừng",
+      "explanation_vi": "「いわい」 viết là 「祝い」, nghĩa là quà mừng, sự chúc mừng."
+    },
+    "kanji192-d24-q21": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "疑われ",
+      "reading": "うたがわれ",
+      "han_viet": "NGHI",
+      "meaning_vi": "bị nghi ngờ",
+      "explanation_vi": "「うたがわれ」 viết là 「疑われ」, nghĩa là bị nghi ngờ."
+    },
+    "kanji192-d24-q22": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "月末",
+      "reading": "げつまつ",
+      "han_viet": "NGUYỆT MẠT",
+      "meaning_vi": "cuối tháng",
+      "explanation_vi": "「げつまつ」 viết là 「月末」, nghĩa là cuối tháng."
+    },
+    "kanji192-d24-q23": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "複雑",
+      "reading": "ふくざつ",
+      "han_viet": "PHỨC TẠP",
+      "meaning_vi": "phức tạp",
+      "explanation_vi": "「ふくざつ」 viết là 「複雑」, nghĩa là phức tạp."
+    },
+    "kanji192-d24-q24": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "家賃",
+      "reading": "やちん",
+      "han_viet": "GIA NHẪM",
+      "meaning_vi": "tiền thuê nhà",
+      "explanation_vi": "「やちん」 viết là 「家賃」, nghĩa là tiền thuê nhà."
+    },
+    "kanji192-d24-q25": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "大量",
+      "reading": "たいりょう",
+      "han_viet": "ĐẠI LƯỢNG",
+      "meaning_vi": "lượng lớn",
+      "explanation_vi": "たいりょう → 大量 (lượng lớn). 多量 cũng nghĩa nhiều nhưng đọc là たりょう, không phải たいりょう.",
+      "evidence_refs": [
+        "https://www.kanjipedia.jp/kotoba/0004402400"
+      ]
+    },
+    "kanji192-d24-q26": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "洗濯",
+      "reading": "せんたく",
+      "han_viet": "TẨY TRẠC",
+      "meaning_vi": "giặt giũ",
+      "explanation_vi": "「せんたく」 viết là 「洗濯」, nghĩa là giặt giũ."
+    },
+    "kanji192-d24-q27": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "燃える",
+      "reading": "もえる",
+      "han_viet": "NHIÊN",
+      "meaning_vi": "cháy, đốt được",
+      "explanation_vi": "「もえる」 viết là 「燃える」, nghĩa là cháy, đốt được.",
+      "note_vi": "Phương án 4 bị trống trong bản chép; 燃える là cách viết rõ ràng của もえる."
+    },
+    "kanji192-d24-q28": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "苦い",
+      "reading": "にがい",
+      "han_viet": "KHỔ",
+      "meaning_vi": "đắng",
+      "explanation_vi": "「にがい」 viết là 「苦い」, nghĩa là đắng."
+    },
+    "kanji192-d24-q29": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "原因",
+      "reading": "げんいん",
+      "han_viet": "NGUYÊN NHÂN",
+      "meaning_vi": "nguyên nhân",
+      "explanation_vi": "「げんいん」 viết là 「原因」, nghĩa là nguyên nhân."
+    },
+    "kanji192-d24-q30": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "徒歩",
+      "reading": "とほ",
+      "han_viet": "ĐỒ BỘ",
+      "meaning_vi": "đi bộ",
+      "explanation_vi": "「とほ」 viết là 「徒歩」, nghĩa là đi bộ."
+    },
+    "kanji192-d24-q31": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "お菓子",
+      "reading": "おかし",
+      "han_viet": "QUẢ TỬ",
+      "meaning_vi": "bánh kẹo",
+      "explanation_vi": "「おかし」 viết là 「お菓子」, nghĩa là bánh kẹo."
+    },
+    "kanji192-d24-q32": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "登録",
+      "reading": "とうろく",
+      "han_viet": "ĐĂNG LỤC",
+      "meaning_vi": "đăng ký",
+      "explanation_vi": "「とうろく」 viết là 「登録」, nghĩa là đăng ký."
+    },
+    "kanji192-d25-q01": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "配達",
+      "reading": "はいたつ",
+      "han_viet": "PHỐI ĐẠT",
+      "meaning_vi": "giao hàng",
+      "explanation_vi": "「はいたつ」 viết là 「配達」, nghĩa là giao hàng."
+    },
+    "kanji192-d25-q02": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "営業",
+      "reading": "えいぎょう",
+      "han_viet": "DOANH NGHIỆP",
+      "meaning_vi": "kinh doanh, bán hàng",
+      "explanation_vi": "「えいぎょう」 viết là 「営業」, nghĩa là kinh doanh, bán hàng."
+    },
+    "kanji192-d25-q03": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "両替",
+      "reading": "りょうがえ",
+      "han_viet": "LƯỠNG THẾ",
+      "meaning_vi": "đổi tiền",
+      "explanation_vi": "「りょうがえ」 viết là 「両替」, nghĩa là đổi tiền."
+    },
+    "kanji192-d25-q04": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "包んで",
+      "reading": "つつんで",
+      "han_viet": "BAO",
+      "meaning_vi": "gói, bọc lại",
+      "explanation_vi": "「つつんで」 viết là 「包んで」, nghĩa là gói, bọc lại."
+    },
+    "kanji192-d25-q05": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "目標",
+      "reading": "もくひょう",
+      "han_viet": "MỤC TIÊU",
+      "meaning_vi": "mục tiêu",
+      "explanation_vi": "「もくひょう」 viết là 「目標」, nghĩa là mục tiêu."
+    },
+    "kanji192-d25-q06": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "指輪",
+      "reading": "ゆびわ",
+      "han_viet": "CHỈ LUÂN",
+      "meaning_vi": "nhẫn",
+      "explanation_vi": "「ゆびわ」 viết là 「指輪」, nghĩa là nhẫn."
+    },
+    "kanji192-d25-q07": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "投げる",
+      "reading": "なげる",
+      "han_viet": "ĐẦU",
+      "meaning_vi": "ném",
+      "explanation_vi": "「なげる」 viết là 「投げる」, nghĩa là ném."
+    },
+    "kanji192-d25-q08": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "吸っても",
+      "reading": "すっても",
+      "han_viet": "HẤP",
+      "meaning_vi": "hút (thuốc)",
+      "explanation_vi": "「すっても」 viết là 「吸っても」, nghĩa là hút (thuốc)."
+    },
+    "kanji192-d25-q09": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "姉妹",
+      "reading": "しまい",
+      "han_viet": "TỶ MUỘI",
+      "meaning_vi": "chị em gái",
+      "explanation_vi": "「しまい」 viết là 「姉妹」, nghĩa là chị em gái."
+    },
+    "kanji192-d25-q10": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "往復",
+      "reading": "おうふく",
+      "han_viet": "VÃNG PHỤC",
+      "meaning_vi": "khứ hồi",
+      "explanation_vi": "「おうふく」 viết là 「往復」, nghĩa là khứ hồi."
+    },
+    "kanji192-d25-q11": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "注文",
+      "reading": "ちゅうもん",
+      "han_viet": "CHÚ VĂN",
+      "meaning_vi": "gọi món, đặt hàng",
+      "explanation_vi": "「ちゅうもん」 viết là 「注文」, nghĩa là gọi món, đặt hàng."
+    },
+    "kanji192-d25-q12": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "助ける",
+      "reading": "たすける",
+      "han_viet": "TRỢ",
+      "meaning_vi": "giúp đỡ",
+      "explanation_vi": "「たすける」 viết là 「助ける」, nghĩa là giúp đỡ."
+    },
+    "kanji192-d25-q13": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "祭り",
+      "reading": "まつり",
+      "han_viet": "TẾ",
+      "meaning_vi": "lễ hội",
+      "explanation_vi": "「まつり」 viết là 「祭り」, nghĩa là lễ hội."
+    },
+    "kanji192-d25-q14": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "突然",
+      "reading": "とつぜん",
+      "han_viet": "ĐỘT NHIÊN",
+      "meaning_vi": "đột nhiên",
+      "explanation_vi": "「とつぜん」 viết là 「突然」, nghĩa là đột nhiên."
+    },
+    "kanji192-d25-q15": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "痛くて",
+      "reading": "いたくて",
+      "han_viet": "THỐNG",
+      "meaning_vi": "đau",
+      "explanation_vi": "「いたくて」 viết là 「痛くて」, nghĩa là đau."
+    },
+    "kanji192-d25-q16": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "内容",
+      "reading": "ないよう",
+      "han_viet": "NỘI DUNG",
+      "meaning_vi": "nội dung",
+      "explanation_vi": "「ないよう」 viết là 「内容」, nghĩa là nội dung."
+    },
+    "kanji192-d25-q17": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "相手",
+      "reading": "あいて",
+      "han_viet": "TƯƠNG THỦ",
+      "meaning_vi": "đối tượng, người kết hôn",
+      "explanation_vi": "「あいて」 viết là 「相手」, nghĩa là đối tượng, người kết hôn."
+    },
+    "kanji192-d25-q18": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "空港",
+      "reading": "くうこう",
+      "han_viet": "KHÔNG CẢNG",
+      "meaning_vi": "sân bay",
+      "explanation_vi": "「くうこう」 viết là 「空港」, nghĩa là sân bay."
+    },
+    "kanji192-d25-q19": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "署名",
+      "reading": "しょめい",
+      "han_viet": "THỰ DANH",
+      "meaning_vi": "ký tên",
+      "explanation_vi": "「しょめい」 viết là 「署名」, nghĩa là ký tên."
+    },
+    "kanji192-d25-q20": {
+      "answer_keys": [
+        "3",
+        "2"
+      ],
+      "answer_jp": "具合",
+      "reading": "ぐあい",
+      "han_viet": "CỤ HỢP",
+      "meaning_vi": "tình trạng, sức khỏe",
+      "explanation_vi": "「ぐあい」 viết là 「具合」, nghĩa là tình trạng, sức khỏe.",
+      "note_vi": "Ưu tiên mặt chữ thông dụng 具合. 工合 cũng được từ điển ghi nhận là cách viết cùng từ; không coi nó là từ sai.",
+      "evidence_refs": [
+        "https://www.kanjipedia.jp/kotoba/0001674200"
+      ]
+    },
+    "kanji192-d25-q21": {
+      "answer_keys": [
+        "2",
+        "3"
+      ],
+      "answer_jp": "並んで",
+      "reading": "ならんで",
+      "han_viet": "TỊNH",
+      "meaning_vi": "xếp hàng",
+      "explanation_vi": "「ならんで」 viết là 「並んで」, nghĩa là xếp hàng.",
+      "note_vi": "Ưu tiên nhớ 並んで. 列んで là cách viết khác được từ điển ghi nhận; không coi đây là từ không tồn tại.",
+      "evidence_refs": [
+        "https://kotobank.jp/word/並ぶ-589420"
+      ]
+    },
+    "kanji192-d25-q22": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "表現",
+      "reading": "ひょうげん",
+      "han_viet": "BIỂU HIỆN",
+      "meaning_vi": "biểu đạt",
+      "explanation_vi": "「ひょうげん」 viết là 「表現」, nghĩa là biểu đạt."
+    },
+    "kanji192-d25-q23": {
+      "answer_keys": [
+        "2",
+        "3"
+      ],
+      "answer_jp": "眠い",
+      "reading": "ねむい",
+      "han_viet": "MIÊN",
+      "meaning_vi": "buồn ngủ",
+      "explanation_vi": "「ねむい」 viết là 「眠い」, nghĩa là buồn ngủ.",
+      "note_vi": "Bản chép in 眠い ở cả 2 và 3; ghi nhớ mặt chữ, không học thuộc riêng số phương án."
+    },
+    "kanji192-d25-q24": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "到着",
+      "reading": "とうちゃく",
+      "han_viet": "ĐÁO TRƯỚC",
+      "meaning_vi": "đến nơi",
+      "explanation_vi": "「とうちゃく」 viết là 「到着」, nghĩa là đến nơi."
+    },
+    "kanji192-d25-q25": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "興味",
+      "reading": "きょうみ",
+      "han_viet": "HƯNG VỊ",
+      "meaning_vi": "hứng thú",
+      "explanation_vi": "「きょうみ」 viết là 「興味」, nghĩa là hứng thú."
+    },
+    "kanji192-d25-q26": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "床",
+      "reading": "ゆか",
+      "han_viet": "SÀNG",
+      "meaning_vi": "sàn nhà",
+      "explanation_vi": "「ゆか」 viết là 「床」, nghĩa là sàn nhà."
+    },
+    "kanji192-d25-q27": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "習慣",
+      "reading": "しゅうかん",
+      "han_viet": "TẬP QUÁN",
+      "meaning_vi": "thói quen",
+      "explanation_vi": "「しゅうかん」 viết là 「習慣」, nghĩa là thói quen."
+    },
+    "kanji192-d25-q28": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "勤めて",
+      "reading": "つとめて",
+      "han_viet": "CẦN",
+      "meaning_vi": "làm việc cho một nơi",
+      "explanation_vi": "勤める: làm việc cho công ty. 務める: đảm nhiệm vai trò; 努める: cố gắng."
+    },
+    "kanji192-d25-q29": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "単語",
+      "reading": "たんご",
+      "han_viet": "ĐƠN NGỮ",
+      "meaning_vi": "từ vựng, từ đơn",
+      "explanation_vi": "「たんご」 viết là 「単語」, nghĩa là từ vựng, từ đơn."
+    },
+    "kanji192-d25-q30": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "連絡",
+      "reading": "れんらく",
+      "han_viet": "LIÊN LẠC",
+      "meaning_vi": "liên lạc",
+      "explanation_vi": "「れんらく」 viết là 「連絡」, nghĩa là liên lạc."
+    },
+    "kanji192-d25-q31": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "逃げた",
+      "reading": "にげた",
+      "han_viet": "ĐÀO",
+      "meaning_vi": "đã bỏ chạy",
+      "explanation_vi": "「にげた」 viết là 「逃げた」, nghĩa là đã bỏ chạy."
+    },
+    "kanji192-d25-q32": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "危険",
+      "reading": "きけん",
+      "han_viet": "NGUY HIỂM",
+      "meaning_vi": "nguy hiểm",
+      "explanation_vi": "「きけん」 viết là 「危険」, nghĩa là nguy hiểm."
+    },
+    "kanji192-d26-q01": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "汗",
+      "reading": "あせ",
+      "han_viet": "HÃN",
+      "meaning_vi": "mồ hôi",
+      "explanation_vi": "「あせ」 viết là 「汗」, nghĩa là mồ hôi."
+    },
+    "kanji192-d26-q02": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "預けた",
+      "reading": "あずけた",
+      "han_viet": "DỰ",
+      "meaning_vi": "đã gửi giữ hộ",
+      "explanation_vi": "「あずけた」 viết là 「預けた」, nghĩa là đã gửi giữ hộ."
+    },
+    "kanji192-d26-q03": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "題名",
+      "reading": "だいめい",
+      "han_viet": "ĐỀ DANH",
+      "meaning_vi": "tựa đề",
+      "explanation_vi": "「だいめい」 viết là 「題名」, nghĩa là tựa đề."
+    },
+    "kanji192-d26-q04": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "娘",
+      "reading": "むすめ",
+      "han_viet": "NƯƠNG",
+      "meaning_vi": "con gái",
+      "explanation_vi": "「むすめ」 viết là 「娘」, nghĩa là con gái."
+    },
+    "kanji192-d26-q05": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "綿",
+      "reading": "めん",
+      "han_viet": "MIÊN",
+      "meaning_vi": "bông, vải cotton",
+      "explanation_vi": "「めん」 viết là 「綿」, nghĩa là bông, vải cotton."
+    },
+    "kanji192-d26-q06": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "戻して",
+      "reading": "もどして",
+      "han_viet": "LỆ",
+      "meaning_vi": "đưa trở lại vị trí cũ",
+      "explanation_vi": "「もどして」 viết là 「戻して」, nghĩa là đưa trở lại vị trí cũ."
+    },
+    "kanji192-d26-q07": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "独身",
+      "reading": "どくしん",
+      "han_viet": "ĐỘC THÂN",
+      "meaning_vi": "độc thân",
+      "explanation_vi": "「どくしん」 viết là 「独身」, nghĩa là độc thân."
+    },
+    "kanji192-d26-q08": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "結果",
+      "reading": "けっか",
+      "han_viet": "KẾT QUẢ",
+      "meaning_vi": "kết quả",
+      "explanation_vi": "「けっか」 viết là 「結果」, nghĩa là kết quả."
+    },
+    "kanji192-d26-q09": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "治し",
+      "reading": "なおし",
+      "han_viet": "TRỊ",
+      "meaning_vi": "chữa khỏi",
+      "explanation_vi": "Chữa khỏi bệnh dùng 治す; sửa đồ vật hoặc sửa lỗi dùng 直す."
+    },
+    "kanji192-d26-q10": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "別の",
+      "reading": "べつ",
+      "han_viet": "BIỆT",
+      "meaning_vi": "khác, riêng",
+      "explanation_vi": "「べつ」 viết là 「別の」, nghĩa là khác, riêng."
+    },
+    "kanji192-d26-q11": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "約束",
+      "reading": "やくそく",
+      "han_viet": "ƯỚC THÚC",
+      "meaning_vi": "lời hứa",
+      "explanation_vi": "「やくそく」 viết là 「約束」, nghĩa là lời hứa."
+    },
+    "kanji192-d26-q12": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "努力",
+      "reading": "どりょく",
+      "han_viet": "NỖ LỰC",
+      "meaning_vi": "nỗ lực",
+      "explanation_vi": "「どりょく」 viết là 「努力」, nghĩa là nỗ lực.",
+      "note_vi": "Phương án 3 bị trống trong bản chép; どりょく viết là 努力."
+    },
+    "kanji192-d26-q13": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "満席",
+      "reading": "まんせき",
+      "han_viet": "MÃN TỊCH",
+      "meaning_vi": "hết chỗ, kín chỗ",
+      "explanation_vi": "「まんせき」 viết là 「満席」, nghĩa là hết chỗ, kín chỗ."
+    },
+    "kanji192-d26-q14": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "雲",
+      "reading": "くも",
+      "han_viet": "VÂN",
+      "meaning_vi": "mây",
+      "explanation_vi": "「くも」 viết là 「雲」, nghĩa là mây."
+    },
+    "kanji192-d26-q15": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "減少",
+      "reading": "げんしょう",
+      "han_viet": "GIẢM THIỂU",
+      "meaning_vi": "giảm đi",
+      "explanation_vi": "「げんしょう」 viết là 「減少」, nghĩa là giảm đi."
+    },
+    "kanji192-d26-q16": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "失礼",
+      "reading": "しつれい",
+      "han_viet": "THẤT LỄ",
+      "meaning_vi": "thất lễ",
+      "explanation_vi": "「しつれい」 viết là 「失礼」, nghĩa là thất lễ."
+    },
+    "kanji192-d26-q17": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "訓練",
+      "reading": "くんれん",
+      "han_viet": "HUẤN LUYỆN",
+      "meaning_vi": "huấn luyện",
+      "explanation_vi": "「くんれん」 viết là 「訓練」, nghĩa là huấn luyện."
+    },
+    "kanji192-d26-q18": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "速い",
+      "reading": "はやい",
+      "han_viet": "TỐC",
+      "meaning_vi": "nhanh (tốc độ)",
+      "explanation_vi": "足が速い nói tốc độ chạy nhanh nên dùng 速い. 早い chỉ thời điểm sớm."
+    },
+    "kanji192-d26-q19": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "昼寝",
+      "reading": "ひるね",
+      "han_viet": "TRÚ TẨM",
+      "meaning_vi": "ngủ trưa",
+      "explanation_vi": "「ひるね」 viết là 「昼寝」, nghĩa là ngủ trưa."
+    },
+    "kanji192-d26-q20": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "輸入",
+      "reading": "ゆにゅう",
+      "han_viet": "THÂU NHẬP",
+      "meaning_vi": "nhập khẩu",
+      "explanation_vi": "「ゆにゅう」 viết là 「輸入」, nghĩa là nhập khẩu."
+    },
+    "kanji192-d26-q21": {
+      "answer_keys": [
+        "2",
+        "4"
+      ],
+      "answer_jp": "末っ子",
+      "reading": "すえっこ",
+      "han_viet": "MẠT TỬ",
+      "meaning_vi": "con út",
+      "explanation_vi": "「すえっこ」 viết là 「末っ子」, nghĩa là con út.",
+      "note_vi": "Hai phương án in cùng mặt chữ đúng; cùng được đánh dấu để đọc ôn, không khẳng định key gốc."
+    },
+    "kanji192-d26-q22": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "税金",
+      "reading": "ぜいきん",
+      "han_viet": "THUẾ KIM",
+      "meaning_vi": "thuế",
+      "explanation_vi": "「ぜいきん」 viết là 「税金」, nghĩa là thuế."
+    },
+    "kanji192-d26-q23": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "温めて",
+      "reading": "あたためて",
+      "han_viet": "ÔN",
+      "meaning_vi": "hâm nóng",
+      "explanation_vi": "Hâm nóng súp dùng 温める (あたためる). 暖める chủ yếu dùng làm ấm cơ thể hoặc không gian."
+    },
+    "kanji192-d26-q24": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "卒業",
+      "reading": "そつぎょう",
+      "han_viet": "TỐT NGHIỆP",
+      "meaning_vi": "tốt nghiệp",
+      "explanation_vi": "「そつぎょう」 viết là 「卒業」, nghĩa là tốt nghiệp."
+    },
+    "kanji192-d26-q25": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "返事",
+      "reading": "へんじ",
+      "han_viet": "PHẢN SỰ",
+      "meaning_vi": "trả lời",
+      "explanation_vi": "「へんじ」 viết là 「返事」, nghĩa là trả lời."
+    },
+    "kanji192-d26-q26": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "共通",
+      "reading": "きょうつう",
+      "han_viet": "CỘNG THÔNG",
+      "meaning_vi": "chung",
+      "explanation_vi": "「きょうつう」 viết là 「共通」, nghĩa là chung."
+    },
+    "kanji192-d26-q27": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "豆",
+      "reading": "まめ",
+      "han_viet": "ĐẬU",
+      "meaning_vi": "đậu",
+      "explanation_vi": "「まめ」 viết là 「豆」, nghĩa là đậu."
+    },
+    "kanji192-d26-q28": {
+      "answer_keys": [
+        "3"
+      ],
+      "answer_jp": "泣いて",
+      "reading": "ないて",
+      "han_viet": "KHẤP",
+      "meaning_vi": "khóc",
+      "explanation_vi": "「ないて」 viết là 「泣いて」, nghĩa là khóc."
+    },
+    "kanji192-d26-q29": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "組んで",
+      "reading": "くんで",
+      "han_viet": "TỔ",
+      "meaning_vi": "khoác, đan (tay)",
+      "explanation_vi": "「くんで」 viết là 「組んで」, nghĩa là khoác, đan (tay)."
+    },
+    "kanji192-d26-q30": {
+      "answer_keys": [
+        "4"
+      ],
+      "answer_jp": "救急車",
+      "reading": "きゅうきゅうしゃ",
+      "han_viet": "CỨU CẤP XA",
+      "meaning_vi": "xe cứu thương",
+      "explanation_vi": "「きゅうきゅうしゃ」 viết là 「救急車」, nghĩa là xe cứu thương."
+    },
+    "kanji192-d26-q31": {
+      "answer_keys": [
+        "1"
+      ],
+      "answer_jp": "理想",
+      "reading": "りそう",
+      "han_viet": "LÝ TƯỞNG",
+      "meaning_vi": "lý tưởng",
+      "explanation_vi": "「りそう」 viết là 「理想」, nghĩa là lý tưởng."
+    },
+    "kanji192-d26-q32": {
+      "answer_keys": [
+        "2"
+      ],
+      "answer_jp": "個性",
+      "reading": "こせい",
+      "han_viet": "CÁ TÍNH",
+      "meaning_vi": "cá tính, nét riêng",
+      "explanation_vi": "「こせい」 viết là 「個性」, nghĩa là cá tính, nét riêng."
+    }
+  }
+}

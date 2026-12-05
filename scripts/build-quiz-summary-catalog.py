@@ -139,6 +139,14 @@ def build():
             supplement=json.loads(language.read_text())
             assert supplement['base_sha256']==entry['source_sha256'],f'{sid}: language supplement is stale'
             if supplement.get('items'):entry['language_path']='./'+language.relative_to(ROOT).as_posix()
+        solution=ROOT/f'study-data/quiz-summary/{sid}-solutions.json'
+        if solution.exists():
+            compiled=json.loads(solution.read_text())
+            assert compiled['set_id']==sid and compiled['base_sha256']==entry['source_sha256'],f'{sid}: solutions are stale'
+            assert compiled['answer_source']=='linguistic_solution'
+            entry['solution_path']='./'+solution.relative_to(ROOT).as_posix()
+            entry['solution_count']=len(compiled['items'])
+            entry['source_error_count']=sum(a.get('resolution')=='source_error' for a in compiled['items'].values())
         sets.append(entry)
     reference_lists=[]
     for rel in ['study-data/katakana-n3-121.json']:
@@ -167,17 +175,18 @@ def prep_html(catalog):
         links=[]
         for item in sets:
             note=f"{item['count']} {item.get('unit','câu')}"
-            if item.get('unkeyed_count'):note+=f" · {item['unkeyed_count']} chưa có đáp án"
+            if item.get('solution_count'):note+=f" · {item['solution_count']} lời giải bổ sung"
+            elif item.get('unkeyed_count'):note+=f" · {item['unkeyed_count']} chưa có đáp án"
             links.append(f'<a class="row" href="./exam-quiz-summary.html?set={item["id"]}"><span class="row-text"><strong>{html.escape(item["title"])}</strong><small>{note}</small></span><span class="arrow" aria-hidden="true">›</span></a>')
         groups.append(f'<details class="qs-catalog-group"><summary>{html.escape(group["title"])} <small>· {len(sets)} tài liệu</small></summary><div>{"".join(links)}</div></details>')
-    section=f'<section id="prep-quiz-summaries" class="section qs-catalog" aria-labelledby="prep-quiz-summaries-title"><h2 id="prep-quiz-summaries-title">Danh sách tổng hợp trắc nghiệm</h2><p class="qs-catalog-intro">{catalog["set_count"]} bộ · {catalog["question_count"]:,} câu · {len(catalog.get("reference_lists",[]))} bảng từ vựng · Xem nhanh nội dung và đáp án có sẵn.</p>{"".join(groups)}</section>'
+    section=f'<section id="prep-quiz-summaries" class="section qs-catalog" aria-labelledby="prep-quiz-summaries-title"><h2 id="prep-quiz-summaries-title">Danh sách tổng hợp trắc nghiệm</h2><p class="qs-catalog-intro">{catalog["set_count"]} bộ · {catalog["question_count"]:,} câu · {len(catalog.get("reference_lists",[]))} bảng từ vựng · Xem nhanh câu hỏi, đáp án và lời giải; có đáp án tự biên soạn.</p>{"".join(groups)}</section>'
     start='<!-- QUIZ_SUMMARIES:START -->';end='<!-- QUIZ_SUMMARIES:END -->'
     block=start+'\n'+section+'\n'+end
     if start in page:
         a=page.index(start);b=page.index(end,a)+len(end);page=page[:a]+block+page[b:]
     else:
         at=page.index('<section class="section"');page=page[:at]+block+'\n'+page[at:]
-    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=83-summary-quiz-6">'
+    asset='<link rel="stylesheet" href="./exam-quiz-summary-catalog.css?v=83-summary-quiz-7">'
     page=re.sub(r'''<link\b[^>]*href=["']\./exam-quiz-summary-catalog\.css\?v=[^"']*["'][^>]*>''','',page)
     page=page.replace('</head>',asset+'</head>')
     return page
