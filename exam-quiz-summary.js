@@ -1,7 +1,7 @@
 /** Read-only entry point: fetch one selected set, no study selections/progress writes. */
-import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=77-summary-quiz-5';
+import { flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage } from './exam-quiz-summary-render.js?v=77-summary-quiz-6';
 const allSets=()=>[...catalog.sets,...(catalog.reference_lists || [])];
-const VERSION='77-summary-quiz-5', DATA_VERSION='77', PAGE_SIZE=60;
+const VERSION='77-summary-quiz-6', DATA_VERSION='77', PAGE_SIZE=60;
 const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
 const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
 let catalog, selected, rows=[], facts={}, limit=PAGE_SIZE, requestId=0;

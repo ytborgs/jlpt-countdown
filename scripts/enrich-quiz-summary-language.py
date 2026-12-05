@@ -79,7 +79,7 @@ def main():
         original_byid={p['id']:p for p in originals}
         translated=set()
         for pid,entry in data.get('passages',{}).items():
-            assert set(entry)=={'question_ids','source_text_sha256','text_vi'},pid
+            assert {'question_ids','source_text_sha256','text_vi'}<=set(entry)<={'question_ids','source_text_sha256','text_vi','ruby','reading_source'},pid
             assert entry['question_ids'] and pid==entry['question_ids'][0],pid
             assert len(set(entry['question_ids']))==len(entry['question_ids']),pid
             source=original_byid[pid]['passage_jp']

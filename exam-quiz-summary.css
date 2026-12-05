@@ -62,3 +62,11 @@ mark, u { color:var(--accent); background:transparent; text-underline-offset:3px
 .qs-passage-panel[hidden] { display:none; }
 .qs-passage-panel > div[lang="ja"] { white-space:pre-wrap; font-size:19px; line-height:1.9; overflow-wrap:anywhere; }
 .qs-passage-vi { white-space:pre-wrap; font-size:16px; line-height:1.75; overflow-wrap:anywhere; }
+
+/* Reading passages only: comfortable iPhone size with room for furigana. */
+@media screen and (max-width:600px) {
+  .qs-passage > div[lang="ja"], .qs-passage-panel > div[lang="ja"] {
+    font-size:16px; line-height:2; -webkit-text-size-adjust:100%; text-size-adjust:100%;
+  }
+  .qs-passage rt { font-size:.55em; }
+}

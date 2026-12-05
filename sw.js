@@ -1,11 +1,11 @@
 const CACHE_PREFIX = 'jlpt-n3-';
-const CACHE = 'jlpt-n3-v104-passage-translations';
+const CACHE = 'jlpt-n3-v105-reading-ruby-summary';
 const RELEASE = '77';
 const ASSETS = [
-  `./study-data/katakana-n3-121.json?v=${RELEASE}`, './exam-quiz-summary.html', `./exam-quiz-summary.js?v=${RELEASE}-summary-quiz-5`,
-  `./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-5`, `./exam-quiz-summary.css?v=${RELEASE}-summary-quiz-5`,
-  `./exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-5`, `./study-data/quiz-summary-catalog.json?v=${RELEASE}-summary-quiz-5`,
-  `./exam-summary-view.css?v=${RELEASE}-summary-2`, `./exam-summary-view.js?v=${RELEASE}-summary-2`,
+  `./study-data/katakana-n3-121.json?v=${RELEASE}`, './exam-quiz-summary.html', `./exam-quiz-summary.js?v=${RELEASE}-summary-quiz-6`,
+  `./exam-quiz-summary-render.js?v=${RELEASE}-summary-quiz-6`, `./exam-quiz-summary.css?v=${RELEASE}-summary-quiz-6`,
+  `./exam-quiz-summary-catalog.css?v=${RELEASE}-summary-quiz-6`, `./study-data/quiz-summary-catalog.json?v=${RELEASE}-summary-quiz-6`,
+  `./exam-summary-view.css?v=${RELEASE}-summary-3`, `./exam-summary-view.js?v=${RELEASE}-summary-3`,
   `./exam-review-header.css?v=${RELEASE}-compact-1`, `./exam-review-header.js?v=${RELEASE}-compact-1`,
   './', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png',
   './grammar.html', './grammar.js', `./grammar.js?v=${RELEASE}`, './grammar.css', './grammar.json',

@@ -51,9 +51,14 @@ for(const study of [false,true]){
     s.body.classes.delete('study-flash-active');s.observers.find(o=>o.target===s.body).fn();assert(!s.button.hidden);assert(s.body.classes.has('exam-summary-view'));
   }
 }
-for(const name of ['exam-kanji-day-1-list','exam-vocab-day-2','exam-synonym-day-3','study'])for(const ext of ['js','css'])assert(read(name+'.html').includes('exam-summary-view.'+ext+'?v=77-summary-2'));
-for(const script of ['build-kanji-day-1-list.py','build-vocab-day-2.py','build-synonym-day-3.py'])assert(read('scripts/'+script).includes('exam-summary-view.js?v={release}-summary-2'));
+for(const name of ['exam-kanji-day-1-list','exam-vocab-day-2','exam-synonym-day-3','study'])for(const ext of ['js','css'])assert(read(name+'.html').includes('exam-summary-view.'+ext+'?v=77-summary-3'));
+for(const script of ['build-kanji-day-1-list.py','build-vocab-day-2.py','build-synonym-day-3.py'])assert(read('scripts/'+script).includes('exam-summary-view.js?v={release}-summary-3'));
 assert(!/localStorage|sessionStorage|fetch\(/.test(read('exam-summary-view.js')), 'presentation must not duplicate data or storage');
-assert(read('sw.js').includes('exam-summary-view.css?v=${RELEASE}-summary-2'));
-assert(read('sw.js').includes('exam-summary-view.js?v=${RELEASE}-summary-2'));
+assert(read('sw.js').includes('exam-summary-view.css?v=${RELEASE}-summary-3'));
+assert(read('sw.js').includes('exam-summary-view.js?v=${RELEASE}-summary-3'));
 console.log('test-exam-summary-view PASS: 4 pages, reversible DOM, controls preserved, rerender/hash/flash scoping');
+
+const css=read('exam-summary-view.css');
+// Compact rows must keep the existing exam-style copy, with lighter normal weight.
+assert(!css.includes(".lemma .lemma-plain,\n"));
+assert(/\.lemma \.lemma-plain \{[^}]*display:inline;[^}]*font-weight:400;[^}]*color:var\(--muted\)/s.test(css));
