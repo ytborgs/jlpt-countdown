@@ -9,7 +9,7 @@ const catalog = json('study-data/quiz-summary-catalog.json');
 
 // Formatting: one sitting, repeated sittings, malformed input.
 assert.equal(formatExamSources(['2018-T07']), 'N3: T7/2018');
-assert.equal(formatExamSources(['2018-T07', '2020-T12']), 'N3: T7/2018, T12/2020');
+assert.equal(formatExamSources(['2018-T07', '2020-T12']), 'N3: T12/2020, T7/2018');
 assert.equal(formatExamSources([]), '');
 assert.equal(formatExamSources(['2018-T05', 'x']), '');
 assert.equal(formatList(['2011-T12', '2012-T07']), formatExamSources(['2011-T12', '2012-T07']));

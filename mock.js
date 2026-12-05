@@ -3,8 +3,8 @@ import {
   SETS, MONDAI_NAMES, DISCLAIMER, flatten, groupsOfSection, questionsOfSection, createAttempt, startSection, remainingMs,
   checkpoint, resumeSection, isExpired, setAnswer, toggleFlag, unansweredCount, submitSection, attemptDone, currentSectionId,
   loadState, saveState, pruneAttempt, answerPractice, practiceStatus, practiceOf, resetWrong, filterQuestions, fmtClock,
-} from './mock-core.js?v=83';
-import { h, passageEl, questionCard } from './mock-render.js?v=83';
+} from './mock-core.js?v=84';
+import { h, passageEl, questionCard } from './mock-render.js?v=84';
 
 const V = new URL(import.meta.url).searchParams.get('v');
 const dataUrl = file => `./study-data/mock/${file}${V ? `?v=${V}` : ''}`;

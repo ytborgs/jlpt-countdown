@@ -1,7 +1,7 @@
 /** Read-only entry point: fetch one selected set, no study selections/progress writes. */
-import { examSourceLine, flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage, applySummarySolution } from './exam-quiz-summary-render.js?v=83-summary-quiz-7';
+import { orderIndexes, examSourceLine, flattenSummaryDocument, matchesSummarySearch, createSummaryQuestion, createSummaryPassage, applySummaryLanguage, applySummarySolution } from './exam-quiz-summary-render.js?v=84-summary-quiz-7';
 const allSets=()=>[...catalog.sets,...(catalog.reference_lists || [])];
-const VERSION='83-summary-quiz-7', DATA_VERSION='83', PAGE_SIZE=60;
+const VERSION='84-summary-quiz-7', DATA_VERSION='84', PAGE_SIZE=60;
 const select=document.getElementById('qs-set'), search=document.getElementById('qs-search'), list=document.getElementById('qs-list');
 const status=document.getElementById('qs-status'), more=document.getElementById('qs-more'), errorBox=document.getElementById('qs-error');
 let catalog, selected, rows=[], facts={}, sources={}, limit=PAGE_SIZE, requestId=0;
@@ -59,6 +59,10 @@ async function loadSet(id,updateURL=true){
     rows=flattenSummaryDocument(doc);
     if(rows.length!==selected.count)throw new Error('Danh mục và bộ câu hỏi chưa đồng bộ. Vui lòng tải lại trang.');
     try{const all=await fetchJSON('./study-data/exam-sources.json',VERSION);if(ticket!==requestId)return;sources=all.quiz?.[selected.id]||{};}catch{sources={};}
+    // STT Order: items with no verified exam first, then newest exam first. The source number stays in data-source-no only.
+    if(Object.keys(sources).length && !rows.some(r=>r.passage)){
+      rows=orderIndexes(rows.map(r=>sources[r.item.id])).map((from,index)=>({...rows[from],index,sourceIndex:rows[from].index}));
+    }
     {const line=examSourceLine(rows,sources);if(line){const p=document.createElement('p');p.className='qs-exam-source';p.textContent=line;document.getElementById('qs-source').prepend(p);}}
     if(selected.solution_path){
       // Load solutions before first render so a successful request never flashes an unresolved card.
