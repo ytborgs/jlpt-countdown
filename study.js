@@ -5,24 +5,26 @@ import {
   loadStudyProgress, saveStudyProgress, hydrateStudyProgress,
   loadStudyKnown, hydrateStudyKnown, saveStudyKnown, patchStudyKnown,
   pruneStudyProgress, pruneStudyKnown, topicCatalogProgress,
-} from './study-storage.js?v=85';
+} from './study-storage.js?v=86';
 import {
   el, filterStudy, topicNotice, createTopicCard, createCollectionCard, createFolderCard,
   createStudyCard, openStudyExplanation, createPracticeStem, createStarStem, buildStarExplanationNodes,
   highlightTargetInExample,
-} from './study-render.js?v=85';
+} from './study-render.js?v=86';
 import {
   hasAnswer, isCorrectAnswer, isPracticeAnswered, buildPracticeSessionQueue as buildQueue,
   createSessionController,
-} from './study-session.js?v=85';
+} from './study-session.js?v=86';
 import {
   shuffleItems, flashHeadForItem, flashMeaningForItem, flashExampleTarget,
   createFlashController,
-} from './study-flash.js?v=85';
+} from './study-flash.js?v=86';
 
 const DATA_VERSION = new URL(import.meta.url).searchParams.get('v') || '44';
 const SESSION_SHORT = 20;
-const AUTO_NEXT_MS = 5000; // exam-prep sessions: correct answer -> next question after 5s
+const AUTO_NEXT_SECONDS = 5; // correct answer -> countdown 5..0 -> next question
+// Every practice set linked from exam-prep.html (Danh sách tổng hợp -> Luyện tập); mocks are timed exams, not sessions.
+const AUTO_NEXT_TOPIC_IDS = new Set(['kanji-day-1-quiz','kanji-quiz','kanji-quiz-192','chuyen-kanji-p1','chuyen-kanji-p2','vocab-day-2-quiz','usage-day-3-quiz','usage-quiz','mondai3-vocab-p1','mondai3-vocab-p2','cach-dung-tu-hq','synonym-day-3-quiz','synonyms','near-synonyms','gan-nghia-hq-p1','gan-nghia-hq-p2','star-rearrange','grammar-day-4-quiz','dokkai-n3-pilot','dokkai-n3-medium','dokkai-n3-long','dokkai-n3-info','hard-quiz','final-review-quiz']);
 
 export {
   listRouteKey, loadListState, saveListState,
@@ -483,6 +485,7 @@ async function startStudy() {
     sessionNav.hidden = !(show && viewMode === 'session');
     document.body.classList.toggle('study-session-active', show && viewMode === 'session');
   };
+  let autoNextTimer = null, autoNextLeft = null;
   const updateSessionNav = () => {
     if (!(isPracticeTopic() && viewMode === 'session')) {
       sessionNav.hidden = true;
@@ -504,7 +507,8 @@ async function startStudy() {
     sessionPrev.disabled = session.getIndex() <= 0;
     sessionSkip.disabled = session.getIndex() >= total - 1 && answered;
     sessionNext.disabled = false;
-    sessionNext.textContent = session.getIndex() >= total - 1 ? (answered ? 'Xong' : 'Câu này') : 'Tiếp';
+    if (autoNextLeft !== null) sessionText.textContent += ` · tự sang câu sau sau ${autoNextLeft}s`;
+    sessionNext.textContent = session.getIndex() >= total - 1 ? (answered ? 'Xong' : 'Câu này') : (autoNextLeft !== null ? `Tiếp (${autoNextLeft})` : 'Tiếp');
     sessionNext.classList.toggle('is-ready', !!answered && session.getIndex() < total - 1);
   };
   const updateProgress = () => {
@@ -537,22 +541,33 @@ async function startStudy() {
     syncFilterDrawer();
     updateSessionNav();
   };
-  let autoNextTimer = null;
-  const clearAutoNext = () => { clearTimeout(autoNextTimer); autoNextTimer = null; };
+  const clearAutoNext = () => {
+    clearInterval(autoNextTimer); clearTimeout(autoNextTimer); autoNextTimer = null;
+    if (autoNextLeft !== null) { autoNextLeft = null; updateSessionNav(); }
+  };
   const onSelect = (item, key) => {
     if (hasAnswer(item)) results.set(item.id, isCorrectAnswer(item, key) ? 'ok' : 'wrong');
     persist(); updateProgress();
     if (viewMode === 'session') {
-      updateSessionNav();
       clearAutoNext();
-      if (topic && EXAM_PREP_TOPIC_IDS.has(topic.id) && results.get(item.id) === 'ok' && session.getIndex() < session.getQueue().length - 1) {
-        sessionText.textContent += ' · tự sang câu sau sau 5 giây';
-        autoNextTimer = setTimeout(() => {
-          autoNextTimer = null;
-          // Only if the learner is still on this answered question in session mode.
-          if (viewMode === 'session' && session.getQueue()[session.getIndex()]?.id === item.id) goSession(1);
-        }, AUTO_NEXT_MS);
+      if (topic && AUTO_NEXT_TOPIC_IDS.has(topic.id) && results.get(item.id) === 'ok' && session.getIndex() < session.getQueue().length - 1) {
+        autoNextLeft = AUTO_NEXT_SECONDS;
+        autoNextTimer = setInterval(() => {
+          // Stop if the learner left this answered question or the session mode.
+          if (viewMode !== 'session' || session.getQueue()[session.getIndex()]?.id !== item.id) { clearAutoNext(); return; }
+          autoNextLeft -= 1;
+          updateSessionNav();
+          if (autoNextLeft <= 0) {
+            // Show "0" briefly, then advance (a manual click or render in between cancels via clearAutoNext).
+            clearInterval(autoNextTimer);
+            autoNextTimer = setTimeout(() => {
+              autoNextTimer = null; autoNextLeft = null;
+              if (viewMode === 'session' && session.getQueue()[session.getIndex()]?.id === item.id) goSession(1);
+            }, 600);
+          }
+        }, 1000);
       }
+      updateSessionNav();
       if (session.getIndex() < session.getQueue().length - 1) sessionNext.focus({ preventScroll: true });
       return;
     }

@@ -85,6 +85,8 @@ jobs:
         run: node scripts/test-exam-sources.mjs
       - name: Exam order test
         run: node scripts/test-exam-order.mjs
+      - name: Auto-next topics test
+        run: node scripts/test-auto-next-topics.mjs
       - name: Quiz summary language coverage
         run: python3 scripts/enrich-quiz-summary-language.py --check
       - name: Read-only quiz summary catalog
